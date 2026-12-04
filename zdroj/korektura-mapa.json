@@ -8,7 +8,7 @@
  },
  {
   "druh": "text",
-  "text": "Pomáháme seniorům chovat se v online světě bezpečně.",
+  "text": "Pomáháme vám pohybovat se na internetu a telefonu bezpečněji.",
   "klice": [
    "uvod.002-p",
    "hlavicka-stranky.004-meta"
@@ -23,30 +23,37 @@
  },
  {
   "druh": "text",
-  "text": "Náš web vás provede světem internetu a telefonů. Ukážeme vám, jak podvodníci jednají, podle čeho je poznáte a co dělat, když se něco pokazí. Vyberte si téma, které vás zajímá, a projděte si ho vlastním tempem. Nikdo vás nehoní.",
+  "text": "Internet a telefon nám každý den usnadňují život. Občas se ale někdo pokusí jejich prostřednictvím získat naše peníze nebo osobní údaje. Na tomto webu si můžete v klidu projít, jak takové triky vypadají, jak je rozpoznat a co dělat, když se s nimi setkáte. Vyberte si téma, které vás zajímá. Můžete postupovat vlastním tempem a kdykoli se vrátit na začátek.",
   "klice": [
    "uvod.004-p"
   ]
  },
  {
   "druh": "text",
-  "text": "Vyberte si téma",
+  "text": "Vybrat téma",
   "klice": [
    "uvod.005-a"
   ]
  },
  {
   "druh": "text",
-  "text": "Zjistěte, co dělat, když už se to stalo",
+  "text": "Potřebuji pomoc",
   "klice": [
    "uvod.006-a"
   ]
  },
  {
   "druh": "n2",
-  "text": "Podvodník vždycky spěchá. Tři kroky vás před ním ochrání.",
+  "text": "Podvodníci často vytvářejí pocit, že musíte jednat hned",
   "klice": [
    "uvod.008-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Když vás někdo tlačí do rychlého rozhodnutí, dopřejte si chvíli na rozmyšlenou. Pomoci mohou tři jednoduché kroky:",
+  "klice": [
+   "uvod.089-p"
   ]
  },
  {
@@ -58,7 +65,7 @@
  },
  {
   "druh": "text",
-  "text": "Nikdo vás nesmí nutit jednat hned.",
+  "text": "Nemusíte udělat nic jen proto, že na vás někdo naléhá.",
   "klice": [
    "uvod.010-span"
   ]
@@ -72,7 +79,7 @@
  },
  {
   "druh": "text",
-  "text": "Na nic neklikejte a nic neposílejte.",
+  "text": "Nepokračujte v hovoru, neklikejte na odkaz a nic neposílejte.",
   "klice": [
    "uvod.012-span"
   ]
@@ -86,7 +93,7 @@
  },
  {
   "druh": "text",
-  "text": "Zavolejte sami na číslo, které znáte.",
+  "text": "Zavolejte dotyčnému nebo instituci na číslo, které sami znáte.",
   "klice": [
    "uvod.014-span"
   ]
@@ -100,182 +107,175 @@
  },
  {
   "druh": "text",
-  "text": "Každé téma se otevře samostatně. Kdykoli se můžete vrátit zpátky na úvod.",
+  "text": "Každé téma se otevře samostatně. Můžete si projít jen to, co vás zajímá, a kdykoli se vrátit na úvod.",
   "klice": [
    "uvod.016-p"
   ]
  },
  {
-  "druh": "text",
-  "text": "Druhy podvodů",
-  "klice": [
-   "uvod.017-span",
-   "podvody.002-span"
-  ]
- },
- {
   "druh": "n2",
-  "text": "Poznejte nejčastější triky podvodníků",
+  "text": "Druhy podvodů",
   "klice": [
    "uvod.018-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Téma obsahuje 15 triků",
+  "text": "Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.",
+  "klice": [
+   "uvod.090-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "15 příkladů",
   "klice": [
    "uvod.019-text"
   ]
  },
  {
-  "druh": "text",
-  "text": "Ukázky",
-  "klice": [
-   "uvod.020-span",
-   "ukazky.002-span"
-  ]
- },
- {
   "druh": "n2",
-  "text": "Prohlédněte si skutečné podvodné zprávy",
+  "text": "Ukázky zpráv",
   "klice": [
    "uvod.021-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Téma obsahuje 6 ukázek",
+  "text": "Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.",
+  "klice": [
+   "uvod.091-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "6 ukázek",
   "klice": [
    "uvod.022-text"
   ]
  },
  {
-  "druh": "text",
-  "text": "Telefonát",
-  "klice": [
-   "uvod.023-span",
-   "telefon.002-span"
-  ]
- },
- {
   "druh": "n2",
-  "text": "Přečtěte si, jak zní podvodný telefonát",
+  "text": "Podvodný telefonát",
   "klice": [
    "uvod.024-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Téma obsahuje celý rozhovor",
+  "text": "Přečtěte si rozhovor a všimněte si, jak podvodník vytváří tlak.",
+  "klice": [
+   "uvod.092-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Celý rozhovor",
   "klice": [
    "uvod.025-text"
   ]
  },
  {
-  "druh": "text",
-  "text": "Umělá inteligence",
-  "klice": [
-   "uvod.026-span",
-   "ai.002-span"
-  ]
- },
- {
   "druh": "n2",
-  "text": "Pochopte, jak umí lhát obraz i hlas",
+  "text": "Umělá inteligence",
   "klice": [
    "uvod.027-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Téma vysvětluje falešná videa",
+  "text": "Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.",
+  "klice": [
+   "uvod.093-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Falešná videa a hlasy",
   "klice": [
    "uvod.028-text"
   ]
  },
  {
-  "druh": "text",
-  "text": "Skutečné případy",
-  "klice": [
-   "uvod.029-span",
-   "pripady.002-span"
-  ]
- },
- {
   "druh": "n2",
-  "text": "Přečtěte si, co se stalo jiným lidem",
+  "text": "Skutečné případy",
   "klice": [
    "uvod.030-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Téma obsahuje 6 případů",
+  "text": "Přečtěte si příběhy lidí, kteří se s podvodem setkali.",
+  "klice": [
+   "uvod.094-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "6 případů",
   "klice": [
    "uvod.031-text"
   ]
  },
  {
-  "druh": "text",
-  "text": "Dezinformace",
-  "klice": [
-   "uvod.032-span",
-   "dezinformace.002-span"
-  ]
- },
- {
   "druh": "n2",
-  "text": "Ověřte si zprávu, než ji pošlete dál",
+  "text": "Dezinformace",
   "klice": [
    "uvod.033-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Téma obsahuje 5 otázek",
+  "text": "Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.",
+  "klice": [
+   "uvod.095-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "5 otázek",
   "klice": [
    "uvod.034-text"
   ]
  },
  {
-  "druh": "text",
-  "text": "Kvíz",
-  "klice": [
-   "uvod.035-span",
-   "kviz.002-span"
-  ]
- },
- {
   "druh": "n2",
-  "text": "Vyzkoušejte si, co už umíte",
+  "text": "Kvíz",
   "klice": [
    "uvod.036-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Kvíz má 9 otázek",
+  "text": "Vyzkoušejte si, jak byste reagovali v různých situacích.",
+  "klice": [
+   "uvod.096-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "9 otázek",
   "klice": [
    "uvod.037-text"
   ]
  },
  {
-  "druh": "text",
-  "text": "Pomoc",
-  "klice": [
-   "uvod.038-span"
-  ]
- },
- {
   "druh": "n2",
-  "text": "Zjistěte, co dělat, když už se to stalo",
+  "text": "Potřebuji pomoc",
   "klice": [
    "uvod.039-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Téma obsahuje postup a čísla",
+  "text": "Podívejte se, co můžete udělat, pokud už k podvodu došlo.",
+  "klice": [
+   "uvod.097-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Postup a důležitá čísla",
   "klice": [
    "uvod.040-text"
   ]
@@ -391,7 +391,7 @@
  },
  {
   "druh": "text",
-  "text": "Domluvte si v rodině tajné slovo pro telefonáty o penězích.",
+  "text": "Domluvte se v rodině na ověřovacím slově pro telefonáty o penězích.",
   "klice": [
    "uvod.061-li"
   ]
@@ -542,7 +542,8 @@
   "druh": "n2",
   "text": "Tísňová linka",
   "klice": [
-   "uvod.082-span"
+   "uvod.082-span",
+   "pomoc.024-span"
   ]
  },
  {
@@ -557,7 +558,8 @@
   "druh": "n2",
   "text": "Linka seniorů",
   "klice": [
-   "uvod.084-span"
+   "uvod.084-span",
+   "pomoc.027-span"
   ]
  },
  {
@@ -572,7 +574,8 @@
   "druh": "n2",
   "text": "Online poradna E-Bezpečí",
   "klice": [
-   "uvod.086-span"
+   "uvod.086-span",
+   "pomoc.030-span"
   ]
  },
  {
@@ -592,7 +595,7 @@
  },
  {
   "druh": "text",
-  "text": "Vraťte se na úvod",
+  "text": "Zpět na úvod",
   "klice": [
    "podvody.001-text",
    "podvody.067-a",
@@ -613,15 +616,22 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Druhy podvodů",
+  "klice": [
+   "podvody.002-span"
+  ]
+ },
+ {
   "druh": "n1",
-  "text": "Podvodníci používají stále stejné triky",
+  "text": "Podvodníci spoléhají na několik opakujících se triků",
   "klice": [
    "podvody.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Tady najdete patnáct nejčastějších. Klikněte na trik a zobrazí se vám, podle čeho ho poznáte.",
+  "text": "Podvod může přijít jako telefonát, SMS, e-mail nebo nabídka na internetu. Podívejte se na nejčastější příklady. U každého najdete, na co si dát pozor a jak bezpečně reagovat.",
   "klice": [
    "podvody.004-p"
   ]
@@ -635,14 +645,14 @@
  },
  {
   "druh": "text",
-  "text": "Volá „bezpečnostní oddělení banky“. Tvrdí, že vám někdo krade peníze a že je musíte rychle převést na „bezpečný účet“.",
+  "text": "Volá vám někdo, kdo se představí jako pracovník bezpečnostního oddělení banky. Tvrdí, že jsou vaše peníze v ohrožení, a naléhá, abyste je převedli na „bezpečný účet“.",
   "klice": [
    "podvody.008-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** žádný bezpečný účet neexistuje. Banka vás nikdy nežádá o převod peněz ani o PIN.",
+  "text": "**Na co si dát pozor:** Banka po vás nebude chtít, abyste kvůli takovému telefonátu převáděli peníze na jiný účet nebo sdělovali PIN. Zavěste a zavolejte do banky na číslo, které sami znáte.",
   "klice": [
    "podvody.009-div"
   ]
@@ -656,14 +666,14 @@
  },
  {
   "druh": "text",
-  "text": "Volá nebo píše někdo, kdo se vydává za příbuzného. Měl prý nehodu, je ve vazbě nebo si rozbil telefon.",
+  "text": "Ozve se vám někdo, kdo se vydává za vnuka nebo jiného příbuzného. Tvrdí, že měl nehodu, dostal se do potíží nebo si rozbil telefon, a potřebuje rychle poslat peníze.",
   "klice": [
    "podvody.012-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** píše z neznámého čísla a prosí vás, abyste to nikomu neříkali.",
+  "text": "**Na co si dát pozor:** Volá z neznámého čísla a může vás prosit, abyste o tom nikomu neříkali. Zavěste a příbuznému zavolejte na jeho obvyklé číslo.",
   "klice": [
    "podvody.013-div"
   ]
@@ -677,14 +687,14 @@
  },
  {
   "druh": "text",
-  "text": "Volá „policie“ a chce, abyste pomohli chytit zloděje. Máte vybrat hotovost a předat ji kurýrovi.",
+  "text": "Volající tvrdí, že je policista a že vám chce pomoci při vyšetřování. Může vás požádat, abyste vybrali hotovost nebo ji předali člověku, který si pro ni přijde.",
   "klice": [
    "podvody.016-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** policie si nikdy nepřijde pro vaše peníze a nechce je „uschovat“.",
+  "text": "**Na co si dát pozor:** Nikomu nepředávejte hotovost ani platební kartu na základě telefonátu. Hovor ukončete a sami zavolejte na policii na číslo 158.",
   "klice": [
    "podvody.017-div"
   ]
@@ -698,14 +708,14 @@
  },
  {
   "druh": "text",
-  "text": "SMS nebo e-mail píše o nedoplatku, zablokovaném účtu nebo balíku. Odkaz vede na stránku, která vypadá jako pravá.",
+  "text": "SMS nebo e-mail vás upozorňuje na nedoplatek, problém s účtem nebo potíže s doručením balíku. Odkaz může vést na stránku, která se podobá skutečnému webu.",
   "klice": [
    "podvody.020-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ji takto:** zpráva chce, abyste klikli na odkaz a zadali údaje z karty.",
+  "text": "**Na co si dát pozor:** Zpráva vás nutí kliknout a zadat údaje ke kartě nebo přihlášení. Otevřete si raději oficiální aplikaci nebo web, který sami znáte.",
   "klice": [
    "podvody.021-div"
   ]
@@ -719,14 +729,14 @@
  },
  {
   "druh": "text",
-  "text": "Známá osobnost v reklamě prý zbohatla na kryptoměnách. Pak se ozve ochotný „makléř“ a chce, abyste si do počítače nainstalovali program.",
+  "text": "Reklama může tvrdit, že známá osobnost vydělala na kryptoměnách. Potom se vám ozve „poradce“, který slibuje vysoký výnos a může vás přesvědčovat k instalaci programu.",
   "klice": [
    "podvody.024-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ji takto:** nabídka slibuje vysoký zisk bez rizika. Taková investice neexistuje.",
+  "text": "**Na co si dát pozor:** Vysoký výnos bez rizika nikdo zaručit nemůže. Neinstalujte program na žádost neznámého člověka a neposkytujte mu vzdálený přístup k počítači.",
   "klice": [
    "podvody.025-div"
   ]
@@ -740,14 +750,14 @@
  },
  {
   "druh": "text",
-  "text": "Okouzlující známost ze sociální sítě, často „americký voják“ nebo „lékař na misi“, píše každý den. Sejít se ale nikdy nemůže.",
+  "text": "Na sociální síti nebo seznamce se s vámi někdo seznámí a postupně si získá vaši důvěru. Osobní setkání stále odkládá a nakonec požádá o peníze.",
   "klice": [
    "podvody.028-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ji takto:** člověk, kterého jste nikdy neviděli, po vás chce peníze.",
+  "text": "**Na co si dát pozor:** Zpozorněte, pokud člověk, kterého jste osobně nepotkali, žádá o peníze nebo po vás chce, abyste jeho příběh tajili. Peníze neposílejte a poraďte se s někým blízkým.",
   "klice": [
    "podvody.029-div"
   ]
@@ -761,14 +771,14 @@
  },
  {
   "druh": "text",
-  "text": "Umělá inteligence dokáže napodobit hlas vašeho blízkého. Stačí jí k tomu několik sekund nahrávky.",
+  "text": "Podvodník může pomocí umělé inteligence napodobit hlas vašeho příbuzného. Zavolá vám s naléhavou prosbou o peníze nebo pomoc.",
   "klice": [
    "podvody.032-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** i známý hlas může lhát. Zavolejte zpět na číslo, které máte uložené.",
+  "text": "**Na co si dát pozor:** Ani známý hlas sám o sobě nepotvrzuje, kdo vám volá. Zavěste a zavolejte svému blízkému na číslo, které máte uložené.",
   "klice": [
    "podvody.033-div"
   ]
@@ -782,14 +792,14 @@
  },
  {
   "druh": "text",
-  "text": "Obchod láká na neuvěřitelnou slevu a odpočítává čas. Zboží nedorazí, nebo přijde levný padělek.",
+  "text": "E-shop láká na výraznou slevu nebo odpočítává čas do konce nabídky. Zaplacené zboží nemusí dorazit, případně může přijít něco jiného.",
   "klice": [
    "podvody.036-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** obchodu chybí adresa a telefon a platit se dá jen předem.",
+  "text": "**Na co si dát pozor:** Prověřte si obchod, jeho kontaktní údaje a možnosti platby. Buďte opatrní, pokud chybí adresa a telefon nebo obchod požaduje pouze platbu předem.",
   "klice": [
    "podvody.037-div"
   ]
@@ -803,14 +813,14 @@
  },
  {
   "druh": "text",
-  "text": "Prodáváte věc na bazaru. „Kupující“ pošle odkaz od přepravce, kde máte „přijmout platbu“.",
+  "text": "Prodáváte věc na internetu a zájemce vám pošle odkaz na údajnou přepravní službu. Tvrdí, že přes něj přijmete peníze, a žádá údaje z platební karty.",
   "klice": [
    "podvody.040-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** když prodáváte, nikdy nezadáváte údaje své karty.",
+  "text": "**Na co si dát pozor:** K přijetí platby za prodávanou věc nepotřebujete zadávat údaje své karty. Odkaz neotvírejte a domluvte se na bezpečném způsobu předání a platby.",
   "klice": [
    "podvody.041-div"
   ]
@@ -824,14 +834,14 @@
  },
  {
   "druh": "text",
-  "text": "Známý vás požádá, abyste mu přeposlali kód z SMS, který vám „omylem přišel“. Tím podvodník přebírá váš účet.",
+  "text": "Někdo, kdo se vydává za vašeho známého, vás požádá o přeposlání kódu z SMS. Tím může získat přístup k vašemu účtu.",
   "klice": [
    "podvody.044-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** kód z SMS funguje jako klíč od bytu. Nedávejte ho nikomu.",
+  "text": "**Na co si dát pozor:** Ověřovací kód nikomu neposílejte. Je určený jen vám a může sloužit k přihlášení do vašeho účtu.",
   "klice": [
    "podvody.045-div"
   ]
@@ -845,35 +855,35 @@
  },
  {
   "druh": "text",
-  "text": "Volá „technická podpora“ nebo vyskočí hlášení o viru. Máte si nainstalovat program, aby vám „pomohli“.",
+  "text": "Zavolá vám údajná technická podpora nebo se na obrazovce objeví varování o viru. Neznámý člověk vám nabídne pomoc a chce, abyste nainstalovali program.",
   "klice": [
    "podvody.048-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** chce vzdálený přístup do vašeho zařízení. Ten nikdy nedávejte.",
+  "text": "**Na co si dát pozor:** Nedávejte neznámému člověku vzdálený přístup k počítači. Pokud máte obavy, poraďte se s někým, komu důvěřujete, nebo kontaktujte podporu přes oficiální web.",
   "klice": [
    "podvody.049-div"
   ]
  },
  {
   "druh": "n2",
-  "text": "Kód z SMS zaplatí cizí nákup",
+  "text": "Kód z SMS může zaplatit cizí nákup",
   "klice": [
    "podvody.051-text"
   ]
  },
  {
   "druh": "text",
-  "text": "Podvodník vás přiměje opsat kód z SMS. Tím zaplatí nákup na váš telefonní účet.",
+  "text": "Někdo vás přesvědčí, abyste mu nadiktovali kód, který vám právě přišel v SMS. Kód může potvrdit platbu nebo jinou operaci.",
   "klice": [
    "podvody.052-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** chce kód, který vám právě přišel. Přečtěte si celou SMS, většinou v ní stojí, k čemu kód slouží.",
+  "text": "**Na co si dát pozor:** Před zadáním nebo sdílením kódu si přečtěte celou zprávu. Pokud si nejste jistí, kód nikomu nesdělujte.",
   "klice": [
    "podvody.053-div"
   ]
@@ -887,14 +897,14 @@
  },
  {
   "druh": "text",
-  "text": "Vyhráli jste soutěž, do které jste se nepřihlásili, nebo vám odkázal peníze vzdálený příbuzný z ciziny.",
+  "text": "Dozvíte se, že jste vyhráli soutěž, které jste se neúčastnili, nebo že vám někdo odkázal peníze. Než je dostanete, máte zaplatit poplatek.",
   "klice": [
    "podvody.056-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** než peníze dostanete, máte zaplatit „poplatek“. Ten už nikdy neuvidíte.",
+  "text": "**Na co si dát pozor:** Neplaťte předem za výhru nebo dědictví, o kterých nic nevíte. Nejdřív si nabídku ověřte a poraďte se s někým blízkým.",
   "klice": [
    "podvody.057-div"
   ]
@@ -908,63 +918,70 @@
  },
  {
   "druh": "text",
-  "text": "Někdo vám nabídne snadný výdělek. Stačí prý přijmout peníze na účet a poslat je dál, nebo půjčit kartu.",
+  "text": "Někdo vám nabídne snadný výdělek za to, že na svůj účet přijmete peníze a pošlete je dál, případně půjčíte platební kartu.",
   "klice": [
    "podvody.060-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** přes váš účet pak tečou ukradené peníze a policie bude stíhat vás.",
+  "text": "**Na co si dát pozor:** Přeposílání cizích peněz může mít vážné následky. Nikomu nepůjčujte kartu ani přístup k účtu a nepřijímejte peníze, jejichž původ neznáte.",
   "klice": [
    "podvody.061-div"
   ]
  },
  {
   "druh": "n2",
-  "text": "Štěně z inzerátu ve skutečnosti neexistuje",
+  "text": "Štěně z inzerátu ve skutečnosti nemusí existovat",
   "klice": [
    "podvody.063-text"
   ]
  },
  {
   "druh": "text",
-  "text": "Prodejce nabízí krásné štěně za nízkou cenu. Je prý daleko a zvíře pošle, jen máte zaplatit zálohu.",
+  "text": "V inzerátu se nabízí štěně za výhodnou cenu. Prodejce tvrdí, že je daleko, a žádá zálohu za dopravu nebo převoz.",
   "klice": [
    "podvody.064-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Poznáte ho takto:** zvíře si nesmíte prohlédnout osobně.",
+  "text": "**Na co si dát pozor:** Buďte obezřetní, pokud si zvíře nemůžete předem prohlédnout a prodejce trvá na rychlé platbě. Než pošlete peníze, ověřte si prodejce i původ inzerátu.",
   "klice": [
    "podvody.065-div"
   ]
  },
  {
   "druh": "text",
-  "text": "Chcete vidět, jak takové podvody vypadají?",
+  "text": "Chcete si prohlédnout, jak mohou podvodné zprávy vypadat? Podívejte se na konkrétní ukázky.",
   "klice": [
    "podvody.066-p"
   ]
  },
  {
   "druh": "text",
-  "text": "Prohlédněte si ukázky",
+  "text": "Prohlédnout si ukázky",
   "klice": [
    "podvody.068-a"
   ]
  },
  {
+  "druh": "text",
+  "text": "Ukázky",
+  "klice": [
+   "ukazky.002-span"
+  ]
+ },
+ {
   "druh": "n1",
-  "text": "Takhle vypadají skutečné podvodné zprávy",
+  "text": "Podvodná zpráva se často snaží vyvolat strach nebo spěch",
   "klice": [
    "ukazky.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Vyberte si ukázku. Červeně podtržená místa prozrazují podvodníka.",
+  "text": "Vyberte si ukázku a zkuste si všimnout, co na ní nesedí. Nápovědu si můžete otevřít, až budete chtít. U každého příkladu najdete také radu, jak bezpečně pokračovat.",
   "klice": [
    "ukazky.004-p"
   ]
@@ -978,28 +995,28 @@
  },
  {
   "druh": "text",
-  "text": "Přišel e-mail z banky",
+  "text": "Přišel e-mail, který se vydává za banku",
   "klice": [
    "ukazky.008-button"
   ]
  },
  {
   "druh": "text",
-  "text": "Píše kupující z bazaru",
+  "text": "Ozval se kupující z bazaru",
   "klice": [
    "ukazky.009-button"
   ]
  },
  {
   "druh": "text",
-  "text": "Šíří se zázračná rada",
+  "text": "Šíří se zázračná zdravotní rada",
   "klice": [
    "ukazky.010-button"
   ]
  },
  {
   "druh": "text",
-  "text": "Přišel skutečný podvodný e-mail",
+  "text": "Přišel podvodný e-mail o zásilce",
   "klice": [
    "ukazky.011-button"
   ]
@@ -1076,14 +1093,14 @@
  },
  {
   "druh": "text",
-  "text": "Najděte v SMS čtyři věci, které nesedí. Pak si zobrazte nápovědu.",
+  "text": "Zkuste si všimnout, co je na zprávě podezřelé. Až budete chtít, otevřete si nápovědu.",
   "klice": [
    "ukazky.023-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Udělejte tohle:** Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, podívejte se do aplikace přepravce.",
+  "text": "**Co můžete udělat:** Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, ověřte si jeho stav v aplikaci přepravce nebo na jeho oficiálním webu.",
   "klice": [
    "ukazky.024-div"
   ]
@@ -1179,7 +1196,7 @@
  },
  {
   "druh": "text",
-  "text": "Žádná banka nikdy nechce PIN.",
+  "text": "Banka vás e-mailem nebude žádat o PIN.",
   "klice": [
    "ukazky.038-span"
   ]
@@ -1193,14 +1210,14 @@
  },
  {
   "druh": "text",
-  "text": "Kolik varovných znaků najdete? E-mail jich obsahuje pět.",
+  "text": "Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, otevřete si nápovědu.",
   "klice": [
    "ukazky.040-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Udělejte tohle:** Na tlačítko neklikejte. Zavolejte do banky na číslo ze zadní strany platební karty.",
+  "text": "**Co můžete udělat:** Na tlačítko v e-mailu neklikejte. Pokud si nejste jistí, zavolejte do banky na číslo ze zadní strany platební karty nebo se podívejte do její oficiální aplikace.",
   "klice": [
    "ukazky.041-div"
   ]
@@ -1291,14 +1308,14 @@
  },
  {
   "druh": "text",
-  "text": "Co je na rozhovoru podezřelé? Najdete čtyři věci.",
+  "text": "Zkuste si všimnout, co je na rozhovoru podezřelé. Až budete chtít, otevřete si nápovědu.",
   "klice": [
    "ukazky.056-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Udělejte tohle:** Komunikaci ukončete. Prodávejte osobně nebo na dobírku, kterou si zařídíte sami.",
+  "text": "**Co můžete udělat:** Odkaz neotvírejte a s kupujícím se domluvte na bezpečném způsobu předání a platby, například osobně nebo na dobírku, kterou si zařídíte sami.",
   "klice": [
    "ukazky.057-div"
   ]
@@ -1354,7 +1371,7 @@
  },
  {
   "druh": "text",
-  "text": "Kdyby zázračný lék fungoval, psaly by o něm všechny noviny.",
+  "text": "Skutečně účinná léčba by se neprosazovala jen přes sdílený příspěvek.",
   "klice": [
    "ukazky.067-span"
   ]
@@ -1368,14 +1385,14 @@
  },
  {
   "druh": "text",
-  "text": "Co vám na příspěvku nesedí? Najdete čtyři věci.",
+  "text": "Zkuste si všimnout, co je na příspěvku podezřelé. Až budete chtít, otevřete si nápovědu.",
   "klice": [
    "ukazky.069-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Udělejte tohle:** Příspěvek nesdílejte. O léčbě se poraďte se svým lékařem.",
+  "text": "**Co můžete udělat:** Příspěvek zatím nesdílejte. O léčbě se poraďte se svým lékařem.",
   "klice": [
    "ukazky.070-div"
   ]
@@ -1431,7 +1448,7 @@
  },
  {
   "druh": "text",
-  "text": "**Udělejte tohle:** Na odkaz neklikejte a e-mail smažte. Stav skutečné zásilky si ověřte v aplikaci nebo na webu přepravce, který si sami vyhledáte.",
+  "text": "**Co můžete udělat:** Na odkaz neklikejte a e-mail smažte. Stav skutečné zásilky si ověřte v aplikaci nebo na webu přepravce, který si sami vyhledáte.",
   "klice": [
    "ukazky.080-div"
   ]
@@ -1466,7 +1483,7 @@
  },
  {
   "druh": "text",
-  "text": "Článek slibuje miliony díky „mezeře v zákonech“. Takový snadný zisk neexistuje.",
+  "text": "Článek slibuje miliony díky „mezeře v zákonech“. Tak snadný zisk nikdo zaručit nemůže.",
   "klice": [
    "ukazky.086-span"
   ]
@@ -1480,7 +1497,7 @@
  },
  {
   "druh": "text",
-  "text": "**Udělejte tohle:** Vždy se podívejte na adresu stránky v horním řádku prohlížeče. Pokud nesedí, stránku zavřete a nic na ní nevyplňujte.",
+  "text": "**Co můžete udělat:** Vždy se podívejte na adresu stránky v horním řádku prohlížeče. Pokud nesedí, stránku zavřete a nic na ní nevyplňujte.",
   "klice": [
    "ukazky.088-div"
   ]
@@ -1500,15 +1517,22 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Telefonát",
+  "klice": [
+   "telefon.002-span"
+  ]
+ },
+ {
   "druh": "n1",
-  "text": "Takhle zní podvodný telefonát od „vnuka“",
+  "text": "Jak může znít podvodný telefonát od „vnuka“",
   "klice": [
    "telefon.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Přečtěte si celý rozhovor. Poznámky u jednotlivých vět ukazují, čím se podvodník prozradil.",
+  "text": "Podvodník se může snažit působit jako někdo z rodiny a přimět vás k rychlé pomoci. Přečtěte si rozhovor. Poznámky ukazují, co by vás mohlo upozornit.",
   "klice": [
    "telefon.004-p"
   ]
@@ -1531,7 +1555,7 @@
  },
  {
   "druh": "text",
-  "text": "Podvodník čeká, až jméno řeknete sama. Pak se jím začne vydávat.",
+  "text": "Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj může začít vydávat.",
   "klice": [
    "telefon.008-span"
   ]
@@ -1560,7 +1584,7 @@
  },
  {
   "druh": "text",
-  "text": "Podvodník se vymlouvá na hlas a chce velkou částku najednou.",
+  "text": "Naléhavý příběh a vysoká částka mohou vyvolat strach. Než cokoli uděláte, ověřte si, kdo vám skutečně volá.",
   "klice": [
    "telefon.013-span"
   ]
@@ -1574,7 +1598,7 @@
  },
  {
   "druh": "text",
-  "text": "Podvodník chce tajnost a spěch. Peníze má převzít cizí člověk.",
+  "text": "Žádost o tajnost a rychlé předání peněz cizímu člověku jsou důvodem k opatrnosti.",
   "klice": [
    "telefon.016-span"
   ]
@@ -1588,21 +1612,21 @@
  },
  {
   "druh": "text",
-  "text": "Paní Marie jedná správně. Podvodník se po takové větě obvykle už neozve.",
+  "text": "Paní Marie hovor ukončí a zavolá vnukovi na jeho obvyklé číslo. Tím si může ověřit, jestli je opravdu v pořádku.",
   "klice": [
    "telefon.019-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Domluvte si v rodině tajné slovo",
+  "text": "Domluvte se s rodinou na ověřovacím slově",
   "klice": [
    "telefon.021-h2"
   ]
  },
  {
   "druh": "text",
-  "text": "Vyberte slovo, které znáte jen vy a vaši blízcí, třeba jméno prvního psa. Když vám někdo z rodiny volá o peníze, zeptejte se na něj. Tajné slovo funguje i proti hlasu napodobenému umělou inteligencí.",
+  "text": "Můžete si předem domluvit slovo nebo otázku, kterou znáte jen vy a vaši blízcí. Když vám někdo zavolá s naléhavou prosbou o peníze, ověřte si jeho totožnost. Vyberte něco, co není snadné najít na sociálních sítích, a nesdělujte to veřejně.",
   "klice": [
    "telefon.022-p"
   ]
@@ -1622,15 +1646,22 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Umělá inteligence",
+  "klice": [
+   "ai.002-span"
+  ]
+ },
+ {
   "druh": "n1",
-  "text": "Umělá inteligence umí napodobit obraz i hlas",
+  "text": "Umělá inteligence může napodobit tvář i hlas",
   "klice": [
    "ai.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Podvodníci vyrábějí videa, ve kterých známí lidé doporučují investice do kryptoměn. Tito lidé ale nic takového nikdy neřekli.",
+  "text": "Podvodníci mohou pomocí umělé inteligence upravit video nebo napodobit něčí hlas. Někdy tak vznikne reklama, ve které známý člověk zdánlivě doporučuje investici, ačkoli s ní nemá nic společného. Před rozhodnutím si nabídku ověřte z jiného zdroje.",
   "klice": [
    "ai.004-p"
   ]
@@ -1686,42 +1717,42 @@
  },
  {
   "druh": "text",
-  "text": "Video ukazuje známou tvář, ale vyrobila ho umělá inteligence bez vědomí té osoby.",
+  "text": "Video může zobrazovat známou tvář, aniž by dotyčný s reklamou souhlasil.",
   "klice": [
    "ai.014-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Žádná poctivá investice nezdesetinásobí peníze za měsíc.",
+  "text": "Slib vysokého zisku za krátkou dobu je důvodem k opatrnosti.",
   "klice": [
    "ai.015-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Odkaz vede na neznámou adresu, ne na oficiální web.",
+  "text": "Odkaz si neotevírejte, dokud neověříte, kam vede.",
   "klice": [
    "ai.016-span"
   ]
  },
  {
   "druh": "text",
-  "text": "„Osobní poradce“ vás pak přemluví k instalaci programu a vybere vám účet.",
+  "text": "„Poradce“ vás může později přesvědčovat k instalaci programu nebo k předání peněz.",
   "klice": [
    "ai.017-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Najdete na reklamě čtyři varovné znaky?",
+  "text": "Zkuste si všimnout, co je na reklamě podezřelé. Nápovědu otevřete, až budete chtít.",
   "klice": [
    "ai.018-p"
   ]
  },
  {
   "druh": "text",
-  "text": "**Udělejte tohle:** Nikdy neinvestujte na základě videa ze sociální sítě. Politici neradí, kam vložit peníze.",
+  "text": "**Co můžete udělat:** Nedělejte investiční rozhodnutí podle videa nebo reklamy na sociální síti, ani když v ní vystupuje známá osobnost.",
   "klice": [
    "ai.019-div"
   ]
@@ -1735,7 +1766,7 @@
  },
  {
   "druh": "text",
-  "text": "Tato videa vytvořili podvodníci pomocí umělé inteligence a šířili je na sociálních sítích. Lidé ve videích nic takového nikdy neřekli. Pusťte si video a všímejte si rtů, hlasu a pohybů.",
+  "text": "Následující videa vytvořili podvodníci pomocí umělé inteligence a šířili je na sociálních sítích. Lidé v nich nic takového neřekli. Při sledování si všímejte rtů, hlasu a pohybů.",
   "klice": [
    "ai.022-p"
   ]
@@ -1827,63 +1858,63 @@
  },
  {
   "druh": "text",
-  "text": "Videa jsou čím dál dokonalejší. Přesto se vyplatí dívat se pozorně.",
+  "text": "Videa jsou čím dál přesvědčivější. Přesto stojí za to dívat se pozorně.",
   "klice": [
    "ai.035-p"
   ]
  },
  {
   "druh": "n2",
-  "text": "Rty nesedí s řečí.",
+  "text": "Řeč a pohyb rtů k sobě nesedí.",
   "klice": [
    "ai.036-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Pohyb úst se se slovy úplně neshoduje.",
+  "text": "Někdy se pohyb úst úplně neshoduje s tím, co člověk říká.",
   "klice": [
    "ai.037-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Ruce vypadají divně.",
+  "text": "Ruce nebo prsty vypadají nezvykle.",
   "klice": [
    "ai.038-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Prsty mají zvláštní tvar nebo je jich špatný počet.",
+  "text": "Všímejte si, zda jejich tvar a pohyb působí přirozeně.",
   "klice": [
    "ai.039-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Obličej je příliš hladký.",
+  "text": "Obličej nebo pohyby působí nepřirozeně.",
   "klice": [
    "ai.040-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Hlava a tělo se hýbou trhaně nebo nepřirozeně.",
+  "text": "I drobné nesrovnalosti mohou být důvodem ověřit si video z jiného zdroje.",
   "klice": [
    "ai.041-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Známá osoba radí s penězi.",
+  "text": "Známá osobnost nabízí investici.",
   "klice": [
    "ai.042-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Už to samo stačí jako varování.",
+  "text": "Samotná známá tvář není důkazem, že je nabídka pravá.",
   "klice": [
    "ai.043-span"
   ]
@@ -1897,7 +1928,7 @@
  },
  {
   "druh": "text",
-  "text": "Umělé inteligenci stačí pár vteřin nahrávky ze sociální sítě a napodobí hlas kohokoli. Proto si v rodině domluvte tajné slovo a při každé prosbě o peníze volejte zpět na známé číslo.",
+  "text": "Někdy stačí jen krátká nahrávka, aby se podvodník pokusil napodobit hlas vašeho blízkého. Pokud vám někdo známým hlasem volá o peníze, zavěste a zavolejte dotyčnému na jeho obvyklé číslo. Pomoci může i předem domluvené ověřovací slovo.",
   "klice": [
    "ai.046-p"
   ]
@@ -1911,7 +1942,7 @@
  },
  {
   "druh": "text",
-  "text": "Umělá inteligence dokáže při videohovoru nasadit podvodníkovi cizí tvář. Na obrazovce pak vidíte známého člověka, ale mluví s vámi někdo úplně jiný. Pokud vás takový hovor žádá o peníze, zavěste a zavolejte tomu člověku sami.",
+  "text": "I obraz na videohovoru může být upravený tak, aby připomínal někoho známého. Pokud vás volající žádá o peníze nebo citlivé údaje, hovor ukončete a ověřte si situaci přímo u dotyčného.",
   "klice": [
    "ai.049-p"
   ]
@@ -1925,7 +1956,7 @@
  },
  {
   "druh": "text",
-  "text": "Zaměstnanec firmy v Hongkongu převedl podvodníkům přibližně 25 milionů dolarů. Na videohovoru s ním totiž mluvili „kolegové“, které celé vytvořila umělá inteligence. Pokud to oklamalo profesionála, může se to stát komukoli.",
+  "text": "V jednom známém případu převedl zaměstnanec firmy podvodníkům přibližně 25 milionů dolarů. Na videohovoru se domníval, že mluví se svými kolegy, jejichž podobu vytvořila umělá inteligence. Podobné podvody ukazují, že opatrnost je namístě i tehdy, když video působí přesvědčivě.",
   "klice": [
    "ai.051-p"
   ]
@@ -1945,15 +1976,22 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Skutečné případy",
+  "klice": [
+   "pripady.002-span"
+  ]
+ },
+ {
   "druh": "n1",
-  "text": "Podvodníci připravili lidi o miliony korun",
+  "text": "Skutečné případy ukazují, jak podvody probíhají",
   "klice": [
    "pripady.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Tyto případy řešila policie v Olomouckém kraji. Oběti si mysleli, že se jim nic takového stát nemůže.",
+  "text": "Následující případy řešila policie v Olomouckém kraji. Lidé uvěřili přesvědčivému telefonátu, zprávě nebo investiční nabídce a přišli o peníze. U každého příběhu najdete i radu, která může pomoci podobnou situaci rozpoznat.",
   "klice": [
    "pripady.004-p"
   ]
@@ -1981,7 +2019,7 @@
  },
  {
   "druh": "text",
-  "text": "Banka nikdy nechce, abyste převáděli peníze.",
+  "text": "Banka po vás nebude chtít, abyste své peníze převáděli na jiný účet.",
   "klice": [
    "pripady.009-p"
   ]
@@ -2009,7 +2047,7 @@
  },
  {
   "druh": "text",
-  "text": "Kdo slibuje jistý zisk, chce vaše peníze.",
+  "text": "Buďte opatrní, pokud někdo slibuje jistý výnos nebo vás tlačí k půjčce na investici.",
   "klice": [
    "pripady.013-p"
   ]
@@ -2037,7 +2075,7 @@
  },
  {
   "druh": "text",
-  "text": "Poplatek za výběr vlastních peněz prozrazuje podvod.",
+  "text": "Další poplatek za „uvolnění“ vašich peněz může být známkou podvodu. Než zaplatíte, poraďte se s někým nezávislým.",
   "klice": [
    "pripady.017-p"
   ]
@@ -2065,7 +2103,7 @@
  },
  {
   "druh": "text",
-  "text": "Neposílejte peníze nikomu, koho znáte jen z internetu.",
+  "text": "Neposílejte peníze člověku, kterého znáte pouze z internetu a osobně jste ho nepotkali.",
   "klice": [
    "pripady.021-p"
   ]
@@ -2093,7 +2131,7 @@
  },
  {
   "druh": "text",
-  "text": "Známá tvář ve videu nic nedokazuje.",
+  "text": "Známá tvář ve videu sama o sobě nepotvrzuje, že je nabídka pravá.",
   "klice": [
    "pripady.025-p"
   ]
@@ -2121,7 +2159,7 @@
  },
  {
   "druh": "text",
-  "text": "Policie trestní oznámení esemeskou neposílá.",
+  "text": "Nezadávejte údaje z karty přes odkaz v nečekané zprávě. Pravost si ověřte přímo u instituce.",
   "klice": [
    "pripady.029-p"
   ]
@@ -2148,15 +2186,22 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Dezinformace",
+  "klice": [
+   "dezinformace.002-span"
+  ]
+ },
+ {
   "druh": "n1",
-  "text": "Zprávu si ověřte dřív, než ji pošlete dál",
+  "text": "Než zprávu pošlete dál, zkuste si ověřit, odkud pochází",
   "klice": [
    "dezinformace.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Dezinformace jsou nepravdivé nebo zkreslené zprávy. Často vyvolávají strach nebo vztek, protože takové zprávy lidé sdílejí nejvíc.",
+  "text": "Některé zprávy jsou nepravdivé, jiné vynechávají důležitý kontext nebo používají staré fotografie. Často v nás chtějí vyvolat strach či vztek, protože silné emoce nás mohou přimět reagovat rychle. Než zprávě uvěříte nebo ji pošlete dál, zkuste si položit těchto pět otázek.",
   "klice": [
    "dezinformace.004-p"
   ]
@@ -2170,7 +2215,7 @@
  },
  {
   "druh": "text",
-  "text": "Fotka bouře může být několik let stará a graf může být vytržený ze souvislostí. Nedůvěřivý pohled je správná reakce. Než zprávě uvěříte, podívejte se, kdo ji napsal a jestli o ní píšou i jiná média.",
+  "text": "Fotografie bouře může být stará a graf může vynechávat důležité souvislosti. Pokud ve vás zpráva vyvolá silné emoce, dopřejte si chvíli a ověřte si její původ.",
   "klice": [
    "dezinformace.008-p"
   ]
@@ -2191,7 +2236,7 @@
  },
  {
   "druh": "text",
-  "text": "Anonymní stránky a řetězové e-maily bývají podezřelé.",
+  "text": "Podívejte se, zda je uveden autor a zda jde o zdroj, který znáte.",
   "klice": [
    "dezinformace.011-span"
   ]
@@ -2205,49 +2250,49 @@
  },
  {
   "druh": "text",
-  "text": "Staré fotky a články se často vydávají za dnešní.",
+  "text": "Starší články a fotografie se někdy znovu šíří jako aktuální.",
   "klice": [
    "dezinformace.013-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Píšou o tom i jinde?",
+  "text": "Píšou o tom i jiné zdroje?",
   "klice": [
    "dezinformace.014-strong"
   ]
  },
  {
   "druh": "text",
-  "text": "Velkou událost najdete v rozhlase, televizi i novinách.",
+  "text": "Důležitou událost zkuste ověřit také u dalších důvěryhodných médií nebo institucí.",
   "klice": [
    "dezinformace.015-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Co ve mně zpráva vyvolává?",
+  "text": "Co ve vás zpráva vyvolává?",
   "klice": [
    "dezinformace.016-strong"
   ]
  },
  {
   "druh": "text",
-  "text": "Silné emoce jsou přesně to, o co autor stojí.",
+  "text": "Strach a vztek mohou odvést pozornost od toho, zda je zpráva pravdivá.",
   "klice": [
    "dezinformace.017-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Komu sdílení pomůže?",
+  "text": "Komu pomůže, když ji pošlete dál?",
   "klice": [
    "dezinformace.018-strong"
   ]
  },
  {
   "druh": "text",
-  "text": "Když si nejste jistí, raději zprávu nesdílejte.",
+  "text": "Pokud si nejste jistí, zprávu zatím nesdílejte.",
   "klice": [
    "dezinformace.019-span"
   ]
@@ -2267,22 +2312,29 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Kvíz",
+  "klice": [
+   "kviz.002-span"
+  ]
+ },
+ {
   "druh": "n1",
-  "text": "Určete, co je podezřelé a co je v pořádku",
+  "text": "Co byste v těchto situacích udělali vy?",
   "klice": [
    "kviz.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Kvíz obsahuje devět situací ze života. U každé se rozhodněte a hned uvidíte vysvětlení.",
+  "text": "Čeká vás devět situací z běžného života. U každé vyberte odpověď, která vám připadá nejbezpečnější. Hned potom se dozvíte, proč je dobré postupovat právě tak. Nejde o zkoušku – kvíz vám může pomoci zopakovat si důležité zásady.",
   "klice": [
    "kviz.004-p"
   ]
  },
  {
   "druh": "text",
-  "text": "Kvíz se právě načítá.",
+  "text": "Kvíz připravujeme… Za chvíli se zobrazí první otázka.",
   "klice": [
    "kviz.006-p"
   ]
@@ -2303,70 +2355,70 @@
  },
  {
   "druh": "n1",
-  "text": "Naletěli jste? Jednejte hned a nestyďte se",
+  "text": "Stalo se vám to? Jednejte co nejdřív a požádejte o pomoc",
   "klice": [
    "pomoc.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Podvodníci jsou profesionálové a napálí i mladé a vzdělané lidi. Čím rychleji začnete jednat, tím větší je šance, že peníze zachráníte.",
+  "text": "Podvodníci umějí působit důvěryhodně a mohou zmást kohokoli. Pokud jste jim poslali peníze nebo údaje, neobviňujte se. Čím dříve začnete jednat, tím větší je šance zabránit další škodě.",
   "klice": [
    "pomoc.004-p"
   ]
  },
  {
   "druh": "n2",
-  "text": "Okamžitě zavolejte do své banky.",
+  "text": "Zavolejte do své banky.",
   "klice": [
    "pomoc.006-strong"
   ]
  },
  {
   "druh": "text",
-  "text": "Číslo najdete na zadní straně platební karty. Požádejte o zablokování karty a zastavení platby.",
+  "text": "Číslo najdete na zadní straně platební karty nebo v oficiální aplikaci banky. Požádejte o zablokování karty a ověřte, zda lze zastavit platbu.",
   "klice": [
    "pomoc.007-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Oznamte to policii.",
+  "text": "Obraťte se na policii.",
   "klice": [
    "pomoc.008-strong"
   ]
  },
  {
   "druh": "text",
-  "text": "Zavolejte na 158 nebo zajděte na služebnu. Vezměte s sebou telefon se zprávami a výpis z účtu.",
+  "text": "Zavolejte na číslo 158 nebo zajděte na služebnu. Vezměte s sebou telefon, zprávy a další informace o tom, co se stalo.",
   "klice": [
    "pomoc.009-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Uschovejte si důkazy.",
+  "text": "Uchovejte si důkazy.",
   "klice": [
    "pomoc.010-strong"
   ]
  },
  {
   "druh": "text",
-  "text": "Zprávy, e-maily ani historii hovorů nemažte.",
+  "text": "Zprávy, e-maily ani historii hovorů nemažte. Mohou pomoci při řešení případu.",
   "klice": [
    "pomoc.011-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Změňte si hesla.",
+  "text": "Změňte ohrožená hesla.",
   "klice": [
    "pomoc.012-strong"
   ]
  },
  {
   "druh": "text",
-  "text": "Ve WhatsAppu otevřete Nastavení a Propojená zařízení a odpojte vše, co neznáte. Klidně požádejte o pomoc někoho z rodiny.",
+  "text": "Pokud jste někomu sdělili heslo nebo povolili přístup k zařízení, změňte přihlašovací údaje. Ve WhatsAppu můžete v části Nastavení a Propojená zařízení odpojit zařízení, která nepoznáváte. Pokud si nejste jistí, požádejte o pomoc někoho blízkého.",
   "klice": [
    "pomoc.013-span"
   ]
@@ -2387,91 +2439,70 @@
  },
  {
   "druh": "n2",
-  "text": "Řekněte to svým blízkým.",
+  "text": "Řekněte to někomu, komu důvěřujete.",
   "klice": [
    "pomoc.016-strong"
   ]
  },
  {
   "druh": "text",
-  "text": "Nejste v tom sami. Vaše zkušenost může ochránit někoho dalšího.",
+  "text": "Nemusíte na to být sami. Blízký člověk vám může pomoci s dalšími kroky a vaše zkušenost může varovat ostatní.",
   "klice": [
    "pomoc.017-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Policie vás vyslechne a pomůže vám",
+  "text": "Policistům můžete říct, co se stalo",
   "klice": [
    "pomoc.019-h2"
   ]
  },
  {
   "druh": "text",
-  "text": "Na služebně se nemusíte stydět. Policisté podobné případy řeší každý den. Ukažte jim zprávy v telefonu a řekněte, co se stalo. Každé oznámení pomáhá chytit podvodníky.",
+  "text": "Na služebně popište, jak vás podvodník kontaktoval a co jste mu sdělili nebo poslali. Ukažte policistům zprávy a další podklady, které jste si uchovali. Podobné případy řeší často, a požádat o pomoc se proto nemusíte stydět.",
   "klice": [
    "pomoc.020-p"
   ]
  },
  {
   "druh": "n2",
-  "text": "Zavolejte policii",
+  "text": "Policie ČR",
   "klice": [
    "pomoc.021-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Podvod oznamte, i když už je pozdě.",
+  "text": "Podvod můžete oznámit i tehdy, když už se peníze nepodaří získat zpět.",
   "klice": [
    "pomoc.023-small"
   ]
  },
  {
-  "druh": "n2",
-  "text": "Volejte tísňovou linku",
-  "klice": [
-   "pomoc.024-span"
-  ]
- },
- {
   "druh": "text",
-  "text": "Linka pomáhá, když vám hrozí nebezpečí.",
+  "text": "Volejte, pokud vám právě hrozí bezprostřední nebezpečí.",
   "klice": [
    "pomoc.026-small"
   ]
  },
  {
-  "druh": "n2",
-  "text": "Volejte Linku seniorů",
-  "klice": [
-   "pomoc.027-span"
-  ]
- },
- {
   "druh": "text",
-  "text": "Linka poradí zdarma, když si nevíte rady.",
+  "text": "Můžete se zdarma poradit, když si nevíte rady nebo potřebujete podporu.",
   "klice": [
    "pomoc.029-small"
   ]
  },
  {
-  "druh": "n2",
-  "text": "Napište do poradny",
-  "klice": [
-   "pomoc.030-span"
-  ]
- },
- {
   "druh": "text",
-  "text": "Odborníci z E-Bezpečí vám poradí.",
+  "text": "Napište, co se stalo, a odborníci vám poradí.",
   "klice": [
    "pomoc.032-small"
   ]
  },
  {
   "druh": "n2",
-  "text": "Zavolejte své bance",
+  "text": "Vaše banka",
   "klice": [
    "pomoc.033-span"
   ]
@@ -2485,7 +2516,7 @@
  },
  {
   "druh": "text",
-  "text": "Najdete ho na zadní straně platební karty.",
+  "text": "Volejte na číslo uvedené na platební kartě nebo v oficiální aplikaci banky.",
   "klice": [
    "pomoc.035-small"
   ]
@@ -2520,7 +2551,7 @@
  },
  {
   "druh": "text",
-  "text": "Web přináší rady, komiksy a videa o internetových podvodech.",
+  "text": "Rady, komiksy a videa, které pomáhají rozpoznat internetové podvody.",
   "klice": [
    "pomoc.040-span"
   ]
@@ -2534,7 +2565,7 @@
  },
  {
   "druh": "text",
-  "text": "Web ukazuje falešná videa a klonované hlasy.",
+  "text": "Ukázky falešných videí a napodobených hlasů.",
   "klice": [
    "pomoc.042-span"
   ]
@@ -2548,7 +2579,7 @@
  },
  {
   "druh": "text",
-  "text": "Národní projekt se věnuje prevenci rizik na internetu.",
+  "text": "Informace a materiály k bezpečnosti na internetu.",
   "klice": [
    "pomoc.044-span"
   ]
@@ -2562,7 +2593,7 @@
  },
  {
   "druh": "text",
-  "text": "Inspekce zveřejňuje seznam rizikových e-shopů.",
+  "text": "Informace pro spotřebitele a seznam rizikových e-shopů.",
   "klice": [
    "pomoc.046-span"
   ]
@@ -2737,7 +2768,7 @@
  },
  {
   "druh": "text",
-  "text": "Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na rodinné tajné slovo.",
+  "text": "Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na domluvené ověřovací slovo.",
   "klice": [
    "kviz-otazky.8-vysvetleni"
   ]
@@ -2777,7 +2808,7 @@
  },
  {
   "druh": "text",
-  "text": "Pomáháme seniorům chovat se v online světě bezpečně",
+  "text": "Pomáháme vám pohybovat se na internetu a telefonu bezpečněji",
   "klice": [
    "horni-lista.002-small"
   ]
@@ -2818,7 +2849,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.6.0 · 4. 12. 2026",
+  "text": "Verze 1.7.0 · 4. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]

@@ -8,6 +8,19 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.7.0 · 4. 12. 2026
+
+**Nové znění textů**
+- Texty jsou přepsané klidnějším a lidštějším tónem, méně úsečně a bez poučování podle redakčního zadání: nový podtitul, úvodní slovo, nadpisy kapitol, úvody kapitol, rady u triků, vysvětlení u ukázek, poznámky k telefonátu, texty o umělé inteligenci, ponaučení u případů, otázky k dezinformacím, úvod kvízu a postup po podvodu.
+- Rady u triků začínají „Na co si dát pozor“, doporučení u ukázek „Co můžete udělat“.
+- Tlačítko „Vraťte se na úvod“ je nově „Zpět na úvod“, tlačítka na úvodu jsou „Vybrat téma“ a „Potřebuji pomoc“.
+- „Tajné slovo“ se nově jmenuje „ověřovací slovo“.
+
+**Vzhled**
+- Dlaždice témat mají název, krátký popis a údaj o obsahu. Štítky na obrázcích dlaždic jsou odstraněné, protože opakovaly název.
+- Ke třem krokům na úvodu přibyla úvodní věta.
+- Velké ilustrace (úvod, záhlaví kapitol, obrázky s textem) jsou zhruba o třetinu menší, poměr stran zůstal stejný.
+
 ## 1.6.0 · 4. 12. 2026
 
 **Korektura**

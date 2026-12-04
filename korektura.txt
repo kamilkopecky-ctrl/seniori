@@ -6,94 +6,96 @@
 E-Bezpečí _pro seniory_
 =======================
 
-Pomáháme seniorům chovat se v online světě bezpečně.
+Pomáháme vám pohybovat se na internetu a telefonu bezpečněji.
 
 Vítejte na našem webu
 
-Náš web vás provede světem internetu a telefonů. Ukážeme vám, jak podvodníci jednají, podle čeho je poznáte a co dělat, když se něco pokazí. Vyberte si téma, které vás zajímá, a projděte si ho vlastním tempem. Nikdo vás nehoní.
+Internet a telefon nám každý den usnadňují život. Občas se ale někdo pokusí jejich prostřednictvím získat naše peníze nebo osobní údaje. Na tomto webu si můžete v klidu projít, jak takové triky vypadají, jak je rozpoznat a co dělat, když se s nimi setkáte. Vyberte si téma, které vás zajímá. Můžete postupovat vlastním tempem a kdykoli se vrátit na začátek.
 
-Vyberte si téma
+Vybrat téma
 
-Zjistěte, co dělat, když už se to stalo
+Potřebuji pomoc
 
-Podvodník vždycky spěchá. Tři kroky vás před ním ochrání.
----------------------------------------------------------
+Podvodníci často vytvářejí pocit, že musíte jednat hned
+-------------------------------------------------------
+
+Když vás někdo tlačí do rychlého rozhodnutí, dopřejte si chvíli na rozmyšlenou. Pomoci mohou tři jednoduché kroky:
 
 Zastavte se.
 ------------
 
-Nikdo vás nesmí nutit jednat hned.
+Nemusíte udělat nic jen proto, že na vás někdo naléhá.
 
 Zavěste.
 --------
 
-Na nic neklikejte a nic neposílejte.
+Nepokračujte v hovoru, neklikejte na odkaz a nic neposílejte.
 
 Ověřte si to.
 -------------
 
-Zavolejte sami na číslo, které znáte.
+Zavolejte dotyčnému nebo instituci na číslo, které sami znáte.
 
 Vyberte si, co vás zajímá
 -------------------------
 
-Každé téma se otevře samostatně. Kdykoli se můžete vrátit zpátky na úvod.
+Každé téma se otevře samostatně. Můžete si projít jen to, co vás zajímá, a kdykoli se vrátit na úvod.
 
 Druhy podvodů
+-------------
 
-Poznejte nejčastější triky podvodníků
--------------------------------------
+Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.
 
-Téma obsahuje 15 triků
+15 příkladů
 
-Ukázky
+Ukázky zpráv
+------------
 
-Prohlédněte si skutečné podvodné zprávy
----------------------------------------
+Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.
 
-Téma obsahuje 6 ukázek
+6 ukázek
 
-Telefonát
+Podvodný telefonát
+------------------
 
-Přečtěte si, jak zní podvodný telefonát
----------------------------------------
+Přečtěte si rozhovor a všimněte si, jak podvodník vytváří tlak.
 
-Téma obsahuje celý rozhovor
+Celý rozhovor
 
 Umělá inteligence
+-----------------
 
-Pochopte, jak umí lhát obraz i hlas
------------------------------------
+Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.
 
-Téma vysvětluje falešná videa
+Falešná videa a hlasy
 
 Skutečné případy
+----------------
 
-Přečtěte si, co se stalo jiným lidem
-------------------------------------
+Přečtěte si příběhy lidí, kteří se s podvodem setkali.
 
-Téma obsahuje 6 případů
+6 případů
 
 Dezinformace
+------------
 
-Ověřte si zprávu, než ji pošlete dál
-------------------------------------
+Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.
 
-Téma obsahuje 5 otázek
+5 otázek
 
 Kvíz
+----
 
-Vyzkoušejte si, co už umíte
----------------------------
+Vyzkoušejte si, jak byste reagovali v různých situacích.
 
-Kvíz má 9 otázek
+9 otázek
 
-Pomoc
+Potřebuji pomoc
+---------------
 
-Zjistěte, co dělat, když už se to stalo
----------------------------------------
+Podívejte se, co můžete udělat, pokud už k podvodu došlo.
 
-Téma obsahuje postup a čísla
+Postup a důležitá čísla
 
 Podvodníci spoléhají na pět omylů
 ---------------------------------
@@ -127,7 +129,7 @@ Pomozte svým blízkým
 
 Jste dcera, syn nebo vnouče? Senioři se nejlépe učí s někým, komu věří. Projděte web spolu a vyzkoušejte si kvíz.
 
-Domluvte si v rodině tajné slovo pro telefonáty o penězích.
+Domluvte se v rodině na ověřovacím slově pro telefonáty o penězích.
 
 Uložte rodičům do telefonu číslo jejich banky.
 
@@ -194,138 +196,142 @@ Nevíte si rady? Napište do online poradny [www.napisnam.cz](https://www.napisn
 
 Zjistěte, jak postupovat
 
-Vraťte se na úvod
+Zpět na úvod
+
+Druhy podvodů
 
 
-Podvodníci používají stále stejné triky
-=======================================
+Podvodníci spoléhají na několik opakujících se triků
+====================================================
 
-Tady najdete patnáct nejčastějších. Klikněte na trik a zobrazí se vám, podle čeho ho poznáte.
+Podvod může přijít jako telefonát, SMS, e-mail nebo nabídka na internetu. Podívejte se na nejčastější příklady. U každého najdete, na co si dát pozor a jak bezpečně reagovat.
 
 Falešný bankéř chce vaše úspory
 -------------------------------
 
-Volá „bezpečnostní oddělení banky“. Tvrdí, že vám někdo krade peníze a že je musíte rychle převést na „bezpečný účet“.
+Volá vám někdo, kdo se představí jako pracovník bezpečnostního oddělení banky. Tvrdí, že jsou vaše peníze v ohrožení, a naléhá, abyste je převedli na „bezpečný účet“.
 
-**Poznáte ho takto:** žádný bezpečný účet neexistuje. Banka vás nikdy nežádá o převod peněz ani o PIN.
+**Na co si dát pozor:** Banka po vás nebude chtít, abyste kvůli takovému telefonátu převáděli peníze na jiný účet nebo sdělovali PIN. Zavěste a zavolejte do banky na číslo, které sami znáte.
 
 Falešný vnuk potřebuje peníze hned
 ----------------------------------
 
-Volá nebo píše někdo, kdo se vydává za příbuzného. Měl prý nehodu, je ve vazbě nebo si rozbil telefon.
+Ozve se vám někdo, kdo se vydává za vnuka nebo jiného příbuzného. Tvrdí, že měl nehodu, dostal se do potíží nebo si rozbil telefon, a potřebuje rychle poslat peníze.
 
-**Poznáte ho takto:** píše z neznámého čísla a prosí vás, abyste to nikomu neříkali.
+**Na co si dát pozor:** Volá z neznámého čísla a může vás prosit, abyste o tom nikomu neříkali. Zavěste a příbuznému zavolejte na jeho obvyklé číslo.
 
 Falešný policista si přijde pro hotovost
 ----------------------------------------
 
-Volá „policie“ a chce, abyste pomohli chytit zloděje. Máte vybrat hotovost a předat ji kurýrovi.
+Volající tvrdí, že je policista a že vám chce pomoci při vyšetřování. Může vás požádat, abyste vybrali hotovost nebo ji předali člověku, který si pro ni přijde.
 
-**Poznáte ho takto:** policie si nikdy nepřijde pro vaše peníze a nechce je „uschovat“.
+**Na co si dát pozor:** Nikomu nepředávejte hotovost ani platební kartu na základě telefonátu. Hovor ukončete a sami zavolejte na policii na číslo 158.
 
 Podvodná zpráva obsahuje odkaz
 ------------------------------
 
-SMS nebo e-mail píše o nedoplatku, zablokovaném účtu nebo balíku. Odkaz vede na stránku, která vypadá jako pravá.
+SMS nebo e-mail vás upozorňuje na nedoplatek, problém s účtem nebo potíže s doručením balíku. Odkaz může vést na stránku, která se podobá skutečnému webu.
 
-**Poznáte ji takto:** zpráva chce, abyste klikli na odkaz a zadali údaje z karty.
+**Na co si dát pozor:** Zpráva vás nutí kliknout a zadat údaje ke kartě nebo přihlášení. Otevřete si raději oficiální aplikaci nebo web, který sami znáte.
 
 Zaručená investice slibuje velký zisk
 -------------------------------------
 
-Známá osobnost v reklamě prý zbohatla na kryptoměnách. Pak se ozve ochotný „makléř“ a chce, abyste si do počítače nainstalovali program.
+Reklama může tvrdit, že známá osobnost vydělala na kryptoměnách. Potom se vám ozve „poradce“, který slibuje vysoký výnos a může vás přesvědčovat k instalaci programu.
 
-**Poznáte ji takto:** nabídka slibuje vysoký zisk bez rizika. Taková investice neexistuje.
+**Na co si dát pozor:** Vysoký výnos bez rizika nikdo zaručit nemůže. Neinstalujte program na žádost neznámého člověka a neposkytujte mu vzdálený přístup k počítači.
 
 Láska na dálku nakonec žádá peníze
 ----------------------------------
 
-Okouzlující známost ze sociální sítě, často „americký voják“ nebo „lékař na misi“, píše každý den. Sejít se ale nikdy nemůže.
+Na sociální síti nebo seznamce se s vámi někdo seznámí a postupně si získá vaši důvěru. Osobní setkání stále odkládá a nakonec požádá o peníze.
 
-**Poznáte ji takto:** člověk, kterého jste nikdy neviděli, po vás chce peníze.
+**Na co si dát pozor:** Zpozorněte, pokud člověk, kterého jste osobně nepotkali, žádá o peníze nebo po vás chce, abyste jeho příběh tajili. Peníze neposílejte a poraďte se s někým blízkým.
 
 Falešný hlas zní jako váš blízký
 --------------------------------
 
-Umělá inteligence dokáže napodobit hlas vašeho blízkého. Stačí jí k tomu několik sekund nahrávky.
+Podvodník může pomocí umělé inteligence napodobit hlas vašeho příbuzného. Zavolá vám s naléhavou prosbou o peníze nebo pomoc.
 
-**Poznáte ho takto:** i známý hlas může lhát. Zavolejte zpět na číslo, které máte uložené.
+**Na co si dát pozor:** Ani známý hlas sám o sobě nepotvrzuje, kdo vám volá. Zavěste a zavolejte svému blízkému na číslo, které máte uložené.
 
 Podvodný e-shop zboží nepošle
 -----------------------------
 
-Obchod láká na neuvěřitelnou slevu a odpočítává čas. Zboží nedorazí, nebo přijde levný padělek.
+E-shop láká na výraznou slevu nebo odpočítává čas do konce nabídky. Zaplacené zboží nemusí dorazit, případně může přijít něco jiného.
 
-**Poznáte ho takto:** obchodu chybí adresa a telefon a platit se dá jen předem.
+**Na co si dát pozor:** Prověřte si obchod, jeho kontaktní údaje a možnosti platby. Buďte opatrní, pokud chybí adresa a telefon nebo obchod požaduje pouze platbu předem.
 
 Falešný kupující vás okrade na bazaru
 -------------------------------------
 
-Prodáváte věc na bazaru. „Kupující“ pošle odkaz od přepravce, kde máte „přijmout platbu“.
+Prodáváte věc na internetu a zájemce vám pošle odkaz na údajnou přepravní službu. Tvrdí, že přes něj přijmete peníze, a žádá údaje z platební karty.
 
-**Poznáte ho takto:** když prodáváte, nikdy nezadáváte údaje své karty.
+**Na co si dát pozor:** K přijetí platby za prodávanou věc nepotřebujete zadávat údaje své karty. Odkaz neotvírejte a domluvte se na bezpečném způsobu předání a platby.
 
 Podvodník chce převzít váš WhatsApp
 -----------------------------------
 
-Známý vás požádá, abyste mu přeposlali kód z SMS, který vám „omylem přišel“. Tím podvodník přebírá váš účet.
+Někdo, kdo se vydává za vašeho známého, vás požádá o přeposlání kódu z SMS. Tím může získat přístup k vašemu účtu.
 
-**Poznáte ho takto:** kód z SMS funguje jako klíč od bytu. Nedávejte ho nikomu.
+**Na co si dát pozor:** Ověřovací kód nikomu neposílejte. Je určený jen vám a může sloužit k přihlášení do vašeho účtu.
 
 Falešný technik se chce dostat do počítače
 ------------------------------------------
 
-Volá „technická podpora“ nebo vyskočí hlášení o viru. Máte si nainstalovat program, aby vám „pomohli“.
+Zavolá vám údajná technická podpora nebo se na obrazovce objeví varování o viru. Neznámý člověk vám nabídne pomoc a chce, abyste nainstalovali program.
 
-**Poznáte ho takto:** chce vzdálený přístup do vašeho zařízení. Ten nikdy nedávejte.
+**Na co si dát pozor:** Nedávejte neznámému člověku vzdálený přístup k počítači. Pokud máte obavy, poraďte se s někým, komu důvěřujete, nebo kontaktujte podporu přes oficiální web.
 
-Kód z SMS zaplatí cizí nákup
-----------------------------
+Kód z SMS může zaplatit cizí nákup
+----------------------------------
 
-Podvodník vás přiměje opsat kód z SMS. Tím zaplatí nákup na váš telefonní účet.
+Někdo vás přesvědčí, abyste mu nadiktovali kód, který vám právě přišel v SMS. Kód může potvrdit platbu nebo jinou operaci.
 
-**Poznáte ho takto:** chce kód, který vám právě přišel. Přečtěte si celou SMS, většinou v ní stojí, k čemu kód slouží.
+**Na co si dát pozor:** Před zadáním nebo sdílením kódu si přečtěte celou zprávu. Pokud si nejste jistí, kód nikomu nesdělujte.
 
 Výhra nebo dědictví stojí poplatek
 ----------------------------------
 
-Vyhráli jste soutěž, do které jste se nepřihlásili, nebo vám odkázal peníze vzdálený příbuzný z ciziny.
+Dozvíte se, že jste vyhráli soutěž, které jste se neúčastnili, nebo že vám někdo odkázal peníze. Než je dostanete, máte zaplatit poplatek.
 
-**Poznáte ho takto:** než peníze dostanete, máte zaplatit „poplatek“. Ten už nikdy neuvidíte.
+**Na co si dát pozor:** Neplaťte předem za výhru nebo dědictví, o kterých nic nevíte. Nejdřív si nabídku ověřte a poraďte se s někým blízkým.
 
 Váš účet může posloužit zločincům
 ---------------------------------
 
-Někdo vám nabídne snadný výdělek. Stačí prý přijmout peníze na účet a poslat je dál, nebo půjčit kartu.
+Někdo vám nabídne snadný výdělek za to, že na svůj účet přijmete peníze a pošlete je dál, případně půjčíte platební kartu.
 
-**Poznáte ho takto:** přes váš účet pak tečou ukradené peníze a policie bude stíhat vás.
+**Na co si dát pozor:** Přeposílání cizích peněz může mít vážné následky. Nikomu nepůjčujte kartu ani přístup k účtu a nepřijímejte peníze, jejichž původ neznáte.
 
-Štěně z inzerátu ve skutečnosti neexistuje
-------------------------------------------
+Štěně z inzerátu ve skutečnosti nemusí existovat
+------------------------------------------------
 
-Prodejce nabízí krásné štěně za nízkou cenu. Je prý daleko a zvíře pošle, jen máte zaplatit zálohu.
+V inzerátu se nabízí štěně za výhodnou cenu. Prodejce tvrdí, že je daleko, a žádá zálohu za dopravu nebo převoz.
 
-**Poznáte ho takto:** zvíře si nesmíte prohlédnout osobně.
+**Na co si dát pozor:** Buďte obezřetní, pokud si zvíře nemůžete předem prohlédnout a prodejce trvá na rychlé platbě. Než pošlete peníze, ověřte si prodejce i původ inzerátu.
 
-Chcete vidět, jak takové podvody vypadají?
+Chcete si prohlédnout, jak mohou podvodné zprávy vypadat? Podívejte se na konkrétní ukázky.
 
-Prohlédněte si ukázky
+Prohlédnout si ukázky
+
+Ukázky
 
 
-Takhle vypadají skutečné podvodné zprávy
-========================================
+Podvodná zpráva se často snaží vyvolat strach nebo spěch
+========================================================
 
-Vyberte si ukázku. Červeně podtržená místa prozrazují podvodníka.
+Vyberte si ukázku a zkuste si všimnout, co na ní nesedí. Nápovědu si můžete otevřít, až budete chtít. U každého příkladu najdete také radu, jak bezpečně pokračovat.
 
 Přišla SMS o zásilce
 
-Přišel e-mail z banky
+Přišel e-mail, který se vydává za banku
 
-Píše kupující z bazaru
+Ozval se kupující z bazaru
 
-Šíří se zázračná rada
+Šíří se zázračná zdravotní rada
 
-Přišel skutečný podvodný e-mail
+Přišel podvodný e-mail o zásilce
 
 Otevřel se falešný zpravodajský web
 
@@ -348,9 +354,9 @@ Malá částka má uspat vaši ostražitost. Podvodník ve skutečnosti chce č�
 
 Adresa obsahuje pomlčky a cizí koncovku. Pravá firma má krátkou, známou adresu.
 
-Najděte v SMS čtyři věci, které nesedí. Pak si zobrazte nápovědu.
+Zkuste si všimnout, co je na zprávě podezřelé. Až budete chtít, otevřete si nápovědu.
 
-**Udělejte tohle:** Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, podívejte se do aplikace přepravce.
+**Co můžete udělat:** Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, ověřte si jeho stav v aplikaci přepravce nebo na jeho oficiálním webu.
 
 Skryjte nápovědu
 
@@ -377,13 +383,13 @@ Velká písmena a vykřičníky mají vyvolat strach.
 
 Oslovení je neosobní. Vaše banka zná vaše jméno.
 
-Žádná banka nikdy nechce PIN.
+Banka vás e-mailem nebude žádat o PIN.
 
 Skutečná banka účet kvůli neodpovězenému e-mailu nezruší.
 
-Kolik varovných znaků najdete? E-mail jich obsahuje pět.
+Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, otevřete si nápovědu.
 
-**Udělejte tohle:** Na tlačítko neklikejte. Zavolejte do banky na číslo ze zadní strany platební karty.
+**Co můžete udělat:** Na tlačítko v e-mailu neklikejte. Pokud si nejste jistí, zavolejte do banky na číslo ze zadní strany platební karty nebo se podívejte do její oficiální aplikace.
 
 > Kupující Jana
 
@@ -410,9 +416,9 @@ Když prodáváte, kartu nezadáváte. K přijetí peněz stačí číslo účtu
 
 Kupující opět spěchá. Skutečný kupující počká.
 
-Co je na rozhovoru podezřelé? Najdete čtyři věci.
+Zkuste si všimnout, co je na rozhovoru podezřelé. Až budete chtít, otevřete si nápovědu.
 
-**Udělejte tohle:** Komunikaci ukončete. Prodávejte osobně nebo na dobírku, kterou si zařídíte sami.
+**Co můžete udělat:** Odkaz neotvírejte a s kupujícím se domluvte na bezpečném způsobu předání a platby, například osobně nebo na dobírku, kterou si zařídíte sami.
 
 > Pravda o zdraví
 
@@ -429,13 +435,13 @@ Zdroj je neznámý a autor se nepodepsal.
 
 Tajemství, které „oni“ skrývají, je typický znak dezinformace.
 
-Kdyby zázračný lék fungoval, psaly by o něm všechny noviny.
+Skutečně účinná léčba by se neprosazovala jen přes sdílený příspěvek.
 
 Autor chce, abyste zprávu šířili dřív, než si ji ověříte.
 
-Co vám na příspěvku nesedí? Najdete čtyři věci.
+Zkuste si všimnout, co je na příspěvku podezřelé. Až budete chtít, otevřete si nápovědu.
 
-**Udělejte tohle:** Příspěvek nesdílejte. O léčbě se poraďte se svým lékařem.
+**Co můžete udělat:** Příspěvek zatím nesdílejte. O léčbě se poraďte se svým lékařem.
 
 > Tento e-mail skutečně přišel mnoha lidem. Zásilkovna s ním nemá nic společného, podvodníci jen zneužili její logo.
 
@@ -452,7 +458,7 @@ Poplatek 99 Kč je malý, abyste nezaváhali. Podvodník chce hlavně údaje z v
 
 Lhůta 72 hodin a modrý odkaz vás mají přimět kliknout bez přemýšlení.
 
-**Udělejte tohle:** Na odkaz neklikejte a e-mail smažte. Stav skutečné zásilky si ověřte v aplikaci nebo na webu přepravce, který si sami vyhledáte.
+**Co můžete udělat:** Na odkaz neklikejte a e-mail smažte. Stav skutečné zásilky si ověřte v aplikaci nebo na webu přepravce, který si sami vyhledáte.
 
 > Tato stránka se skutečně objevila na internetu. Zpravodajský web ani známý moderátor s ní nemají nic společného, podvodníci jen zneužili jejich jména a vzhled.
 
@@ -463,27 +469,29 @@ Adresa v horním řádku zní vyuvifit.com. Skutečný zpravodajský web má jin
 
 Nadpis křičí vykřičníky a používá jméno známé osobnosti, aby vás zaujal.
 
-Článek slibuje miliony díky „mezeře v zákonech“. Takový snadný zisk neexistuje.
+Článek slibuje miliony díky „mezeře v zákonech“. Tak snadný zisk nikdo zaručit nemůže.
 
 Na konci článku vás stránka pošle k registraci. Pak se ozve „poradce“ a chce vaše peníze.
 
-**Udělejte tohle:** Vždy se podívejte na adresu stránky v horním řádku prohlížeče. Pokud nesedí, stránku zavřete a nic na ní nevyplňujte.
+**Co můžete udělat:** Vždy se podívejte na adresu stránky v horním řádku prohlížeče. Pokud nesedí, stránku zavřete a nic na ní nevyplňujte.
 
 Chcete vědět, jak zní podvodný telefonát?
 
 Pokračujte telefonátem
 
+Telefonát
 
-Takhle zní podvodný telefonát od „vnuka“
-========================================
 
-Přečtěte si celý rozhovor. Poznámky u jednotlivých vět ukazují, čím se podvodník prozradil.
+Jak může znít podvodný telefonát od „vnuka“
+===========================================
+
+Podvodník se může snažit působit jako někdo z rodiny a přimět vás k rychlé pomoci. Přečtěte si rozhovor. Poznámky ukazují, co by vás mohlo upozornit.
 
 > Volající
 
 > Ahoj babi, to jsem já. Hádej kdo.
 
-Podvodník čeká, až jméno řeknete sama. Pak se jím začne vydávat.
+Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj může začít vydávat.
 
 > Paní Marie
 
@@ -491,30 +499,32 @@ Podvodník čeká, až jméno řeknete sama. Pak se jím začne vydávat.
 
 > Jsem nachlazený. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.
 
-Podvodník se vymlouvá na hlas a chce velkou částku najednou.
+Naléhavý příběh a vysoká částka mohou vyvolat strach. Než cokoli uděláte, ověřte si, kdo vám skutečně volá.
 
 > Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.
 
-Podvodník chce tajnost a spěch. Peníze má převzít cizí člověk.
+Žádost o tajnost a rychlé předání peněz cizímu člověku jsou důvodem k opatrnosti.
 
 > Péťo, teď zavěsím a zavolám ti zpátky na tvoje číslo.
 
-Paní Marie jedná správně. Podvodník se po takové větě obvykle už neozve.
+Paní Marie hovor ukončí a zavolá vnukovi na jeho obvyklé číslo. Tím si může ověřit, jestli je opravdu v pořádku.
 
-Domluvte si v rodině tajné slovo
---------------------------------
+Domluvte se s rodinou na ověřovacím slově
+-----------------------------------------
 
-Vyberte slovo, které znáte jen vy a vaši blízcí, třeba jméno prvního psa. Když vám někdo z rodiny volá o peníze, zeptejte se na něj. Tajné slovo funguje i proti hlasu napodobenému umělou inteligencí.
+Můžete si předem domluvit slovo nebo otázku, kterou znáte jen vy a vaši blízcí. Když vám někdo zavolá s naléhavou prosbou o peníze, ověřte si jeho totožnost. Vyberte něco, co není snadné najít na sociálních sítích, a nesdělujte to veřejně.
 
 Víte, že umělá inteligence umí napodobit i obraz?
 
 Pokračujte umělou inteligencí
 
+Umělá inteligence
 
-Umělá inteligence umí napodobit obraz i hlas
+
+Umělá inteligence může napodobit tvář i hlas
 ============================================
 
-Podvodníci vyrábějí videa, ve kterých známí lidé doporučují investice do kryptoměn. Tito lidé ale nic takového nikdy neřekli.
+Podvodníci mohou pomocí umělé inteligence upravit video nebo napodobit něčí hlas. Někdy tak vznikne reklama, ve které známý člověk zdánlivě doporučuje investici, ačkoli s ní nemá nic společného. Před rozhodnutím si nabídku ověřte z jiného zdroje.
 
 > ŽIVĚ
 
@@ -531,22 +541,22 @@ Podvodníci vyrábějí videa, ve kterých známí lidé doporučují investice 
 Falešné video nabízí kryptoměny
 -------------------------------
 
-Video ukazuje známou tvář, ale vyrobila ho umělá inteligence bez vědomí té osoby.
+Video může zobrazovat známou tvář, aniž by dotyčný s reklamou souhlasil.
 
-Žádná poctivá investice nezdesetinásobí peníze za měsíc.
+Slib vysokého zisku za krátkou dobu je důvodem k opatrnosti.
 
-Odkaz vede na neznámou adresu, ne na oficiální web.
+Odkaz si neotevírejte, dokud neověříte, kam vede.
 
-„Osobní poradce“ vás pak přemluví k instalaci programu a vybere vám účet.
+„Poradce“ vás může později přesvědčovat k instalaci programu nebo k předání peněz.
 
-Najdete na reklamě čtyři varovné znaky?
+Zkuste si všimnout, co je na reklamě podezřelé. Nápovědu otevřete, až budete chtít.
 
-**Udělejte tohle:** Nikdy neinvestujte na základě videa ze sociální sítě. Politici neradí, kam vložit peníze.
+**Co můžete udělat:** Nedělejte investiční rozhodnutí podle videa nebo reklamy na sociální síti, ani když v ní vystupuje známá osobnost.
 
 Podívejte se na skutečná podvodná videa
 ---------------------------------------
 
-Tato videa vytvořili podvodníci pomocí umělé inteligence a šířili je na sociálních sítích. Lidé ve videích nic takového nikdy neřekli. Pusťte si video a všímejte si rtů, hlasu a pohybů.
+Následující videa vytvořili podvodníci pomocí umělé inteligence a šířili je na sociálních sítích. Lidé v nich nic takového neřekli. Při sledování si všímejte rtů, hlasu a pohybů.
 
 Falešný Andrej Babiš doporučuje investici
 
@@ -573,51 +583,53 @@ Videa pocházejí z webu [ai.e-bezpeci.cz](https://ai.e-bezpeci.cz/rizika), kde 
 Falešné video se často prozradí drobnostmi
 ------------------------------------------
 
-Videa jsou čím dál dokonalejší. Přesto se vyplatí dívat se pozorně.
+Videa jsou čím dál přesvědčivější. Přesto stojí za to dívat se pozorně.
 
-Rty nesedí s řečí.
-------------------
+Řeč a pohyb rtů k sobě nesedí.
+------------------------------
 
-Pohyb úst se se slovy úplně neshoduje.
+Někdy se pohyb úst úplně neshoduje s tím, co člověk říká.
 
-Ruce vypadají divně.
---------------------
+Ruce nebo prsty vypadají nezvykle.
+----------------------------------
 
-Prsty mají zvláštní tvar nebo je jich špatný počet.
+Všímejte si, zda jejich tvar a pohyb působí přirozeně.
 
-Obličej je příliš hladký.
--------------------------
+Obličej nebo pohyby působí nepřirozeně.
+---------------------------------------
 
-Hlava a tělo se hýbou trhaně nebo nepřirozeně.
+I drobné nesrovnalosti mohou být důvodem ověřit si video z jiného zdroje.
 
-Známá osoba radí s penězi.
---------------------------
+Známá osobnost nabízí investici.
+--------------------------------
 
-Už to samo stačí jako varování.
+Samotná známá tvář není důkazem, že je nabídka pravá.
 
 Hlas zní jako vaše dcera, ale není to ona
 -----------------------------------------
 
-Umělé inteligenci stačí pár vteřin nahrávky ze sociální sítě a napodobí hlas kohokoli. Proto si v rodině domluvte tajné slovo a při každé prosbě o peníze volejte zpět na známé číslo.
+Někdy stačí jen krátká nahrávka, aby se podvodník pokusil napodobit hlas vašeho blízkého. Pokud vám někdo známým hlasem volá o peníze, zavěste a zavolejte dotyčnému na jeho obvyklé číslo. Pomoci může i předem domluvené ověřovací slovo.
 
 I tvář na videohovoru může být falešná
 --------------------------------------
 
-Umělá inteligence dokáže při videohovoru nasadit podvodníkovi cizí tvář. Na obrazovce pak vidíte známého člověka, ale mluví s vámi někdo úplně jiný. Pokud vás takový hovor žádá o peníze, zavěste a zavolejte tomu člověku sami.
+I obraz na videohovoru může být upravený tak, aby připomínal někoho známého. Pokud vás volající žádá o peníze nebo citlivé údaje, hovor ukončete a ověřte si situaci přímo u dotyčného.
 
 25 milionů $
 
-Zaměstnanec firmy v Hongkongu převedl podvodníkům přibližně 25 milionů dolarů. Na videohovoru s ním totiž mluvili „kolegové“, které celé vytvořila umělá inteligence. Pokud to oklamalo profesionála, může se to stát komukoli.
+V jednom známém případu převedl zaměstnanec firmy podvodníkům přibližně 25 milionů dolarů. Na videohovoru se domníval, že mluví se svými kolegy, jejichž podobu vytvořila umělá inteligence. Podobné podvody ukazují, že opatrnost je namístě i tehdy, když video působí přesvědčivě.
 
 Chcete vědět, co se stalo lidem z Česka?
 
 Přečtěte si skutečné případy
 
+Skutečné případy
 
-Podvodníci připravili lidi o miliony korun
-==========================================
 
-Tyto případy řešila policie v Olomouckém kraji. Oběti si mysleli, že se jim nic takového stát nemůže.
+Skutečné případy ukazují, jak podvody probíhají
+===============================================
+
+Následující případy řešila policie v Olomouckém kraji. Lidé uvěřili přesvědčivému telefonátu, zprávě nebo investiční nabídce a přišli o peníze. U každého příběhu najdete i radu, která může pomoci podobnou situaci rozpoznat.
 
 Volal falešný bankéř
 
@@ -625,7 +637,7 @@ téměř 2 mil. Kč
 
 Muž uvěřil volajícímu, že jeho úspory jsou v ohrožení. Převedl je na „bezpečný účet“.
 
-Banka nikdy nechce, abyste převáděli peníze.
+Banka po vás nebude chtít, abyste své peníze převáděli na jiný účet.
 
 Radil falešný makléř
 
@@ -633,7 +645,7 @@ Radil falešný makléř
 
 Senior investoval do „akcií“ známé české firmy. Na investici si dokonce vzal úvěry.
 
-Kdo slibuje jistý zisk, chce vaše peníze.
+Buďte opatrní, pokud někdo slibuje jistý výnos nebo vás tlačí k půjčce na investici.
 
 Lákaly kryptoměny
 
@@ -641,7 +653,7 @@ Lákaly kryptoměny
 
 Žena si vzala úvěr 1,2 milionu. Pak ještě platila poplatky, aby peníze „uvolnila“.
 
-Poplatek za výběr vlastních peněz prozrazuje podvod.
+Další poplatek za „uvolnění“ vašich peněz může být známkou podvodu. Než zaplatíte, poraďte se s někým nezávislým.
 
 Psal „americký voják“
 
@@ -649,7 +661,7 @@ přes 800 tis. Kč
 
 Žena posílala peníze muži z internetu, se kterým se nikdy nesetkala.
 
-Neposílejte peníze nikomu, koho znáte jen z internetu.
+Neposílejte peníze člověku, kterého znáte pouze z internetu a osobně jste ho nepotkali.
 
 Mluvil falešný politik
 
@@ -657,7 +669,7 @@ asi 320 tis. Kč
 
 Muž uvěřil videu, ve kterém politik doporučoval investici. Video vytvořila umělá inteligence.
 
-Známá tvář ve videu nic nedokazuje.
+Známá tvář ve videu sama o sobě nepotvrzuje, že je nabídka pravá.
 
 Přišla SMS „od policie“
 
@@ -665,7 +677,7 @@ asi 11 tis. Kč
 
 SMS hrozila trestním oznámením. Muž klikl na odkaz, zadal kartu a peníze zmizely.
 
-Policie trestní oznámení esemeskou neposílá.
+Nezadávejte údaje z karty přes odkaz v nečekané zprávě. Pravost si ověřte přímo u instituce.
 
 Případy převzala osvětová kampaň [Pan Prokoukl](https://www.panprokoukl.cz), kterou připravil Olomoucký kraj, Policie ČR a E-Bezpečí.
 
@@ -673,16 +685,18 @@ Víte, jak poznat nepravdivou zprávu?
 
 Pokračujte dezinformacemi
 
+Dezinformace
 
-Zprávu si ověřte dřív, než ji pošlete dál
-=========================================
 
-Dezinformace jsou nepravdivé nebo zkreslené zprávy. Často vyvolávají strach nebo vztek, protože takové zprávy lidé sdílejí nejvíc.
+Než zprávu pošlete dál, zkuste si ověřit, odkud pochází
+=======================================================
+
+Některé zprávy jsou nepravdivé, jiné vynechávají důležitý kontext nebo používají staré fotografie. Často v nás chtějí vyvolat strach či vztek, protože silné emoce nás mohou přimět reagovat rychle. Než zprávě uvěříte nebo ji pošlete dál, zkuste si položit těchto pět otázek.
 
 Strašidelná zpráva ještě nemusí být pravdivá
 --------------------------------------------
 
-Fotka bouře může být několik let stará a graf může být vytržený ze souvislostí. Nedůvěřivý pohled je správná reakce. Než zprávě uvěříte, podívejte se, kdo ji napsal a jestli o ní píšou i jiná média.
+Fotografie bouře může být stará a graf může vynechávat důležité souvislosti. Pokud ve vás zpráva vyvolá silné emoce, dopřejte si chvíli a ověřte si její původ.
 
 Položte si těchto pět otázek
 ----------------------------
@@ -690,111 +704,104 @@ Položte si těchto pět otázek
 Kdo zprávu napsal?
 ------------------
 
-Anonymní stránky a řetězové e-maily bývají podezřelé.
+Podívejte se, zda je uveden autor a zda jde o zdroj, který znáte.
 
 Kdy zpráva vznikla?
 -------------------
 
-Staré fotky a články se často vydávají za dnešní.
+Starší články a fotografie se někdy znovu šíří jako aktuální.
 
-Píšou o tom i jinde?
---------------------
-
-Velkou událost najdete v rozhlase, televizi i novinách.
-
-Co ve mně zpráva vyvolává?
+Píšou o tom i jiné zdroje?
 --------------------------
 
-Silné emoce jsou přesně to, o co autor stojí.
+Důležitou událost zkuste ověřit také u dalších důvěryhodných médií nebo institucí.
 
-Komu sdílení pomůže?
---------------------
+Co ve vás zpráva vyvolává?
+--------------------------
 
-Když si nejste jistí, raději zprávu nesdílejte.
+Strach a vztek mohou odvést pozornost od toho, zda je zpráva pravdivá.
+
+Komu pomůže, když ji pošlete dál?
+---------------------------------
+
+Pokud si nejste jistí, zprávu zatím nesdílejte.
 
 Chcete si vyzkoušet, co už umíte?
 
 Spusťte kvíz
 
+Kvíz
 
-Určete, co je podezřelé a co je v pořádku
-=========================================
 
-Kvíz obsahuje devět situací ze života. U každé se rozhodněte a hned uvidíte vysvětlení.
+Co byste v těchto situacích udělali vy?
+=======================================
 
-Kvíz se právě načítá.
+Čeká vás devět situací z běžného života. U každé vyberte odpověď, která vám připadá nejbezpečnější. Hned potom se dozvíte, proč je dobré postupovat právě tak. Nejde o zkoušku – kvíz vám může pomoci zopakovat si důležité zásady.
+
+Kvíz připravujeme… Za chvíli se zobrazí první otázka.
 
 Co dělat, když už se to stalo?
 
 Když už se to stalo
 
 
-Naletěli jste? Jednejte hned a nestyďte se
-==========================================
+Stalo se vám to? Jednejte co nejdřív a požádejte o pomoc
+========================================================
 
-Podvodníci jsou profesionálové a napálí i mladé a vzdělané lidi. Čím rychleji začnete jednat, tím větší je šance, že peníze zachráníte.
+Podvodníci umějí působit důvěryhodně a mohou zmást kohokoli. Pokud jste jim poslali peníze nebo údaje, neobviňujte se. Čím dříve začnete jednat, tím větší je šance zabránit další škodě.
 
-Okamžitě zavolejte do své banky.
---------------------------------
+Zavolejte do své banky.
+-----------------------
 
-Číslo najdete na zadní straně platební karty. Požádejte o zablokování karty a zastavení platby.
+Číslo najdete na zadní straně platební karty nebo v oficiální aplikaci banky. Požádejte o zablokování karty a ověřte, zda lze zastavit platbu.
 
-Oznamte to policii.
--------------------
+Obraťte se na policii.
+----------------------
 
-Zavolejte na 158 nebo zajděte na služebnu. Vezměte s sebou telefon se zprávami a výpis z účtu.
+Zavolejte na číslo 158 nebo zajděte na služebnu. Vezměte s sebou telefon, zprávy a další informace o tom, co se stalo.
 
-Uschovejte si důkazy.
----------------------
+Uchovejte si důkazy.
+--------------------
 
-Zprávy, e-maily ani historii hovorů nemažte.
+Zprávy, e-maily ani historii hovorů nemažte. Mohou pomoci při řešení případu.
 
-Změňte si hesla.
-----------------
+Změňte ohrožená hesla.
+----------------------
 
-Ve WhatsAppu otevřete Nastavení a Propojená zařízení a odpojte vše, co neznáte. Klidně požádejte o pomoc někoho z rodiny.
+Pokud jste někomu sdělili heslo nebo povolili přístup k zařízení, změňte přihlašovací údaje. Ve WhatsAppu můžete v části Nastavení a Propojená zařízení odpojit zařízení, která nepoznáváte. Pokud si nejste jistí, požádejte o pomoc někoho blízkého.
 
 Požádejte o radu.
 -----------------
 
 Pokud si nevíte rady, napište do online poradny [www.napisnam.cz](https://www.napisnam.cz). Odpoví vám odborníci z projektu E-Bezpečí.
 
-Řekněte to svým blízkým.
-------------------------
+Řekněte to někomu, komu důvěřujete.
+-----------------------------------
 
-Nejste v tom sami. Vaše zkušenost může ochránit někoho dalšího.
+Nemusíte na to být sami. Blízký člověk vám může pomoci s dalšími kroky a vaše zkušenost může varovat ostatní.
 
-Policie vás vyslechne a pomůže vám
-----------------------------------
+Policistům můžete říct, co se stalo
+-----------------------------------
 
-Na služebně se nemusíte stydět. Policisté podobné případy řeší každý den. Ukažte jim zprávy v telefonu a řekněte, co se stalo. Každé oznámení pomáhá chytit podvodníky.
+Na služebně popište, jak vás podvodník kontaktoval a co jste mu sdělili nebo poslali. Ukažte policistům zprávy a další podklady, které jste si uchovali. Podobné případy řeší často, a požádat o pomoc se proto nemusíte stydět.
 
-Zavolejte policii
------------------
+Policie ČR
+----------
 
-Podvod oznamte, i když už je pozdě.
+Podvod můžete oznámit i tehdy, když už se peníze nepodaří získat zpět.
 
-Volejte tísňovou linku
-----------------------
+Volejte, pokud vám právě hrozí bezprostřední nebezpečí.
 
-Linka pomáhá, když vám hrozí nebezpečí.
+Můžete se zdarma poradit, když si nevíte rady nebo potřebujete podporu.
 
-Volejte Linku seniorů
----------------------
+Napište, co se stalo, a odborníci vám poradí.
 
-Linka poradí zdarma, když si nevíte rady.
-
-Napište do poradny
-------------------
-
-Odborníci z E-Bezpečí vám poradí.
-
-Zavolejte své bance
--------------------
+Vaše banka
+----------
 
 Číslo je na kartě
 
-Najdete ho na zadní straně platební karty.
+Volejte na číslo uvedené na platební kartě nebo v oficiální aplikaci banky.
 
 Tyto stránky vám poradí víc
 ---------------------------
@@ -807,22 +814,22 @@ Online poradna E-Bezpečí odpoví na vaše dotazy.
 Pan Prokoukl
 ------------
 
-Web přináší rady, komiksy a videa o internetových podvodech.
+Rady, komiksy a videa, které pomáhají rozpoznat internetové podvody.
 
 Rizika umělé inteligence
 ------------------------
 
-Web ukazuje falešná videa a klonované hlasy.
+Ukázky falešných videí a napodobených hlasů.
 
 E-Bezpečí
 ---------
 
-Národní projekt se věnuje prevenci rizik na internetu.
+Informace a materiály k bezpečnosti na internetu.
 
 Česká obchodní inspekce
 -----------------------
 
-Inspekce zveřejňuje seznam rizikových e-shopů.
+Informace pro spotřebitele a seznam rizikových e-shopů.
 
 Chcete projít další téma?
 
@@ -880,7 +887,7 @@ Volá vám někdo hlasem dcery
 
 > Dcera pláče do telefonu, že měla nehodu a potřebuje hned poslat peníze. Hlas je úplně její, ale volá z neznámého čísla.
 
-Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na rodinné tajné slovo.
+Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na domluvené ověřovací slovo.
 
 Kamarádka vám píše na WhatsApp
 ------------------------------
@@ -895,7 +902,7 @@ HORNÍ LIŠTA WEBU
 
 E-Bezpečí _pro seniory_
 
-Pomáháme seniorům chovat se v online světě bezpečně
+Pomáháme vám pohybovat se na internetu a telefonu bezpečněji
 
 Zvětšete si písmo:
 
@@ -909,7 +916,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.6.0 · 4. 12. 2026
+Verze 1.7.0 · 4. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 

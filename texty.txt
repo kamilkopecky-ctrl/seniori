@@ -40,7 +40,7 @@ E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně
 E-Bezpečí pro seniory
 
 [hlavicka-stranky.004-meta] POPIS PRO VYHLEDÁVAČE A SDÍLENÍ
-Pomáháme seniorům chovat se v online světě bezpečně.
+Pomáháme vám pohybovat se na internetu a telefonu bezpečněji.
 
 
 ======================================================================
@@ -51,7 +51,7 @@ HORNÍ LIŠTA
 E-Bezpečí _pro seniory_
 
 [horni-lista.002-small] PODTITUL V LIŠTĚ
-Pomáháme seniorům chovat se v online světě bezpečně
+Pomáháme vám pohybovat se na internetu a telefonu bezpečněji
 
 [horni-lista.003-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Zapněte tmavý režim
@@ -88,19 +88,19 @@ Použijte největší písmo
 E-Bezpečí _pro seniory_
 
 [uvod.002-p] PODTITUL
-Pomáháme seniorům chovat se v online světě bezpečně.
+Pomáháme vám pohybovat se na internetu a telefonu bezpečněji.
 
 [uvod.003-text] ŠTÍTEK
 Vítejte na našem webu
 
 [uvod.004-p] TEXT
-Náš web vás provede světem internetu a telefonů. Ukážeme vám, jak podvodníci jednají, podle čeho je poznáte a co dělat, když se něco pokazí. Vyberte si téma, které vás zajímá, a projděte si ho vlastním tempem. Nikdo vás nehoní.
+Internet a telefon nám každý den usnadňují život. Občas se ale někdo pokusí jejich prostřednictvím získat naše peníze nebo osobní údaje. Na tomto webu si můžete v klidu projít, jak takové triky vypadají, jak je rozpoznat a co dělat, když se s nimi setkáte. Vyberte si téma, které vás zajímá. Můžete postupovat vlastním tempem a kdykoli se vrátit na začátek.
 
 [uvod.005-a] TLAČÍTKO
-Vyberte si téma
+Vybrat téma
 
 [uvod.006-a] TLAČÍTKO
-Zjistěte, co dělat, když už se to stalo
+Potřebuji pomoc
 
 [uvod.007-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Usměvavý starší pár sedí doma na pohovce
@@ -108,7 +108,10 @@ Usměvavý starší pár sedí doma na pohovce
 --- Tři kroky ---
 
 [uvod.008-h2] NADPIS
-Podvodník vždycky spěchá. Tři kroky vás před ním ochrání.
+Podvodníci často vytvářejí pocit, že musíte jednat hned
+
+[uvod.089-p] TEXT
+Když vás někdo tlačí do rychlého rozhodnutí, dopřejte si chvíli na rozmyšlenou. Pomoci mohou tři jednoduché kroky:
 
 --- Krok 1 ---
 
@@ -116,7 +119,7 @@ Podvodník vždycky spěchá. Tři kroky vás před ním ochrání.
 Zastavte se.
 
 [uvod.010-span] TEXT
-Nikdo vás nesmí nutit jednat hned.
+Nemusíte udělat nic jen proto, že na vás někdo naléhá.
 
 --- Krok 2 ---
 
@@ -124,7 +127,7 @@ Nikdo vás nesmí nutit jednat hned.
 Zavěste.
 
 [uvod.012-span] TEXT
-Na nic neklikejte a nic neposílejte.
+Nepokračujte v hovoru, neklikejte na odkaz a nic neposílejte.
 
 --- Krok 3 ---
 
@@ -132,7 +135,7 @@ Na nic neklikejte a nic neposílejte.
 Ověřte si to.
 
 [uvod.014-span] TEXT
-Zavolejte sami na číslo, které znáte.
+Zavolejte dotyčnému nebo instituci na číslo, které sami znáte.
 
 ---
 
@@ -140,95 +143,95 @@ Zavolejte sami na číslo, které znáte.
 Vyberte si, co vás zajímá
 
 [uvod.016-p] TEXT
-Každé téma se otevře samostatně. Kdykoli se můžete vrátit zpátky na úvod.
+Každé téma se otevře samostatně. Můžete si projít jen to, co vás zajímá, a kdykoli se vrátit na úvod.
 
 --- Dlaždice 1 ---
 
-[uvod.017-span] ŠTÍTEK
+[uvod.018-b] NÁZEV DLAŽDICE
 Druhy podvodů
 
-[uvod.018-b] NÁZEV DLAŽDICE
-Poznejte nejčastější triky podvodníků
+[uvod.090-text] TEXT
+Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.
 
 [uvod.019-text] TEXT
-Téma obsahuje 15 triků
+15 příkladů
 
 --- Dlaždice 2 ---
 
-[uvod.020-span] ŠTÍTEK
-Ukázky
-
 [uvod.021-b] NÁZEV DLAŽDICE
-Prohlédněte si skutečné podvodné zprávy
+Ukázky zpráv
+
+[uvod.091-text] TEXT
+Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.
 
 [uvod.022-text] TEXT
-Téma obsahuje 6 ukázek
+6 ukázek
 
 --- Dlaždice 3 ---
 
-[uvod.023-span] ŠTÍTEK
-Telefonát
-
 [uvod.024-b] NÁZEV DLAŽDICE
-Přečtěte si, jak zní podvodný telefonát
+Podvodný telefonát
+
+[uvod.092-text] TEXT
+Přečtěte si rozhovor a všimněte si, jak podvodník vytváří tlak.
 
 [uvod.025-text] TEXT
-Téma obsahuje celý rozhovor
+Celý rozhovor
 
 --- Dlaždice 4 ---
 
-[uvod.026-span] ŠTÍTEK
+[uvod.027-b] NÁZEV DLAŽDICE
 Umělá inteligence
 
-[uvod.027-b] NÁZEV DLAŽDICE
-Pochopte, jak umí lhát obraz i hlas
+[uvod.093-text] TEXT
+Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.
 
 [uvod.028-text] TEXT
-Téma vysvětluje falešná videa
+Falešná videa a hlasy
 
 --- Dlaždice 5 ---
 
-[uvod.029-span] ŠTÍTEK
+[uvod.030-b] NÁZEV DLAŽDICE
 Skutečné případy
 
-[uvod.030-b] NÁZEV DLAŽDICE
-Přečtěte si, co se stalo jiným lidem
+[uvod.094-text] TEXT
+Přečtěte si příběhy lidí, kteří se s podvodem setkali.
 
 [uvod.031-text] TEXT
-Téma obsahuje 6 případů
+6 případů
 
 --- Dlaždice 6 ---
 
-[uvod.032-span] ŠTÍTEK
+[uvod.033-b] NÁZEV DLAŽDICE
 Dezinformace
 
-[uvod.033-b] NÁZEV DLAŽDICE
-Ověřte si zprávu, než ji pošlete dál
+[uvod.095-text] TEXT
+Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.
 
 [uvod.034-text] TEXT
-Téma obsahuje 5 otázek
+5 otázek
 
 --- Dlaždice 7 ---
 
-[uvod.035-span] ŠTÍTEK
+[uvod.036-b] NÁZEV DLAŽDICE
 Kvíz
 
-[uvod.036-b] NÁZEV DLAŽDICE
-Vyzkoušejte si, co už umíte
+[uvod.096-text] TEXT
+Vyzkoušejte si, jak byste reagovali v různých situacích.
 
 [uvod.037-text] TEXT
-Kvíz má 9 otázek
+9 otázek
 
 --- Dlaždice 8 ---
 
-[uvod.038-span] ŠTÍTEK
-Pomoc
-
 [uvod.039-b] NÁZEV DLAŽDICE
-Zjistěte, co dělat, když už se to stalo
+Potřebuji pomoc
+
+[uvod.097-text] TEXT
+Podívejte se, co můžete udělat, pokud už k podvodu došlo.
 
 [uvod.040-text] TEXT
-Téma obsahuje postup a čísla
+Postup a důležitá čísla
 
 ---
 
@@ -305,7 +308,7 @@ Pomozte svým blízkým
 Jste dcera, syn nebo vnouče? Senioři se nejlépe učí s někým, komu věří. Projděte web spolu a vyzkoušejte si kvíz.
 
 [uvod.061-li] BOD SEZNAMU
-Domluvte si v rodině tajné slovo pro telefonáty o penězích.
+Domluvte se v rodině na ověřovacím slově pro telefonáty o penězích.
 
 [uvod.062-li] BOD SEZNAMU
 Uložte rodičům do telefonu číslo jejich banky.
@@ -410,16 +413,16 @@ KAPITOLA 1: DRUHY PODVODŮ
 --- Záhlaví kapitoly ---
 
 [podvody.001-text] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [podvody.002-span] ŠTÍTEK
 Druhy podvodů
 
 [podvody.003-h1] NADPIS KAPITOLY
-Podvodníci používají stále stejné triky
+Podvodníci spoléhají na několik opakujících se triků
 
 [podvody.004-p] ÚVODNÍ TEXT (perex)
-Tady najdete patnáct nejčastějších. Klikněte na trik a zobrazí se vám, podle čeho ho poznáte.
+Podvod může přijít jako telefonát, SMS, e-mail nebo nabídka na internetu. Podívejte se na nejčastější příklady. U každého najdete, na co si dát pozor a jak bezpečně reagovat.
 
 [podvody.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší muž váhá ve dveřích s obálkou, cizí muž na chodbě po ní natahuje ruku
@@ -433,10 +436,10 @@ Starší pár telefonuje s falešným bankéřem
 Falešný bankéř chce vaše úspory
 
 [podvody.008-p] TEXT
-Volá „bezpečnostní oddělení banky“. Tvrdí, že vám někdo krade peníze a že je musíte rychle převést na „bezpečný účet“.
+Volá vám někdo, kdo se představí jako pracovník bezpečnostního oddělení banky. Tvrdí, že jsou vaše peníze v ohrožení, a naléhá, abyste je převedli na „bezpečný účet“.
 
 [podvody.009-div] RADA
-**Poznáte ho takto:** žádný bezpečný účet neexistuje. Banka vás nikdy nežádá o převod peněz ani o PIN.
+**Na co si dát pozor:** Banka po vás nebude chtít, abyste kvůli takovému telefonátu převáděli peníze na jiný účet nebo sdělovali PIN. Zavěste a zavolejte do banky na číslo, které sami znáte.
 
 --- Trik 2 ---
 
@@ -447,10 +450,10 @@ Starší žena ustaraně telefonuje
 Falešný vnuk potřebuje peníze hned
 
 [podvody.012-p] TEXT
-Volá nebo píše někdo, kdo se vydává za příbuzného. Měl prý nehodu, je ve vazbě nebo si rozbil telefon.
+Ozve se vám někdo, kdo se vydává za vnuka nebo jiného příbuzného. Tvrdí, že měl nehodu, dostal se do potíží nebo si rozbil telefon, a potřebuje rychle poslat peníze.
 
 [podvody.013-div] RADA
-**Poznáte ho takto:** píše z neznámého čísla a prosí vás, abyste to nikomu neříkali.
+**Na co si dát pozor:** Volá z neznámého čísla a může vás prosit, abyste o tom nikomu neříkali. Zavěste a příbuznému zavolejte na jeho obvyklé číslo.
 
 --- Trik 3 ---
 
@@ -461,10 +464,10 @@ Starší muž váhá ve dveřích s obálkou
 Falešný policista si přijde pro hotovost
 
 [podvody.016-p] TEXT
-Volá „policie“ a chce, abyste pomohli chytit zloděje. Máte vybrat hotovost a předat ji kurýrovi.
+Volající tvrdí, že je policista a že vám chce pomoci při vyšetřování. Může vás požádat, abyste vybrali hotovost nebo ji předali člověku, který si pro ni přijde.
 
 [podvody.017-div] RADA
-**Poznáte ho takto:** policie si nikdy nepřijde pro vaše peníze a nechce je „uschovat“.
+**Na co si dát pozor:** Nikomu nepředávejte hotovost ani platební kartu na základě telefonátu. Hovor ukončete a sami zavolejte na policii na číslo 158.
 
 --- Trik 4 ---
 
@@ -475,10 +478,10 @@ Starší muž v předsíni nedůvěřivě čte v telefonu SMS o balíku s poplat
 Podvodná zpráva obsahuje odkaz
 
 [podvody.020-p] TEXT
-SMS nebo e-mail píše o nedoplatku, zablokovaném účtu nebo balíku. Odkaz vede na stránku, která vypadá jako pravá.
+SMS nebo e-mail vás upozorňuje na nedoplatek, problém s účtem nebo potíže s doručením balíku. Odkaz může vést na stránku, která se podobá skutečnému webu.
 
 [podvody.021-div] RADA
-**Poznáte ji takto:** zpráva chce, abyste klikli na odkaz a zadali údaje z karty.
+**Na co si dát pozor:** Zpráva vás nutí kliknout a zadat údaje ke kartě nebo přihlášení. Otevřete si raději oficiální aplikaci nebo web, který sami znáte.
 
 --- Trik 5 ---
 
@@ -489,10 +492,10 @@ Starší žena zvednutou rukou odmítá žádost falešného poradce na videohov
 Zaručená investice slibuje velký zisk
 
 [podvody.024-p] TEXT
-Známá osobnost v reklamě prý zbohatla na kryptoměnách. Pak se ozve ochotný „makléř“ a chce, abyste si do počítače nainstalovali program.
+Reklama může tvrdit, že známá osobnost vydělala na kryptoměnách. Potom se vám ozve „poradce“, který slibuje vysoký výnos a může vás přesvědčovat k instalaci programu.
 
 [podvody.025-div] RADA
-**Poznáte ji takto:** nabídka slibuje vysoký zisk bez rizika. Taková investice neexistuje.
+**Na co si dát pozor:** Vysoký výnos bez rizika nikdo zaručit nemůže. Neinstalujte program na žádost neznámého člověka a neposkytujte mu vzdálený přístup k počítači.
 
 --- Trik 6 ---
 
@@ -503,10 +506,10 @@ Starší žena na videohovoru s mužem ve vojenské košili
 Láska na dálku nakonec žádá peníze
 
 [podvody.028-p] TEXT
-Okouzlující známost ze sociální sítě, často „americký voják“ nebo „lékař na misi“, píše každý den. Sejít se ale nikdy nemůže.
+Na sociální síti nebo seznamce se s vámi někdo seznámí a postupně si získá vaši důvěru. Osobní setkání stále odkládá a nakonec požádá o peníze.
 
 [podvody.029-div] RADA
-**Poznáte ji takto:** člověk, kterého jste nikdy neviděli, po vás chce peníze.
+**Na co si dát pozor:** Zpozorněte, pokud člověk, kterého jste osobně nepotkali, žádá o peníze nebo po vás chce, abyste jeho příběh tajili. Peníze neposílejte a poraďte se s někým blízkým.
 
 --- Trik 7 ---
 
@@ -517,10 +520,10 @@ Babička telefonuje, podvodník kopíruje cizí hlas
 Falešný hlas zní jako váš blízký
 
 [podvody.032-p] TEXT
-Umělá inteligence dokáže napodobit hlas vašeho blízkého. Stačí jí k tomu několik sekund nahrávky.
+Podvodník může pomocí umělé inteligence napodobit hlas vašeho příbuzného. Zavolá vám s naléhavou prosbou o peníze nebo pomoc.
 
 [podvody.033-div] RADA
-**Poznáte ho takto:** i známý hlas může lhát. Zavolejte zpět na číslo, které máte uložené.
+**Na co si dát pozor:** Ani známý hlas sám o sobě nepotvrzuje, kdo vám volá. Zavěste a zavolejte svému blízkému na číslo, které máte uložené.
 
 --- Trik 8 ---
 
@@ -531,10 +534,10 @@ Starší muž porovnává hodinky z e-shopu s padělkem
 Podvodný e-shop zboží nepošle
 
 [podvody.036-p] TEXT
-Obchod láká na neuvěřitelnou slevu a odpočítává čas. Zboží nedorazí, nebo přijde levný padělek.
+E-shop láká na výraznou slevu nebo odpočítává čas do konce nabídky. Zaplacené zboží nemusí dorazit, případně může přijít něco jiného.
 
 [podvody.037-div] RADA
-**Poznáte ho takto:** obchodu chybí adresa a telefon a platit se dá jen předem.
+**Na co si dát pozor:** Prověřte si obchod, jeho kontaktní údaje a možnosti platby. Buďte opatrní, pokud chybí adresa a telefon nebo obchod požaduje pouze platbu předem.
 
 --- Trik 9 ---
 
@@ -545,10 +548,10 @@ Starší muž čte zprávu od kupujícího, žena balí šicí stroj
 Falešný kupující vás okrade na bazaru
 
 [podvody.040-p] TEXT
-Prodáváte věc na bazaru. „Kupující“ pošle odkaz od přepravce, kde máte „přijmout platbu“.
+Prodáváte věc na internetu a zájemce vám pošle odkaz na údajnou přepravní službu. Tvrdí, že přes něj přijmete peníze, a žádá údaje z platební karty.
 
 [podvody.041-div] RADA
-**Poznáte ho takto:** když prodáváte, nikdy nezadáváte údaje své karty.
+**Na co si dát pozor:** K přijetí platby za prodávanou věc nepotřebujete zadávat údaje své karty. Odkaz neotvírejte a domluvte se na bezpečném způsobu předání a platby.
 
 --- Trik 10 ---
 
@@ -559,10 +562,10 @@ Starší žena drží telefon se zprávou od kamarádky, která chce šestimíst
 Podvodník chce převzít váš WhatsApp
 
 [podvody.044-p] TEXT
-Známý vás požádá, abyste mu přeposlali kód z SMS, který vám „omylem přišel“. Tím podvodník přebírá váš účet.
+Někdo, kdo se vydává za vašeho známého, vás požádá o přeposlání kódu z SMS. Tím může získat přístup k vašemu účtu.
 
 [podvody.045-div] RADA
-**Poznáte ho takto:** kód z SMS funguje jako klíč od bytu. Nedávejte ho nikomu.
+**Na co si dát pozor:** Ověřovací kód nikomu neposílejte. Je určený jen vám a může sloužit k přihlášení do vašeho účtu.
 
 --- Trik 11 ---
 
@@ -573,10 +576,10 @@ Starší muž nedůvěřivě hledí na notebook s červeným varováním před v
 Falešný technik se chce dostat do počítače
 
 [podvody.048-p] TEXT
-Volá „technická podpora“ nebo vyskočí hlášení o viru. Máte si nainstalovat program, aby vám „pomohli“.
+Zavolá vám údajná technická podpora nebo se na obrazovce objeví varování o viru. Neznámý člověk vám nabídne pomoc a chce, abyste nainstalovali program.
 
 [podvody.049-div] RADA
-**Poznáte ho takto:** chce vzdálený přístup do vašeho zařízení. Ten nikdy nedávejte.
+**Na co si dát pozor:** Nedávejte neznámému člověku vzdálený přístup k počítači. Pokud máte obavy, poraďte se s někým, komu důvěřujete, nebo kontaktujte podporu přes oficiální web.
 
 --- Trik 12 ---
 
@@ -584,13 +587,13 @@ Volá „technická podpora“ nebo vyskočí hlášení o viru. Máte si nainst
 Starší žena telefonuje a zděšeně hledí na mobil se zprávou s ověřovacím kódem
 
 [podvody.051-text] NÁZEV KARTY
-Kód z SMS zaplatí cizí nákup
+Kód z SMS může zaplatit cizí nákup
 
 [podvody.052-p] TEXT
-Podvodník vás přiměje opsat kód z SMS. Tím zaplatí nákup na váš telefonní účet.
+Někdo vás přesvědčí, abyste mu nadiktovali kód, který vám právě přišel v SMS. Kód může potvrdit platbu nebo jinou operaci.
 
 [podvody.053-div] RADA
-**Poznáte ho takto:** chce kód, který vám právě přišel. Přečtěte si celou SMS, většinou v ní stojí, k čemu kód slouží.
+**Na co si dát pozor:** Před zadáním nebo sdílením kódu si přečtěte celou zprávu. Pokud si nejste jistí, kód nikomu nesdělujte.
 
 --- Trik 13 ---
 
@@ -601,10 +604,10 @@ Starší žena překvapeně a nedůvěřivě čte dopis o výhře s pohárem a d
 Výhra nebo dědictví stojí poplatek
 
 [podvody.056-p] TEXT
-Vyhráli jste soutěž, do které jste se nepřihlásili, nebo vám odkázal peníze vzdálený příbuzný z ciziny.
+Dozvíte se, že jste vyhráli soutěž, které jste se neúčastnili, nebo že vám někdo odkázal peníze. Než je dostanete, máte zaplatit poplatek.
 
 [podvody.057-div] RADA
-**Poznáte ho takto:** než peníze dostanete, máte zaplatit „poplatek“. Ten už nikdy neuvidíte.
+**Na co si dát pozor:** Neplaťte předem za výhru nebo dědictví, o kterých nic nevíte. Nejdřív si nabídku ověřte a poraďte se s někým blízkým.
 
 --- Trik 14 ---
 
@@ -615,10 +618,10 @@ Starší muž v křesle sleduje na tabletu reklamu na snadný výdělek, na poli
 Váš účet může posloužit zločincům
 
 [podvody.060-p] TEXT
-Někdo vám nabídne snadný výdělek. Stačí prý přijmout peníze na účet a poslat je dál, nebo půjčit kartu.
+Někdo vám nabídne snadný výdělek za to, že na svůj účet přijmete peníze a pošlete je dál, případně půjčíte platební kartu.
 
 [podvody.061-div] RADA
-**Poznáte ho takto:** přes váš účet pak tečou ukradené peníze a policie bude stíhat vás.
+**Na co si dát pozor:** Přeposílání cizích peněz může mít vážné následky. Nikomu nepůjčujte kartu ani přístup k účtu a nepřijímejte peníze, jejichž původ neznáte.
 
 --- Trik 15 ---
 
@@ -626,24 +629,24 @@ Někdo vám nabídne snadný výdělek. Stačí prý přijmout peníze na účet
 Starší manželé si na notebooku prohlížejí inzerát se štěnětem, na zemi leží nový pelíšek a vodítko
 
 [podvody.063-text] NÁZEV KARTY
-Štěně z inzerátu ve skutečnosti neexistuje
+Štěně z inzerátu ve skutečnosti nemusí existovat
 
 [podvody.064-p] TEXT
-Prodejce nabízí krásné štěně za nízkou cenu. Je prý daleko a zvíře pošle, jen máte zaplatit zálohu.
+V inzerátu se nabízí štěně za výhodnou cenu. Prodejce tvrdí, že je daleko, a žádá zálohu za dopravu nebo převoz.
 
 [podvody.065-div] RADA
-**Poznáte ho takto:** zvíře si nesmíte prohlédnout osobně.
+**Na co si dát pozor:** Buďte obezřetní, pokud si zvíře nemůžete předem prohlédnout a prodejce trvá na rychlé platbě. Než pošlete peníze, ověřte si prodejce i původ inzerátu.
 
 --- Pokračování na konci kapitoly ---
 
 [podvody.066-p] TEXT
-Chcete vidět, jak takové podvody vypadají?
+Chcete si prohlédnout, jak mohou podvodné zprávy vypadat? Podívejte se na konkrétní ukázky.
 
 [podvody.067-a] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [podvody.068-a] TLAČÍTKO
-Prohlédněte si ukázky
+Prohlédnout si ukázky
 
 
 ======================================================================
@@ -653,16 +656,16 @@ KAPITOLA 2: UKÁZKY
 --- Záhlaví kapitoly ---
 
 [ukazky.001-text] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [ukazky.002-span] ŠTÍTEK
 Ukázky
 
 [ukazky.003-h1] NADPIS KAPITOLY
-Takhle vypadají skutečné podvodné zprávy
+Podvodná zpráva se často snaží vyvolat strach nebo spěch
 
 [ukazky.004-p] ÚVODNÍ TEXT (perex)
-Vyberte si ukázku. Červeně podtržená místa prozrazují podvodníka.
+Vyberte si ukázku a zkuste si všimnout, co na ní nesedí. Nápovědu si můžete otevřít, až budete chtít. U každého příkladu najdete také radu, jak bezpečně pokračovat.
 
 [ukazky.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší žena se zamyšleně dívá na notebook s přihlašovací stránkou banky a varovným symbolem
@@ -676,16 +679,16 @@ Vyberte si ukázku
 Přišla SMS o zásilce
 
 [ukazky.008-button] TLAČÍTKO
-Přišel e-mail z banky
+Přišel e-mail, který se vydává za banku
 
 [ukazky.009-button] TLAČÍTKO
-Píše kupující z bazaru
+Ozval se kupující z bazaru
 
 [ukazky.010-button] TLAČÍTKO
-Šíří se zázračná rada
+Šíří se zázračná zdravotní rada
 
 [ukazky.011-button] TLAČÍTKO
-Přišel skutečný podvodný e-mail
+Přišel podvodný e-mail o zásilce
 
 [ukazky.012-button] TLAČÍTKO
 Otevřel se falešný zpravodajský web
@@ -723,10 +726,10 @@ Malá částka má uspat vaši ostražitost. Podvodník ve skutečnosti chce č�
 Adresa obsahuje pomlčky a cizí koncovku. Pravá firma má krátkou, známou adresu.
 
 [ukazky.023-p] ÚKOL PRO ČTENÁŘE
-Najděte v SMS čtyři věci, které nesedí. Pak si zobrazte nápovědu.
+Zkuste si všimnout, co je na zprávě podezřelé. Až budete chtít, otevřete si nápovědu.
 
 [ukazky.024-div] RADA
-**Udělejte tohle:** Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, podívejte se do aplikace přepravce.
+**Co můžete udělat:** Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, ověřte si jeho stav v aplikaci přepravce nebo na jeho oficiálním webu.
 
 [ukazky.025-button] TLAČÍTKO
 Skryjte nápovědu
@@ -770,16 +773,16 @@ Velká písmena a vykřičníky mají vyvolat strach.
 Oslovení je neosobní. Vaše banka zná vaše jméno.
 
 [ukazky.038-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
-Žádná banka nikdy nechce PIN.
+Banka vás e-mailem nebude žádat o PIN.
 
 [ukazky.039-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
 Skutečná banka účet kvůli neodpovězenému e-mailu nezruší.
 
 [ukazky.040-p] ÚKOL PRO ČTENÁŘE
-Kolik varovných znaků najdete? E-mail jich obsahuje pět.
+Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, otevřete si nápovědu.
 
 [ukazky.041-div] RADA
-**Udělejte tohle:** Na tlačítko neklikejte. Zavolejte do banky na číslo ze zadní strany platební karty.
+**Co můžete udělat:** Na tlačítko v e-mailu neklikejte. Pokud si nejste jistí, zavolejte do banky na číslo ze zadní strany platební karty nebo se podívejte do její oficiální aplikace.
 
 [ukazky.042-button] TLAČÍTKO
 Skryjte nápovědu
@@ -826,10 +829,10 @@ Když prodáváte, kartu nezadáváte. K přijetí peněz stačí číslo účtu
 Kupující opět spěchá. Skutečný kupující počká.
 
 [ukazky.056-p] ÚKOL PRO ČTENÁŘE
-Co je na rozhovoru podezřelé? Najdete čtyři věci.
+Zkuste si všimnout, co je na rozhovoru podezřelé. Až budete chtít, otevřete si nápovědu.
 
 [ukazky.057-div] RADA
-**Udělejte tohle:** Komunikaci ukončete. Prodávejte osobně nebo na dobírku, kterou si zařídíte sami.
+**Co můžete udělat:** Odkaz neotvírejte a s kupujícím se domluvte na bezpečném způsobu předání a platby, například osobně nebo na dobírku, kterou si zařídíte sami.
 
 [ukazky.058-button] TLAČÍTKO
 Skryjte nápovědu
@@ -861,16 +864,16 @@ Zdroj je neznámý a autor se nepodepsal.
 Tajemství, které „oni“ skrývají, je typický znak dezinformace.
 
 [ukazky.067-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
-Kdyby zázračný lék fungoval, psaly by o něm všechny noviny.
+Skutečně účinná léčba by se neprosazovala jen přes sdílený příspěvek.
 
 [ukazky.068-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
 Autor chce, abyste zprávu šířili dřív, než si ji ověříte.
 
 [ukazky.069-p] ÚKOL PRO ČTENÁŘE
-Co vám na příspěvku nesedí? Najdete čtyři věci.
+Zkuste si všimnout, co je na příspěvku podezřelé. Až budete chtít, otevřete si nápovědu.
 
 [ukazky.070-div] RADA
-**Udělejte tohle:** Příspěvek nesdílejte. O léčbě se poraďte se svým lékařem.
+**Co můžete udělat:** Příspěvek zatím nesdílejte. O léčbě se poraďte se svým lékařem.
 
 [ukazky.071-button] TLAČÍTKO
 Skryjte nápovědu
@@ -902,7 +905,7 @@ Poplatek 99 Kč je malý, abyste nezaváhali. Podvodník chce hlavně údaje z v
 Lhůta 72 hodin a modrý odkaz vás mají přimět kliknout bez přemýšlení.
 
 [ukazky.080-div] RADA
-**Udělejte tohle:** Na odkaz neklikejte a e-mail smažte. Stav skutečné zásilky si ověřte v aplikaci nebo na webu přepravce, který si sami vyhledáte.
+**Co můžete udělat:** Na odkaz neklikejte a e-mail smažte. Stav skutečné zásilky si ověřte v aplikaci nebo na webu přepravce, který si sami vyhledáte.
 
 --- Ukázka 6 ---
 
@@ -922,13 +925,13 @@ Adresa v horním řádku zní vyuvifit.com. Skutečný zpravodajský web má jin
 Nadpis křičí vykřičníky a používá jméno známé osobnosti, aby vás zaujal.
 
 [ukazky.086-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
-Článek slibuje miliony díky „mezeře v zákonech“. Takový snadný zisk neexistuje.
+Článek slibuje miliony díky „mezeře v zákonech“. Tak snadný zisk nikdo zaručit nemůže.
 
 [ukazky.087-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
 Na konci článku vás stránka pošle k registraci. Pak se ozve „poradce“ a chce vaše peníze.
 
 [ukazky.088-div] RADA
-**Udělejte tohle:** Vždy se podívejte na adresu stránky v horním řádku prohlížeče. Pokud nesedí, stránku zavřete a nic na ní nevyplňujte.
+**Co můžete udělat:** Vždy se podívejte na adresu stránky v horním řádku prohlížeče. Pokud nesedí, stránku zavřete a nic na ní nevyplňujte.
 
 --- Pokračování na konci kapitoly ---
 
@@ -936,7 +939,7 @@ Na konci článku vás stránka pošle k registraci. Pak se ozve „poradce“ a
 Chcete vědět, jak zní podvodný telefonát?
 
 [ukazky.090-a] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [ukazky.091-a] TLAČÍTKO
 Pokračujte telefonátem
@@ -949,16 +952,16 @@ KAPITOLA 3: TELEFONÁT
 --- Záhlaví kapitoly ---
 
 [telefon.001-text] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [telefon.002-span] ŠTÍTEK
 Telefonát
 
 [telefon.003-h1] NADPIS KAPITOLY
-Takhle zní podvodný telefonát od „vnuka“
+Jak může znít podvodný telefonát od „vnuka“
 
 [telefon.004-p] ÚVODNÍ TEXT (perex)
-Přečtěte si celý rozhovor. Poznámky u jednotlivých vět ukazují, čím se podvodník prozradil.
+Podvodník se může snažit působit jako někdo z rodiny a přimět vás k rychlé pomoci. Přečtěte si rozhovor. Poznámky ukazují, co by vás mohlo upozornit.
 
 [telefon.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší žena v kuchyni ustaraně telefonuje, na polici stojí fotka mladého muže
@@ -972,7 +975,7 @@ Volající
 Ahoj babi, to jsem já. Hádej kdo.
 
 [telefon.008-span] KOMENTÁŘ K PŘÍKLADU
-Podvodník čeká, až jméno řeknete sama. Pak se jím začne vydávat.
+Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj může začít vydávat.
 
 [telefon.009-span] PŘÍKLAD (kdo mluví)
 Paní Marie
@@ -987,7 +990,7 @@ Volající
 Jsem nachlazený. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.
 
 [telefon.013-span] KOMENTÁŘ K PŘÍKLADU
-Podvodník se vymlouvá na hlas a chce velkou částku najednou.
+Naléhavý příběh a vysoká částka mohou vyvolat strach. Než cokoli uděláte, ověřte si, kdo vám skutečně volá.
 
 [telefon.014-span] PŘÍKLAD (kdo mluví)
 Volající
@@ -996,7 +999,7 @@ Volající
 Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.
 
 [telefon.016-span] KOMENTÁŘ K PŘÍKLADU
-Podvodník chce tajnost a spěch. Peníze má převzít cizí člověk.
+Žádost o tajnost a rychlé předání peněz cizímu člověku jsou důvodem k opatrnosti.
 
 [telefon.017-span] PŘÍKLAD (kdo mluví)
 Paní Marie
@@ -1005,7 +1008,7 @@ Paní Marie
 Péťo, teď zavěsím a zavolám ti zpátky na tvoje číslo.
 
 [telefon.019-span] KOMENTÁŘ K PŘÍKLADU
-Paní Marie jedná správně. Podvodník se po takové větě obvykle už neozve.
+Paní Marie hovor ukončí a zavolá vnukovi na jeho obvyklé číslo. Tím si může ověřit, jestli je opravdu v pořádku.
 
 --- Obrázek s textem 1 ---
 
@@ -1013,10 +1016,10 @@ Paní Marie jedná správně. Podvodník se po takové větě obvykle už neozve
 Dědeček se směje na balkoně, vnučka mu šeptá do ucha
 
 [telefon.021-h2] NADPIS
-Domluvte si v rodině tajné slovo
+Domluvte se s rodinou na ověřovacím slově
 
 [telefon.022-p] TEXT
-Vyberte slovo, které znáte jen vy a vaši blízcí, třeba jméno prvního psa. Když vám někdo z rodiny volá o peníze, zeptejte se na něj. Tajné slovo funguje i proti hlasu napodobenému umělou inteligencí.
+Můžete si předem domluvit slovo nebo otázku, kterou znáte jen vy a vaši blízcí. Když vám někdo zavolá s naléhavou prosbou o peníze, ověřte si jeho totožnost. Vyberte něco, co není snadné najít na sociálních sítích, a nesdělujte to veřejně.
 
 --- Pokračování na konci kapitoly ---
 
@@ -1024,7 +1027,7 @@ Vyberte slovo, které znáte jen vy a vaši blízcí, třeba jméno prvního psa
 Víte, že umělá inteligence umí napodobit i obraz?
 
 [telefon.024-a] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [telefon.025-a] TLAČÍTKO
 Pokračujte umělou inteligencí
@@ -1037,16 +1040,16 @@ KAPITOLA 4: UMĚLÁ INTELIGENCE
 --- Záhlaví kapitoly ---
 
 [ai.001-text] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [ai.002-span] ŠTÍTEK
 Umělá inteligence
 
 [ai.003-h1] NADPIS KAPITOLY
-Umělá inteligence umí napodobit obraz i hlas
+Umělá inteligence může napodobit tvář i hlas
 
 [ai.004-p] ÚVODNÍ TEXT (perex)
-Podvodníci vyrábějí videa, ve kterých známí lidé doporučují investice do kryptoměn. Tito lidé ale nic takového nikdy neřekli.
+Podvodníci mohou pomocí umělé inteligence upravit video nebo napodobit něčí hlas. Někdy tak vznikne reklama, ve které známý člověk zdánlivě doporučuje investici, ačkoli s ní nemá nic společného. Před rozhodnutím si nabídku ověřte z jiného zdroje.
 
 [ai.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší muž nedůvěřivě sleduje na notebooku video moderátora s narušeným obličejem
@@ -1078,22 +1081,22 @@ Ukázka je smyšlená. Postava, aplikace ani adresa neexistují.
 Falešné video nabízí kryptoměny
 
 [ai.014-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
-Video ukazuje známou tvář, ale vyrobila ho umělá inteligence bez vědomí té osoby.
+Video může zobrazovat známou tvář, aniž by dotyčný s reklamou souhlasil.
 
 [ai.015-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
-Žádná poctivá investice nezdesetinásobí peníze za měsíc.
+Slib vysokého zisku za krátkou dobu je důvodem k opatrnosti.
 
 [ai.016-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
-Odkaz vede na neznámou adresu, ne na oficiální web.
+Odkaz si neotevírejte, dokud neověříte, kam vede.
 
 [ai.017-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
-„Osobní poradce“ vás pak přemluví k instalaci programu a vybere vám účet.
+„Poradce“ vás může později přesvědčovat k instalaci programu nebo k předání peněz.
 
 [ai.018-p] ÚKOL PRO ČTENÁŘE
-Najdete na reklamě čtyři varovné znaky?
+Zkuste si všimnout, co je na reklamě podezřelé. Nápovědu otevřete, až budete chtít.
 
 [ai.019-div] RADA
-**Udělejte tohle:** Nikdy neinvestujte na základě videa ze sociální sítě. Politici neradí, kam vložit peníze.
+**Co můžete udělat:** Nedělejte investiční rozhodnutí podle videa nebo reklamy na sociální síti, ani když v ní vystupuje známá osobnost.
 
 [ai.020-button] TLAČÍTKO
 Skryjte nápovědu
@@ -1104,7 +1107,7 @@ Skryjte nápovědu
 Podívejte se na skutečná podvodná videa
 
 [ai.022-p] TEXT
-Tato videa vytvořili podvodníci pomocí umělé inteligence a šířili je na sociálních sítích. Lidé ve videích nic takového nikdy neřekli. Pusťte si video a všímejte si rtů, hlasu a pohybů.
+Následující videa vytvořili podvodníci pomocí umělé inteligence a šířili je na sociálních sítích. Lidé v nich nic takového neřekli. Při sledování si všímejte rtů, hlasu a pohybů.
 
 --- Video 1 ---
 
@@ -1163,39 +1166,39 @@ Videa pocházejí z webu [ai.e-bezpeci.cz](https://ai.e-bezpeci.cz/rizika), kde 
 Falešné video se často prozradí drobnostmi
 
 [ai.035-p] TEXT
-Videa jsou čím dál dokonalejší. Přesto se vyplatí dívat se pozorně.
+Videa jsou čím dál přesvědčivější. Přesto stojí za to dívat se pozorně.
 
 --- Znak falešného videa 1 ---
 
 [ai.036-b] NADPIS KARTY
-Rty nesedí s řečí.
+Řeč a pohyb rtů k sobě nesedí.
 
 [ai.037-span] TEXT
-Pohyb úst se se slovy úplně neshoduje.
+Někdy se pohyb úst úplně neshoduje s tím, co člověk říká.
 
 --- Znak falešného videa 2 ---
 
 [ai.038-b] NADPIS KARTY
-Ruce vypadají divně.
+Ruce nebo prsty vypadají nezvykle.
 
 [ai.039-span] TEXT
-Prsty mají zvláštní tvar nebo je jich špatný počet.
+Všímejte si, zda jejich tvar a pohyb působí přirozeně.
 
 --- Znak falešného videa 3 ---
 
 [ai.040-b] NADPIS KARTY
-Obličej je příliš hladký.
+Obličej nebo pohyby působí nepřirozeně.
 
 [ai.041-span] TEXT
-Hlava a tělo se hýbou trhaně nebo nepřirozeně.
+I drobné nesrovnalosti mohou být důvodem ověřit si video z jiného zdroje.
 
 --- Znak falešného videa 4 ---
 
 [ai.042-b] NADPIS KARTY
-Známá osoba radí s penězi.
+Známá osobnost nabízí investici.
 
 [ai.043-span] TEXT
-Už to samo stačí jako varování.
+Samotná známá tvář není důkazem, že je nabídka pravá.
 
 --- Obrázek s textem 1 ---
 
@@ -1206,7 +1209,7 @@ Vlevo vyděšená babička s telefonem, vpravo podvodník v kapuci, který na po
 Hlas zní jako vaše dcera, ale není to ona
 
 [ai.046-p] TEXT
-Umělé inteligenci stačí pár vteřin nahrávky ze sociální sítě a napodobí hlas kohokoli. Proto si v rodině domluvte tajné slovo a při každé prosbě o peníze volejte zpět na známé číslo.
+Někdy stačí jen krátká nahrávka, aby se podvodník pokusil napodobit hlas vašeho blízkého. Pokud vám někdo známým hlasem volá o peníze, zavěste a zavolejte dotyčnému na jeho obvyklé číslo. Pomoci může i předem domluvené ověřovací slovo.
 
 --- Obrázek s textem 2 ---
 
@@ -1217,7 +1220,7 @@ Vlevo podvodník v kapuci vede videohovor, na jeho obrazovce se zobrazuje tvář
 I tvář na videohovoru může být falešná
 
 [ai.049-p] TEXT
-Umělá inteligence dokáže při videohovoru nasadit podvodníkovi cizí tvář. Na obrazovce pak vidíte známého člověka, ale mluví s vámi někdo úplně jiný. Pokud vás takový hovor žádá o peníze, zavěste a zavolejte tomu člověku sami.
+I obraz na videohovoru může být upravený tak, aby připomínal někoho známého. Pokud vás volající žádá o peníze nebo citlivé údaje, hovor ukončete a ověřte si situaci přímo u dotyčného.
 
 --- Zajímavost ---
 
@@ -1225,7 +1228,7 @@ Umělá inteligence dokáže při videohovoru nasadit podvodníkovi cizí tvář
 25 milionů $
 
 [ai.051-p] TEXT
-Zaměstnanec firmy v Hongkongu převedl podvodníkům přibližně 25 milionů dolarů. Na videohovoru s ním totiž mluvili „kolegové“, které celé vytvořila umělá inteligence. Pokud to oklamalo profesionála, může se to stát komukoli.
+V jednom známém případu převedl zaměstnanec firmy podvodníkům přibližně 25 milionů dolarů. Na videohovoru se domníval, že mluví se svými kolegy, jejichž podobu vytvořila umělá inteligence. Podobné podvody ukazují, že opatrnost je namístě i tehdy, když video působí přesvědčivě.
 
 --- Pokračování na konci kapitoly ---
 
@@ -1233,7 +1236,7 @@ Zaměstnanec firmy v Hongkongu převedl podvodníkům přibližně 25 milionů d
 Chcete vědět, co se stalo lidem z Česka?
 
 [ai.053-a] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [ai.054-a] TLAČÍTKO
 Přečtěte si skutečné případy
@@ -1246,16 +1249,16 @@ KAPITOLA 5: SKUTEČNÉ PŘÍPADY
 --- Záhlaví kapitoly ---
 
 [pripady.001-text] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [pripady.002-span] ŠTÍTEK
 Skutečné případy
 
 [pripady.003-h1] NADPIS KAPITOLY
-Podvodníci připravili lidi o miliony korun
+Skutečné případy ukazují, jak podvody probíhají
 
 [pripady.004-p] ÚVODNÍ TEXT (perex)
-Tyto případy řešila policie v Olomouckém kraji. Oběti si mysleli, že se jim nic takového stát nemůže.
+Následující případy řešila policie v Olomouckém kraji. Lidé uvěřili přesvědčivému telefonátu, zprávě nebo investiční nabídce a přišli o peníze. U každého příběhu najdete i radu, která může pomoci podobnou situaci rozpoznat.
 
 [pripady.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší muž s manželkou telefonuje doma u notebooku, na druhé straně linky se usmívá podvodník se sluchátky
@@ -1272,7 +1275,7 @@ téměř 2 mil. Kč
 Muž uvěřil volajícímu, že jeho úspory jsou v ohrožení. Převedl je na „bezpečný účet“.
 
 [pripady.009-p] PONAUČENÍ
-Banka nikdy nechce, abyste převáděli peníze.
+Banka po vás nebude chtít, abyste své peníze převáděli na jiný účet.
 
 --- Případ 2 ---
 
@@ -1286,7 +1289,7 @@ Radil falešný makléř
 Senior investoval do „akcií“ známé české firmy. Na investici si dokonce vzal úvěry.
 
 [pripady.013-p] PONAUČENÍ
-Kdo slibuje jistý zisk, chce vaše peníze.
+Buďte opatrní, pokud někdo slibuje jistý výnos nebo vás tlačí k půjčce na investici.
 
 --- Případ 3 ---
 
@@ -1300,7 +1303,7 @@ Lákaly kryptoměny
 Žena si vzala úvěr 1,2 milionu. Pak ještě platila poplatky, aby peníze „uvolnila“.
 
 [pripady.017-p] PONAUČENÍ
-Poplatek za výběr vlastních peněz prozrazuje podvod.
+Další poplatek za „uvolnění“ vašich peněz může být známkou podvodu. Než zaplatíte, poraďte se s někým nezávislým.
 
 --- Případ 4 ---
 
@@ -1314,7 +1317,7 @@ přes 800 tis. Kč
 Žena posílala peníze muži z internetu, se kterým se nikdy nesetkala.
 
 [pripady.021-p] PONAUČENÍ
-Neposílejte peníze nikomu, koho znáte jen z internetu.
+Neposílejte peníze člověku, kterého znáte pouze z internetu a osobně jste ho nepotkali.
 
 --- Případ 5 ---
 
@@ -1328,7 +1331,7 @@ asi 320 tis. Kč
 Muž uvěřil videu, ve kterém politik doporučoval investici. Video vytvořila umělá inteligence.
 
 [pripady.025-p] PONAUČENÍ
-Známá tvář ve videu nic nedokazuje.
+Známá tvář ve videu sama o sobě nepotvrzuje, že je nabídka pravá.
 
 --- Případ 6 ---
 
@@ -1342,7 +1345,7 @@ asi 11 tis. Kč
 SMS hrozila trestním oznámením. Muž klikl na odkaz, zadal kartu a peníze zmizely.
 
 [pripady.029-p] PONAUČENÍ
-Policie trestní oznámení esemeskou neposílá.
+Nezadávejte údaje z karty přes odkaz v nečekané zprávě. Pravost si ověřte přímo u instituce.
 
 ---
 
@@ -1355,7 +1358,7 @@ Případy převzala osvětová kampaň [Pan Prokoukl](https://www.panprokoukl.cz
 Víte, jak poznat nepravdivou zprávu?
 
 [pripady.032-a] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [pripady.033-a] TLAČÍTKO
 Pokračujte dezinformacemi
@@ -1368,16 +1371,16 @@ KAPITOLA 6: DEZINFORMACE
 --- Záhlaví kapitoly ---
 
 [dezinformace.001-text] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [dezinformace.002-span] ŠTÍTEK
 Dezinformace
 
 [dezinformace.003-h1] NADPIS KAPITOLY
-Zprávu si ověřte dřív, než ji pošlete dál
+Než zprávu pošlete dál, zkuste si ověřit, odkud pochází
 
 [dezinformace.004-p] ÚVODNÍ TEXT (perex)
-Dezinformace jsou nepravdivé nebo zkreslené zprávy. Často vyvolávají strach nebo vztek, protože takové zprávy lidé sdílejí nejvíc.
+Některé zprávy jsou nepravdivé, jiné vynechávají důležitý kontext nebo používají staré fotografie. Často v nás chtějí vyvolat strach či vztek, protože silné emoce nás mohou přimět reagovat rychle. Než zprávě uvěříte nebo ji pošlete dál, zkuste si položit těchto pět otázek.
 
 [dezinformace.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší žena u notebooku vyděšeně čte zprávu o katastrofě s výzvami ke sdílení
@@ -1391,7 +1394,7 @@ Starší muž v křesle s nedůvěrou čte na tabletu zprávu o bouři a padají
 Strašidelná zpráva ještě nemusí být pravdivá
 
 [dezinformace.008-p] TEXT
-Fotka bouře může být několik let stará a graf může být vytržený ze souvislostí. Nedůvěřivý pohled je správná reakce. Než zprávě uvěříte, podívejte se, kdo ji napsal a jestli o ní píšou i jiná média.
+Fotografie bouře může být stará a graf může vynechávat důležité souvislosti. Pokud ve vás zpráva vyvolá silné emoce, dopřejte si chvíli a ověřte si její původ.
 
 ---
 
@@ -1404,7 +1407,7 @@ Položte si těchto pět otázek
 Kdo zprávu napsal?
 
 [dezinformace.011-span] TEXT
-Anonymní stránky a řetězové e-maily bývají podezřelé.
+Podívejte se, zda je uveden autor a zda jde o zdroj, který znáte.
 
 --- Otázka k ověření zprávy 2 ---
 
@@ -1412,31 +1415,31 @@ Anonymní stránky a řetězové e-maily bývají podezřelé.
 Kdy zpráva vznikla?
 
 [dezinformace.013-span] TEXT
-Staré fotky a články se často vydávají za dnešní.
+Starší články a fotografie se někdy znovu šíří jako aktuální.
 
 --- Otázka k ověření zprávy 3 ---
 
 [dezinformace.014-strong] NADPIS KARTY
-Píšou o tom i jinde?
+Píšou o tom i jiné zdroje?
 
 [dezinformace.015-span] TEXT
-Velkou událost najdete v rozhlase, televizi i novinách.
+Důležitou událost zkuste ověřit také u dalších důvěryhodných médií nebo institucí.
 
 --- Otázka k ověření zprávy 4 ---
 
 [dezinformace.016-strong] NADPIS KARTY
-Co ve mně zpráva vyvolává?
+Co ve vás zpráva vyvolává?
 
 [dezinformace.017-span] TEXT
-Silné emoce jsou přesně to, o co autor stojí.
+Strach a vztek mohou odvést pozornost od toho, zda je zpráva pravdivá.
 
 --- Otázka k ověření zprávy 5 ---
 
 [dezinformace.018-strong] NADPIS KARTY
-Komu sdílení pomůže?
+Komu pomůže, když ji pošlete dál?
 
 [dezinformace.019-span] TEXT
-Když si nejste jistí, raději zprávu nesdílejte.
+Pokud si nejste jistí, zprávu zatím nesdílejte.
 
 --- Pokračování na konci kapitoly ---
 
@@ -1444,7 +1447,7 @@ Když si nejste jistí, raději zprávu nesdílejte.
 Chcete si vyzkoušet, co už umíte?
 
 [dezinformace.021-a] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [dezinformace.022-a] TLAČÍTKO
 Spusťte kvíz
@@ -1457,16 +1460,16 @@ KAPITOLA 7: KVÍZ
 --- Záhlaví kapitoly ---
 
 [kviz.001-text] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [kviz.002-span] ŠTÍTEK
 Kvíz
 
 [kviz.003-h1] NADPIS KAPITOLY
-Určete, co je podezřelé a co je v pořádku
+Co byste v těchto situacích udělali vy?
 
 [kviz.004-p] ÚVODNÍ TEXT (perex)
-Kvíz obsahuje devět situací ze života. U každé se rozhodněte a hned uvidíte vysvětlení.
+Čeká vás devět situací z běžného života. U každé vyberte odpověď, která vám připadá nejbezpečnější. Hned potom se dozvíte, proč je dobré postupovat právě tak. Nejde o zkoušku – kvíz vám může pomoci zopakovat si důležité zásady.
 
 [kviz.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Skupina seniorů s notebooky a tablety poslouchá lektorku, jeden muž se hlásí
@@ -1474,7 +1477,7 @@ Skupina seniorů s notebooky a tablety poslouchá lektorku, jeden muž se hlás�
 ---
 
 [kviz.006-p] TEXT
-Kvíz se právě načítá.
+Kvíz připravujeme… Za chvíli se zobrazí první otázka.
 
 --- Pokračování na konci kapitoly ---
 
@@ -1482,7 +1485,7 @@ Kvíz se právě načítá.
 Co dělat, když už se to stalo?
 
 [kviz.008-a] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [kviz.009-a] TLAČÍTKO
 Zjistěte, jak postupovat
@@ -1495,16 +1498,16 @@ KAPITOLA 8: KDYŽ UŽ SE TO STALO
 --- Záhlaví kapitoly ---
 
 [pomoc.001-text] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 [pomoc.002-span] ŠTÍTEK
 Když už se to stalo
 
 [pomoc.003-h1] NADPIS KAPITOLY
-Naletěli jste? Jednejte hned a nestyďte se
+Stalo se vám to? Jednejte co nejdřív a požádejte o pomoc
 
 [pomoc.004-p] ÚVODNÍ TEXT (perex)
-Podvodníci jsou profesionálové a napálí i mladé a vzdělané lidi. Čím rychleji začnete jednat, tím větší je šance, že peníze zachráníte.
+Podvodníci umějí působit důvěryhodně a mohou zmást kohokoli. Pokud jste jim poslali peníze nebo údaje, neobviňujte se. Čím dříve začnete jednat, tím větší je šance zabránit další škodě.
 
 [pomoc.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší žena v kuchyni klidně telefonuje a drží v ruce platební kartu
@@ -1512,34 +1515,34 @@ Starší žena v kuchyni klidně telefonuje a drží v ruce platební kartu
 --- Krok postupu 1 ---
 
 [pomoc.006-strong] NADPIS KARTY
-Okamžitě zavolejte do své banky.
+Zavolejte do své banky.
 
 [pomoc.007-span] TEXT
-Číslo najdete na zadní straně platební karty. Požádejte o zablokování karty a zastavení platby.
+Číslo najdete na zadní straně platební karty nebo v oficiální aplikaci banky. Požádejte o zablokování karty a ověřte, zda lze zastavit platbu.
 
 --- Krok postupu 2 ---
 
 [pomoc.008-strong] NADPIS KARTY
-Oznamte to policii.
+Obraťte se na policii.
 
 [pomoc.009-span] TEXT
-Zavolejte na 158 nebo zajděte na služebnu. Vezměte s sebou telefon se zprávami a výpis z účtu.
+Zavolejte na číslo 158 nebo zajděte na služebnu. Vezměte s sebou telefon, zprávy a další informace o tom, co se stalo.
 
 --- Krok postupu 3 ---
 
 [pomoc.010-strong] NADPIS KARTY
-Uschovejte si důkazy.
+Uchovejte si důkazy.
 
 [pomoc.011-span] TEXT
-Zprávy, e-maily ani historii hovorů nemažte.
+Zprávy, e-maily ani historii hovorů nemažte. Mohou pomoci při řešení případu.
 
 --- Krok postupu 4 ---
 
 [pomoc.012-strong] NADPIS KARTY
-Změňte si hesla.
+Změňte ohrožená hesla.
 
 [pomoc.013-span] TEXT
-Ve WhatsAppu otevřete Nastavení a Propojená zařízení a odpojte vše, co neznáte. Klidně požádejte o pomoc někoho z rodiny.
+Pokud jste někomu sdělili heslo nebo povolili přístup k zařízení, změňte přihlašovací údaje. Ve WhatsAppu můžete v části Nastavení a Propojená zařízení odpojit zařízení, která nepoznáváte. Pokud si nejste jistí, požádejte o pomoc někoho blízkého.
 
 --- Krok postupu 5 ---
 
@@ -1552,10 +1555,10 @@ Pokud si nevíte rady, napište do online poradny [www.napisnam.cz](https://www.
 --- Krok postupu 6 ---
 
 [pomoc.016-strong] NADPIS KARTY
-Řekněte to svým blízkým.
+Řekněte to někomu, komu důvěřujete.
 
 [pomoc.017-span] TEXT
-Nejste v tom sami. Vaše zkušenost může ochránit někoho dalšího.
+Nemusíte na to být sami. Blízký člověk vám může pomoci s dalšími kroky a vaše zkušenost může varovat ostatní.
 
 --- Obrázek s textem 1 ---
 
@@ -1563,65 +1566,65 @@ Nejste v tom sami. Vaše zkušenost může ochránit někoho dalšího.
 Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo, policista si dělá poznámky
 
 [pomoc.019-h2] NADPIS
-Policie vás vyslechne a pomůže vám
+Policistům můžete říct, co se stalo
 
 [pomoc.020-p] TEXT
-Na služebně se nemusíte stydět. Policisté podobné případy řeší každý den. Ukažte jim zprávy v telefonu a řekněte, co se stalo. Každé oznámení pomáhá chytit podvodníky.
+Na služebně popište, jak vás podvodník kontaktoval a co jste mu sdělili nebo poslali. Ukažte policistům zprávy a další podklady, které jste si uchovali. Podobné případy řeší často, a požádat o pomoc se proto nemusíte stydět.
 
 --- Kontakt 1 ---
 
 [pomoc.021-span] NADPIS KARTY
-Zavolejte policii
+Policie ČR
 
 [pomoc.022-span] ČÍSLO
 158
 
 [pomoc.023-small] DROBNÝ TEXT
-Podvod oznamte, i když už je pozdě.
+Podvod můžete oznámit i tehdy, když už se peníze nepodaří získat zpět.
 
 --- Kontakt 2 ---
 
 [pomoc.024-span] NADPIS KARTY
-Volejte tísňovou linku
+Tísňová linka
 
 [pomoc.025-span] ČÍSLO
 112
 
 [pomoc.026-small] DROBNÝ TEXT
-Linka pomáhá, když vám hrozí nebezpečí.
+Volejte, pokud vám právě hrozí bezprostřední nebezpečí.
 
 --- Kontakt 3 ---
 
 [pomoc.027-span] NADPIS KARTY
-Volejte Linku seniorů
+Linka seniorů
 
 [pomoc.028-span] ČÍSLO
 800 200 007
 
 [pomoc.029-small] DROBNÝ TEXT
-Linka poradí zdarma, když si nevíte rady.
+Můžete se zdarma poradit, když si nevíte rady nebo potřebujete podporu.
 
 --- Kontakt 4 ---
 
 [pomoc.030-span] NADPIS KARTY
-Napište do poradny
+Online poradna E-Bezpečí
 
 [pomoc.031-span] ČÍSLO
 napisnam.cz
 
 [pomoc.032-small] DROBNÝ TEXT
-Odborníci z E-Bezpečí vám poradí.
+Napište, co se stalo, a odborníci vám poradí.
 
 --- Kontakt 5 ---
 
 [pomoc.033-span] NADPIS KARTY
-Zavolejte své bance
+Vaše banka
 
 [pomoc.034-span] ČÍSLO
 Číslo je na kartě
 
 [pomoc.035-small] DROBNÝ TEXT
-Najdete ho na zadní straně platební karty.
+Volejte na číslo uvedené na platební kartě nebo v oficiální aplikaci banky.
 
 ---
 
@@ -1642,7 +1645,7 @@ Online poradna E-Bezpečí odpoví na vaše dotazy.
 Pan Prokoukl
 
 [pomoc.040-span] TEXT
-Web přináší rady, komiksy a videa o internetových podvodech.
+Rady, komiksy a videa, které pomáhají rozpoznat internetové podvody.
 
 --- Odkaz na zdroj 3 ---
 
@@ -1650,7 +1653,7 @@ Web přináší rady, komiksy a videa o internetových podvodech.
 Rizika umělé inteligence
 
 [pomoc.042-span] TEXT
-Web ukazuje falešná videa a klonované hlasy.
+Ukázky falešných videí a napodobených hlasů.
 
 --- Odkaz na zdroj 4 ---
 
@@ -1658,7 +1661,7 @@ Web ukazuje falešná videa a klonované hlasy.
 E-Bezpečí
 
 [pomoc.044-span] TEXT
-Národní projekt se věnuje prevenci rizik na internetu.
+Informace a materiály k bezpečnosti na internetu.
 
 --- Odkaz na zdroj 5 ---
 
@@ -1666,7 +1669,7 @@ Národní projekt se věnuje prevenci rizik na internetu.
 Česká obchodní inspekce
 
 [pomoc.046-span] TEXT
-Inspekce zveřejňuje seznam rizikových e-shopů.
+Informace pro spotřebitele a seznam rizikových e-shopů.
 
 --- Pokračování na konci kapitoly ---
 
@@ -1674,7 +1677,7 @@ Inspekce zveřejňuje seznam rizikových e-shopů.
 Chcete projít další téma?
 
 [pomoc.048-a] TLAČÍTKO
-Vraťte se na úvod
+Zpět na úvod
 
 
 ======================================================================
@@ -1691,7 +1694,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.6.0 · 4. 12. 2026
+Verze 1.7.0 · 4. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -1812,7 +1815,7 @@ Dcera pláče do telefonu, že měla nehodu a potřebuje hned poslat peníze. Hl
 podvod
 
 [kviz-otazky.8-vysvetleni] VYSVĚTLENÍ
-Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na rodinné tajné slovo.
+Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na domluvené ověřovací slovo.
 
 --- Otázka kvízu 9 ---
 
