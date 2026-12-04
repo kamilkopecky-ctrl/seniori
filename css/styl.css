@@ -676,3 +676,10 @@ b, strong { font-weight: 600; }
 h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; }
 .welcome h1 { font-weight: 700; letter-spacing: -.035em; }
 .tile b, .trick summary, .faq summary, .myth .m { font-weight: 500; }
+
+/* Poradna napisnam.cz */
+.help-strip .n.small { font-size: 1.35rem; padding-top: 6px; }
+.hs-note { color: #DCE7F7; max-width: 36em; }
+.hs-note a { color: #FFC58F; }
+a.contact.poradna { text-decoration: none; color: var(--ink); }
+.steps a { color: var(--blue); }

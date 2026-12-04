@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.3.0 · 16. 10. 2026
+
+**Nový obsah**
+- Web odkazuje na online poradnu E-Bezpečí www.napisnam.cz: v pruhu s čísly na úvodu, v odpovědi na otázku o nahlášení podvodu, v postupu „Když už se to stalo“, mezi kontakty a mezi důležitými zdroji.
+
 ## 1.2.0 · 16. 10. 2026
 
 **Vzhled**
