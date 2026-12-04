@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+
+<html lang="cs">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>{{hlavicka-stranky.001-titulek}}</title>
+<meta content="1.4.0" name="version"/>
+<meta content="{{hlavicka-stranky.002-meta}}" name="description"/>
+<meta content="{{hlavicka-stranky.003-meta}}" property="og:title"/>
+<meta content="{{hlavicka-stranky.004-meta}}" property="og:description"/>
+<meta content="https://www.e-bezpeci.cz/seniori" property="og:url"/>
+<meta content="https://www.e-bezpeci.cz/seniori/obrazky/vitejte.jpg" property="og:image"/>
+<meta content="website" property="og:type"/>
+<link href="https://www.e-bezpeci.cz/seniori" rel="canonical"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/styl.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add('js');try{var m=localStorage.getItem('rezim');if(m)document.documentElement.setAttribute('data-theme',m);var z=localStorage.getItem('pismo');if(z)document.documentElement.setAttribute('data-size',z)}catch(e){}</script>
+{{@texty-skriptu}}
+<script defer="" src="js/skript.js"></script>
+</head>
+<body>
+<canvas aria-hidden="true" id="particles"></canvas>
+<div class="page">
+<header class="topbar">
+<div class="wrap">
+<a class="brand" href="#uvod">
+<span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
+<span><b>{{horni-lista.001-b}}</b><small>{{horni-lista.002-small}}</small></span>
+</a>
+<div class="tools">
+<button aria-label="{{horni-lista.004-popis}}" aria-pressed="false" class="tbtn theme-btn" id="themeBtn" title="{{horni-lista.003-popis}}" type="button">
+<svg aria-hidden="true" class="i-moon" viewbox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+<svg aria-hidden="true" class="i-sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg>
+<span class="sr" id="themeLabel">{{horni-lista.005-span}}</span>
+</button>
+<div aria-label="{{horni-lista.006-popis}}" class="sizer" role="group">
+<span>{{horni-lista.007-span}}</span>
+<button aria-label="{{horni-lista.008-popis}}" aria-pressed="true" class="tbtn" data-size="1" id="size1" type="button">A</button>
+<button aria-label="{{horni-lista.009-popis}}" aria-pressed="false" class="tbtn" data-size="2" id="size2" type="button">A</button>
+<button aria-label="{{horni-lista.010-popis}}" aria-pressed="false" class="tbtn" data-size="3" id="size3" type="button">A</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- ===================== ÚVOD ===================== -->
+<section aria-labelledby="h-uvod" class="view active" id="uvod">
+<div class="welcome">
+<div class="wrap">
+<div class="welcome-text">
+<h1 id="h-uvod">{{uvod.001-h1}}</h1>
+<p class="subtitle">{{uvod.002-p}}</p>
+<div class="intro card">
+<span class="hello"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 5 14.5L4 12a1.5 1.5 0 0 1 2.6-1.5L7 11"></path></svg>{{uvod.003-text}}</span>
+<p>{{uvod.004-p}}</p>
+</div>
+<div class="cta">
+<a class="btn primary" href="#temata">{{uvod.005-a}}</a>
+<a class="btn orange" href="#pomoc">{{uvod.006-a}}</a>
+</div>
+</div>
+<div class="welcome-img">
+<img alt="{{uvod.007-obrazek}}" height="788" src="obrazky/vitejte.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="rule-band">
+<div class="wrap">
+<h2>{{uvod.008-h2}}</h2>
+<ol class="rule3">
+<li class="card lift"><div><strong>{{uvod.009-strong}}</strong><span>{{uvod.010-span}}</span></div></li>
+<li class="card lift"><div><strong>{{uvod.011-strong}}</strong><span>{{uvod.012-span}}</span></div></li>
+<li class="card lift"><div><strong>{{uvod.013-strong}}</strong><span>{{uvod.014-span}}</span></div></li>
+</ol>
+</div>
+</div>
+<div class="tiles-band" id="temata">
+<div class="wrap">
+<div class="tiles-head">
+<h2>{{uvod.015-h2}}</h2>
+<p>{{uvod.016-p}}</p>
+</div>
+<div class="tiles">
+<a class="tile" href="#podvody" style="--tc: var(--t1); --tc-ink: var(--t1-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/><span class="tag">{{uvod.017-span}}</span></span>
+<span class="body"><b>{{uvod.018-b}}</b><span class="go">{{uvod.019-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#ukazky" style="--tc: var(--t2); --tc-ink: var(--t2-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/babicka-falesna-banka.jpg" width="1400"/><span class="tag">{{uvod.020-span}}</span></span>
+<span class="body"><b>{{uvod.021-b}}</b><span class="go">{{uvod.022-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#telefon" style="--tc: var(--t3); --tc-ink: var(--t3-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/><span class="tag">{{uvod.023-span}}</span></span>
+<span class="body"><b>{{uvod.024-b}}</b><span class="go">{{uvod.025-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#ai" style="--tc: var(--t4); --tc-ink: var(--t4-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesne-video-krypto.jpg" width="1400"/><span class="tag">{{uvod.026-span}}</span></span>
+<span class="body"><b>{{uvod.027-b}}</b><span class="go">{{uvod.028-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#pripady" style="--tc: var(--t5); --tc-ink: var(--t5-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/><span class="tag">{{uvod.029-span}}</span></span>
+<span class="body"><b>{{uvod.030-b}}</b><span class="go">{{uvod.031-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#dezinformace" style="--tc: var(--t6); --tc-ink: var(--t6-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace.jpg" width="1400"/><span class="tag">{{uvod.032-span}}</span></span>
+<span class="body"><b>{{uvod.033-b}}</b><span class="go">{{uvod.034-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#kviz" style="--tc: var(--t7); --tc-ink: var(--t7-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/kurz-pro-seniory.jpg" width="1400"/><span class="tag">{{uvod.035-span}}</span></span>
+<span class="body"><b>{{uvod.036-b}}</b><span class="go">{{uvod.037-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile help" href="#pomoc" style="--tc: #FFFFFF; --tc-ink: #B4560A">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/volani-do-banky.jpg" width="1400"/><span class="tag">{{uvod.038-span}}</span></span>
+<span class="body"><b>{{uvod.039-b}}</b><span class="go">{{uvod.040-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+</div>
+</div>
+</div>
+<!-- Spodní část úvodu -->
+<div class="home-band band-myths">
+<div class="wrap">
+<div class="tiles-head">
+<h2>{{uvod.041-h2}}</h2>
+<p>{{uvod.042-p}}</p>
+</div>
+<div class="myths">
+<div class="myth card lift"><span class="no">{{uvod.043-span}}</span><p class="m">{{uvod.044-p}}</p><p class="f">{{uvod.045-p}}</p></div>
+<div class="myth card lift"><span class="no">{{uvod.046-span}}</span><p class="m">{{uvod.047-p}}</p><p class="f">{{uvod.048-p}}</p></div>
+<div class="myth card lift"><span class="no">{{uvod.049-span}}</span><p class="m">{{uvod.050-p}}</p><p class="f">{{uvod.051-p}}</p></div>
+<div class="myth card lift"><span class="no">{{uvod.052-span}}</span><p class="m">{{uvod.053-p}}</p><p class="f">{{uvod.054-p}}</p></div>
+<div class="myth card lift"><span class="no">{{uvod.055-span}}</span><p class="m">{{uvod.056-p}}</p><p class="f">{{uvod.057-p}}</p></div>
+</div>
+</div>
+</div>
+<div class="home-band band-family">
+<div class="wrap">
+<div class="family-grid">
+<img alt="{{uvod.058-obrazek}}" height="788" loading="lazy" src="obrazky/tajne-slovo.jpg" width="1400"/>
+<div class="txt">
+<h2>{{uvod.059-h2}}</h2>
+<p>{{uvod.060-p}}</p>
+<ul class="checklist">
+<li>{{uvod.061-li}}</li>
+<li>{{uvod.062-li}}</li>
+<li>{{uvod.063-li}}</li>
+<li>{{uvod.064-li}}</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="home-band band-faq">
+<div class="wrap">
+<div class="tiles-head">
+<h2>{{uvod.065-h2}}</h2>
+<p>{{uvod.066-p}}</p>
+</div>
+<div class="faq">
+<details class="card"><summary>{{uvod.067-summary}}</summary><p>{{uvod.068-p}}</p></details>
+<details class="card"><summary>{{uvod.069-summary}}</summary><p>{{uvod.070-p}}</p></details>
+<details class="card"><summary>{{uvod.071-summary}}</summary><p>{{uvod.072-p}}</p></details>
+<details class="card"><summary>{{uvod.073-summary}}</summary><p>{{uvod.074-p}}</p></details>
+<details class="card"><summary>{{uvod.075-summary}}</summary><p>{{uvod.076-p}}</p></details>
+</div>
+</div>
+</div>
+<div class="home-band band-help">
+<div class="wrap">
+<div class="help-strip">
+<div class="txt"><h2>{{uvod.077-h2}}</h2><p>{{uvod.078-p}}</p></div>
+<div class="nums">
+<div><span class="n">{{uvod.079-span}}</span><span class="l">{{uvod.080-span}}</span></div>
+<div><span class="n">{{uvod.081-span}}</span><span class="l">{{uvod.082-span}}</span></div>
+<div><span class="n">{{uvod.083-span}}</span><span class="l">{{uvod.084-span}}</span></div>
+<div><span class="n small">{{uvod.085-span}}</span><span class="l">{{uvod.086-span}}</span></div>
+</div>
+<p class="hs-note">{{uvod.087-p}}</p>
+<a class="btn orange" href="#pomoc">{{uvod.088-a}}</a>
+</div>
+</div>
+</div>
+</section>
+<!-- ===================== DRUHY PODVODŮ ===================== -->
+<section aria-labelledby="h-podvody" class="view" id="podvody">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{podvody.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{podvody.002-span}}</span>
+<h1 id="h-podvody">{{podvody.003-h1}}</h1>
+<p class="lead">{{podvody.004-p}}</p>
+</div>
+<img alt="{{podvody.005-obrazek}}" height="788" src="obrazky/falesny-policista.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="tricks">
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.006-obrazek}}" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/></span>{{podvody.007-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.008-p}}</p><div class="tell">{{podvody.009-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.010-obrazek}}" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/></span>{{podvody.011-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.012-p}}</p><div class="tell">{{podvody.013-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.014-obrazek}}" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/></span>{{podvody.015-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.016-p}}</p><div class="tell">{{podvody.017-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.018-obrazek}}" height="788" loading="lazy" src="obrazky/trik-sms-balik.jpg" width="1400"/></span>{{podvody.019-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.020-p}}</p><div class="tell">{{podvody.021-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.022-obrazek}}" height="788" loading="lazy" src="obrazky/trik-investice.jpg" width="1400"/></span>{{podvody.023-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.024-p}}</p><div class="tell">{{podvody.025-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.026-obrazek}}" height="788" loading="lazy" src="obrazky/laska-na-dalku.jpg" width="1400"/></span>{{podvody.027-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.028-p}}</p><div class="tell">{{podvody.029-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.030-obrazek}}" height="788" loading="lazy" src="obrazky/klonovany-hlas.jpg" width="1400"/></span>{{podvody.031-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.032-p}}</p><div class="tell">{{podvody.033-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.034-obrazek}}" height="788" loading="lazy" src="obrazky/eshop-padelek.jpg" width="1400"/></span>{{podvody.035-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.036-p}}</p><div class="tell">{{podvody.037-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.038-obrazek}}" height="788" loading="lazy" src="obrazky/bazar.jpg" width="1400"/></span>{{podvody.039-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.040-p}}</p><div class="tell">{{podvody.041-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.042-obrazek}}" height="788" loading="lazy" src="obrazky/trik-whatsapp.jpg" width="1400"/></span>{{podvody.043-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.044-p}}</p><div class="tell">{{podvody.045-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.046-obrazek}}" height="788" loading="lazy" src="obrazky/trik-technik.jpg" width="1400"/></span>{{podvody.047-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.048-p}}</p><div class="tell">{{podvody.049-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.050-obrazek}}" height="788" loading="lazy" src="obrazky/trik-platba-mobilem.jpg" width="1400"/></span>{{podvody.051-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.052-p}}</p><div class="tell">{{podvody.053-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.054-obrazek}}" height="788" loading="lazy" src="obrazky/trik-vyhra.jpg" width="1400"/></span>{{podvody.055-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.056-p}}</p><div class="tell">{{podvody.057-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.058-obrazek}}" height="788" loading="lazy" src="obrazky/trik-bily-kun.jpg" width="1400"/></span>{{podvody.059-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.060-p}}</p><div class="tell">{{podvody.061-div}}</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.062-obrazek}}" height="788" loading="lazy" src="obrazky/trik-stene.jpg" width="1400"/></span>{{podvody.063-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.064-p}}</p><div class="tell">{{podvody.065-div}}</div></div></details>
+</div>
+<div class="next"><p>{{podvody.066-p}}</p><div class="btns"><a class="btn" href="#uvod">{{podvody.067-a}}</a><a class="btn primary" href="#ukazky">{{podvody.068-a}}</a></div></div>
+</div>
+</div>
+</section>
+<!-- ===================== UKÁZKY ===================== -->
+<section aria-labelledby="h-ukazky" class="view" id="ukazky">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{ukazky.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{ukazky.002-span}}</span>
+<h1 id="h-ukazky">{{ukazky.003-h1}}</h1>
+<p class="lead">{{ukazky.004-p}}</p>
+</div>
+<img alt="{{ukazky.005-obrazek}}" height="788" src="obrazky/babicka-falesna-banka.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div aria-label="{{ukazky.006-popis}}" class="tabs" role="tablist">
+<button aria-controls="ex-sms" aria-selected="true" class="tab" id="tab-sms" role="tab" type="button">{{ukazky.007-button}}</button>
+<button aria-controls="ex-mail" aria-selected="false" class="tab" id="tab-mail" role="tab" type="button">{{ukazky.008-button}}</button>
+<button aria-controls="ex-bazar" aria-selected="false" class="tab" id="tab-bazar" role="tab" type="button">{{ukazky.009-button}}</button>
+<button aria-controls="ex-post" aria-selected="false" class="tab" id="tab-post" role="tab" type="button">{{ukazky.010-button}}</button>
+<button aria-controls="ex-zas" aria-selected="false" class="tab" id="tab-zas" role="tab" type="button">{{ukazky.011-button}}</button>
+<button aria-controls="ex-web" aria-selected="false" class="tab" id="tab-web" role="tab" type="button">{{ukazky.012-button}}</button>
+</div>
+<div aria-labelledby="tab-sms" class="example card show-flags" id="ex-sms" role="tabpanel">
+<div aria-label="{{ukazky.013-popis}}" class="phone">
+<div class="screen">
+<div class="bar"><b><mark class="flag" data-n="1">{{ukazky.014-mark}}</mark></b><small>{{ukazky.015-small}}</small></div>
+<div class="msgs">
+<span class="time">{{ukazky.016-span}}</span>
+<div class="bubble">{{ukazky.017-div}}</div>
+</div>
+</div>
+</div>
+<div class="explain">
+<h2>{{ukazky.018-h2}}</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>{{ukazky.019-span}}</span></li>
+<li><b class="n">2</b><span>{{ukazky.020-span}}</span></li>
+<li><b class="n">3</b><span>{{ukazky.021-span}}</span></li>
+<li><b class="n">4</b><span>{{ukazky.022-span}}</span></li>
+</ol>
+<p class="tryit">{{ukazky.023-p}}</p>
+<div class="verdict">{{ukazky.024-div}}</div>
+<button class="btn" data-toggle="ex-sms" type="button">{{ukazky.025-button}}</button>
+</div>
+</div>
+<div aria-labelledby="tab-mail" class="example card show-flags" hidden="" id="ex-mail" role="tabpanel">
+<div aria-label="{{ukazky.026-popis}}" class="mail">
+<div class="head">
+<div>{{ukazky.027-div}}</div>
+<div><span class="lbl">{{ukazky.028-span}}</span> <mark class="flag" data-n="2">{{ukazky.029-mark}}</mark></div>
+</div>
+<div class="body">
+<p><mark class="flag" data-n="3">{{ukazky.030-mark}}</mark></p>
+<p>{{ukazky.031-p}}</p>
+<span class="fakebtn">{{ukazky.032-span}}</span>
+<p>{{ukazky.033-p}}</p>
+</div>
+</div>
+<div class="explain">
+<h2>{{ukazky.034-h2}}</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>{{ukazky.035-span}}</span></li>
+<li><b class="n">2</b><span>{{ukazky.036-span}}</span></li>
+<li><b class="n">3</b><span>{{ukazky.037-span}}</span></li>
+<li><b class="n">4</b><span>{{ukazky.038-span}}</span></li>
+<li><b class="n">5</b><span>{{ukazky.039-span}}</span></li>
+</ol>
+<p class="tryit">{{ukazky.040-p}}</p>
+<div class="verdict">{{ukazky.041-div}}</div>
+<button class="btn" data-toggle="ex-mail" type="button">{{ukazky.042-button}}</button>
+</div>
+</div>
+<div aria-labelledby="tab-bazar" class="example card show-flags" hidden="" id="ex-bazar" role="tabpanel">
+<div aria-label="{{ukazky.043-popis}}" class="phone">
+<div class="screen">
+<div class="bar"><b>{{ukazky.044-b}}</b><small>{{ukazky.045-small}}</small></div>
+<div class="msgs">
+<span class="time">{{ukazky.046-span}}</span>
+<div class="bubble">{{ukazky.047-div}}</div>
+<div class="bubble">{{ukazky.048-div}}</div>
+<div class="bubble me">{{ukazky.049-div}}</div>
+<div class="bubble"><mark class="flag" data-n="4">{{ukazky.050-mark}}</mark></div>
+</div>
+</div>
+</div>
+<div class="explain">
+<h2>{{ukazky.051-h2}}</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>{{ukazky.052-span}}</span></li>
+<li><b class="n">2</b><span>{{ukazky.053-span}}</span></li>
+<li><b class="n">3</b><span>{{ukazky.054-span}}</span></li>
+<li><b class="n">4</b><span>{{ukazky.055-span}}</span></li>
+</ol>
+<p class="tryit">{{ukazky.056-p}}</p>
+<div class="verdict">{{ukazky.057-div}}</div>
+<button class="btn" data-toggle="ex-bazar" type="button">{{ukazky.058-button}}</button>
+</div>
+</div>
+<div aria-labelledby="tab-post" class="example card show-flags" hidden="" id="ex-post" role="tabpanel">
+<div aria-label="{{ukazky.059-popis}}" class="post">
+<div class="who"><span aria-hidden="true" class="avatar">P</span><div><b>{{ukazky.060-b}}</b><small><mark class="flag" data-n="1">{{ukazky.061-mark}}</mark></small></div></div>
+<p>{{ukazky.062-p}}</p>
+<p class="stats">{{ukazky.063-p}}</p>
+</div>
+<div class="explain">
+<h2>{{ukazky.064-h2}}</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>{{ukazky.065-span}}</span></li>
+<li><b class="n">2</b><span>{{ukazky.066-span}}</span></li>
+<li><b class="n">3</b><span>{{ukazky.067-span}}</span></li>
+<li><b class="n">4</b><span>{{ukazky.068-span}}</span></li>
+</ol>
+<p class="tryit">{{ukazky.069-p}}</p>
+<div class="verdict">{{ukazky.070-div}}</div>
+<button class="btn" data-toggle="ex-post" type="button">{{ukazky.071-button}}</button>
+</div>
+</div>
+<div aria-labelledby="tab-zas" class="example card show-flags" hidden="" id="ex-zas" role="tabpanel">
+<figure class="shot">
+<img alt="{{ukazky.072-obrazek}}" height="450" loading="lazy" src="obrazky/ukazka-falesna-zasilkovna.jpg" width="471"/>
+<figcaption>{{ukazky.073-figcaption}}</figcaption>
+</figure>
+<div class="explain">
+<h2>{{ukazky.074-h2}}</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>{{ukazky.075-span}}</span></li>
+<li><b class="n">2</b><span>{{ukazky.076-span}}</span></li>
+<li><b class="n">3</b><span>{{ukazky.077-span}}</span></li>
+<li><b class="n">4</b><span>{{ukazky.078-span}}</span></li>
+<li><b class="n">5</b><span>{{ukazky.079-span}}</span></li>
+</ol>
+<div class="verdict">{{ukazky.080-div}}</div>
+</div>
+</div>
+<div aria-labelledby="tab-web" class="example card show-flags" hidden="" id="ex-web" role="tabpanel">
+<figure class="shot">
+<img alt="{{ukazky.081-obrazek}}" height="749" loading="lazy" src="obrazky/ukazka-falesny-web.jpg" width="1000"/>
+<figcaption>{{ukazky.082-figcaption}}</figcaption>
+</figure>
+<div class="explain">
+<h2>{{ukazky.083-h2}}</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>{{ukazky.084-span}}</span></li>
+<li><b class="n">2</b><span>{{ukazky.085-span}}</span></li>
+<li><b class="n">3</b><span>{{ukazky.086-span}}</span></li>
+<li><b class="n">4</b><span>{{ukazky.087-span}}</span></li>
+</ol>
+<div class="verdict">{{ukazky.088-div}}</div>
+</div>
+</div>
+<div class="next"><p>{{ukazky.089-p}}</p><div class="btns"><a class="btn" href="#uvod">{{ukazky.090-a}}</a><a class="btn primary" href="#telefon">{{ukazky.091-a}}</a></div></div>
+</div>
+</div>
+</section>
+<!-- ===================== TELEFONÁT ===================== -->
+<section aria-labelledby="h-telefon" class="view" id="telefon">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{telefon.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{telefon.002-span}}</span>
+<h1 id="h-telefon">{{telefon.003-h1}}</h1>
+<p class="lead">{{telefon.004-p}}</p>
+</div>
+<img alt="{{telefon.005-obrazek}}" height="788" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="call card">
+<div class="line them"><span class="who">{{telefon.006-span}}</span><span>{{telefon.007-span}}</span><span class="note">{{telefon.008-span}}</span></div>
+<div class="line you"><span class="who">{{telefon.009-span}}</span><span>{{telefon.010-span}}</span></div>
+<div class="line them"><span class="who">{{telefon.011-span}}</span><span>{{telefon.012-span}}</span><span class="note">{{telefon.013-span}}</span></div>
+<div class="line them"><span class="who">{{telefon.014-span}}</span><span>{{telefon.015-span}}</span><span class="note">{{telefon.016-span}}</span></div>
+<div class="line you"><span class="who">{{telefon.017-span}}</span><span>{{telefon.018-span}}</span><span class="note">{{telefon.019-span}}</span></div>
+</div>
+<div class="photo-band card lift lift-sm">
+<img alt="{{telefon.020-obrazek}}" height="788" loading="lazy" src="obrazky/tajne-slovo.jpg" width="1400"/>
+<div class="txt">
+<h2>{{telefon.021-h2}}</h2>
+<p>{{telefon.022-p}}</p>
+</div>
+</div>
+<div class="next"><p>{{telefon.023-p}}</p><div class="btns"><a class="btn" href="#uvod">{{telefon.024-a}}</a><a class="btn primary" href="#ai">{{telefon.025-a}}</a></div></div>
+</div>
+</div>
+</section>
+<!-- ===================== UMĚLÁ INTELIGENCE ===================== -->
+<section aria-labelledby="h-ai" class="view" id="ai">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{ai.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{ai.002-span}}</span>
+<h1 id="h-ai">{{ai.003-h1}}</h1>
+<p class="lead">{{ai.004-p}}</p>
+</div>
+<img alt="{{ai.005-obrazek}}" height="788" src="obrazky/falesne-video-krypto.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="example card show-flags" id="ex-video">
+<div aria-label="{{ai.006-popis}}" class="video">
+<div class="frame">
+<span class="studio"></span>
+<span class="live">{{ai.007-span}}</span>
+<span aria-hidden="true" class="person"><span class="body"></span><span class="tie"></span><span class="head"></span></span>
+<span class="lower"><b><mark class="flag" data-n="1">{{ai.008-mark}}</mark></b><mark class="flag" data-n="2">{{ai.009-mark}}</mark></span>
+</div>
+<div class="bar-play"><i></i></div>
+<div class="info">
+<b>{{ai.010-b}}</b>
+<span>{{ai.011-span}}</span>
+<span class="src">{{ai.012-span}}</span>
+</div>
+</div>
+<div class="explain">
+<h2>{{ai.013-h2}}</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>{{ai.014-span}}</span></li>
+<li><b class="n">2</b><span>{{ai.015-span}}</span></li>
+<li><b class="n">3</b><span>{{ai.016-span}}</span></li>
+<li><b class="n">4</b><span>{{ai.017-span}}</span></li>
+</ol>
+<p class="tryit">{{ai.018-p}}</p>
+<div class="verdict">{{ai.019-div}}</div>
+<button class="btn" data-toggle="ex-video" type="button">{{ai.020-button}}</button>
+</div>
+</div>
+<div class="sub"><h2>{{ai.021-h2}}</h2><p>{{ai.022-p}}</p></div>
+<div class="vids" id="vids">
+<figure class="vid card">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis1.mp4#t=0.5"></video>
+<figcaption>{{ai.023-figcaption}}</figcaption>
+</figure>
+<figure class="vid card">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_fiala1.mp4#t=0.5"></video>
+<figcaption>{{ai.024-figcaption}}</figcaption>
+</figure>
+<figure class="vid card">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/petrpavel1.mp4#t=0.5"></video>
+<figcaption>{{ai.025-figcaption}}</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_okamura.mp4#t=0.5"></video>
+<figcaption>{{ai.026-figcaption}}</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis2.mp4#t=0.5"></video>
+<figcaption>{{ai.027-figcaption}}</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/petrpavel2.mp4#t=0.5"></video>
+<figcaption>{{ai.028-figcaption}}</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis3.mp4#t=0.5"></video>
+<figcaption>{{ai.029-figcaption}}</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis4.mp4#t=0.5"></video>
+<figcaption>{{ai.030-figcaption}}</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis5.mp4#t=0.5"></video>
+<figcaption>{{ai.031-figcaption}}</figcaption>
+</figure>
+</div>
+<div class="vids-more">
+<button class="btn" id="moreVids" type="button">{{ai.032-button}}</button>
+<p class="srcnote">{{ai.033-p}}</p>
+</div>
+<div class="sub"><h2>{{ai.034-h2}}</h2><p>{{ai.035-p}}</p></div>
+<ul class="tips">
+<li class="card lift"><b>{{ai.036-b}}</b><span>{{ai.037-span}}</span></li>
+<li class="card lift"><b>{{ai.038-b}}</b><span>{{ai.039-span}}</span></li>
+<li class="card lift"><b>{{ai.040-b}}</b><span>{{ai.041-span}}</span></li>
+<li class="card lift"><b>{{ai.042-b}}</b><span>{{ai.043-span}}</span></li>
+</ul>
+<div class="photo-band card lift lift-sm">
+<img alt="{{ai.044-obrazek}}" height="788" loading="lazy" src="obrazky/klonovany-hlas.jpg" width="1400"/>
+<div class="txt">
+<h2>{{ai.045-h2}}</h2>
+<p>{{ai.046-p}}</p>
+</div>
+</div>
+<div class="photo-band card lift lift-sm">
+<img alt="{{ai.047-obrazek}}" height="788" loading="lazy" src="obrazky/falesny-videohovor.jpg" width="1400"/>
+<div class="txt">
+<h2>{{ai.048-h2}}</h2>
+<p>{{ai.049-p}}</p>
+</div>
+</div>
+<div class="big-fact">
+<span class="num">{{ai.050-span}}</span>
+<p>{{ai.051-p}}</p>
+</div>
+<div class="next"><p>{{ai.052-p}}</p><div class="btns"><a class="btn" href="#uvod">{{ai.053-a}}</a><a class="btn primary" href="#pripady">{{ai.054-a}}</a></div></div>
+</div>
+</div>
+</section>
+<!-- ===================== PŘÍPADY ===================== -->
+<section aria-labelledby="h-pripady" class="view" id="pripady">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{pripady.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{pripady.002-span}}</span>
+<h1 id="h-pripady">{{pripady.003-h1}}</h1>
+<p class="lead">{{pripady.004-p}}</p>
+</div>
+<img alt="{{pripady.005-obrazek}}" height="788" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="cases">
+<article class="case card lift"><span class="kind">{{pripady.006-span}}</span><span class="amt">{{pripady.007-span}}</span><p>{{pripady.008-p}}</p><p class="lesson">{{pripady.009-p}}</p></article>
+<article class="case card lift"><span class="kind">{{pripady.010-span}}</span><span class="amt">{{pripady.011-span}}</span><p>{{pripady.012-p}}</p><p class="lesson">{{pripady.013-p}}</p></article>
+<article class="case card lift"><span class="kind">{{pripady.014-span}}</span><span class="amt">{{pripady.015-span}}</span><p>{{pripady.016-p}}</p><p class="lesson">{{pripady.017-p}}</p></article>
+<article class="case card lift"><span class="kind">{{pripady.018-span}}</span><span class="amt">{{pripady.019-span}}</span><p>{{pripady.020-p}}</p><p class="lesson">{{pripady.021-p}}</p></article>
+<article class="case card lift"><span class="kind">{{pripady.022-span}}</span><span class="amt">{{pripady.023-span}}</span><p>{{pripady.024-p}}</p><p class="lesson">{{pripady.025-p}}</p></article>
+<article class="case card lift"><span class="kind">{{pripady.026-span}}</span><span class="amt">{{pripady.027-span}}</span><p>{{pripady.028-p}}</p><p class="lesson">{{pripady.029-p}}</p></article>
+</div>
+<p class="srcnote">{{pripady.030-p}}</p>
+<div class="next"><p>{{pripady.031-p}}</p><div class="btns"><a class="btn" href="#uvod">{{pripady.032-a}}</a><a class="btn primary" href="#dezinformace">{{pripady.033-a}}</a></div></div>
+</div>
+</div>
+</section>
+<!-- ===================== DEZINFORMACE ===================== -->
+<section aria-labelledby="h-dez" class="view" id="dezinformace">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{dezinformace.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{dezinformace.002-span}}</span>
+<h1 id="h-dez">{{dezinformace.003-h1}}</h1>
+<p class="lead">{{dezinformace.004-p}}</p>
+</div>
+<img alt="{{dezinformace.005-obrazek}}" height="788" src="obrazky/dezinformace-notebook.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="photo-band card lift lift-sm">
+<img alt="{{dezinformace.006-obrazek}}" height="788" loading="lazy" src="obrazky/dezinformace-tablet.jpg" width="1400"/>
+<div class="txt">
+<h2>{{dezinformace.007-h2}}</h2>
+<p>{{dezinformace.008-p}}</p>
+</div>
+</div>
+<div class="sub"><h2>{{dezinformace.009-h2}}</h2></div>
+<ul class="checks">
+<li class="card lift"><strong>{{dezinformace.010-strong}}</strong><span>{{dezinformace.011-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.012-strong}}</strong><span>{{dezinformace.013-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.014-strong}}</strong><span>{{dezinformace.015-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.016-strong}}</strong><span>{{dezinformace.017-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.018-strong}}</strong><span>{{dezinformace.019-span}}</span></li>
+</ul>
+<div class="next"><p>{{dezinformace.020-p}}</p><div class="btns"><a class="btn" href="#uvod">{{dezinformace.021-a}}</a><a class="btn primary" href="#kviz">{{dezinformace.022-a}}</a></div></div>
+</div>
+</div>
+</section>
+<!-- ===================== KVÍZ ===================== -->
+<section aria-labelledby="h-kviz" class="view" id="kviz">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{kviz.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{kviz.002-span}}</span>
+<h1 id="h-kviz">{{kviz.003-h1}}</h1>
+<p class="lead">{{kviz.004-p}}</p>
+</div>
+<img alt="{{kviz.005-obrazek}}" height="788" src="obrazky/kurz-pro-seniory.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div aria-live="polite" class="quiz card" id="quiz"><p>{{kviz.006-p}}</p></div>
+<div class="next"><p>{{kviz.007-p}}</p><div class="btns"><a class="btn" href="#uvod">{{kviz.008-a}}</a><a class="btn orange" href="#pomoc">{{kviz.009-a}}</a></div></div>
+</div>
+</div>
+</section>
+<!-- ===================== POMOC ===================== -->
+<section aria-labelledby="h-pomoc" class="view" id="pomoc">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{pomoc.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{pomoc.002-span}}</span>
+<h1 id="h-pomoc">{{pomoc.003-h1}}</h1>
+<p class="lead">{{pomoc.004-p}}</p>
+</div>
+<img alt="{{pomoc.005-obrazek}}" height="788" src="obrazky/volani-do-banky.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<ol class="steps">
+<li class="card"><div><strong>{{pomoc.006-strong}}</strong><span>{{pomoc.007-span}}</span></div></li>
+<li class="card"><div><strong>{{pomoc.008-strong}}</strong><span>{{pomoc.009-span}}</span></div></li>
+<li class="card"><div><strong>{{pomoc.010-strong}}</strong><span>{{pomoc.011-span}}</span></div></li>
+<li class="card"><div><strong>{{pomoc.012-strong}}</strong><span>{{pomoc.013-span}}</span></div></li>
+<li class="card"><div><strong>{{pomoc.014-strong}}</strong><span>{{pomoc.015-span}}</span></div></li>
+<li class="card"><div><strong>{{pomoc.016-strong}}</strong><span>{{pomoc.017-span}}</span></div></li>
+</ol>
+<div class="photo-band card lift lift-sm">
+<img alt="{{pomoc.018-obrazek}}" height="788" loading="lazy" src="obrazky/na-policii.jpg" width="1400"/>
+<div class="txt">
+<h2>{{pomoc.019-h2}}</h2>
+<p>{{pomoc.020-p}}</p>
+</div>
+</div>
+<div class="contacts">
+<div class="contact card main lift"><span class="what">{{pomoc.021-span}}</span><span class="num">{{pomoc.022-span}}</span><small>{{pomoc.023-small}}</small></div>
+<div class="contact card lift"><span class="what">{{pomoc.024-span}}</span><span class="num">{{pomoc.025-span}}</span><small>{{pomoc.026-small}}</small></div>
+<div class="contact card lift"><span class="what">{{pomoc.027-span}}</span><span class="num">{{pomoc.028-span}}</span><small>{{pomoc.029-small}}</small></div>
+<a class="contact card lift poradna" href="https://www.napisnam.cz" rel="noopener" target="_blank"><span class="what">{{pomoc.030-span}}</span><span class="num small">{{pomoc.031-span}}</span><small>{{pomoc.032-small}}</small></a>
+<div class="contact card lift"><span class="what">{{pomoc.033-span}}</span><span class="num small">{{pomoc.034-span}}</span><small>{{pomoc.035-small}}</small></div>
+</div>
+<div class="sub"><h2>{{pomoc.036-h2}}</h2></div>
+<div class="links">
+<a class="card lift" href="https://www.napisnam.cz" rel="noopener" target="_blank"><b>{{pomoc.037-b}}</b><span>{{pomoc.038-span}}</span></a>
+<a class="card lift" href="https://www.panprokoukl.cz" rel="noopener" target="_blank"><b>{{pomoc.039-b}}</b><span>{{pomoc.040-span}}</span></a>
+<a class="card lift" href="https://ai.e-bezpeci.cz/rizika" rel="noopener" target="_blank"><b>{{pomoc.041-b}}</b><span>{{pomoc.042-span}}</span></a>
+<a class="card lift" href="https://www.e-bezpeci.cz" rel="noopener" target="_blank"><b>{{pomoc.043-b}}</b><span>{{pomoc.044-span}}</span></a>
+<a class="card lift" href="https://www.coi.gov.cz" rel="noopener" target="_blank"><b>{{pomoc.045-b}}</b><span>{{pomoc.046-span}}</span></a>
+</div>
+<div class="next"><p>{{pomoc.047-p}}</p><div class="btns"><a class="btn primary" href="#uvod">{{pomoc.048-a}}</a></div></div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div>
+<p>{{paticka.001-p}}</p>
+<p>{{paticka.002-p}}</p>
+</div>
+<p class="visits" hidden="" id="visits"><span class="vnum" id="visitNum">0</span> <span id="visitText">{{paticka.003-span}}</span></p>
+<p class="ver">{{paticka.004-p}}</p>
+<p>{{paticka.005-p}}</p>
+</div>
+</footer>
+</div>
+</body>
+</html>

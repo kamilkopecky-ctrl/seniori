@@ -2,6 +2,13 @@
 (function () {
   'use strict';
   var root = document.documentElement;
+  /* Texty jsou v souboru texty.json, stránka je dostane jako window.TEXTY */
+  var TX = (window.TEXTY && window.TEXTY.skript) || {};
+  function t(klic, hodnoty) {
+    var s = TX[klic] || '';
+    if (hodnoty) Object.keys(hodnoty).forEach(function (k) { s = s.split('{' + k + '}').join(hodnoty[k]); });
+    return s;
+  }
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Velikost písma ---------- */
@@ -21,7 +28,7 @@
   function syncTheme() {
     var d = isDark();
     themeBtn.setAttribute('aria-pressed', d ? 'true' : 'false');
-    var lbl = d ? 'Zapněte světlý režim' : 'Zapněte tmavý režim';
+    var lbl = d ? t('rezim-svetly') : t('rezim-tmavy');
     themeLabel.textContent = lbl;
     themeBtn.setAttribute('aria-label', lbl);
     themeBtn.setAttribute('title', lbl);
@@ -78,7 +85,7 @@
   document.querySelectorAll('[data-toggle]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var on = document.getElementById(btn.dataset.toggle).classList.toggle('show-flags');
-      btn.textContent = on ? 'Skryjte nápovědu' : 'Ukažte mi varovné znaky';
+      btn.textContent = on ? t('napoveda-skryt') : t('napoveda-ukazat');
     });
   });
 
@@ -89,7 +96,7 @@
       var hidden = document.querySelectorAll('.vid[data-more][hidden]');
       var showAll = hidden.length > 0;
       document.querySelectorAll('.vid[data-more]').forEach(function (v) { v.hidden = !showAll; });
-      moreVids.textContent = showAll ? 'Skryjte další videa' : 'Ukažte mi dalších šest videí';
+      moreVids.textContent = showAll ? t('videa-skryt') : t('videa-ukazat');
     });
   }
   /* Když se pustí jedno video, ostatní se zastaví */
@@ -99,26 +106,9 @@
   }, true);
 
   /* ---------- Kvíz ---------- */
-  var Q = [
-    { src: 'Přišla vám SMS z neznámého čísla', msg: '„Ahoj mami, rozbil se mi telefon, tohle je moje nové číslo. Napiš mi prosím hned, potřebuju zaplatit jednu fakturu.“', bad: true,
-      why: 'Nové číslo a hned peníze, to je klasický podvod. Zavolejte dítěti na staré číslo, které znáte.' },
-    { src: 'Někdo vám volá', msg: 'Muž se představí jako pracovník bezpečnostního oddělení vaší banky. Na displeji se dokonce ukazuje číslo banky. Prý vám někdo vybírá peníze a musíte je přesunout na bezpečný účet.', bad: true,
-      why: 'Číslo na displeji se dá podvrhnout a bezpečný účet neexistuje. Zavěste a zavolejte do banky sami.' },
-    { src: 'Přišel vám dopis od lékaře', msg: 'Ordinace vás zve na preventivní prohlídku. Dopis obsahuje stejné telefonní číslo, které máte uložené už roky.', bad: false,
-      why: 'Nikdo po vás nechce peníze ani údaje a kontakt znáte. Pokud si nejste jistí, zavolejte do ordinace.' },
-    { src: 'Na sociální síti vidíte video', msg: 'Prezident ve videu doporučuje novou aplikaci na kryptoměny. Stačí prý vložit 6 000 Kč a za měsíc budete mít desetkrát víc.', bad: true,
-      why: 'Video vytvořila umělá inteligence. Prezident ani politici neradí, kam investovat, a zaručený zisk neexistuje.' },
-    { src: 'Volá vám vnuk', msg: 'Vnuk vám volá ze svého obvyklého čísla a ptá se, jestli v neděli přijdete na oběd.', bad: false,
-      why: 'Číslo znáte, nikdo nechce peníze a nikdo nespěchá. Užijte si oběd.' },
-    { src: 'Známá vám přeposlala zprávu', msg: '„Pozor! Od pondělí vláda zabaví všem důchodcům úspory. Pošlete to všem, ať to vědí, v televizi o tom mlčí!“', bad: true,
-      why: 'Zpráva straší, vyzývá k rozeslání a tvrdí, že „televize mlčí“. Jde o typickou dezinformaci.' },
-    { src: 'Prodáváte věc na bazaru', msg: 'Kupující píše, že už zaplatil přes přepravce. Posílá odkaz, kde máte zadat číslo karty, abyste dostali peníze.', bad: true,
-      why: 'Když prodáváte, kartu nikdy nezadáváte. Odkaz vede na podvodnou stránku.' },
-    { src: 'Volá vám někdo hlasem dcery', msg: 'Dcera pláče do telefonu, že měla nehodu a potřebuje hned poslat peníze. Hlas je úplně její, ale volá z neznámého čísla.', bad: true,
-      why: 'Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na rodinné tajné slovo.' },
-    { src: 'Kamarádka vám píše na WhatsApp', msg: '„Ahoj, omylem jsem ti poslala kód přes SMS, můžeš mi ho prosím přeposlat?“', bad: true,
-      why: 'Kódem si podvodník přebírá váš účet. Kamarádčin účet už nejspíš ovládá někdo cizí. Zavolejte jí.' }
-  ];
+  var Q = ((window.TEXTY && window.TEXTY.kviz) || []).map(function (q) {
+    return { src: q.situace, msg: q.zprava, bad: !!q['je-podvod'], why: q.vysvetleni };
+  });
   var box = document.getElementById('quiz');
   var i = 0, results = [];
   function dots() {
@@ -131,19 +121,19 @@
   function render() {
     if (i >= Q.length) {
       var ok = results.filter(Boolean).length;
-      var msg = ok === Q.length ? 'Výborně! Podvodníci u vás nemají šanci.'
-        : ok >= 7 ? 'Vedli jste si velmi dobře. Projděte si ještě ukázky.'
-        : 'Nevadí, právě proto se to učíme. Projděte si ukázky a zkuste kvíz znovu.';
-      box.innerHTML = '<div class="qprog"><span>Kvíz jste dokončili.</span>' + dots() + '</div>' +
-        '<div class="qdone"><span class="score">' + ok + ' z ' + Q.length + '</span><p>' + msg + '</p>' +
-        '<button class="btn primary" type="button" id="qagain">Zkuste kvíz znovu</button></div>';
+      var msg = ok === Q.length ? t('kviz-vysledek-vse')
+        : ok >= Q.length - 2 ? t('kviz-vysledek-dobre')
+        : t('kviz-vysledek-slabsi');
+      box.innerHTML = '<div class="qprog"><span>' + t('kviz-hotovo') + '</span>' + dots() + '</div>' +
+        '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + msg + '</p>' +
+        '<button class="btn primary" type="button" id="qagain">' + t('kviz-znovu') + '</button></div>';
       document.getElementById('qagain').onclick = function () { i = 0; results = []; render(); };
       return;
     }
     var q = Q[i];
-    box.innerHTML = '<div class="qprog"><span>Otázka ' + (i + 1) + ' z ' + Q.length + '</span>' + dots() + '</div>' +
+    box.innerHTML = '<div class="qprog"><span>' + t('kviz-otazka', { cislo: i + 1, celkem: Q.length }) + '</span>' + dots() + '</div>' +
       '<div class="qcard"><span class="src">' + q.src + '</span><p class="msg">' + q.msg + '</p></div>' +
-      '<div class="qbtns"><button type="button" class="bad" id="qbad">Je to podezřelé</button><button type="button" class="good" id="qgood">Je to v pořádku</button></div>' +
+      '<div class="qbtns"><button type="button" class="bad" id="qbad">' + t('kviz-podezrele') + '</button><button type="button" class="good" id="qgood">' + t('kviz-v-poradku') + '</button></div>' +
       '<div id="qout"></div>';
     document.getElementById('qbad').onclick = function () { answer(true, this); };
     document.getElementById('qgood').onclick = function () { answer(false, this); };
@@ -156,15 +146,15 @@
     box.querySelector('.qdots').outerHTML = dots();
     document.getElementById('qout').innerHTML =
       '<div class="qfeed ' + (right ? 'right' : 'wrong') + '"><b>' +
-      (right ? 'Máte pravdu. ' : 'Tentokrát jste se spletli. ') + (q.bad ? 'Situace je podezřelá.' : 'Situace je v pořádku.') +
+      (right ? t('kviz-spravne') : t('kviz-spatne')) + ' ' + (q.bad ? t('kviz-situace-podezrela') : t('kviz-situace-v-poradku')) +
       '</b><span>' + q.why + '</span></div>' +
       '<div class="qnav"><button class="btn primary" type="button" id="qnext">' +
-      (i === Q.length - 1 ? 'Zobrazte si výsledek' : 'Pokračujte další otázkou') + '</button></div>';
+      (i === Q.length - 1 ? t('kviz-zobrazit-vysledek') : t('kviz-dalsi')) + '</button></div>';
     var nx = document.getElementById('qnext');
     nx.onclick = function () { i++; render(); box.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); };
     nx.focus({ preventScroll: true });
   }
-  if (box) render();
+  if (box && Q.length) render();
 
   /* ---------- Počítadlo návštěv (funguje na serveru s PHP) ---------- */
   (function () {
@@ -175,7 +165,7 @@
       .then(function (d) {
         var n = parseInt(d && d.pocet, 10);
         if (!n || n < 1) return;
-        var txt = n === 1 ? 'člověk si už web prohlédl.' : (n >= 2 && n <= 4) ? 'lidé si už web prohlédli.' : 'lidí si už web prohlédlo.';
+        var txt = n === 1 ? t('pocitadlo-1') : (n >= 2 && n <= 4) ? t('pocitadlo-2-4') : t('pocitadlo-5');
         document.getElementById('visitNum').textContent = n.toLocaleString('cs-CZ');
         document.getElementById('visitText').textContent = txt;
         box.hidden = false;

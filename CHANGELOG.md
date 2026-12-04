@@ -8,6 +8,13 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.4.0 · 4. 12. 2026
+
+**Texty v samostatném souboru**
+- Všechny texty webu jsou v souboru `texty.json`: nadpisy, odstavce, tlačítka, popisky obrázků, otázky kvízu i hlášky, které vypisuje skript.
+- Rozložení stránky je v šabloně `zdroj/sablona.html`. Hotový `index.html` z nich sestaví příkaz `python3 zdroj/sestavit.py`.
+- Vzhled ani obsah se nezměnily.
+
 ## 1.3.1 · 16. 10. 2026
 
 **Vzhled**

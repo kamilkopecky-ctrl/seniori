@@ -1,714 +1,685 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="cs">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>E-Bezpečí pro seniory</title>
-<meta name="version" content="1.3.1">
-<meta name="description" content="E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně. Web vás naučí poznat telefonní a internetové podvody, falešná videa a dezinformace.">
-<meta property="og:title" content="E-Bezpečí pro seniory">
-<meta property="og:description" content="Pomáháme seniorům chovat se v online světě bezpečně.">
-<meta property="og:url" content="https://www.e-bezpeci.cz/seniori">
-<meta property="og:image" content="https://www.e-bezpeci.cz/seniori/obrazky/vitejte.jpg">
-<meta property="og:type" content="website">
-<link rel="canonical" href="https://www.e-bezpeci.cz/seniori">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="css/styl.css">
+<meta content="1.4.0" name="version"/>
+<meta content="E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně. Web vás naučí poznat telefonní a internetové podvody, falešná videa a dezinformace." name="description"/>
+<meta content="E-Bezpečí pro seniory" property="og:title"/>
+<meta content="Pomáháme seniorům chovat se v online světě bezpečně." property="og:description"/>
+<meta content="https://www.e-bezpeci.cz/seniori" property="og:url"/>
+<meta content="https://www.e-bezpeci.cz/seniori/obrazky/vitejte.jpg" property="og:image"/>
+<meta content="website" property="og:type"/>
+<link href="https://www.e-bezpeci.cz/seniori" rel="canonical"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/styl.css" rel="stylesheet"/>
 <script>document.documentElement.classList.add('js');try{var m=localStorage.getItem('rezim');if(m)document.documentElement.setAttribute('data-theme',m);var z=localStorage.getItem('pismo');if(z)document.documentElement.setAttribute('data-size',z)}catch(e){}</script>
-<script src="js/skript.js" defer></script>
+<script>window.TEXTY = {"skript": {"rezim-tmavy": "Zapněte tmavý režim", "rezim-svetly": "Zapněte světlý režim", "napoveda-skryt": "Skryjte nápovědu", "napoveda-ukazat": "Ukažte mi varovné znaky", "videa-ukazat": "Ukažte mi dalších šest videí", "videa-skryt": "Skryjte další videa", "kviz-otazka": "Otázka {cislo} z {celkem}", "kviz-podezrele": "Je to podezřelé", "kviz-v-poradku": "Je to v pořádku", "kviz-spravne": "Máte pravdu.", "kviz-spatne": "Tentokrát jste se spletli.", "kviz-situace-podezrela": "Situace je podezřelá.", "kviz-situace-v-poradku": "Situace je v pořádku.", "kviz-dalsi": "Pokračujte další otázkou", "kviz-zobrazit-vysledek": "Zobrazte si výsledek", "kviz-hotovo": "Kvíz jste dokončili.", "kviz-skore": "{spravne} z {celkem}", "kviz-vysledek-vse": "Výborně! Podvodníci u vás nemají šanci.", "kviz-vysledek-dobre": "Vedli jste si velmi dobře. Projděte si ještě ukázky.", "kviz-vysledek-slabsi": "Nevadí, právě proto se to učíme. Projděte si ukázky a zkuste kvíz znovu.", "kviz-znovu": "Zkuste kvíz znovu", "pocitadlo-1": "člověk si už web prohlédl.", "pocitadlo-2-4": "lidé si už web prohlédli.", "pocitadlo-5": "lidí si už web prohlédlo."}, "kviz": [{"situace": "Přišla vám SMS z neznámého čísla", "zprava": "„Ahoj mami, rozbil se mi telefon, tohle je moje nové číslo. Napiš mi prosím hned, potřebuju zaplatit jednu fakturu.“", "je-podvod": true, "vysvetleni": "Nové číslo a hned peníze, to je klasický podvod. Zavolejte dítěti na staré číslo, které znáte."}, {"situace": "Někdo vám volá", "zprava": "Muž se představí jako pracovník bezpečnostního oddělení vaší banky. Na displeji se dokonce ukazuje číslo banky. Prý vám někdo vybírá peníze a musíte je přesunout na bezpečný účet.", "je-podvod": true, "vysvetleni": "Číslo na displeji se dá podvrhnout a bezpečný účet neexistuje. Zavěste a zavolejte do banky sami."}, {"situace": "Přišel vám dopis od lékaře", "zprava": "Ordinace vás zve na preventivní prohlídku. Dopis obsahuje stejné telefonní číslo, které máte uložené už roky.", "je-podvod": false, "vysvetleni": "Nikdo po vás nechce peníze ani údaje a kontakt znáte. Pokud si nejste jistí, zavolejte do ordinace."}, {"situace": "Na sociální síti vidíte video", "zprava": "Prezident ve videu doporučuje novou aplikaci na kryptoměny. Stačí prý vložit 6 000 Kč a za měsíc budete mít desetkrát víc.", "je-podvod": true, "vysvetleni": "Video vytvořila umělá inteligence. Prezident ani politici neradí, kam investovat, a zaručený zisk neexistuje."}, {"situace": "Volá vám vnuk", "zprava": "Vnuk vám volá ze svého obvyklého čísla a ptá se, jestli v neděli přijdete na oběd.", "je-podvod": false, "vysvetleni": "Číslo znáte, nikdo nechce peníze a nikdo nespěchá. Užijte si oběd."}, {"situace": "Známá vám přeposlala zprávu", "zprava": "„Pozor! Od pondělí vláda zabaví všem důchodcům úspory. Pošlete to všem, ať to vědí, v televizi o tom mlčí!“", "je-podvod": true, "vysvetleni": "Zpráva straší, vyzývá k rozeslání a tvrdí, že „televize mlčí“. Jde o typickou dezinformaci."}, {"situace": "Prodáváte věc na bazaru", "zprava": "Kupující píše, že už zaplatil přes přepravce. Posílá odkaz, kde máte zadat číslo karty, abyste dostali peníze.", "je-podvod": true, "vysvetleni": "Když prodáváte, kartu nikdy nezadáváte. Odkaz vede na podvodnou stránku."}, {"situace": "Volá vám někdo hlasem dcery", "zprava": "Dcera pláče do telefonu, že měla nehodu a potřebuje hned poslat peníze. Hlas je úplně její, ale volá z neznámého čísla.", "je-podvod": true, "vysvetleni": "Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na rodinné tajné slovo."}, {"situace": "Kamarádka vám píše na WhatsApp", "zprava": "„Ahoj, omylem jsem ti poslala kód přes SMS, můžeš mi ho prosím přeposlat?“", "je-podvod": true, "vysvetleni": "Kódem si podvodník přebírá váš účet. Kamarádčin účet už nejspíš ovládá někdo cizí. Zavolejte jí."}]};</script>
+<script defer="" src="js/skript.js"></script>
 </head>
 <body>
-<canvas id="particles" aria-hidden="true"></canvas>
-
+<canvas aria-hidden="true" id="particles"></canvas>
 <div class="page">
 <header class="topbar">
-  <div class="wrap">
-    <a class="brand" href="#uvod">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
-      <span><b>E-Bezpečí <span>pro seniory</span></b><small>Pomáháme seniorům chovat se v online světě bezpečně</small></span>
-    </a>
-    <div class="tools">
-      <button type="button" class="tbtn theme-btn" id="themeBtn" aria-pressed="false" aria-label="Zapněte tmavý režim" title="Zapněte tmavý režim">
-        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
-        <span id="themeLabel" class="sr">Zapněte tmavý režim</span>
-      </button>
-      <div class="sizer" role="group" aria-label="Velikost písma">
-        <span>Zvětšete si písmo:</span>
-        <button type="button" class="tbtn" id="size1" data-size="1" aria-pressed="true" aria-label="Použijte normální písmo">A</button>
-        <button type="button" class="tbtn" id="size2" data-size="2" aria-pressed="false" aria-label="Použijte větší písmo">A</button>
-        <button type="button" class="tbtn" id="size3" data-size="3" aria-pressed="false" aria-label="Použijte největší písmo">A</button>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<a class="brand" href="#uvod">
+<span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
+<span><b>E-Bezpečí <span>pro seniory</span></b><small>Pomáháme seniorům chovat se v online světě bezpečně</small></span>
+</a>
+<div class="tools">
+<button aria-label="Zapněte tmavý režim" aria-pressed="false" class="tbtn theme-btn" id="themeBtn" title="Zapněte tmavý režim" type="button">
+<svg aria-hidden="true" class="i-moon" viewbox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+<svg aria-hidden="true" class="i-sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg>
+<span class="sr" id="themeLabel">Zapněte tmavý režim</span>
+</button>
+<div aria-label="Velikost písma" class="sizer" role="group">
+<span>Zvětšete si písmo:</span>
+<button aria-label="Použijte normální písmo" aria-pressed="true" class="tbtn" data-size="1" id="size1" type="button">A</button>
+<button aria-label="Použijte větší písmo" aria-pressed="false" class="tbtn" data-size="2" id="size2" type="button">A</button>
+<button aria-label="Použijte největší písmo" aria-pressed="false" class="tbtn" data-size="3" id="size3" type="button">A</button>
+</div>
+</div>
+</div>
 </header>
-
 <main>
-
 <!-- ===================== ÚVOD ===================== -->
-<section class="view active" id="uvod" aria-labelledby="h-uvod">
-  <div class="welcome">
-    <div class="wrap">
-      <div class="welcome-text">
-        <h1 id="h-uvod">E-Bezpečí <span>pro seniory</span></h1>
-        <p class="subtitle">Pomáháme seniorům chovat se v online světě bezpečně.</p>
-        <div class="intro card">
-          <span class="hello"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 5 14.5L4 12a1.5 1.5 0 0 1 2.6-1.5L7 11"/></svg>Vítejte na našem webu</span>
-          <p>Náš web vás provede světem internetu a telefonů. Ukážeme vám, jak podvodníci jednají, podle čeho je poznáte a co dělat, když se něco pokazí. Vyberte si téma, které vás zajímá, a projděte si ho vlastním tempem. Nikdo vás nehoní.</p>
-        </div>
-        <div class="cta">
-          <a class="btn primary" href="#temata">Vyberte si téma</a>
-          <a class="btn orange" href="#pomoc">Zjistěte, co dělat, když už se to stalo</a>
-        </div>
-      </div>
-      <div class="welcome-img">
-        <img src="obrazky/vitejte.jpg" width="1400" height="788" alt="Usměvavý starší pár sedí doma na pohovce">
-      </div>
-    </div>
-  </div>
-
-  <div class="rule-band">
-    <div class="wrap">
-      <h2>Podvodník vždycky spěchá. Tři kroky vás před ním ochrání.</h2>
-      <ol class="rule3">
-        <li class="card lift"><div><strong>Zastavte se.</strong><span>Nikdo vás nesmí nutit jednat hned.</span></div></li>
-        <li class="card lift"><div><strong>Zavěste.</strong><span>Na nic neklikejte a nic neposílejte.</span></div></li>
-        <li class="card lift"><div><strong>Ověřte si to.</strong><span>Zavolejte sami na číslo, které znáte.</span></div></li>
-      </ol>
-    </div>
-  </div>
-
-  <div class="tiles-band" id="temata">
-    <div class="wrap">
-      <div class="tiles-head">
-        <h2>Vyberte si, co vás zajímá</h2>
-        <p>Každé téma se otevře samostatně. Kdykoli se můžete vrátit zpátky na úvod.</p>
-      </div>
-      <div class="tiles">
-        <a class="tile" href="#podvody" style="--tc: var(--t1); --tc-ink: var(--t1-ink)">
-          <span class="pic"><img src="obrazky/falesny-policista.jpg" width="1400" height="788" alt="" loading="lazy"><span class="tag">Druhy podvodů</span></span>
-          <span class="body"><b>Poznejte nejčastější triky podvodníků</b><span class="go">Téma obsahuje 15 triků<span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
-        </a>
-        <a class="tile" href="#ukazky" style="--tc: var(--t2); --tc-ink: var(--t2-ink)">
-          <span class="pic"><img src="obrazky/babicka-falesna-banka.jpg" width="1400" height="788" alt="" loading="lazy"><span class="tag">Ukázky</span></span>
-          <span class="body"><b>Prohlédněte si skutečné podvodné zprávy</b><span class="go">Téma obsahuje 6 ukázek<span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
-        </a>
-        <a class="tile" href="#telefon" style="--tc: var(--t3); --tc-ink: var(--t3-ink)">
-          <span class="pic"><img src="obrazky/vnuk-v-nouzi.jpg" width="1400" height="788" alt="" loading="lazy"><span class="tag">Telefonát</span></span>
-          <span class="body"><b>Přečtěte si, jak zní podvodný telefonát</b><span class="go">Téma obsahuje celý rozhovor<span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
-        </a>
-        <a class="tile" href="#ai" style="--tc: var(--t4); --tc-ink: var(--t4-ink)">
-          <span class="pic"><img src="obrazky/falesne-video-krypto.jpg" width="1400" height="788" alt="" loading="lazy"><span class="tag">Umělá inteligence</span></span>
-          <span class="body"><b>Pochopte, jak umí lhát obraz i hlas</b><span class="go">Téma vysvětluje falešná videa<span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
-        </a>
-        <a class="tile" href="#pripady" style="--tc: var(--t5); --tc-ink: var(--t5-ink)">
-          <span class="pic"><img src="obrazky/falesny-bankar-telefonat.jpg" width="1400" height="788" alt="" loading="lazy"><span class="tag">Skutečné případy</span></span>
-          <span class="body"><b>Přečtěte si, co se stalo jiným lidem</b><span class="go">Téma obsahuje 6 případů<span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
-        </a>
-        <a class="tile" href="#dezinformace" style="--tc: var(--t6); --tc-ink: var(--t6-ink)">
-          <span class="pic"><img src="obrazky/dezinformace.jpg" width="1400" height="788" alt="" loading="lazy"><span class="tag">Dezinformace</span></span>
-          <span class="body"><b>Ověřte si zprávu, než ji pošlete dál</b><span class="go">Téma obsahuje 5 otázek<span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
-        </a>
-        <a class="tile" href="#kviz" style="--tc: var(--t7); --tc-ink: var(--t7-ink)">
-          <span class="pic"><img src="obrazky/kurz-pro-seniory.jpg" width="1400" height="788" alt="" loading="lazy"><span class="tag">Kvíz</span></span>
-          <span class="body"><b>Vyzkoušejte si, co už umíte</b><span class="go">Kvíz má 9 otázek<span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
-        </a>
-        <a class="tile help" href="#pomoc" style="--tc: #FFFFFF; --tc-ink: #B4560A">
-          <span class="pic"><img src="obrazky/volani-do-banky.jpg" width="1400" height="788" alt="" loading="lazy"><span class="tag">Pomoc</span></span>
-          <span class="body"><b>Zjistěte, co dělat, když už se to stalo</b><span class="go">Téma obsahuje postup a čísla<span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Spodní část úvodu -->
-  <div class="home-band band-myths">
-    <div class="wrap">
-      <div class="tiles-head">
-        <h2>Podvodníci spoléhají na pět omylů</h2>
-        <p>Tyto věty slyšíme často. Ani jedna z nich ale neplatí.</p>
-      </div>
-      <div class="myths">
-        <div class="myth card lift"><span class="no">Omyl</span><p class="m">„Mně se to stát nemůže.“</p><p class="f">Podvodníci napálí i mladé a vzdělané lidi. Pomáhá jen opatrnost, ne věk ani vzdělání.</p></div>
-        <div class="myth card lift"><span class="no">Omyl</span><p class="m">„Na displeji svítilo číslo banky, tak to byla banka.“</p><p class="f">Číslo na displeji se dá podvrhnout. Do banky vždy zavolejte sami.</p></div>
-        <div class="myth card lift"><span class="no">Omyl</span><p class="m">„Byl to hlas mého vnuka.“</p><p class="f">Umělá inteligence umí napodobit hlas z několika vteřin nahrávky.</p></div>
-        <div class="myth card lift"><span class="no">Omyl</span><p class="m">„Ve videu to doporučoval sám prezident.“</p><p class="f">Video mohla vytvořit umělá inteligence. Politici neradí, kam investovat.</p></div>
-        <div class="myth card lift"><span class="no">Omyl</span><p class="m">„Kdo naletí, je hloupý.“</p><p class="f">Za naletění se nemusíte stydět. Důležité je jednat rychle a říct to blízkým.</p></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="home-band band-family">
-    <div class="wrap">
-      <div class="family-grid">
-        <img src="obrazky/tajne-slovo.jpg" width="1400" height="788" loading="lazy" alt="Dědeček se směje na balkoně, vnučka mu šeptá do ucha">
-        <div class="txt">
-          <h2>Pomozte svým blízkým</h2>
-          <p>Jste dcera, syn nebo vnouče? Senioři se nejlépe učí s někým, komu věří. Projděte web spolu a vyzkoušejte si kvíz.</p>
-          <ul class="checklist">
-            <li>Domluvte si v rodině tajné slovo pro telefonáty o penězích.</li>
-            <li>Uložte rodičům do telefonu číslo jejich banky.</li>
-            <li>Řekněte jim, že vám mohou kdykoli zavolat, když si nejsou jistí.</li>
-            <li>Nevyčítejte, když se něco stane. Pomozte jednat.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="home-band band-faq">
-    <div class="wrap">
-      <div class="tiles-head">
-        <h2>Na tohle se lidé ptají nejčastěji</h2>
-        <p>Klikněte na otázku a zobrazí se vám odpověď.</p>
-      </div>
-      <div class="faq">
-        <details class="card"><summary>Banka mi volá. Jak poznám, že je to opravdu banka?</summary><p>Po telefonu to s jistotou nepoznáte. Zavěste a zavolejte na číslo ze zadní strany své platební karty. Skutečná banka vás nikdy nebude nutit převádět peníze ani sdělovat PIN.</p></details>
-        <details class="card"><summary>Klikl jsem na odkaz v podvodné SMS. Co mám dělat?</summary><p>Pokud jste nic nevyplnili, zprávu smažte. Pokud jste zadali údaje z karty nebo heslo, okamžitě zavolejte do banky a nechte kartu zablokovat.</p></details>
-        <details class="card"><summary>Můžu nakupovat na internetu bezpečně?</summary><p>Ano. Nakupujte v obchodech, které znáte, nebo si nejdřív přečtěte recenze. Podívejte se, jestli má obchod adresu a telefon, a neplaťte předem neznámým prodejcům.</p></details>
-        <details class="card"><summary>Jak poznám, že je zpráva na sociální síti nepravdivá?</summary><p>Podívejte se, kdo ji napsal a jestli o ní píšou i známá média. Pokud vás zpráva vyděsí nebo rozzlobí, raději ji nesdílejte, dokud si ji neověříte.</p></details>
-        <details class="card"><summary>Komu mám podvod nahlásit?</summary><p>Zavolejte policii na číslo 158. Pokud jde o peníze, ozvěte se nejdřív své bance, protože někdy dokáže platbu zastavit. Pokud si nevíte rady, napište do online poradny <a href="https://www.napisnam.cz" target="_blank" rel="noopener">www.napisnam.cz</a>.</p></details>
-      </div>
-    </div>
-  </div>
-
-  <div class="home-band band-help">
-    <div class="wrap">
-      <div class="help-strip">
-        <div class="txt"><h2>Potřebujete pomoc hned teď?</h2><p>Tato čísla si zapište nebo uložte do telefonu.</p></div>
-        <div class="nums">
-          <div><span class="n">158</span><span class="l">Policie</span></div>
-          <div><span class="n">112</span><span class="l">Tísňová linka</span></div>
-          <div><span class="n">800 200 007</span><span class="l">Linka seniorů</span></div>
-          <div><span class="n small">napisnam.cz</span><span class="l">Online poradna E-Bezpečí</span></div>
-        </div>
-        <p class="hs-note">Nevíte si rady? Napište do online poradny <a href="https://www.napisnam.cz" target="_blank" rel="noopener">www.napisnam.cz</a>. Odborníci z E-Bezpečí vám odpoví.</p>
-        <a class="btn orange" href="#pomoc">Zjistěte, jak postupovat</a>
-      </div>
-    </div>
-  </div>
+<section aria-labelledby="h-uvod" class="view active" id="uvod">
+<div class="welcome">
+<div class="wrap">
+<div class="welcome-text">
+<h1 id="h-uvod">E-Bezpečí <span>pro seniory</span></h1>
+<p class="subtitle">Pomáháme seniorům chovat se v online světě bezpečně.</p>
+<div class="intro card">
+<span class="hello"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 5 14.5L4 12a1.5 1.5 0 0 1 2.6-1.5L7 11"></path></svg>Vítejte na našem webu</span>
+<p>Náš web vás provede světem internetu a telefonů. Ukážeme vám, jak podvodníci jednají, podle čeho je poznáte a co dělat, když se něco pokazí. Vyberte si téma, které vás zajímá, a projděte si ho vlastním tempem. Nikdo vás nehoní.</p>
+</div>
+<div class="cta">
+<a class="btn primary" href="#temata">Vyberte si téma</a>
+<a class="btn orange" href="#pomoc">Zjistěte, co dělat, když už se to stalo</a>
+</div>
+</div>
+<div class="welcome-img">
+<img alt="Usměvavý starší pár sedí doma na pohovce" height="788" src="obrazky/vitejte.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="rule-band">
+<div class="wrap">
+<h2>Podvodník vždycky spěchá. Tři kroky vás před ním ochrání.</h2>
+<ol class="rule3">
+<li class="card lift"><div><strong>Zastavte se.</strong><span>Nikdo vás nesmí nutit jednat hned.</span></div></li>
+<li class="card lift"><div><strong>Zavěste.</strong><span>Na nic neklikejte a nic neposílejte.</span></div></li>
+<li class="card lift"><div><strong>Ověřte si to.</strong><span>Zavolejte sami na číslo, které znáte.</span></div></li>
+</ol>
+</div>
+</div>
+<div class="tiles-band" id="temata">
+<div class="wrap">
+<div class="tiles-head">
+<h2>Vyberte si, co vás zajímá</h2>
+<p>Každé téma se otevře samostatně. Kdykoli se můžete vrátit zpátky na úvod.</p>
+</div>
+<div class="tiles">
+<a class="tile" href="#podvody" style="--tc: var(--t1); --tc-ink: var(--t1-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/><span class="tag">Druhy podvodů</span></span>
+<span class="body"><b>Poznejte nejčastější triky podvodníků</b><span class="go">Téma obsahuje 15 triků<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#ukazky" style="--tc: var(--t2); --tc-ink: var(--t2-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/babicka-falesna-banka.jpg" width="1400"/><span class="tag">Ukázky</span></span>
+<span class="body"><b>Prohlédněte si skutečné podvodné zprávy</b><span class="go">Téma obsahuje 6 ukázek<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#telefon" style="--tc: var(--t3); --tc-ink: var(--t3-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/><span class="tag">Telefonát</span></span>
+<span class="body"><b>Přečtěte si, jak zní podvodný telefonát</b><span class="go">Téma obsahuje celý rozhovor<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#ai" style="--tc: var(--t4); --tc-ink: var(--t4-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesne-video-krypto.jpg" width="1400"/><span class="tag">Umělá inteligence</span></span>
+<span class="body"><b>Pochopte, jak umí lhát obraz i hlas</b><span class="go">Téma vysvětluje falešná videa<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#pripady" style="--tc: var(--t5); --tc-ink: var(--t5-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/><span class="tag">Skutečné případy</span></span>
+<span class="body"><b>Přečtěte si, co se stalo jiným lidem</b><span class="go">Téma obsahuje 6 případů<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#dezinformace" style="--tc: var(--t6); --tc-ink: var(--t6-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace.jpg" width="1400"/><span class="tag">Dezinformace</span></span>
+<span class="body"><b>Ověřte si zprávu, než ji pošlete dál</b><span class="go">Téma obsahuje 5 otázek<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile" href="#kviz" style="--tc: var(--t7); --tc-ink: var(--t7-ink)">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/kurz-pro-seniory.jpg" width="1400"/><span class="tag">Kvíz</span></span>
+<span class="body"><b>Vyzkoušejte si, co už umíte</b><span class="go">Kvíz má 9 otázek<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+<a class="tile help" href="#pomoc" style="--tc: #FFFFFF; --tc-ink: #B4560A">
+<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/volani-do-banky.jpg" width="1400"/><span class="tag">Pomoc</span></span>
+<span class="body"><b>Zjistěte, co dělat, když už se to stalo</b><span class="go">Téma obsahuje postup a čísla<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
+</a>
+</div>
+</div>
+</div>
+<!-- Spodní část úvodu -->
+<div class="home-band band-myths">
+<div class="wrap">
+<div class="tiles-head">
+<h2>Podvodníci spoléhají na pět omylů</h2>
+<p>Tyto věty slyšíme často. Ani jedna z nich ale neplatí.</p>
+</div>
+<div class="myths">
+<div class="myth card lift"><span class="no">Omyl</span><p class="m">„Mně se to stát nemůže.“</p><p class="f">Podvodníci napálí i mladé a vzdělané lidi. Pomáhá jen opatrnost, ne věk ani vzdělání.</p></div>
+<div class="myth card lift"><span class="no">Omyl</span><p class="m">„Na displeji svítilo číslo banky, tak to byla banka.“</p><p class="f">Číslo na displeji se dá podvrhnout. Do banky vždy zavolejte sami.</p></div>
+<div class="myth card lift"><span class="no">Omyl</span><p class="m">„Byl to hlas mého vnuka.“</p><p class="f">Umělá inteligence umí napodobit hlas z několika vteřin nahrávky.</p></div>
+<div class="myth card lift"><span class="no">Omyl</span><p class="m">„Ve videu to doporučoval sám prezident.“</p><p class="f">Video mohla vytvořit umělá inteligence. Politici neradí, kam investovat.</p></div>
+<div class="myth card lift"><span class="no">Omyl</span><p class="m">„Kdo naletí, je hloupý.“</p><p class="f">Za naletění se nemusíte stydět. Důležité je jednat rychle a říct to blízkým.</p></div>
+</div>
+</div>
+</div>
+<div class="home-band band-family">
+<div class="wrap">
+<div class="family-grid">
+<img alt="Dědeček se směje na balkoně, vnučka mu šeptá do ucha" height="788" loading="lazy" src="obrazky/tajne-slovo.jpg" width="1400"/>
+<div class="txt">
+<h2>Pomozte svým blízkým</h2>
+<p>Jste dcera, syn nebo vnouče? Senioři se nejlépe učí s někým, komu věří. Projděte web spolu a vyzkoušejte si kvíz.</p>
+<ul class="checklist">
+<li>Domluvte si v rodině tajné slovo pro telefonáty o penězích.</li>
+<li>Uložte rodičům do telefonu číslo jejich banky.</li>
+<li>Řekněte jim, že vám mohou kdykoli zavolat, když si nejsou jistí.</li>
+<li>Nevyčítejte, když se něco stane. Pomozte jednat.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="home-band band-faq">
+<div class="wrap">
+<div class="tiles-head">
+<h2>Na tohle se lidé ptají nejčastěji</h2>
+<p>Klikněte na otázku a zobrazí se vám odpověď.</p>
+</div>
+<div class="faq">
+<details class="card"><summary>Banka mi volá. Jak poznám, že je to opravdu banka?</summary><p>Po telefonu to s jistotou nepoznáte. Zavěste a zavolejte na číslo ze zadní strany své platební karty. Skutečná banka vás nikdy nebude nutit převádět peníze ani sdělovat PIN.</p></details>
+<details class="card"><summary>Klikl jsem na odkaz v podvodné SMS. Co mám dělat?</summary><p>Pokud jste nic nevyplnili, zprávu smažte. Pokud jste zadali údaje z karty nebo heslo, okamžitě zavolejte do banky a nechte kartu zablokovat.</p></details>
+<details class="card"><summary>Můžu nakupovat na internetu bezpečně?</summary><p>Ano. Nakupujte v obchodech, které znáte, nebo si nejdřív přečtěte recenze. Podívejte se, jestli má obchod adresu a telefon, a neplaťte předem neznámým prodejcům.</p></details>
+<details class="card"><summary>Jak poznám, že je zpráva na sociální síti nepravdivá?</summary><p>Podívejte se, kdo ji napsal a jestli o ní píšou i známá média. Pokud vás zpráva vyděsí nebo rozzlobí, raději ji nesdílejte, dokud si ji neověříte.</p></details>
+<details class="card"><summary>Komu mám podvod nahlásit?</summary><p>Zavolejte policii na číslo 158. Pokud jde o peníze, ozvěte se nejdřív své bance, protože někdy dokáže platbu zastavit. Pokud si nevíte rady, napište do online poradny <a href="https://www.napisnam.cz" rel="noopener" target="_blank">www.napisnam.cz</a>.</p></details>
+</div>
+</div>
+</div>
+<div class="home-band band-help">
+<div class="wrap">
+<div class="help-strip">
+<div class="txt"><h2>Potřebujete pomoc hned teď?</h2><p>Tato čísla si zapište nebo uložte do telefonu.</p></div>
+<div class="nums">
+<div><span class="n">158</span><span class="l">Policie</span></div>
+<div><span class="n">112</span><span class="l">Tísňová linka</span></div>
+<div><span class="n">800 200 007</span><span class="l">Linka seniorů</span></div>
+<div><span class="n small">napisnam.cz</span><span class="l">Online poradna E-Bezpečí</span></div>
+</div>
+<p class="hs-note">Nevíte si rady? Napište do online poradny <a href="https://www.napisnam.cz" rel="noopener" target="_blank">www.napisnam.cz</a>. Odborníci z E-Bezpečí vám odpoví.</p>
+<a class="btn orange" href="#pomoc">Zjistěte, jak postupovat</a>
+</div>
+</div>
+</div>
 </section>
-
 <!-- ===================== DRUHY PODVODŮ ===================== -->
-<section class="view" id="podvody" aria-labelledby="h-podvody">
-  <div class="view-head">
-    <div class="wrap">
-      <a class="back" href="#uvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vraťte se na úvod</a>
-      <div class="head-grid">
-        <div class="txt">
-          <span class="eyebrow">Druhy podvodů</span>
-          <h1 id="h-podvody">Podvodníci používají stále stejné triky</h1>
-          <p class="lead">Tady najdete patnáct nejčastějších. Klikněte na trik a zobrazí se vám, podle čeho ho poznáte.</p>
-        </div>
-        <img src="obrazky/falesny-policista.jpg" width="1400" height="788" alt="Starší muž váhá ve dveřích s obálkou, cizí muž na chodbě po ní natahuje ruku">
-      </div>
-    </div>
-  </div>
-  <div class="view-body">
-    <div class="wrap">
-      <div class="tricks">
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/falesny-bankar-telefonat.jpg" width="1400" height="788" loading="lazy" alt="Starší pár telefonuje s falešným bankéřem"></span>Falešný bankéř chce vaše úspory<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Volá „bezpečnostní oddělení banky“. Tvrdí, že vám někdo krade peníze a že je musíte rychle převést na „bezpečný účet“.</p><div class="tell"><b>Poznáte ho takto:</b> žádný bezpečný účet neexistuje. Banka vás nikdy nežádá o převod peněz ani o PIN.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/vnuk-v-nouzi.jpg" width="1400" height="788" loading="lazy" alt="Starší žena ustaraně telefonuje"></span>Falešný vnuk potřebuje peníze hned<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Volá nebo píše někdo, kdo se vydává za příbuzného. Měl prý nehodu, je ve vazbě nebo si rozbil telefon.</p><div class="tell"><b>Poznáte ho takto:</b> píše z neznámého čísla a prosí vás, abyste to nikomu neříkali.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/falesny-policista.jpg" width="1400" height="788" loading="lazy" alt="Starší muž váhá ve dveřích s obálkou"></span>Falešný policista si přijde pro hotovost<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Volá „policie“ a chce, abyste pomohli chytit zloděje. Máte vybrat hotovost a předat ji kurýrovi.</p><div class="tell"><b>Poznáte ho takto:</b> policie si nikdy nepřijde pro vaše peníze a nechce je „uschovat“.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/trik-sms-balik.jpg" width="1400" height="788" loading="lazy" alt="Starší muž v předsíni nedůvěřivě čte v telefonu SMS o balíku s poplatkem a odkazem"></span>Podvodná zpráva obsahuje odkaz<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>SMS nebo e-mail píše o nedoplatku, zablokovaném účtu nebo balíku. Odkaz vede na stránku, která vypadá jako pravá.</p><div class="tell"><b>Poznáte ji takto:</b> zpráva chce, abyste klikli na odkaz a zadali údaje z karty.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/trik-investice.jpg" width="1400" height="788" loading="lazy" alt="Starší žena zvednutou rukou odmítá žádost falešného poradce na videohovoru o přístup do počítače"></span>Zaručená investice slibuje velký zisk<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Známá osobnost v reklamě prý zbohatla na kryptoměnách. Pak se ozve ochotný „makléř“ a chce, abyste si do počítače nainstalovali program.</p><div class="tell"><b>Poznáte ji takto:</b> nabídka slibuje vysoký zisk bez rizika. Taková investice neexistuje.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/laska-na-dalku.jpg" width="1400" height="788" loading="lazy" alt="Starší žena na videohovoru s mužem ve vojenské košili"></span>Láska na dálku nakonec žádá peníze<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Okouzlující známost ze sociální sítě, často „americký voják“ nebo „lékař na misi“, píše každý den. Sejít se ale nikdy nemůže.</p><div class="tell"><b>Poznáte ji takto:</b> člověk, kterého jste nikdy neviděli, po vás chce peníze.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/klonovany-hlas.jpg" width="1400" height="788" loading="lazy" alt="Babička telefonuje, podvodník kopíruje cizí hlas"></span>Falešný hlas zní jako váš blízký<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Umělá inteligence dokáže napodobit hlas vašeho blízkého. Stačí jí k tomu několik sekund nahrávky.</p><div class="tell"><b>Poznáte ho takto:</b> i známý hlas může lhát. Zavolejte zpět na číslo, které máte uložené.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/eshop-padelek.jpg" width="1400" height="788" loading="lazy" alt="Starší muž porovnává hodinky z e-shopu s padělkem"></span>Podvodný e-shop zboží nepošle<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Obchod láká na neuvěřitelnou slevu a odpočítává čas. Zboží nedorazí, nebo přijde levný padělek.</p><div class="tell"><b>Poznáte ho takto:</b> obchodu chybí adresa a telefon a platit se dá jen předem.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/bazar.jpg" width="1400" height="788" loading="lazy" alt="Starší muž čte zprávu od kupujícího, žena balí šicí stroj"></span>Falešný kupující vás okrade na bazaru<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Prodáváte věc na bazaru. „Kupující“ pošle odkaz od přepravce, kde máte „přijmout platbu“.</p><div class="tell"><b>Poznáte ho takto:</b> když prodáváte, nikdy nezadáváte údaje své karty.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/trik-whatsapp.jpg" width="1400" height="788" loading="lazy" alt="Starší žena drží telefon se zprávou od kamarádky, která chce šestimístný kód"></span>Podvodník chce převzít váš WhatsApp<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Známý vás požádá, abyste mu přeposlali kód z SMS, který vám „omylem přišel“. Tím podvodník přebírá váš účet.</p><div class="tell"><b>Poznáte ho takto:</b> kód z SMS funguje jako klíč od bytu. Nedávejte ho nikomu.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/trik-technik.jpg" width="1400" height="788" loading="lazy" alt="Starší muž nedůvěřivě hledí na notebook s červeným varováním před virem a ikonou telefonu"></span>Falešný technik se chce dostat do počítače<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Volá „technická podpora“ nebo vyskočí hlášení o viru. Máte si nainstalovat program, aby vám „pomohli“.</p><div class="tell"><b>Poznáte ho takto:</b> chce vzdálený přístup do vašeho zařízení. Ten nikdy nedávejte.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/trik-platba-mobilem.jpg" width="1400" height="788" loading="lazy" alt="Starší žena telefonuje a zděšeně hledí na mobil se zprávou s ověřovacím kódem"></span>Kód z SMS zaplatí cizí nákup<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Podvodník vás přiměje opsat kód z SMS. Tím zaplatí nákup na váš telefonní účet.</p><div class="tell"><b>Poznáte ho takto:</b> chce kód, který vám právě přišel. Přečtěte si celou SMS, většinou v ní stojí, k čemu kód slouží.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/trik-vyhra.jpg" width="1400" height="788" loading="lazy" alt="Starší žena překvapeně a nedůvěřivě čte dopis o výhře s pohárem a dárkem"></span>Výhra nebo dědictví stojí poplatek<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Vyhráli jste soutěž, do které jste se nepřihlásili, nebo vám odkázal peníze vzdálený příbuzný z ciziny.</p><div class="tell"><b>Poznáte ho takto:</b> než peníze dostanete, máte zaplatit „poplatek“. Ten už nikdy neuvidíte.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/trik-bily-kun.jpg" width="1400" height="788" loading="lazy" alt="Starší muž v křesle sleduje na tabletu reklamu na snadný výdělek, na polici stojí soška bílého koně"></span>Váš účet může posloužit zločincům<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Někdo vám nabídne snadný výdělek. Stačí prý přijmout peníze na účet a poslat je dál, nebo půjčit kartu.</p><div class="tell"><b>Poznáte ho takto:</b> přes váš účet pak tečou ukradené peníze a policie bude stíhat vás.</div></div></details>
-        <details class="trick card lift"><summary><span class="tpic"><img src="obrazky/trik-stene.jpg" width="1400" height="788" loading="lazy" alt="Starší manželé si na notebooku prohlížejí inzerát se štěnětem, na zemi leží nový pelíšek a vodítko"></span>Štěně z inzerátu ve skutečnosti neexistuje<span class="plus" aria-hidden="true">+</span></summary><div class="more"><p>Prodejce nabízí krásné štěně za nízkou cenu. Je prý daleko a zvíře pošle, jen máte zaplatit zálohu.</p><div class="tell"><b>Poznáte ho takto:</b> zvíře si nesmíte prohlédnout osobně.</div></div></details>
-      </div>
-      <div class="next"><p>Chcete vidět, jak takové podvody vypadají?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#ukazky">Prohlédněte si ukázky</a></div></div>
-    </div>
-  </div>
+<section aria-labelledby="h-podvody" class="view" id="podvody">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Vraťte se na úvod</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">Druhy podvodů</span>
+<h1 id="h-podvody">Podvodníci používají stále stejné triky</h1>
+<p class="lead">Tady najdete patnáct nejčastějších. Klikněte na trik a zobrazí se vám, podle čeho ho poznáte.</p>
+</div>
+<img alt="Starší muž váhá ve dveřích s obálkou, cizí muž na chodbě po ní natahuje ruku" height="788" src="obrazky/falesny-policista.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="tricks">
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší pár telefonuje s falešným bankéřem" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/></span>Falešný bankéř chce vaše úspory<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Volá „bezpečnostní oddělení banky“. Tvrdí, že vám někdo krade peníze a že je musíte rychle převést na „bezpečný účet“.</p><div class="tell"><b>Poznáte ho takto:</b> žádný bezpečný účet neexistuje. Banka vás nikdy nežádá o převod peněz ani o PIN.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší žena ustaraně telefonuje" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/></span>Falešný vnuk potřebuje peníze hned<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Volá nebo píše někdo, kdo se vydává za příbuzného. Měl prý nehodu, je ve vazbě nebo si rozbil telefon.</p><div class="tell"><b>Poznáte ho takto:</b> píše z neznámého čísla a prosí vás, abyste to nikomu neříkali.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší muž váhá ve dveřích s obálkou" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/></span>Falešný policista si přijde pro hotovost<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Volá „policie“ a chce, abyste pomohli chytit zloděje. Máte vybrat hotovost a předat ji kurýrovi.</p><div class="tell"><b>Poznáte ho takto:</b> policie si nikdy nepřijde pro vaše peníze a nechce je „uschovat“.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší muž v předsíni nedůvěřivě čte v telefonu SMS o balíku s poplatkem a odkazem" height="788" loading="lazy" src="obrazky/trik-sms-balik.jpg" width="1400"/></span>Podvodná zpráva obsahuje odkaz<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>SMS nebo e-mail píše o nedoplatku, zablokovaném účtu nebo balíku. Odkaz vede na stránku, která vypadá jako pravá.</p><div class="tell"><b>Poznáte ji takto:</b> zpráva chce, abyste klikli na odkaz a zadali údaje z karty.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší žena zvednutou rukou odmítá žádost falešného poradce na videohovoru o přístup do počítače" height="788" loading="lazy" src="obrazky/trik-investice.jpg" width="1400"/></span>Zaručená investice slibuje velký zisk<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Známá osobnost v reklamě prý zbohatla na kryptoměnách. Pak se ozve ochotný „makléř“ a chce, abyste si do počítače nainstalovali program.</p><div class="tell"><b>Poznáte ji takto:</b> nabídka slibuje vysoký zisk bez rizika. Taková investice neexistuje.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší žena na videohovoru s mužem ve vojenské košili" height="788" loading="lazy" src="obrazky/laska-na-dalku.jpg" width="1400"/></span>Láska na dálku nakonec žádá peníze<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Okouzlující známost ze sociální sítě, často „americký voják“ nebo „lékař na misi“, píše každý den. Sejít se ale nikdy nemůže.</p><div class="tell"><b>Poznáte ji takto:</b> člověk, kterého jste nikdy neviděli, po vás chce peníze.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Babička telefonuje, podvodník kopíruje cizí hlas" height="788" loading="lazy" src="obrazky/klonovany-hlas.jpg" width="1400"/></span>Falešný hlas zní jako váš blízký<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Umělá inteligence dokáže napodobit hlas vašeho blízkého. Stačí jí k tomu několik sekund nahrávky.</p><div class="tell"><b>Poznáte ho takto:</b> i známý hlas může lhát. Zavolejte zpět na číslo, které máte uložené.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší muž porovnává hodinky z e-shopu s padělkem" height="788" loading="lazy" src="obrazky/eshop-padelek.jpg" width="1400"/></span>Podvodný e-shop zboží nepošle<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Obchod láká na neuvěřitelnou slevu a odpočítává čas. Zboží nedorazí, nebo přijde levný padělek.</p><div class="tell"><b>Poznáte ho takto:</b> obchodu chybí adresa a telefon a platit se dá jen předem.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší muž čte zprávu od kupujícího, žena balí šicí stroj" height="788" loading="lazy" src="obrazky/bazar.jpg" width="1400"/></span>Falešný kupující vás okrade na bazaru<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Prodáváte věc na bazaru. „Kupující“ pošle odkaz od přepravce, kde máte „přijmout platbu“.</p><div class="tell"><b>Poznáte ho takto:</b> když prodáváte, nikdy nezadáváte údaje své karty.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší žena drží telefon se zprávou od kamarádky, která chce šestimístný kód" height="788" loading="lazy" src="obrazky/trik-whatsapp.jpg" width="1400"/></span>Podvodník chce převzít váš WhatsApp<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Známý vás požádá, abyste mu přeposlali kód z SMS, který vám „omylem přišel“. Tím podvodník přebírá váš účet.</p><div class="tell"><b>Poznáte ho takto:</b> kód z SMS funguje jako klíč od bytu. Nedávejte ho nikomu.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší muž nedůvěřivě hledí na notebook s červeným varováním před virem a ikonou telefonu" height="788" loading="lazy" src="obrazky/trik-technik.jpg" width="1400"/></span>Falešný technik se chce dostat do počítače<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Volá „technická podpora“ nebo vyskočí hlášení o viru. Máte si nainstalovat program, aby vám „pomohli“.</p><div class="tell"><b>Poznáte ho takto:</b> chce vzdálený přístup do vašeho zařízení. Ten nikdy nedávejte.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší žena telefonuje a zděšeně hledí na mobil se zprávou s ověřovacím kódem" height="788" loading="lazy" src="obrazky/trik-platba-mobilem.jpg" width="1400"/></span>Kód z SMS zaplatí cizí nákup<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Podvodník vás přiměje opsat kód z SMS. Tím zaplatí nákup na váš telefonní účet.</p><div class="tell"><b>Poznáte ho takto:</b> chce kód, který vám právě přišel. Přečtěte si celou SMS, většinou v ní stojí, k čemu kód slouží.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší žena překvapeně a nedůvěřivě čte dopis o výhře s pohárem a dárkem" height="788" loading="lazy" src="obrazky/trik-vyhra.jpg" width="1400"/></span>Výhra nebo dědictví stojí poplatek<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Vyhráli jste soutěž, do které jste se nepřihlásili, nebo vám odkázal peníze vzdálený příbuzný z ciziny.</p><div class="tell"><b>Poznáte ho takto:</b> než peníze dostanete, máte zaplatit „poplatek“. Ten už nikdy neuvidíte.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší muž v křesle sleduje na tabletu reklamu na snadný výdělek, na polici stojí soška bílého koně" height="788" loading="lazy" src="obrazky/trik-bily-kun.jpg" width="1400"/></span>Váš účet může posloužit zločincům<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Někdo vám nabídne snadný výdělek. Stačí prý přijmout peníze na účet a poslat je dál, nebo půjčit kartu.</p><div class="tell"><b>Poznáte ho takto:</b> přes váš účet pak tečou ukradené peníze a policie bude stíhat vás.</div></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="Starší manželé si na notebooku prohlížejí inzerát se štěnětem, na zemi leží nový pelíšek a vodítko" height="788" loading="lazy" src="obrazky/trik-stene.jpg" width="1400"/></span>Štěně z inzerátu ve skutečnosti neexistuje<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>Prodejce nabízí krásné štěně za nízkou cenu. Je prý daleko a zvíře pošle, jen máte zaplatit zálohu.</p><div class="tell"><b>Poznáte ho takto:</b> zvíře si nesmíte prohlédnout osobně.</div></div></details>
+</div>
+<div class="next"><p>Chcete vidět, jak takové podvody vypadají?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#ukazky">Prohlédněte si ukázky</a></div></div>
+</div>
+</div>
 </section>
-
 <!-- ===================== UKÁZKY ===================== -->
-<section class="view" id="ukazky" aria-labelledby="h-ukazky">
-  <div class="view-head">
-    <div class="wrap">
-      <a class="back" href="#uvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vraťte se na úvod</a>
-      <div class="head-grid">
-        <div class="txt">
-          <span class="eyebrow">Ukázky</span>
-          <h1 id="h-ukazky">Takhle vypadají skutečné podvodné zprávy</h1>
-          <p class="lead">Vyberte si ukázku. Červeně podtržená místa prozrazují podvodníka.</p>
-        </div>
-        <img src="obrazky/babicka-falesna-banka.jpg" width="1400" height="788" alt="Starší žena se zamyšleně dívá na notebook s přihlašovací stránkou banky a varovným symbolem">
-      </div>
-    </div>
-  </div>
-  <div class="view-body">
-    <div class="wrap">
-      <div class="tabs" role="tablist" aria-label="Vyberte si ukázku">
-        <button type="button" class="tab" role="tab" id="tab-sms" aria-controls="ex-sms" aria-selected="true">Přišla SMS o zásilce</button>
-        <button type="button" class="tab" role="tab" id="tab-mail" aria-controls="ex-mail" aria-selected="false">Přišel e-mail z banky</button>
-        <button type="button" class="tab" role="tab" id="tab-bazar" aria-controls="ex-bazar" aria-selected="false">Píše kupující z bazaru</button>
-        <button type="button" class="tab" role="tab" id="tab-post" aria-controls="ex-post" aria-selected="false">Šíří se zázračná rada</button>
-        <button type="button" class="tab" role="tab" id="tab-zas" aria-controls="ex-zas" aria-selected="false">Přišel skutečný podvodný e-mail</button>
-        <button type="button" class="tab" role="tab" id="tab-web" aria-controls="ex-web" aria-selected="false">Otevřel se falešný zpravodajský web</button>
-      </div>
-
-      <div class="example card show-flags" id="ex-sms" role="tabpanel" aria-labelledby="tab-sms">
-        <div class="phone" aria-label="Ukázka podvodné SMS">
-          <div class="screen">
-            <div class="bar"><b><mark class="flag" data-n="1">+420 731 448 902</mark></b><small>Textová zpráva</small></div>
-            <div class="msgs">
-              <span class="time">Dnes 9:41</span>
-              <div class="bubble">BalíkExpres: Vaše zásilka nemohla být doručena kvůli <mark class="flag" data-n="2">nedoplatku 38 Kč</mark>. <mark class="flag" data-n="3">Zaplaťte do 24 hodin</mark>, jinak bude vrácena odesílateli: <mark class="flag" data-n="4">balikexpres-cz.doruceni-platba.com</mark></div>
-            </div>
-          </div>
-        </div>
-        <div class="explain">
-          <h2>SMS o zásilce chce číslo vaší karty</h2>
-          <ol class="flags">
-            <li><b class="n">1</b><span>Přepravní firmy posílají SMS ze zkráceného čísla nebo s názvem firmy, ne z běžného mobilu.</span></li>
-            <li><b class="n">2</b><span>Malá částka má uspat vaši ostražitost. Podvodník ve skutečnosti chce číslo karty.</span></li>
-            <li><b class="n">3</b><span>Časový tlak vás má přimět jednat dřív, než se zamyslíte.</span></li>
-            <li><b class="n">4</b><span>Adresa obsahuje pomlčky a cizí koncovku. Pravá firma má krátkou, známou adresu.</span></li>
-          </ol>
-          <p class="tryit">Najděte v SMS čtyři věci, které nesedí. Pak si zobrazte nápovědu.</p>
-          <div class="verdict"><b>Udělejte tohle:</b> Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, podívejte se do aplikace přepravce.</div>
-          <button class="btn" type="button" data-toggle="ex-sms">Skryjte nápovědu</button>
-        </div>
-      </div>
-
-      <div class="example card show-flags" id="ex-mail" role="tabpanel" aria-labelledby="tab-mail" hidden>
-        <div class="mail" aria-label="Ukázka podvodného e-mailu">
-          <div class="head">
-            <div><span class="lbl">Od:</span> Vaše Banka <mark class="flag" data-n="1">&lt;podpora@vasebanka-overeni.net&gt;</mark></div>
-            <div><span class="lbl">Předmět:</span> <mark class="flag" data-n="2">URGENTNÍ: Váš účet byl zablokován!!!</mark></div>
-          </div>
-          <div class="body">
-            <p><mark class="flag" data-n="3">Vážený kliente,</mark></p>
-            <p>zaznamenali jsme podezřelé přihlášení k vašemu účtu. Z bezpečnostních důvodů byl účet dočasně zablokován. Pro obnovení přístupu <mark class="flag" data-n="4">ověřte svou totožnost zadáním čísla karty a PIN kódu</mark>.</p>
-            <span class="fakebtn">Odblokovat účet</span>
-            <p>Pokud ověření neprovedete do 12 hodin, <mark class="flag" data-n="5">účet bude trvale zrušen</mark>.</p>
-          </div>
-        </div>
-        <div class="explain">
-          <h2>E-mail se jen vydává za vaši banku</h2>
-          <ol class="flags">
-            <li><b class="n">1</b><span>Adresa odesílatele bance nepatří. Jméno „Vaše Banka“ si může napsat kdokoli.</span></li>
-            <li><b class="n">2</b><span>Velká písmena a vykřičníky mají vyvolat strach.</span></li>
-            <li><b class="n">3</b><span>Oslovení je neosobní. Vaše banka zná vaše jméno.</span></li>
-            <li><b class="n">4</b><span>Žádná banka nikdy nechce PIN.</span></li>
-            <li><b class="n">5</b><span>Skutečná banka účet kvůli neodpovězenému e-mailu nezruší.</span></li>
-          </ol>
-          <p class="tryit">Kolik varovných znaků najdete? E-mail jich obsahuje pět.</p>
-          <div class="verdict"><b>Udělejte tohle:</b> Na tlačítko neklikejte. Zavolejte do banky na číslo ze zadní strany platební karty.</div>
-          <button class="btn" type="button" data-toggle="ex-mail">Skryjte nápovědu</button>
-        </div>
-      </div>
-
-      <div class="example card show-flags" id="ex-bazar" role="tabpanel" aria-labelledby="tab-bazar" hidden>
-        <div class="phone" aria-label="Ukázka podvodu na bazaru">
-          <div class="screen">
-            <div class="bar"><b>Kupující Jana</b><small>Zpráva k inzerátu: šicí stroj, 1 500 Kč</small></div>
-            <div class="msgs">
-              <span class="time">Dnes 14:05</span>
-              <div class="bubble">Dobrý den, stroj beru! <mark class="flag" data-n="1">Jsem teď v zahraničí</mark>, tak to vyřešíme přes přepravce. Zaplatila jsem i dopravu.</div>
-              <div class="bubble">Peníze si převezměte tady: <mark class="flag" data-n="2">prepravce-cz.prijem-platby.info</mark> <mark class="flag" data-n="3">Stačí zadat údaje vaší karty</mark>, aby vám to mohli poslat.</div>
-              <div class="bubble me">Ještě se podívám.</div>
-              <div class="bubble"><mark class="flag" data-n="4">Prosím rychle, jinak to propadne!</mark></div>
-            </div>
-          </div>
-        </div>
-        <div class="explain">
-          <h2>Kupující na bazaru chce údaje z vaší karty</h2>
-          <ol class="flags">
-            <li><b class="n">1</b><span>Kupující nemůže přijet osobně a věc nechce vidět.</span></li>
-            <li><b class="n">2</b><span>Odkaz vede na stránku, která se jen tváří jako přepravní firma.</span></li>
-            <li><b class="n">3</b><span>Když prodáváte, kartu nezadáváte. K přijetí peněz stačí číslo účtu.</span></li>
-            <li><b class="n">4</b><span>Kupující opět spěchá. Skutečný kupující počká.</span></li>
-          </ol>
-          <p class="tryit">Co je na rozhovoru podezřelé? Najdete čtyři věci.</p>
-          <div class="verdict"><b>Udělejte tohle:</b> Komunikaci ukončete. Prodávejte osobně nebo na dobírku, kterou si zařídíte sami.</div>
-          <button class="btn" type="button" data-toggle="ex-bazar">Skryjte nápovědu</button>
-        </div>
-      </div>
-
-      <div class="example card show-flags" id="ex-post" role="tabpanel" aria-labelledby="tab-post" hidden>
-        <div class="post" aria-label="Ukázka zavádějícího příspěvku">
-          <div class="who"><span class="avatar" aria-hidden="true">P</span><div><b>Pravda o zdraví</b><small><mark class="flag" data-n="1">Sdílená stránka · před 3 h</mark></small></div></div>
-          <p><mark class="flag" data-n="2">TOHLE VÁM LÉKAŘI NEŘEKNOU!</mark> Obyčejný ocet z kuchyně <mark class="flag" data-n="3">vyléčí cukrovku za 14 dní</mark>. Farmaceutické firmy to tají, protože by přišly o miliardy. <mark class="flag" data-n="4">Sdílejte, než to smažou!</mark></p>
-          <p class="stats">12 tisíc sdílení · 3 tisíce komentářů</p>
-        </div>
-        <div class="explain">
-          <h2>Příspěvek slibuje zázračný lék</h2>
-          <ol class="flags">
-            <li><b class="n">1</b><span>Zdroj je neznámý a autor se nepodepsal.</span></li>
-            <li><b class="n">2</b><span>Tajemství, které „oni“ skrývají, je typický znak dezinformace.</span></li>
-            <li><b class="n">3</b><span>Kdyby zázračný lék fungoval, psaly by o něm všechny noviny.</span></li>
-            <li><b class="n">4</b><span>Autor chce, abyste zprávu šířili dřív, než si ji ověříte.</span></li>
-          </ol>
-          <p class="tryit">Co vám na příspěvku nesedí? Najdete čtyři věci.</p>
-          <div class="verdict"><b>Udělejte tohle:</b> Příspěvek nesdílejte. O léčbě se poraďte se svým lékařem.</div>
-          <button class="btn" type="button" data-toggle="ex-post">Skryjte nápovědu</button>
-        </div>
-      </div>
-
-      <div class="example card show-flags" id="ex-zas" role="tabpanel" aria-labelledby="tab-zas" hidden>
-        <figure class="shot">
-          <img src="obrazky/ukazka-falesna-zasilkovna.jpg" width="471" height="450" loading="lazy" alt="Snímek skutečného podvodného e-mailu, který se vydává za Zásilkovnu a žádá poplatek 99 Kč">
-          <figcaption>Tento e-mail skutečně přišel mnoha lidem. Zásilkovna s ním nemá nic společného, podvodníci jen zneužili její logo.</figcaption>
-        </figure>
-        <div class="explain">
-          <h2>Falešná Zásilkovna chce poplatek 99 Kč</h2>
-          <ol class="flags">
-            <li><b class="n">1</b><span>Adresa odesílatele končí na discoveryvip.com. Zásilkovna takovou adresu nepoužívá.</span></li>
-            <li><b class="n">2</b><span>Předmět začíná „Re:“, jako by šlo o odpověď. Vy jste ale nikomu nepsali.</span></li>
-            <li><b class="n">3</b><span>E-mail mluví o zásilce od firmy NIKE, kterou jste si nejspíš vůbec neobjednali.</span></li>
-            <li><b class="n">4</b><span>Poplatek 99 Kč je malý, abyste nezaváhali. Podvodník chce hlavně údaje z vaší karty.</span></li>
-            <li><b class="n">5</b><span>Lhůta 72 hodin a modrý odkaz vás mají přimět kliknout bez přemýšlení.</span></li>
-          </ol>
-          <div class="verdict"><b>Udělejte tohle:</b> Na odkaz neklikejte a e-mail smažte. Stav skutečné zásilky si ověřte v aplikaci nebo na webu přepravce, který si sami vyhledáte.</div>
-        </div>
-      </div>
-
-      <div class="example card show-flags" id="ex-web" role="tabpanel" aria-labelledby="tab-web" hidden>
-        <figure class="shot">
-          <img src="obrazky/ukazka-falesny-web.jpg" width="1000" height="749" loading="lazy" alt="Snímek skutečné podvodné stránky, která napodobuje zpravodajský web Novinky.cz a píše o známém moderátorovi a zázračném výdělku">
-          <figcaption>Tato stránka se skutečně objevila na internetu. Zpravodajský web ani známý moderátor s ní nemají nic společného, podvodníci jen zneužili jejich jména a vzhled.</figcaption>
-        </figure>
-        <div class="explain">
-          <h2>Falešný zpravodajský web láká na zázračný výdělek</h2>
-          <ol class="flags">
-            <li><b class="n">1</b><span>Adresa v horním řádku zní vyuvifit.com. Skutečný zpravodajský web má jinou, známou adresu.</span></li>
-            <li><b class="n">2</b><span>Nadpis křičí vykřičníky a používá jméno známé osobnosti, aby vás zaujal.</span></li>
-            <li><b class="n">3</b><span>Článek slibuje miliony díky „mezeře v zákonech“. Takový snadný zisk neexistuje.</span></li>
-            <li><b class="n">4</b><span>Na konci článku vás stránka pošle k registraci. Pak se ozve „poradce“ a chce vaše peníze.</span></li>
-          </ol>
-          <div class="verdict"><b>Udělejte tohle:</b> Vždy se podívejte na adresu stránky v horním řádku prohlížeče. Pokud nesedí, stránku zavřete a nic na ní nevyplňujte.</div>
-        </div>
-      </div>
-
-      <div class="next"><p>Chcete vědět, jak zní podvodný telefonát?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#telefon">Pokračujte telefonátem</a></div></div>
-    </div>
-  </div>
+<section aria-labelledby="h-ukazky" class="view" id="ukazky">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Vraťte se na úvod</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">Ukázky</span>
+<h1 id="h-ukazky">Takhle vypadají skutečné podvodné zprávy</h1>
+<p class="lead">Vyberte si ukázku. Červeně podtržená místa prozrazují podvodníka.</p>
+</div>
+<img alt="Starší žena se zamyšleně dívá na notebook s přihlašovací stránkou banky a varovným symbolem" height="788" src="obrazky/babicka-falesna-banka.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div aria-label="Vyberte si ukázku" class="tabs" role="tablist">
+<button aria-controls="ex-sms" aria-selected="true" class="tab" id="tab-sms" role="tab" type="button">Přišla SMS o zásilce</button>
+<button aria-controls="ex-mail" aria-selected="false" class="tab" id="tab-mail" role="tab" type="button">Přišel e-mail z banky</button>
+<button aria-controls="ex-bazar" aria-selected="false" class="tab" id="tab-bazar" role="tab" type="button">Píše kupující z bazaru</button>
+<button aria-controls="ex-post" aria-selected="false" class="tab" id="tab-post" role="tab" type="button">Šíří se zázračná rada</button>
+<button aria-controls="ex-zas" aria-selected="false" class="tab" id="tab-zas" role="tab" type="button">Přišel skutečný podvodný e-mail</button>
+<button aria-controls="ex-web" aria-selected="false" class="tab" id="tab-web" role="tab" type="button">Otevřel se falešný zpravodajský web</button>
+</div>
+<div aria-labelledby="tab-sms" class="example card show-flags" id="ex-sms" role="tabpanel">
+<div aria-label="Ukázka podvodné SMS" class="phone">
+<div class="screen">
+<div class="bar"><b><mark class="flag" data-n="1">+420 731 448 902</mark></b><small>Textová zpráva</small></div>
+<div class="msgs">
+<span class="time">Dnes 9:41</span>
+<div class="bubble">BalíkExpres: Vaše zásilka nemohla být doručena kvůli <mark class="flag" data-n="2">nedoplatku 38 Kč</mark>. <mark class="flag" data-n="3">Zaplaťte do 24 hodin</mark>, jinak bude vrácena odesílateli: <mark class="flag" data-n="4">balikexpres-cz.doruceni-platba.com</mark></div>
+</div>
+</div>
+</div>
+<div class="explain">
+<h2>SMS o zásilce chce číslo vaší karty</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Přepravní firmy posílají SMS ze zkráceného čísla nebo s názvem firmy, ne z běžného mobilu.</span></li>
+<li><b class="n">2</b><span>Malá částka má uspat vaši ostražitost. Podvodník ve skutečnosti chce číslo karty.</span></li>
+<li><b class="n">3</b><span>Časový tlak vás má přimět jednat dřív, než se zamyslíte.</span></li>
+<li><b class="n">4</b><span>Adresa obsahuje pomlčky a cizí koncovku. Pravá firma má krátkou, známou adresu.</span></li>
+</ol>
+<p class="tryit">Najděte v SMS čtyři věci, které nesedí. Pak si zobrazte nápovědu.</p>
+<div class="verdict"><b>Udělejte tohle:</b> Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, podívejte se do aplikace přepravce.</div>
+<button class="btn" data-toggle="ex-sms" type="button">Skryjte nápovědu</button>
+</div>
+</div>
+<div aria-labelledby="tab-mail" class="example card show-flags" hidden="" id="ex-mail" role="tabpanel">
+<div aria-label="Ukázka podvodného e-mailu" class="mail">
+<div class="head">
+<div><span class="lbl">Od:</span> Vaše Banka <mark class="flag" data-n="1">&lt;podpora@vasebanka-overeni.net&gt;</mark></div>
+<div><span class="lbl">Předmět:</span> <mark class="flag" data-n="2">URGENTNÍ: Váš účet byl zablokován!!!</mark></div>
+</div>
+<div class="body">
+<p><mark class="flag" data-n="3">Vážený kliente,</mark></p>
+<p>zaznamenali jsme podezřelé přihlášení k vašemu účtu. Z bezpečnostních důvodů byl účet dočasně zablokován. Pro obnovení přístupu <mark class="flag" data-n="4">ověřte svou totožnost zadáním čísla karty a PIN kódu</mark>.</p>
+<span class="fakebtn">Odblokovat účet</span>
+<p>Pokud ověření neprovedete do 12 hodin, <mark class="flag" data-n="5">účet bude trvale zrušen</mark>.</p>
+</div>
+</div>
+<div class="explain">
+<h2>E-mail se jen vydává za vaši banku</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Adresa odesílatele bance nepatří. Jméno „Vaše Banka“ si může napsat kdokoli.</span></li>
+<li><b class="n">2</b><span>Velká písmena a vykřičníky mají vyvolat strach.</span></li>
+<li><b class="n">3</b><span>Oslovení je neosobní. Vaše banka zná vaše jméno.</span></li>
+<li><b class="n">4</b><span>Žádná banka nikdy nechce PIN.</span></li>
+<li><b class="n">5</b><span>Skutečná banka účet kvůli neodpovězenému e-mailu nezruší.</span></li>
+</ol>
+<p class="tryit">Kolik varovných znaků najdete? E-mail jich obsahuje pět.</p>
+<div class="verdict"><b>Udělejte tohle:</b> Na tlačítko neklikejte. Zavolejte do banky na číslo ze zadní strany platební karty.</div>
+<button class="btn" data-toggle="ex-mail" type="button">Skryjte nápovědu</button>
+</div>
+</div>
+<div aria-labelledby="tab-bazar" class="example card show-flags" hidden="" id="ex-bazar" role="tabpanel">
+<div aria-label="Ukázka podvodu na bazaru" class="phone">
+<div class="screen">
+<div class="bar"><b>Kupující Jana</b><small>Zpráva k inzerátu: šicí stroj, 1 500 Kč</small></div>
+<div class="msgs">
+<span class="time">Dnes 14:05</span>
+<div class="bubble">Dobrý den, stroj beru! <mark class="flag" data-n="1">Jsem teď v zahraničí</mark>, tak to vyřešíme přes přepravce. Zaplatila jsem i dopravu.</div>
+<div class="bubble">Peníze si převezměte tady: <mark class="flag" data-n="2">prepravce-cz.prijem-platby.info</mark> <mark class="flag" data-n="3">Stačí zadat údaje vaší karty</mark>, aby vám to mohli poslat.</div>
+<div class="bubble me">Ještě se podívám.</div>
+<div class="bubble"><mark class="flag" data-n="4">Prosím rychle, jinak to propadne!</mark></div>
+</div>
+</div>
+</div>
+<div class="explain">
+<h2>Kupující na bazaru chce údaje z vaší karty</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Kupující nemůže přijet osobně a věc nechce vidět.</span></li>
+<li><b class="n">2</b><span>Odkaz vede na stránku, která se jen tváří jako přepravní firma.</span></li>
+<li><b class="n">3</b><span>Když prodáváte, kartu nezadáváte. K přijetí peněz stačí číslo účtu.</span></li>
+<li><b class="n">4</b><span>Kupující opět spěchá. Skutečný kupující počká.</span></li>
+</ol>
+<p class="tryit">Co je na rozhovoru podezřelé? Najdete čtyři věci.</p>
+<div class="verdict"><b>Udělejte tohle:</b> Komunikaci ukončete. Prodávejte osobně nebo na dobírku, kterou si zařídíte sami.</div>
+<button class="btn" data-toggle="ex-bazar" type="button">Skryjte nápovědu</button>
+</div>
+</div>
+<div aria-labelledby="tab-post" class="example card show-flags" hidden="" id="ex-post" role="tabpanel">
+<div aria-label="Ukázka zavádějícího příspěvku" class="post">
+<div class="who"><span aria-hidden="true" class="avatar">P</span><div><b>Pravda o zdraví</b><small><mark class="flag" data-n="1">Sdílená stránka · před 3 h</mark></small></div></div>
+<p><mark class="flag" data-n="2">TOHLE VÁM LÉKAŘI NEŘEKNOU!</mark> Obyčejný ocet z kuchyně <mark class="flag" data-n="3">vyléčí cukrovku za 14 dní</mark>. Farmaceutické firmy to tají, protože by přišly o miliardy. <mark class="flag" data-n="4">Sdílejte, než to smažou!</mark></p>
+<p class="stats">12 tisíc sdílení · 3 tisíce komentářů</p>
+</div>
+<div class="explain">
+<h2>Příspěvek slibuje zázračný lék</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Zdroj je neznámý a autor se nepodepsal.</span></li>
+<li><b class="n">2</b><span>Tajemství, které „oni“ skrývají, je typický znak dezinformace.</span></li>
+<li><b class="n">3</b><span>Kdyby zázračný lék fungoval, psaly by o něm všechny noviny.</span></li>
+<li><b class="n">4</b><span>Autor chce, abyste zprávu šířili dřív, než si ji ověříte.</span></li>
+</ol>
+<p class="tryit">Co vám na příspěvku nesedí? Najdete čtyři věci.</p>
+<div class="verdict"><b>Udělejte tohle:</b> Příspěvek nesdílejte. O léčbě se poraďte se svým lékařem.</div>
+<button class="btn" data-toggle="ex-post" type="button">Skryjte nápovědu</button>
+</div>
+</div>
+<div aria-labelledby="tab-zas" class="example card show-flags" hidden="" id="ex-zas" role="tabpanel">
+<figure class="shot">
+<img alt="Snímek skutečného podvodného e-mailu, který se vydává za Zásilkovnu a žádá poplatek 99 Kč" height="450" loading="lazy" src="obrazky/ukazka-falesna-zasilkovna.jpg" width="471"/>
+<figcaption>Tento e-mail skutečně přišel mnoha lidem. Zásilkovna s ním nemá nic společného, podvodníci jen zneužili její logo.</figcaption>
+</figure>
+<div class="explain">
+<h2>Falešná Zásilkovna chce poplatek 99 Kč</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Adresa odesílatele končí na discoveryvip.com. Zásilkovna takovou adresu nepoužívá.</span></li>
+<li><b class="n">2</b><span>Předmět začíná „Re:“, jako by šlo o odpověď. Vy jste ale nikomu nepsali.</span></li>
+<li><b class="n">3</b><span>E-mail mluví o zásilce od firmy NIKE, kterou jste si nejspíš vůbec neobjednali.</span></li>
+<li><b class="n">4</b><span>Poplatek 99 Kč je malý, abyste nezaváhali. Podvodník chce hlavně údaje z vaší karty.</span></li>
+<li><b class="n">5</b><span>Lhůta 72 hodin a modrý odkaz vás mají přimět kliknout bez přemýšlení.</span></li>
+</ol>
+<div class="verdict"><b>Udělejte tohle:</b> Na odkaz neklikejte a e-mail smažte. Stav skutečné zásilky si ověřte v aplikaci nebo na webu přepravce, který si sami vyhledáte.</div>
+</div>
+</div>
+<div aria-labelledby="tab-web" class="example card show-flags" hidden="" id="ex-web" role="tabpanel">
+<figure class="shot">
+<img alt="Snímek skutečné podvodné stránky, která napodobuje zpravodajský web Novinky.cz a píše o známém moderátorovi a zázračném výdělku" height="749" loading="lazy" src="obrazky/ukazka-falesny-web.jpg" width="1000"/>
+<figcaption>Tato stránka se skutečně objevila na internetu. Zpravodajský web ani známý moderátor s ní nemají nic společného, podvodníci jen zneužili jejich jména a vzhled.</figcaption>
+</figure>
+<div class="explain">
+<h2>Falešný zpravodajský web láká na zázračný výdělek</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Adresa v horním řádku zní vyuvifit.com. Skutečný zpravodajský web má jinou, známou adresu.</span></li>
+<li><b class="n">2</b><span>Nadpis křičí vykřičníky a používá jméno známé osobnosti, aby vás zaujal.</span></li>
+<li><b class="n">3</b><span>Článek slibuje miliony díky „mezeře v zákonech“. Takový snadný zisk neexistuje.</span></li>
+<li><b class="n">4</b><span>Na konci článku vás stránka pošle k registraci. Pak se ozve „poradce“ a chce vaše peníze.</span></li>
+</ol>
+<div class="verdict"><b>Udělejte tohle:</b> Vždy se podívejte na adresu stránky v horním řádku prohlížeče. Pokud nesedí, stránku zavřete a nic na ní nevyplňujte.</div>
+</div>
+</div>
+<div class="next"><p>Chcete vědět, jak zní podvodný telefonát?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#telefon">Pokračujte telefonátem</a></div></div>
+</div>
+</div>
 </section>
-
 <!-- ===================== TELEFONÁT ===================== -->
-<section class="view" id="telefon" aria-labelledby="h-telefon">
-  <div class="view-head">
-    <div class="wrap">
-      <a class="back" href="#uvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vraťte se na úvod</a>
-      <div class="head-grid">
-        <div class="txt">
-          <span class="eyebrow">Telefonát</span>
-          <h1 id="h-telefon">Takhle zní podvodný telefonát od „vnuka“</h1>
-          <p class="lead">Přečtěte si celý rozhovor. Poznámky u jednotlivých vět ukazují, čím se podvodník prozradil.</p>
-        </div>
-        <img src="obrazky/vnuk-v-nouzi.jpg" width="1400" height="788" alt="Starší žena v kuchyni ustaraně telefonuje, na polici stojí fotka mladého muže">
-      </div>
-    </div>
-  </div>
-  <div class="view-body">
-    <div class="wrap">
-      <div class="call card">
-        <div class="line them"><span class="who">Volající</span><span>Ahoj babi, to jsem já. Hádej kdo.</span><span class="note">Podvodník čeká, až jméno řeknete sama. Pak se jím začne vydávat.</span></div>
-        <div class="line you"><span class="who">Paní Marie</span><span>Péťo? Ty máš nějaký divný hlas.</span></div>
-        <div class="line them"><span class="who">Volající</span><span>Jsem nachlazený. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.</span><span class="note">Podvodník se vymlouvá na hlas a chce velkou částku najednou.</span></div>
-        <div class="line them"><span class="who">Volající</span><span>Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.</span><span class="note">Podvodník chce tajnost a spěch. Peníze má převzít cizí člověk.</span></div>
-        <div class="line you"><span class="who">Paní Marie</span><span>Péťo, teď zavěsím a zavolám ti zpátky na tvoje číslo.</span><span class="note">Paní Marie jedná správně. Podvodník se po takové větě obvykle už neozve.</span></div>
-      </div>
-      <div class="photo-band card lift lift-sm">
-        <img src="obrazky/tajne-slovo.jpg" width="1400" height="788" loading="lazy" alt="Dědeček se směje na balkoně, vnučka mu šeptá do ucha">
-        <div class="txt">
-          <h2>Domluvte si v rodině tajné slovo</h2>
-          <p>Vyberte slovo, které znáte jen vy a vaši blízcí, třeba jméno prvního psa. Když vám někdo z rodiny volá o peníze, zeptejte se na něj. Tajné slovo funguje i proti hlasu napodobenému umělou inteligencí.</p>
-        </div>
-      </div>
-      <div class="next"><p>Víte, že umělá inteligence umí napodobit i obraz?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#ai">Pokračujte umělou inteligencí</a></div></div>
-    </div>
-  </div>
+<section aria-labelledby="h-telefon" class="view" id="telefon">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Vraťte se na úvod</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">Telefonát</span>
+<h1 id="h-telefon">Takhle zní podvodný telefonát od „vnuka“</h1>
+<p class="lead">Přečtěte si celý rozhovor. Poznámky u jednotlivých vět ukazují, čím se podvodník prozradil.</p>
+</div>
+<img alt="Starší žena v kuchyni ustaraně telefonuje, na polici stojí fotka mladého muže" height="788" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="call card">
+<div class="line them"><span class="who">Volající</span><span>Ahoj babi, to jsem já. Hádej kdo.</span><span class="note">Podvodník čeká, až jméno řeknete sama. Pak se jím začne vydávat.</span></div>
+<div class="line you"><span class="who">Paní Marie</span><span>Péťo? Ty máš nějaký divný hlas.</span></div>
+<div class="line them"><span class="who">Volající</span><span>Jsem nachlazený. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.</span><span class="note">Podvodník se vymlouvá na hlas a chce velkou částku najednou.</span></div>
+<div class="line them"><span class="who">Volající</span><span>Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.</span><span class="note">Podvodník chce tajnost a spěch. Peníze má převzít cizí člověk.</span></div>
+<div class="line you"><span class="who">Paní Marie</span><span>Péťo, teď zavěsím a zavolám ti zpátky na tvoje číslo.</span><span class="note">Paní Marie jedná správně. Podvodník se po takové větě obvykle už neozve.</span></div>
+</div>
+<div class="photo-band card lift lift-sm">
+<img alt="Dědeček se směje na balkoně, vnučka mu šeptá do ucha" height="788" loading="lazy" src="obrazky/tajne-slovo.jpg" width="1400"/>
+<div class="txt">
+<h2>Domluvte si v rodině tajné slovo</h2>
+<p>Vyberte slovo, které znáte jen vy a vaši blízcí, třeba jméno prvního psa. Když vám někdo z rodiny volá o peníze, zeptejte se na něj. Tajné slovo funguje i proti hlasu napodobenému umělou inteligencí.</p>
+</div>
+</div>
+<div class="next"><p>Víte, že umělá inteligence umí napodobit i obraz?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#ai">Pokračujte umělou inteligencí</a></div></div>
+</div>
+</div>
 </section>
-
 <!-- ===================== UMĚLÁ INTELIGENCE ===================== -->
-<section class="view" id="ai" aria-labelledby="h-ai">
-  <div class="view-head">
-    <div class="wrap">
-      <a class="back" href="#uvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vraťte se na úvod</a>
-      <div class="head-grid">
-        <div class="txt">
-          <span class="eyebrow">Umělá inteligence</span>
-          <h1 id="h-ai">Umělá inteligence umí napodobit obraz i hlas</h1>
-          <p class="lead">Podvodníci vyrábějí videa, ve kterých známí lidé doporučují investice do kryptoměn. Tito lidé ale nic takového nikdy neřekli.</p>
-        </div>
-        <img src="obrazky/falesne-video-krypto.jpg" width="1400" height="788" alt="Starší muž nedůvěřivě sleduje na notebooku video moderátora s narušeným obličejem">
-      </div>
-    </div>
-  </div>
-  <div class="view-body">
-    <div class="wrap">
-      <div class="example card show-flags" id="ex-video">
-        <div class="video" aria-label="Ukázka podvodné reklamy s falešným videem">
-          <div class="frame">
-            <span class="studio"></span>
-            <span class="live">ŽIVĚ</span>
-            <span class="person" aria-hidden="true"><span class="body"></span><span class="tie"></span><span class="head"></span></span>
-            <span class="lower"><b><mark class="flag" data-n="1">Známý politik: Tuhle aplikaci používám i já</mark></b><mark class="flag" data-n="2">Vložte 6 000 Kč a do měsíce máte 50 000</mark></span>
-          </div>
-          <div class="bar-play"><i></i></div>
-          <div class="info">
-            <b>Sponzorováno · <mark class="flag" data-n="3">krypto-zisk-cz.online</mark></b>
-            <span><mark class="flag" data-n="4">Nabídka platí jen dnes!</mark> Zaregistrujte se a ozve se vám osobní poradce.</span>
-            <span class="src">Ukázka je smyšlená. Postava, aplikace ani adresa neexistují.</span>
-          </div>
-        </div>
-        <div class="explain">
-          <h2>Falešné video nabízí kryptoměny</h2>
-          <ol class="flags">
-            <li><b class="n">1</b><span>Video ukazuje známou tvář, ale vyrobila ho umělá inteligence bez vědomí té osoby.</span></li>
-            <li><b class="n">2</b><span>Žádná poctivá investice nezdesetinásobí peníze za měsíc.</span></li>
-            <li><b class="n">3</b><span>Odkaz vede na neznámou adresu, ne na oficiální web.</span></li>
-            <li><b class="n">4</b><span>„Osobní poradce“ vás pak přemluví k instalaci programu a vybere vám účet.</span></li>
-          </ol>
-          <p class="tryit">Najdete na reklamě čtyři varovné znaky?</p>
-          <div class="verdict"><b>Udělejte tohle:</b> Nikdy neinvestujte na základě videa ze sociální sítě. Politici neradí, kam vložit peníze.</div>
-          <button class="btn" type="button" data-toggle="ex-video">Skryjte nápovědu</button>
-        </div>
-      </div>
-
-      <div class="sub"><h2>Podívejte se na skutečná podvodná videa</h2><p>Tato videa vytvořili podvodníci pomocí umělé inteligence a šířili je na sociálních sítích. Lidé ve videích nic takového nikdy neřekli. Pusťte si video a všímejte si rtů, hlasu a pohybů.</p></div>
-      <div class="vids" id="vids">
-        <figure class="vid card">
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis1.mp4#t=0.5"></video>
-          <figcaption>Falešný Andrej Babiš doporučuje investici</figcaption>
-        </figure>
-        <figure class="vid card">
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/podvod_fiala1.mp4#t=0.5"></video>
-          <figcaption>Falešný Petr Fiala láká na výdělek</figcaption>
-        </figure>
-        <figure class="vid card">
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/petrpavel1.mp4#t=0.5"></video>
-          <figcaption>Falešný prezident Petr Pavel nabízí zisk</figcaption>
-        </figure>
-        <figure class="vid card" data-more hidden>
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/podvod_okamura.mp4#t=0.5"></video>
-          <figcaption>Falešný Tomio Okamura slibuje peníze</figcaption>
-        </figure>
-        <figure class="vid card" data-more hidden>
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis2.mp4#t=0.5"></video>
-          <figcaption>Falešný Andrej Babiš mluví o investici podruhé</figcaption>
-        </figure>
-        <figure class="vid card" data-more hidden>
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/petrpavel2.mp4#t=0.5"></video>
-          <figcaption>Falešný prezident Petr Pavel láká znovu</figcaption>
-        </figure>
-        <figure class="vid card" data-more hidden>
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis3.mp4#t=0.5"></video>
-          <figcaption>Další falešné video zneužívá Andreje Babiše</figcaption>
-        </figure>
-        <figure class="vid card" data-more hidden>
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis4.mp4#t=0.5"></video>
-          <figcaption>Podvodníci zneužili Andreje Babiše počtvrté</figcaption>
-        </figure>
-        <figure class="vid card" data-more hidden>
-          <video controls preload="metadata" playsinline src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis5.mp4#t=0.5"></video>
-          <figcaption>Podvodníci zneužili Andreje Babiše popáté</figcaption>
-        </figure>
-      </div>
-      <div class="vids-more">
-        <button class="btn" type="button" id="moreVids">Ukažte mi dalších šest videí</button>
-        <p class="srcnote">Videa pocházejí z webu <a href="https://ai.e-bezpeci.cz/rizika" target="_blank" rel="noopener">ai.e-bezpeci.cz</a>, kde najdete i další ukázky.</p>
-      </div>
-
-      <div class="sub"><h2>Falešné video se často prozradí drobnostmi</h2><p>Videa jsou čím dál dokonalejší. Přesto se vyplatí dívat se pozorně.</p></div>
-      <ul class="tips">
-        <li class="card lift"><b>Rty nesedí s řečí.</b><span>Pohyb úst se se slovy úplně neshoduje.</span></li>
-        <li class="card lift"><b>Ruce vypadají divně.</b><span>Prsty mají zvláštní tvar nebo je jich špatný počet.</span></li>
-        <li class="card lift"><b>Obličej je příliš hladký.</b><span>Hlava a tělo se hýbou trhaně nebo nepřirozeně.</span></li>
-        <li class="card lift"><b>Známá osoba radí s penězi.</b><span>Už to samo stačí jako varování.</span></li>
-      </ul>
-
-      <div class="photo-band card lift lift-sm">
-        <img src="obrazky/klonovany-hlas.jpg" width="1400" height="788" loading="lazy" alt="Vlevo vyděšená babička s telefonem, vpravo podvodník v kapuci, který na počítači kopíruje cizí hlas">
-        <div class="txt">
-          <h2>Hlas zní jako vaše dcera, ale není to ona</h2>
-          <p>Umělé inteligenci stačí pár vteřin nahrávky ze sociální sítě a napodobí hlas kohokoli. Proto si v rodině domluvte tajné slovo a při každé prosbě o peníze volejte zpět na známé číslo.</p>
-        </div>
-      </div>
-
-      <div class="photo-band card lift lift-sm">
-        <img src="obrazky/falesny-videohovor.jpg" width="1400" height="788" loading="lazy" alt="Vlevo podvodník v kapuci vede videohovor, na jeho obrazovce se zobrazuje tvář staršího muže; vpravo tentýž starší muž u notebooku">
-        <div class="txt">
-          <h2>I tvář na videohovoru může být falešná</h2>
-          <p>Umělá inteligence dokáže při videohovoru nasadit podvodníkovi cizí tvář. Na obrazovce pak vidíte známého člověka, ale mluví s vámi někdo úplně jiný. Pokud vás takový hovor žádá o peníze, zavěste a zavolejte tomu člověku sami.</p>
-        </div>
-      </div>
-
-      <div class="big-fact">
-        <span class="num">25 milionů $</span>
-        <p>Zaměstnanec firmy v Hongkongu převedl podvodníkům přibližně 25 milionů dolarů. Na videohovoru s ním totiž mluvili „kolegové“, které celé vytvořila umělá inteligence. Pokud to oklamalo profesionála, může se to stát komukoli.</p>
-      </div>
-      <div class="next"><p>Chcete vědět, co se stalo lidem z Česka?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#pripady">Přečtěte si skutečné případy</a></div></div>
-    </div>
-  </div>
+<section aria-labelledby="h-ai" class="view" id="ai">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Vraťte se na úvod</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">Umělá inteligence</span>
+<h1 id="h-ai">Umělá inteligence umí napodobit obraz i hlas</h1>
+<p class="lead">Podvodníci vyrábějí videa, ve kterých známí lidé doporučují investice do kryptoměn. Tito lidé ale nic takového nikdy neřekli.</p>
+</div>
+<img alt="Starší muž nedůvěřivě sleduje na notebooku video moderátora s narušeným obličejem" height="788" src="obrazky/falesne-video-krypto.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="example card show-flags" id="ex-video">
+<div aria-label="Ukázka podvodné reklamy s falešným videem" class="video">
+<div class="frame">
+<span class="studio"></span>
+<span class="live">ŽIVĚ</span>
+<span aria-hidden="true" class="person"><span class="body"></span><span class="tie"></span><span class="head"></span></span>
+<span class="lower"><b><mark class="flag" data-n="1">Známý politik: Tuhle aplikaci používám i já</mark></b><mark class="flag" data-n="2">Vložte 6 000 Kč a do měsíce máte 50 000</mark></span>
+</div>
+<div class="bar-play"><i></i></div>
+<div class="info">
+<b>Sponzorováno · <mark class="flag" data-n="3">krypto-zisk-cz.online</mark></b>
+<span><mark class="flag" data-n="4">Nabídka platí jen dnes!</mark> Zaregistrujte se a ozve se vám osobní poradce.</span>
+<span class="src">Ukázka je smyšlená. Postava, aplikace ani adresa neexistují.</span>
+</div>
+</div>
+<div class="explain">
+<h2>Falešné video nabízí kryptoměny</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Video ukazuje známou tvář, ale vyrobila ho umělá inteligence bez vědomí té osoby.</span></li>
+<li><b class="n">2</b><span>Žádná poctivá investice nezdesetinásobí peníze za měsíc.</span></li>
+<li><b class="n">3</b><span>Odkaz vede na neznámou adresu, ne na oficiální web.</span></li>
+<li><b class="n">4</b><span>„Osobní poradce“ vás pak přemluví k instalaci programu a vybere vám účet.</span></li>
+</ol>
+<p class="tryit">Najdete na reklamě čtyři varovné znaky?</p>
+<div class="verdict"><b>Udělejte tohle:</b> Nikdy neinvestujte na základě videa ze sociální sítě. Politici neradí, kam vložit peníze.</div>
+<button class="btn" data-toggle="ex-video" type="button">Skryjte nápovědu</button>
+</div>
+</div>
+<div class="sub"><h2>Podívejte se na skutečná podvodná videa</h2><p>Tato videa vytvořili podvodníci pomocí umělé inteligence a šířili je na sociálních sítích. Lidé ve videích nic takového nikdy neřekli. Pusťte si video a všímejte si rtů, hlasu a pohybů.</p></div>
+<div class="vids" id="vids">
+<figure class="vid card">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis1.mp4#t=0.5"></video>
+<figcaption>Falešný Andrej Babiš doporučuje investici</figcaption>
+</figure>
+<figure class="vid card">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_fiala1.mp4#t=0.5"></video>
+<figcaption>Falešný Petr Fiala láká na výdělek</figcaption>
+</figure>
+<figure class="vid card">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/petrpavel1.mp4#t=0.5"></video>
+<figcaption>Falešný prezident Petr Pavel nabízí zisk</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_okamura.mp4#t=0.5"></video>
+<figcaption>Falešný Tomio Okamura slibuje peníze</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis2.mp4#t=0.5"></video>
+<figcaption>Falešný Andrej Babiš mluví o investici podruhé</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/petrpavel2.mp4#t=0.5"></video>
+<figcaption>Falešný prezident Petr Pavel láká znovu</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis3.mp4#t=0.5"></video>
+<figcaption>Další falešné video zneužívá Andreje Babiše</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis4.mp4#t=0.5"></video>
+<figcaption>Podvodníci zneužili Andreje Babiše počtvrté</figcaption>
+</figure>
+<figure class="vid card" data-more="" hidden="">
+<video controls="" playsinline="" preload="metadata" src="https://ai.e-bezpeci.cz/rizika/videa/podvod_babis5.mp4#t=0.5"></video>
+<figcaption>Podvodníci zneužili Andreje Babiše popáté</figcaption>
+</figure>
+</div>
+<div class="vids-more">
+<button class="btn" id="moreVids" type="button">Ukažte mi dalších šest videí</button>
+<p class="srcnote">Videa pocházejí z webu <a href="https://ai.e-bezpeci.cz/rizika" rel="noopener" target="_blank">ai.e-bezpeci.cz</a>, kde najdete i další ukázky.</p>
+</div>
+<div class="sub"><h2>Falešné video se často prozradí drobnostmi</h2><p>Videa jsou čím dál dokonalejší. Přesto se vyplatí dívat se pozorně.</p></div>
+<ul class="tips">
+<li class="card lift"><b>Rty nesedí s řečí.</b><span>Pohyb úst se se slovy úplně neshoduje.</span></li>
+<li class="card lift"><b>Ruce vypadají divně.</b><span>Prsty mají zvláštní tvar nebo je jich špatný počet.</span></li>
+<li class="card lift"><b>Obličej je příliš hladký.</b><span>Hlava a tělo se hýbou trhaně nebo nepřirozeně.</span></li>
+<li class="card lift"><b>Známá osoba radí s penězi.</b><span>Už to samo stačí jako varování.</span></li>
+</ul>
+<div class="photo-band card lift lift-sm">
+<img alt="Vlevo vyděšená babička s telefonem, vpravo podvodník v kapuci, který na počítači kopíruje cizí hlas" height="788" loading="lazy" src="obrazky/klonovany-hlas.jpg" width="1400"/>
+<div class="txt">
+<h2>Hlas zní jako vaše dcera, ale není to ona</h2>
+<p>Umělé inteligenci stačí pár vteřin nahrávky ze sociální sítě a napodobí hlas kohokoli. Proto si v rodině domluvte tajné slovo a při každé prosbě o peníze volejte zpět na známé číslo.</p>
+</div>
+</div>
+<div class="photo-band card lift lift-sm">
+<img alt="Vlevo podvodník v kapuci vede videohovor, na jeho obrazovce se zobrazuje tvář staršího muže; vpravo tentýž starší muž u notebooku" height="788" loading="lazy" src="obrazky/falesny-videohovor.jpg" width="1400"/>
+<div class="txt">
+<h2>I tvář na videohovoru může být falešná</h2>
+<p>Umělá inteligence dokáže při videohovoru nasadit podvodníkovi cizí tvář. Na obrazovce pak vidíte známého člověka, ale mluví s vámi někdo úplně jiný. Pokud vás takový hovor žádá o peníze, zavěste a zavolejte tomu člověku sami.</p>
+</div>
+</div>
+<div class="big-fact">
+<span class="num">25 milionů $</span>
+<p>Zaměstnanec firmy v Hongkongu převedl podvodníkům přibližně 25 milionů dolarů. Na videohovoru s ním totiž mluvili „kolegové“, které celé vytvořila umělá inteligence. Pokud to oklamalo profesionála, může se to stát komukoli.</p>
+</div>
+<div class="next"><p>Chcete vědět, co se stalo lidem z Česka?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#pripady">Přečtěte si skutečné případy</a></div></div>
+</div>
+</div>
 </section>
-
 <!-- ===================== PŘÍPADY ===================== -->
-<section class="view" id="pripady" aria-labelledby="h-pripady">
-  <div class="view-head">
-    <div class="wrap">
-      <a class="back" href="#uvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vraťte se na úvod</a>
-      <div class="head-grid">
-        <div class="txt">
-          <span class="eyebrow">Skutečné případy</span>
-          <h1 id="h-pripady">Podvodníci připravili lidi o miliony korun</h1>
-          <p class="lead">Tyto případy řešila policie v Olomouckém kraji. Oběti si mysleli, že se jim nic takového stát nemůže.</p>
-        </div>
-        <img src="obrazky/falesny-bankar-telefonat.jpg" width="1400" height="788" alt="Starší muž s manželkou telefonuje doma u notebooku, na druhé straně linky se usmívá podvodník se sluchátky">
-      </div>
-    </div>
-  </div>
-  <div class="view-body">
-    <div class="wrap">
-      <div class="cases">
-        <article class="case card lift"><span class="kind">Volal falešný bankéř</span><span class="amt">téměř 2 mil. Kč</span><p>Muž uvěřil volajícímu, že jeho úspory jsou v ohrožení. Převedl je na „bezpečný účet“.</p><p class="lesson">Banka nikdy nechce, abyste převáděli peníze.</p></article>
-        <article class="case card lift"><span class="kind">Radil falešný makléř</span><span class="amt">2,25 mil. Kč</span><p>Senior investoval do „akcií“ známé české firmy. Na investici si dokonce vzal úvěry.</p><p class="lesson">Kdo slibuje jistý zisk, chce vaše peníze.</p></article>
-        <article class="case card lift"><span class="kind">Lákaly kryptoměny</span><span class="amt">1,6 mil. Kč</span><p>Žena si vzala úvěr 1,2 milionu. Pak ještě platila poplatky, aby peníze „uvolnila“.</p><p class="lesson">Poplatek za výběr vlastních peněz prozrazuje podvod.</p></article>
-        <article class="case card lift"><span class="kind">Psal „americký voják“</span><span class="amt">přes 800 tis. Kč</span><p>Žena posílala peníze muži z internetu, se kterým se nikdy nesetkala.</p><p class="lesson">Neposílejte peníze nikomu, koho znáte jen z internetu.</p></article>
-        <article class="case card lift"><span class="kind">Mluvil falešný politik</span><span class="amt">asi 320 tis. Kč</span><p>Muž uvěřil videu, ve kterém politik doporučoval investici. Video vytvořila umělá inteligence.</p><p class="lesson">Známá tvář ve videu nic nedokazuje.</p></article>
-        <article class="case card lift"><span class="kind">Přišla SMS „od policie“</span><span class="amt">asi 11 tis. Kč</span><p>SMS hrozila trestním oznámením. Muž klikl na odkaz, zadal kartu a peníze zmizely.</p><p class="lesson">Policie trestní oznámení esemeskou neposílá.</p></article>
-      </div>
-      <p class="srcnote">Případy převzala osvětová kampaň <a href="https://www.panprokoukl.cz" target="_blank" rel="noopener">Pan Prokoukl</a>, kterou připravil Olomoucký kraj, Policie ČR a E-Bezpečí.</p>
-      <div class="next"><p>Víte, jak poznat nepravdivou zprávu?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#dezinformace">Pokračujte dezinformacemi</a></div></div>
-    </div>
-  </div>
+<section aria-labelledby="h-pripady" class="view" id="pripady">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Vraťte se na úvod</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">Skutečné případy</span>
+<h1 id="h-pripady">Podvodníci připravili lidi o miliony korun</h1>
+<p class="lead">Tyto případy řešila policie v Olomouckém kraji. Oběti si mysleli, že se jim nic takového stát nemůže.</p>
+</div>
+<img alt="Starší muž s manželkou telefonuje doma u notebooku, na druhé straně linky se usmívá podvodník se sluchátky" height="788" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="cases">
+<article class="case card lift"><span class="kind">Volal falešný bankéř</span><span class="amt">téměř 2 mil. Kč</span><p>Muž uvěřil volajícímu, že jeho úspory jsou v ohrožení. Převedl je na „bezpečný účet“.</p><p class="lesson">Banka nikdy nechce, abyste převáděli peníze.</p></article>
+<article class="case card lift"><span class="kind">Radil falešný makléř</span><span class="amt">2,25 mil. Kč</span><p>Senior investoval do „akcií“ známé české firmy. Na investici si dokonce vzal úvěry.</p><p class="lesson">Kdo slibuje jistý zisk, chce vaše peníze.</p></article>
+<article class="case card lift"><span class="kind">Lákaly kryptoměny</span><span class="amt">1,6 mil. Kč</span><p>Žena si vzala úvěr 1,2 milionu. Pak ještě platila poplatky, aby peníze „uvolnila“.</p><p class="lesson">Poplatek za výběr vlastních peněz prozrazuje podvod.</p></article>
+<article class="case card lift"><span class="kind">Psal „americký voják“</span><span class="amt">přes 800 tis. Kč</span><p>Žena posílala peníze muži z internetu, se kterým se nikdy nesetkala.</p><p class="lesson">Neposílejte peníze nikomu, koho znáte jen z internetu.</p></article>
+<article class="case card lift"><span class="kind">Mluvil falešný politik</span><span class="amt">asi 320 tis. Kč</span><p>Muž uvěřil videu, ve kterém politik doporučoval investici. Video vytvořila umělá inteligence.</p><p class="lesson">Známá tvář ve videu nic nedokazuje.</p></article>
+<article class="case card lift"><span class="kind">Přišla SMS „od policie“</span><span class="amt">asi 11 tis. Kč</span><p>SMS hrozila trestním oznámením. Muž klikl na odkaz, zadal kartu a peníze zmizely.</p><p class="lesson">Policie trestní oznámení esemeskou neposílá.</p></article>
+</div>
+<p class="srcnote">Případy převzala osvětová kampaň <a href="https://www.panprokoukl.cz" rel="noopener" target="_blank">Pan Prokoukl</a>, kterou připravil Olomoucký kraj, Policie ČR a E-Bezpečí.</p>
+<div class="next"><p>Víte, jak poznat nepravdivou zprávu?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#dezinformace">Pokračujte dezinformacemi</a></div></div>
+</div>
+</div>
 </section>
-
 <!-- ===================== DEZINFORMACE ===================== -->
-<section class="view" id="dezinformace" aria-labelledby="h-dez">
-  <div class="view-head">
-    <div class="wrap">
-      <a class="back" href="#uvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vraťte se na úvod</a>
-      <div class="head-grid">
-        <div class="txt">
-          <span class="eyebrow">Dezinformace</span>
-          <h1 id="h-dez">Zprávu si ověřte dřív, než ji pošlete dál</h1>
-          <p class="lead">Dezinformace jsou nepravdivé nebo zkreslené zprávy. Často vyvolávají strach nebo vztek, protože takové zprávy lidé sdílejí nejvíc.</p>
-        </div>
-        <img src="obrazky/dezinformace-notebook.jpg" width="1400" height="788" alt="Starší žena u notebooku vyděšeně čte zprávu o katastrofě s výzvami ke sdílení">
-      </div>
-    </div>
-  </div>
-  <div class="view-body">
-    <div class="wrap">
-      <div class="photo-band card lift lift-sm">
-        <img src="obrazky/dezinformace-tablet.jpg" width="1400" height="788" loading="lazy" alt="Starší muž v křesle s nedůvěrou čte na tabletu zprávu o bouři a padajícím grafu">
-        <div class="txt">
-          <h2>Strašidelná zpráva ještě nemusí být pravdivá</h2>
-          <p>Fotka bouře může být několik let stará a graf může být vytržený ze souvislostí. Nedůvěřivý pohled je správná reakce. Než zprávě uvěříte, podívejte se, kdo ji napsal a jestli o ní píšou i jiná média.</p>
-        </div>
-      </div>
-      <div class="sub"><h2>Položte si těchto pět otázek</h2></div>
-      <ul class="checks">
-        <li class="card lift"><strong>Kdo zprávu napsal?</strong><span>Anonymní stránky a řetězové e-maily bývají podezřelé.</span></li>
-        <li class="card lift"><strong>Kdy zpráva vznikla?</strong><span>Staré fotky a články se často vydávají za dnešní.</span></li>
-        <li class="card lift"><strong>Píšou o tom i jinde?</strong><span>Velkou událost najdete v rozhlase, televizi i novinách.</span></li>
-        <li class="card lift"><strong>Co ve mně zpráva vyvolává?</strong><span>Silné emoce jsou přesně to, o co autor stojí.</span></li>
-        <li class="card lift"><strong>Komu sdílení pomůže?</strong><span>Když si nejste jistí, raději zprávu nesdílejte.</span></li>
-      </ul>
-      <div class="next"><p>Chcete si vyzkoušet, co už umíte?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#kviz">Spusťte kvíz</a></div></div>
-    </div>
-  </div>
+<section aria-labelledby="h-dez" class="view" id="dezinformace">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Vraťte se na úvod</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">Dezinformace</span>
+<h1 id="h-dez">Zprávu si ověřte dřív, než ji pošlete dál</h1>
+<p class="lead">Dezinformace jsou nepravdivé nebo zkreslené zprávy. Často vyvolávají strach nebo vztek, protože takové zprávy lidé sdílejí nejvíc.</p>
+</div>
+<img alt="Starší žena u notebooku vyděšeně čte zprávu o katastrofě s výzvami ke sdílení" height="788" src="obrazky/dezinformace-notebook.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="photo-band card lift lift-sm">
+<img alt="Starší muž v křesle s nedůvěrou čte na tabletu zprávu o bouři a padajícím grafu" height="788" loading="lazy" src="obrazky/dezinformace-tablet.jpg" width="1400"/>
+<div class="txt">
+<h2>Strašidelná zpráva ještě nemusí být pravdivá</h2>
+<p>Fotka bouře může být několik let stará a graf může být vytržený ze souvislostí. Nedůvěřivý pohled je správná reakce. Než zprávě uvěříte, podívejte se, kdo ji napsal a jestli o ní píšou i jiná média.</p>
+</div>
+</div>
+<div class="sub"><h2>Položte si těchto pět otázek</h2></div>
+<ul class="checks">
+<li class="card lift"><strong>Kdo zprávu napsal?</strong><span>Anonymní stránky a řetězové e-maily bývají podezřelé.</span></li>
+<li class="card lift"><strong>Kdy zpráva vznikla?</strong><span>Staré fotky a články se často vydávají za dnešní.</span></li>
+<li class="card lift"><strong>Píšou o tom i jinde?</strong><span>Velkou událost najdete v rozhlase, televizi i novinách.</span></li>
+<li class="card lift"><strong>Co ve mně zpráva vyvolává?</strong><span>Silné emoce jsou přesně to, o co autor stojí.</span></li>
+<li class="card lift"><strong>Komu sdílení pomůže?</strong><span>Když si nejste jistí, raději zprávu nesdílejte.</span></li>
+</ul>
+<div class="next"><p>Chcete si vyzkoušet, co už umíte?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn primary" href="#kviz">Spusťte kvíz</a></div></div>
+</div>
+</div>
 </section>
-
 <!-- ===================== KVÍZ ===================== -->
-<section class="view" id="kviz" aria-labelledby="h-kviz">
-  <div class="view-head">
-    <div class="wrap">
-      <a class="back" href="#uvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vraťte se na úvod</a>
-      <div class="head-grid">
-        <div class="txt">
-          <span class="eyebrow">Kvíz</span>
-          <h1 id="h-kviz">Určete, co je podezřelé a co je v pořádku</h1>
-          <p class="lead">Kvíz obsahuje devět situací ze života. U každé se rozhodněte a hned uvidíte vysvětlení.</p>
-        </div>
-        <img src="obrazky/kurz-pro-seniory.jpg" width="1400" height="788" alt="Skupina seniorů s notebooky a tablety poslouchá lektorku, jeden muž se hlásí">
-      </div>
-    </div>
-  </div>
-  <div class="view-body">
-    <div class="wrap">
-      <div class="quiz card" id="quiz" aria-live="polite"><p>Kvíz se právě načítá.</p></div>
-      <div class="next"><p>Co dělat, když už se to stalo?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn orange" href="#pomoc">Zjistěte, jak postupovat</a></div></div>
-    </div>
-  </div>
+<section aria-labelledby="h-kviz" class="view" id="kviz">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Vraťte se na úvod</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">Kvíz</span>
+<h1 id="h-kviz">Určete, co je podezřelé a co je v pořádku</h1>
+<p class="lead">Kvíz obsahuje devět situací ze života. U každé se rozhodněte a hned uvidíte vysvětlení.</p>
+</div>
+<img alt="Skupina seniorů s notebooky a tablety poslouchá lektorku, jeden muž se hlásí" height="788" src="obrazky/kurz-pro-seniory.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div aria-live="polite" class="quiz card" id="quiz"><p>Kvíz se právě načítá.</p></div>
+<div class="next"><p>Co dělat, když už se to stalo?</p><div class="btns"><a class="btn" href="#uvod">Vraťte se na úvod</a><a class="btn orange" href="#pomoc">Zjistěte, jak postupovat</a></div></div>
+</div>
+</div>
 </section>
-
 <!-- ===================== POMOC ===================== -->
-<section class="view" id="pomoc" aria-labelledby="h-pomoc">
-  <div class="view-head">
-    <div class="wrap">
-      <a class="back" href="#uvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Vraťte se na úvod</a>
-      <div class="head-grid">
-        <div class="txt">
-          <span class="eyebrow">Když už se to stalo</span>
-          <h1 id="h-pomoc">Naletěli jste? Jednejte hned a nestyďte se</h1>
-          <p class="lead">Podvodníci jsou profesionálové a napálí i mladé a vzdělané lidi. Čím rychleji začnete jednat, tím větší je šance, že peníze zachráníte.</p>
-        </div>
-        <img src="obrazky/volani-do-banky.jpg" width="1400" height="788" alt="Starší žena v kuchyni klidně telefonuje a drží v ruce platební kartu">
-      </div>
-    </div>
-  </div>
-  <div class="view-body">
-    <div class="wrap">
-      <ol class="steps">
-        <li class="card"><div><strong>Okamžitě zavolejte do své banky.</strong><span>Číslo najdete na zadní straně platební karty. Požádejte o zablokování karty a zastavení platby.</span></div></li>
-        <li class="card"><div><strong>Oznamte to policii.</strong><span>Zavolejte na 158 nebo zajděte na služebnu. Vezměte s sebou telefon se zprávami a výpis z účtu.</span></div></li>
-        <li class="card"><div><strong>Uschovejte si důkazy.</strong><span>Zprávy, e-maily ani historii hovorů nemažte.</span></div></li>
-        <li class="card"><div><strong>Změňte si hesla.</strong><span>Ve WhatsAppu otevřete Nastavení a Propojená zařízení a odpojte vše, co neznáte. Klidně požádejte o pomoc někoho z rodiny.</span></div></li>
-        <li class="card"><div><strong>Požádejte o radu.</strong><span>Pokud si nevíte rady, napište do online poradny <a href="https://www.napisnam.cz" target="_blank" rel="noopener">www.napisnam.cz</a>. Odpoví vám odborníci z projektu E-Bezpečí.</span></div></li>
-        <li class="card"><div><strong>Řekněte to svým blízkým.</strong><span>Nejste v tom sami. Vaše zkušenost může ochránit někoho dalšího.</span></div></li>
-      </ol>
-      <div class="photo-band card lift lift-sm">
-        <img src="obrazky/na-policii.jpg" width="1400" height="788" loading="lazy" alt="Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo, policista si dělá poznámky">
-        <div class="txt">
-          <h2>Policie vás vyslechne a pomůže vám</h2>
-          <p>Na služebně se nemusíte stydět. Policisté podobné případy řeší každý den. Ukažte jim zprávy v telefonu a řekněte, co se stalo. Každé oznámení pomáhá chytit podvodníky.</p>
-        </div>
-      </div>
-      <div class="contacts">
-        <div class="contact card main lift"><span class="what">Zavolejte policii</span><span class="num">158</span><small>Podvod oznamte, i když už je pozdě.</small></div>
-        <div class="contact card lift"><span class="what">Volejte tísňovou linku</span><span class="num">112</span><small>Linka pomáhá, když vám hrozí nebezpečí.</small></div>
-        <div class="contact card lift"><span class="what">Volejte Linku seniorů</span><span class="num">800 200 007</span><small>Linka poradí zdarma, když si nevíte rady.</small></div>
-        <a class="contact card lift poradna" href="https://www.napisnam.cz" target="_blank" rel="noopener"><span class="what">Napište do poradny</span><span class="num small">napisnam.cz</span><small>Odborníci z E-Bezpečí vám poradí.</small></a>
-        <div class="contact card lift"><span class="what">Zavolejte své bance</span><span class="num small">Číslo je na kartě</span><small>Najdete ho na zadní straně platební karty.</small></div>
-      </div>
-      <div class="sub"><h2>Tyto stránky vám poradí víc</h2></div>
-      <div class="links">
-        <a class="card lift" href="https://www.napisnam.cz" target="_blank" rel="noopener"><b>Napiš nám</b><span>Online poradna E-Bezpečí odpoví na vaše dotazy.</span></a>
-        <a class="card lift" href="https://www.panprokoukl.cz" target="_blank" rel="noopener"><b>Pan Prokoukl</b><span>Web přináší rady, komiksy a videa o internetových podvodech.</span></a>
-        <a class="card lift" href="https://ai.e-bezpeci.cz/rizika" target="_blank" rel="noopener"><b>Rizika umělé inteligence</b><span>Web ukazuje falešná videa a klonované hlasy.</span></a>
-        <a class="card lift" href="https://www.e-bezpeci.cz" target="_blank" rel="noopener"><b>E-Bezpečí</b><span>Národní projekt se věnuje prevenci rizik na internetu.</span></a>
-        <a class="card lift" href="https://www.coi.gov.cz" target="_blank" rel="noopener"><b>Česká obchodní inspekce</b><span>Inspekce zveřejňuje seznam rizikových e-shopů.</span></a>
-      </div>
-      <div class="next"><p>Chcete projít další téma?</p><div class="btns"><a class="btn primary" href="#uvod">Vraťte se na úvod</a></div></div>
-    </div>
-  </div>
+<section aria-labelledby="h-pomoc" class="view" id="pomoc">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Vraťte se na úvod</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">Když už se to stalo</span>
+<h1 id="h-pomoc">Naletěli jste? Jednejte hned a nestyďte se</h1>
+<p class="lead">Podvodníci jsou profesionálové a napálí i mladé a vzdělané lidi. Čím rychleji začnete jednat, tím větší je šance, že peníze zachráníte.</p>
+</div>
+<img alt="Starší žena v kuchyni klidně telefonuje a drží v ruce platební kartu" height="788" src="obrazky/volani-do-banky.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<ol class="steps">
+<li class="card"><div><strong>Okamžitě zavolejte do své banky.</strong><span>Číslo najdete na zadní straně platební karty. Požádejte o zablokování karty a zastavení platby.</span></div></li>
+<li class="card"><div><strong>Oznamte to policii.</strong><span>Zavolejte na 158 nebo zajděte na služebnu. Vezměte s sebou telefon se zprávami a výpis z účtu.</span></div></li>
+<li class="card"><div><strong>Uschovejte si důkazy.</strong><span>Zprávy, e-maily ani historii hovorů nemažte.</span></div></li>
+<li class="card"><div><strong>Změňte si hesla.</strong><span>Ve WhatsAppu otevřete Nastavení a Propojená zařízení a odpojte vše, co neznáte. Klidně požádejte o pomoc někoho z rodiny.</span></div></li>
+<li class="card"><div><strong>Požádejte o radu.</strong><span>Pokud si nevíte rady, napište do online poradny <a href="https://www.napisnam.cz" rel="noopener" target="_blank">www.napisnam.cz</a>. Odpoví vám odborníci z projektu E-Bezpečí.</span></div></li>
+<li class="card"><div><strong>Řekněte to svým blízkým.</strong><span>Nejste v tom sami. Vaše zkušenost může ochránit někoho dalšího.</span></div></li>
+</ol>
+<div class="photo-band card lift lift-sm">
+<img alt="Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo, policista si dělá poznámky" height="788" loading="lazy" src="obrazky/na-policii.jpg" width="1400"/>
+<div class="txt">
+<h2>Policie vás vyslechne a pomůže vám</h2>
+<p>Na služebně se nemusíte stydět. Policisté podobné případy řeší každý den. Ukažte jim zprávy v telefonu a řekněte, co se stalo. Každé oznámení pomáhá chytit podvodníky.</p>
+</div>
+</div>
+<div class="contacts">
+<div class="contact card main lift"><span class="what">Zavolejte policii</span><span class="num">158</span><small>Podvod oznamte, i když už je pozdě.</small></div>
+<div class="contact card lift"><span class="what">Volejte tísňovou linku</span><span class="num">112</span><small>Linka pomáhá, když vám hrozí nebezpečí.</small></div>
+<div class="contact card lift"><span class="what">Volejte Linku seniorů</span><span class="num">800 200 007</span><small>Linka poradí zdarma, když si nevíte rady.</small></div>
+<a class="contact card lift poradna" href="https://www.napisnam.cz" rel="noopener" target="_blank"><span class="what">Napište do poradny</span><span class="num small">napisnam.cz</span><small>Odborníci z E-Bezpečí vám poradí.</small></a>
+<div class="contact card lift"><span class="what">Zavolejte své bance</span><span class="num small">Číslo je na kartě</span><small>Najdete ho na zadní straně platební karty.</small></div>
+</div>
+<div class="sub"><h2>Tyto stránky vám poradí víc</h2></div>
+<div class="links">
+<a class="card lift" href="https://www.napisnam.cz" rel="noopener" target="_blank"><b>Napiš nám</b><span>Online poradna E-Bezpečí odpoví na vaše dotazy.</span></a>
+<a class="card lift" href="https://www.panprokoukl.cz" rel="noopener" target="_blank"><b>Pan Prokoukl</b><span>Web přináší rady, komiksy a videa o internetových podvodech.</span></a>
+<a class="card lift" href="https://ai.e-bezpeci.cz/rizika" rel="noopener" target="_blank"><b>Rizika umělé inteligence</b><span>Web ukazuje falešná videa a klonované hlasy.</span></a>
+<a class="card lift" href="https://www.e-bezpeci.cz" rel="noopener" target="_blank"><b>E-Bezpečí</b><span>Národní projekt se věnuje prevenci rizik na internetu.</span></a>
+<a class="card lift" href="https://www.coi.gov.cz" rel="noopener" target="_blank"><b>Česká obchodní inspekce</b><span>Inspekce zveřejňuje seznam rizikových e-shopů.</span></a>
+</div>
+<div class="next"><p>Chcete projít další téma?</p><div class="btns"><a class="btn primary" href="#uvod">Vraťte se na úvod</a></div></div>
+</div>
+</div>
 </section>
-
 </main>
-
 <footer>
-  <div class="wrap">
-    <div>
-      <p><b>E-Bezpečí pro seniory</b> je součástí národního projektu <a href="https://www.e-bezpeci.cz" target="_blank" rel="noopener">E-Bezpečí</a>.</p>
-      <p>Web připravil Institut výzkumu a vzdělávání v oblasti digitálních technologií a kyberbezpečnosti, Pedagogická fakulta Univerzity Palackého v Olomouci, Žižkovo náměstí 5, 779 00 Olomouc. <a href="https://institut.upol.cz/" target="_blank" rel="noopener">institut.upol.cz</a></p>
-    </div>
-    <p class="visits" id="visits" hidden><span class="vnum" id="visitNum">0</span> <span id="visitText">lidí si už web prohlédlo.</span></p>
-    <p class="ver">Verze 1.3.1 · 16. 10. 2026</p>
-    <p>Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.</p>
-  </div>
+<div class="wrap">
+<div>
+<p><b>E-Bezpečí pro seniory</b> je součástí národního projektu <a href="https://www.e-bezpeci.cz" rel="noopener" target="_blank">E-Bezpečí</a>.</p>
+<p>Web připravil Institut výzkumu a vzdělávání v oblasti digitálních technologií a kyberbezpečnosti, Pedagogická fakulta Univerzity Palackého v Olomouci, Žižkovo náměstí 5, 779 00 Olomouc. <a href="https://institut.upol.cz/" rel="noopener" target="_blank">institut.upol.cz</a></p>
+</div>
+<p class="visits" hidden="" id="visits"><span class="vnum" id="visitNum">0</span> <span id="visitText">lidí si už web prohlédlo.</span></p>
+<p class="ver">Verze 1.4.0 · 4. 12. 2026</p>
+<p>Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.</p>
+</div>
 </footer>
 </div>
 </body>
