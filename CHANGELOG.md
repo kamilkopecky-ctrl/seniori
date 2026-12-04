@@ -1,0 +1,35 @@
+# E-Bezpečí pro seniory · historie verzí
+
+Web: https://www.e-bezpeci.cz/seniori
+Připravil: Institut výzkumu a vzdělávání v oblasti digitálních technologií a kyberbezpečnosti, PdF UP Olomouc (projekt E-Bezpečí)
+
+Verze se číslují takto: **hlavní.vedlejší.oprava**
+- hlavní číslo se zvýší při velké přestavbě webu,
+- vedlejší číslo se zvýší při novém obsahu nebo funkci,
+- číslo opravy se zvýší při drobných opravách textů a obrázků.
+
+## 1.0.0 · 15. 10. 2026
+
+První úplná verze webu.
+
+**Struktura**
+- Po načtení se objeví název, podtitul „Pomáháme seniorům chovat se v online světě bezpečně.“ a úvodní slovo.
+- Úvod obsahuje tři kroky a osm dlaždic s tématy. Každé téma se otevírá samostatně.
+- Témata: druhy podvodů (15 triků), ukázky (6), telefonát, umělá inteligence, skutečné případy (6), dezinformace, kvíz (9 otázek), pomoc.
+
+**Obsah**
+- Každý z 15 triků má vlastní ilustraci.
+- Ukázky obsahují dvě skutečné podvodné zprávy (falešná Zásilkovna, falešný zpravodajský web).
+- Téma umělé inteligence obsahuje devět skutečných podvodných videí z ai.e-bezpeci.cz.
+- Skutečné případy převzaté z kampaně Pan Prokoukl.
+
+**Vzhled a funkce**
+- Světlé pozadí, modré dlaždice s oranžovými prvky, každé téma má vlastní barvu.
+- Obsah je vystředěný, jen bezpatková písma, texty jsou celé věty.
+- Přepínač světlého a tmavého režimu, tři velikosti písma.
+- Jemné částice v pozadí, prvky se po najetí myší lehce zvětší.
+- Počítadlo návštěv v patičce (vyžaduje PHP na serveru).
+- Web je responzivní a funguje i na mobilu.
+
+**Soubory**
+- `index.html`, `css/styl.css`, `js/skript.js`, `obrazky/`, `pocitadlo.php`, `data/`
