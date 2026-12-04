@@ -8,6 +8,15 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.5.0 · 4. 12. 2026
+
+**Texty pro korekturu**
+- Zdrojem textů je čitelný soubor `texty.txt` místo `texty.json`.
+- U každého textu je napsané, co je zač: nadpis kapitoly, nadpis, podnadpis, text, tlačítko, rada, příklad podvodu, popis obrázku a podobně.
+- Texty jsou seskupené po kapitolách a kartách (Trik 1, Ukázka 2, Otázka kvízu 3…).
+- Tučné písmo, odkazy a varovné znaky se píšou jednoduchými značkami, bez HTML.
+- Vzhled ani obsah webu se nezměnily.
+
 ## 1.4.0 · 4. 12. 2026
 
 **Texty v samostatném souboru**

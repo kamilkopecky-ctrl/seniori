@@ -1,42 +1,42 @@
 # Jak upravit texty webu
 
-Všechny texty webu E-Bezpečí pro seniory jsou v jednom souboru **`texty.json`**.
+Všechny texty webu E-Bezpečí pro seniory jsou v souboru **`texty.txt`**. Otevřete ho v jakémkoli textovém editoru, třeba v Poznámkovém bloku nebo ve Wordu (uložte ho pak znovu jako prostý text v kódování UTF-8).
 
-## Postup
+## Jak soubor vypadá
 
-1. Otevřete `texty.json` v jakémkoli textovém editoru (například Poznámkový blok, VS Code).
-2. Najděte text, který chcete změnit. Nejrychleji pomocí hledání (Ctrl+F).
-3. Přepište jen text v uvozovkách vpravo od dvojtečky. Název vlevo (například `"004-p"`) neměňte.
-4. Uložte soubor.
-5. Ve složce webu spusťte: `python3 zdroj/sestavit.py`
-6. Na server nahrajte nový `index.html` (a `texty.json`, aby zůstal aktuální).
+```
+=== KAPITOLA 1: DRUHY PODVODŮ ===
 
-## Jak je soubor uspořádaný
+--- Trik 1 ---
 
-Texty jsou rozdělené podle částí webu, ve stejném pořadí, v jakém je čtete na stránce:
+[podvody.007-text] NÁZEV KARTY
+Falešný bankéř chce vaše úspory
 
-| Část v souboru | Co obsahuje |
+[podvody.008-p] TEXT
+Volá „bezpečnostní oddělení banky“. …
+```
+
+- **Řádek v hranatých závorkách** říká, kde text na webu je a co je zač (nadpis, text, tlačítko, příklad…). Ten neměňte.
+- **Pod ním je samotný text.** Ten opravujte. Může pokračovat na více řádcích, texty od sebe odděluje prázdný řádek.
+- Řádky s `===`, `---` a `#` slouží jen k orientaci.
+
+## Značky v textu
+
+| Značka | Význam |
 |---|---|
-| `hlavicka-stranky` | název v záložce prohlížeče a popis pro vyhledávače |
-| `horni-lista` | logo, podtitul, přepínač režimu, velikost písma |
-| `uvod` | přivítání, tři kroky, dlaždice, omyly, rady pro blízké, časté otázky, čísla pomoci |
-| `podvody` | 15 triků podvodníků |
-| `ukazky` | podvodné zprávy a varovné znaky |
-| `telefon` | podvodný telefonát a tajné slovo |
-| `ai` | umělá inteligence a falešná videa |
-| `pripady` | skutečné případy |
-| `dezinformace` | pět otázek k ověření zprávy |
-| `kviz` | úvod ke kvízu |
-| `pomoc` | postup, když se to stalo, kontakty a zdroje |
-| `paticka` | autor webu, verze, poznámka |
-| `kviz-otazky` | otázky kvízu: situace, zpráva, zda jde o podvod (`true` / `false`) a vysvětlení |
-| `skript` | krátké hlášky, které se mění při klikání (tlačítka kvízu, nápověda, počítadlo) |
+| `**slovo**` | tučné písmo |
+| `_slovo_` | barevně odlišené slovo (v názvu webu) |
+| `[text](https://…)` | odkaz: text v závorce je vidět, adresa ne |
+| `[[1: text]]` | varovný znak číslo 1 v ukázce podvodu |
+| `{Od:}` | popisek v hlavičce e-mailu |
+| `{cislo}`, `{celkem}` | sem web sám doplní čísla (jen v hláškách) |
 
 ## Na co si dát pozor
 
-- **Uvozovky uvnitř textu** pište jako české „takto“. Rovná uvozovka `"` soubor rozbije.
-- **Čárky na konci řádků** nechte tak, jak jsou.
-- **Značky v textu** jako `<b>…</b>` (tučně) nebo `<a href="…">…</a>` (odkaz) můžete ponechat, upravit nebo přidat.
-- V textech skriptu jsou zástupné značky ve složených závorkách, například `{cislo}` a `{celkem}`. Ty nechte, doplní se do nich čísla.
+- **PŘÍKLAD** je ukázka podvodné zprávy nebo rozhovoru. Nátlak, vykřičníky a podivné adresy jsou v ní záměrně.
+- **POPIS OBRÁZKU** a **POPIS PRO NEVIDOMÉ** na stránce nejsou vidět, předčítá je čtečka pro nevidomé.
+- U otázek kvízu pište do **SPRÁVNÉ ODPOVĚDI** jen „podvod“, nebo „v pořádku“.
 
-Když v souboru uděláte chybu, sestavovací skript vám napíše, na kterém řádku je.
+## Po korektuře
+
+Ve složce webu spusťte `python3 zdroj/sestavit.py`. Skript ze souboru `texty.txt` a šablony `zdroj/sablona.html` vytvoří nový `index.html`. Když v souboru něco chybí, napíše, na kterém řádku. Pak nahrajte `index.html` na server.
