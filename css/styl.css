@@ -42,8 +42,8 @@
 
   --shadow: 0 1px 2px rgba(20, 36, 59, .06), 0 10px 28px -10px rgba(20, 36, 59, .18);
   --shadow-lg: 0 22px 50px -18px rgba(20, 36, 59, .32);
-  --font-body: "Figtree", "Segoe UI", Verdana, Arial, sans-serif;
-  --font-head: "Plus Jakarta Sans", "Figtree", Verdana, Arial, sans-serif;
+  --font-body: "Inter", "Segoe UI", Verdana, Arial, sans-serif;
+  --font-head: "Space Grotesk", "Inter", Verdana, Arial, sans-serif;
   --radius: 22px;
   font-size: 20px;
   color-scheme: light;
@@ -671,3 +671,8 @@ b, strong { font-weight: 600; }
 .help-strip .nums div { display: grid; gap: 2px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 18px; padding: 14px 22px; min-width: 170px; }
 .help-strip .n { font-family: var(--font-head); font-weight: 700; font-size: 1.8rem; font-variant-numeric: tabular-nums; user-select: all; }
 .help-strip .l { color: #DCE7F7; font-size: .9rem; }
+
+/* Písma podle webu E-Bezpečí (Space Grotesk + Inter) */
+h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; }
+.welcome h1 { font-weight: 700; letter-spacing: -.035em; }
+.tile b, .trick summary, .faq summary, .myth .m { font-weight: 500; }

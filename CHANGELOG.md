@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.2.0 · 16. 10. 2026
+
+**Vzhled**
+- Písma jsou sjednocená s webem E-Bezpečí pro rodiče: nadpisy používají Space Grotesk, text Inter.
+
 ## 1.1.0 · 16. 10. 2026
 
 **Nový obsah v úvodu**
