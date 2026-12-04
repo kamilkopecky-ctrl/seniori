@@ -1,5 +1,17 @@
 # Jak upravit texty webu
 
+## Korektura (nejjednodušší cesta)
+
+1. Pošlete korektorovi soubor **`korektura.txt`**. Obsahuje jen nadpisy (podtržené `===`), podnadpisy (podtržené `---`), texty a ukázky podvodů (řádky začínající `>`).
+2. Korektor opraví text přímo v souboru. Nepřidává ani nemaže odstavce. Ve Wordu ho uloží znovu jako prostý text v kódování UTF-8.
+3. Opravený soubor převezmete příkazem `python3 zdroj/korektura.py prevezmi opraveny-soubor.txt`.
+4. Spusťte `python3 zdroj/sestavit.py` a nahrajte nový `index.html` na server.
+5. Pro další kolo korektury vytvořte nový soubor příkazem `python3 zdroj/korektura.py vytvor`.
+
+Pokud korektor odstavec přidá nebo smaže, skript to vypíše a takovou změnu je potřeba udělat ručně v `texty.txt`.
+
+## Podrobná úprava v texty.txt
+
 Všechny texty webu E-Bezpečí pro seniory jsou v souboru **`texty.txt`**. Otevřete ho v jakémkoli textovém editoru, třeba v Poznámkovém bloku nebo ve Wordu (uložte ho pak znovu jako prostý text v kódování UTF-8).
 
 ## Jak soubor vypadá

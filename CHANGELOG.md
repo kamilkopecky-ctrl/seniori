@@ -8,6 +8,12 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.6.0 · 4. 12. 2026
+
+**Korektura**
+- Nový soubor `korektura.txt` obsahuje jen čistý text webu: nadpisy, podnadpisy, texty a ukázky podvodů (označené znakem >), bez technických značek.
+- Příkaz `python3 zdroj/korektura.py prevezmi SOUBOR` převezme opravy z opraveného souboru zpátky do `texty.txt`. Stejné texty (například tlačítko „Vraťte se na úvod“) se v souboru objeví jen jednou a oprava se propíše na všechna místa.
+
 ## 1.5.0 · 4. 12. 2026
 
 **Texty pro korekturu**
