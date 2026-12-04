@@ -21,7 +21,10 @@
   function syncTheme() {
     var d = isDark();
     themeBtn.setAttribute('aria-pressed', d ? 'true' : 'false');
-    themeLabel.textContent = d ? 'Zapněte světlý režim' : 'Zapněte tmavý režim';
+    var lbl = d ? 'Zapněte světlý režim' : 'Zapněte tmavý režim';
+    themeLabel.textContent = lbl;
+    themeBtn.setAttribute('aria-label', lbl);
+    themeBtn.setAttribute('title', lbl);
   }
   themeBtn.addEventListener('click', function () {
     var next = isDark() ? 'light' : 'dark';

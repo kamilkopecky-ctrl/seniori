@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.3.1 · 16. 10. 2026
+
+**Vzhled**
+- Přepínač světlého a tmavého režimu je jen kulatá ikona (měsíc nebo slunce). Popis se ukáže po najetí myší a čtečky obrazovky ho přečtou.
+
 ## 1.3.0 · 16. 10. 2026
 
 **Nový obsah**

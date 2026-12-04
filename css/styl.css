@@ -683,3 +683,10 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; }
 .hs-note a { color: #FFC58F; }
 a.contact.poradna { text-decoration: none; color: var(--ink); }
 .steps a { color: var(--blue); }
+
+/* Přepínač režimu jen jako ikona */
+.sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.theme-btn { width: 50px; padding: 0; border-radius: 50%; }
+.theme-btn svg { width: 24px; height: 24px; }
+.theme-btn[aria-pressed="true"] { background: var(--b800); border-color: var(--b800); color: #FFD24A; }
+.theme-btn:not([aria-pressed="true"]) { color: var(--b600); }
