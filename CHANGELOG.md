@@ -8,6 +8,20 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.1.0 · 16. 10. 2026
+
+**Nový obsah v úvodu**
+- Blok „Podvodníci spoléhají na pět omylů“ vyvrací nejčastější mylné představy.
+- Blok „Pomozte svým blízkým“ radí dětem a vnoučatům, jak seniorům pomoci.
+- Blok „Na tohle se lidé ptají nejčastěji“ obsahuje pět otázek s rozbalovacími odpověďmi.
+- Pruh „Potřebujete pomoc hned teď?“ ukazuje nejdůležitější telefonní čísla.
+
+**Vzhled**
+- Písmo je jemnější: text používá písmo Figtree a nadpisy mají lehčí řez.
+
+**Opravy**
+- Skryté prvky se už nezobrazují předčasně. Počítadlo návštěv se ukáže až po načtení počtu a u videí jsou nejdřív vidět jen tři.
+
 ## 1.0.0 · 15. 10. 2026
 
 První úplná verze webu.
