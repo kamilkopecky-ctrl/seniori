@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.26.1 · 7. 12. 2026
+- Děda Láďa už není na obrazovce dvakrát: občasná bublina vlevo dole se neukáže, když je děda vidět v obsahu stránky, a zmizí, jakmile se k němu člověk doposouvá.
+
 ## 1.26.0 · 7. 12. 2026
 - U dědy Ládi se objevuje **blikající reproduktor**: po klepnutí děda řekne hlášku, která k danému místu patří (úvod, tři kroky, druhy podvodů, ukázky a jejich nápověda, telefonát, AI, případy, dezinformace, kvíz, slovníček, občasné bubliny). Po přehrání přestane blikat.
 - Nová občasná hláška „Nevíte si rady? Zeptejte se vnoučat. Nebo radši mě.“ s tlačítkem do chatu.

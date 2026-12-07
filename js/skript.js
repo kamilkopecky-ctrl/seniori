@@ -132,12 +132,26 @@
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
   document.addEventListener('keydown', function () { interakce = true; }, { once: true });
+  // je už nějaký děda vidět? (průvodce nebo bublina v obsahu) – pak druhého neukazujeme
+  function dedaNaObrazovce() {
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    return Array.prototype.some.call(document.querySelectorAll('.guide, .deda-say'), function (g) {
+      if (!g.offsetParent && getComputedStyle(g).position !== 'fixed') return false;
+      var r = g.getBoundingClientRect(); return r.height > 0 && r.bottom > 40 && r.top < vh - 40;
+    });
+  }
+  // když se při posouvání objeví děda v obsahu, bublina vlevo dole zmizí
+  window.addEventListener('scroll', function () {
+    var el = document.getElementById('dedaToast');
+    if (el && el.classList.contains('on') && dedaNaObrazovce()) { el.classList.remove('on'); setTimeout(function () { el.remove(); }, 400); }
+  }, { passive: true });
   window.dedaHlaska = function (vynutit) {
     var ted = Date.now();
     if (!vynutit) {
       if (!interakce || hlaskaPocet >= 4 || ted - hlaskaPosledni < 90000 || Math.random() < 0.45) return;
       if (document.body.classList.contains('chat-open')) return;
     }
+    if (dedaNaObrazovce()) return;
     hlaskaPosledni = ted; hlaskaPocet++;
     if (!hlaskyZbyva.length) hlaskyZbyva = HLASKY.slice().sort(function () { return Math.random() - 0.5; });
     var fabEl = document.getElementById('chatFab');
