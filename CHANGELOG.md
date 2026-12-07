@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.14.0 · 7. 12. 2026
+- **Poslechová ukázka telefonátu** v kapitole Telefonát: nahrávka z ElevenLabs (vyzvánění, 7 replik, obsazovací tón), hlas volajícího upravený jako ze sluchátka. Přehrávač ukazuje křivku hlasu: červeně mluví volající, zeleně paní Marie, průběh se vybarvuje. Během přehrávání se zvýrazní věta, která právě zní; klepnutím na větu nebo na křivku se nahrávka přesune na dané místo.
+- Rozhovor má nově 7 vět (přibyla odpověď paní Marie a poslední věta podvodníka), aby odpovídal nahrávce.
+- Soubory: zvuk/telefonat.mp3 a zvuk/telefonat.json (časy replik a křivka). Sestavuje je skript nastroje/telefonat_build.py.
+
 ## 1.13.0 · 7. 12. 2026
 - **Průvodce děda Prokop:** kreslený dědeček (z Google Disku, složka „avatar dědeček“) provází webem. Na úvodu mává a vítá, u tří kroků varuje, v každé kapitole má bublinu s radou v pózu, která k ní sedí (ukazuje, lekne se, telefonuje, čte knihu, sedí u počítače…). Texty bublin jsou v texty.txt v části „PRŮVODCE DĚDA PROKOP“.
 - Děda je také tváří chatbota (tlačítko „Zeptejte se poradce“ i hlavička okna).

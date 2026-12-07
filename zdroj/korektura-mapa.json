@@ -1660,11 +1660,77 @@
  },
  {
   "druh": "priklad",
+  "text": "Paní Marie",
+  "klice": [
+   "telefon.028-span",
+   "telefon.009-span",
+   "telefon.017-span"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "Proboha, Péťo… a co se ti stalo? Jsi v pořádku?",
+  "klice": [
+   "telefon.029-span"
+  ]
+ },
+ {
+  "druh": "priklad",
   "text": "Volající",
   "klice": [
+   "telefon.030-span",
    "telefon.006-span",
    "telefon.011-span",
    "telefon.014-span"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "Ne, babi, počkej, to nejde, já…",
+  "klice": [
+   "telefon.031-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvodník se snaží hovor udržet. Paní Marie se nenechá zviklat a zavěsí. Udělala to správně.",
+  "klice": [
+   "telefon.032-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přehrát hovor",
+  "klice": [
+   "telefon.033-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pozastavit",
+  "klice": [
+   "telefon.034-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Volající (hlas z telefonu)",
+  "klice": [
+   "telefon.035-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Paní Marie",
+  "klice": [
+   "telefon.036-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Klepnutím na větu v rozhovoru ji přehrajete.",
+  "klice": [
+   "telefon.037-span"
   ]
  },
  {
@@ -1679,14 +1745,6 @@
   "text": "Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj může začít vydávat.",
   "klice": [
    "telefon.008-span"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Paní Marie",
-  "klice": [
-   "telefon.009-span",
-   "telefon.017-span"
   ]
  },
  {
@@ -1712,7 +1770,7 @@
  },
  {
   "druh": "priklad",
-  "text": "Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.",
+  "text": "Jsem v pohodě, ale nemám čas. Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.",
   "klice": [
    "telefon.015-span"
   ]
@@ -3765,7 +3823,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.13.0 · 7. 12. 2026",
+  "text": "Verze 1.14.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]

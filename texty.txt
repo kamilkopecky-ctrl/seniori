@@ -1065,6 +1065,36 @@ Poslechněte si, jak takový hovor může znít
 [telefon.027-p] TEXT
 Nahrávka je smyšlená a oba hlasy vytvořila umělá inteligence. I to ukazuje, jak přesvědčivě dnes může znít falešný hlas.
 
+[telefon.028-span] PŘÍKLAD (kdo mluví)
+Paní Marie
+
+[telefon.029-span] PŘÍKLAD (věta z rozhovoru)
+Proboha, Péťo… a co se ti stalo? Jsi v pořádku?
+
+[telefon.030-span] PŘÍKLAD (kdo mluví)
+Volající
+
+[telefon.031-span] PŘÍKLAD (věta z rozhovoru)
+Ne, babi, počkej, to nejde, já…
+
+[telefon.032-span] KOMENTÁŘ K PŘÍKLADU
+Podvodník se snaží hovor udržet. Paní Marie se nenechá zviklat a zavěsí. Udělala to správně.
+
+[telefon.033-span] TLAČÍTKO
+Přehrát hovor
+
+[telefon.034-span] TLAČÍTKO
+Pozastavit
+
+[telefon.035-span] POPISEK
+Volající (hlas z telefonu)
+
+[telefon.036-span] POPISEK
+Paní Marie
+
+[telefon.037-span] POPISEK
+Klepnutím na větu v rozhovoru ji přehrajete.
+
 --- Rozhovor ---
 
 [telefon.006-span] PŘÍKLAD (kdo mluví)
@@ -1095,7 +1125,7 @@ Naléhavý příběh a vysoká částka mohou vyvolat strach. Než cokoli uděl�
 Volající
 
 [telefon.015-span] PŘÍKLAD (věta z rozhovoru)
-Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.
+Jsem v pohodě, ale nemám čas. Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.
 
 [telefon.016-span] KOMENTÁŘ K PŘÍKLADU
 Žádost o tajnost a rychlé předání peněz cizímu člověku jsou důvodem k opatrnosti.
@@ -2163,7 +2193,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.13.0 · 7. 12. 2026
+Verze 1.14.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.

@@ -31,6 +31,7 @@ jobs:
             data/pocitadlo.txt
             data/chat-limity/**
             zdroj/**
+            nastroje/**
             texty.txt
             korektura.txt
             *.md

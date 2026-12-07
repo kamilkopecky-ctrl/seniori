@@ -1323,3 +1323,24 @@ a.u-badge:hover { background: rgba(255,255,255,.25); }
 .chat-ava img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 6%; transform: scale(1.9); transform-origin: 50% 10%; }
 .chat-fab .fab-ava { width: 38px; height: 38px; border-radius: 50%; background: #FFFFFF; overflow: hidden; margin: -6px 0 -6px -8px; flex: none; }
 .chat-fab .fab-ava img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 6%; transform: scale(1.9); transform-origin: 50% 10%; }
+/* Přehrávač telefonátu s křivkou */
+.audio-card { max-width: 860px; }
+.ap { min-width: 0; }
+.ap-row { display: flex; align-items: center; gap: 14px; margin-top: 4px; }
+.ap-play { flex: none; width: 58px; height: 58px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center; color: #FFFFFF; background: linear-gradient(160deg, var(--c3), #0F6E50); box-shadow: 0 10px 20px -10px rgba(15,110,80,.8); transition: transform .2s ease; }
+.ap-play:hover { transform: scale(1.06); }
+.ap-play svg { width: 24px; height: 24px; fill: currentColor; }
+.ap-play .i-pause, .playing .ap-play .i-play { display: none; }
+.playing .ap-play .i-pause { display: block; }
+.ap-wave { flex: 1; min-width: 0; height: 90px; cursor: pointer; background: var(--bg); border-radius: 14px; }
+.ap-time { flex: none; font-variant-numeric: tabular-nums; font-size: .9rem; color: var(--muted); min-width: 5.5em; text-align: right; }
+.ap-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0 0 !important; font-size: .88rem; color: var(--muted); }
+.lg::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.lg.them::before { background: var(--c8); } .lg.you::before { background: var(--c3); }
+.lg-hint { flex-basis: 100%; }
+.call [data-seg] { cursor: pointer; border-radius: 14px; padding: 8px 10px; margin: -8px -10px; transition: background .2s ease, box-shadow .2s ease; }
+.call [data-seg]:hover { background: var(--b50); }
+.call [data-seg].speaking { background: color-mix(in srgb, var(--c2) 14%, var(--surface)); box-shadow: inset 4px 0 0 var(--c2); }
+.call [data-seg].speaking .who::after { content: " 🔊"; }
+:root[data-theme="dark"] .call [data-seg]:hover { background: var(--bg); }
+@media (max-width: 560px) { .ap-time { display: none; } .ap-wave { height: 70px; } }

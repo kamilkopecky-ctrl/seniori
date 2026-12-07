@@ -520,13 +520,29 @@ Poslechněte si, jak takový hovor může znít
 
 Nahrávka je smyšlená a oba hlasy vytvořila umělá inteligence. I to ukazuje, jak přesvědčivě dnes může znít falešný hlas.
 
+> Paní Marie
+
+> Proboha, Péťo… a co se ti stalo? Jsi v pořádku?
+
 > Volající
+
+> Ne, babi, počkej, to nejde, já…
+
+Podvodník se snaží hovor udržet. Paní Marie se nenechá zviklat a zavěsí. Udělala to správně.
+
+Přehrát hovor
+
+Pozastavit
+
+Volající (hlas z telefonu)
+
+Paní Marie
+
+Klepnutím na větu v rozhovoru ji přehrajete.
 
 > Ahoj babi, to jsem já. Hádej kdo.
 
 Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj může začít vydávat.
-
-> Paní Marie
 
 > Péťo? Ty máš nějaký divný hlas.
 
@@ -534,7 +550,7 @@ Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj m
 
 Naléhavý příběh a vysoká částka mohou vyvolat strach. Než cokoli uděláte, ověřte si, kdo vám skutečně volá.
 
-> Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.
+> Jsem v pohodě, ale nemám čas. Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.
 
 Žádost o tajnost a rychlé předání peněz cizímu člověku jsou důvodem k opatrnosti.
 
@@ -1183,7 +1199,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.13.0 · 7. 12. 2026
+Verze 1.14.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 

@@ -481,12 +481,55 @@
     });
   })();
 
-  /* ---------- Nahrávka telefonátu: ukáže se, jen když soubor existuje ---------- */
+  /* ---------- Nahrávka telefonátu s křivkou hlasu ---------- */
   (function () {
     var card = document.getElementById('callAudio');
-    if (!card) return;
-    var a = card.querySelector('audio');
-    a.addEventListener('loadedmetadata', function () { card.hidden = false; });
+    if (!card || !window.fetch) return;
+    var au = document.getElementById('apAudio'), btn = document.getElementById('apPlay'), lbl = document.getElementById('apLabel'),
+        cv = document.getElementById('apWave'), tm = document.getElementById('apTime');
+    var lines = Array.prototype.slice.call(document.querySelectorAll('.call [data-seg]'));
+    var data = null;
+    var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
+    var fmt = function (x) { x = Math.max(0, Math.floor(x)); return Math.floor(x / 60) + ':' + ('0' + x % 60).slice(-2); };
+    var segAt = function (t) { for (var i = 0; i < data.useky.length; i++) if (t >= data.useky[i].od && t < data.useky[i].do) return i; return -1; };
+    var draw = function () {
+      if (!data) return;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight;
+      if (cv.width !== Math.round(w * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+      var c = cv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, w, h);
+      var k = data.krivka, n = k.length, bw = w / n, pos = au.currentTime / data.delka;
+      var col = { volajici: css('--c8') || '#E04148', marie: css('--c3') || '#179E73', ring: css('--muted'), busy: css('--muted') };
+      for (var i = 0; i < n; i++) {
+        var t = (i + .5) / n * data.delka, si = segAt(t), who = si > -1 ? data.useky[si].kdo : 'ring';
+        var v = Math.max(.04, k[i]) * (h / 2 - 2), x = i * bw;
+        c.globalAlpha = (i / n) <= pos ? 1 : .32;
+        c.fillStyle = col[who];
+        c.fillRect(x + bw * .15, h / 2 - v, Math.max(1, bw * .7), v * 2);
+      }
+      c.globalAlpha = 1; c.fillStyle = css('--ink'); c.fillRect(pos * w - 1, 0, 2, h);
+      tm.textContent = fmt(au.currentTime) + ' / ' + fmt(data.delka);
+      var si2 = segAt(au.currentTime);
+      lines.forEach(function (l) { l.classList.toggle('speaking', !au.paused && si2 > -1 && +l.dataset.seg === si2); });
+    };
+    var raf = null;
+    var loop = function () { draw(); raf = au.paused ? null : requestAnimationFrame(loop); };
+    var setBtn = function () { var on = !au.paused; card.classList.toggle('playing', on); lbl.textContent = on ? btn.dataset.pause : btn.dataset.play; btn.setAttribute('aria-label', lbl.textContent); };
+    fetch('zvuk/telefonat.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+      data = d; card.hidden = false; requestAnimationFrame(draw);
+      btn.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
+      au.addEventListener('play', function () { setBtn(); if (!raf) loop(); });
+      au.addEventListener('pause', function () { setBtn(); draw(); });
+      au.addEventListener('ended', function () { setBtn(); draw(); });
+      au.addEventListener('seeked', draw);
+      cv.addEventListener('click', function (e) { var r = cv.getBoundingClientRect(); au.currentTime = (e.clientX - r.left) / r.width * data.delka; if (au.paused) au.play(); });
+      lines.forEach(function (l) {
+        l.tabIndex = 0; l.setAttribute('role', 'button');
+        var go = function () { var sg = data.useky[+l.dataset.seg]; if (sg) { au.currentTime = sg.od; au.play(); } };
+        l.addEventListener('click', go);
+        l.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+      });
+      window.addEventListener('resize', draw);
+    }).catch(function () {});
   })();
 
   /* ---------- Ukázky: záložky a nápověda ---------- */

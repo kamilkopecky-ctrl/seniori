@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>E-Bezpečí pro seniory</title>
-<meta content="1.13.0" name="version"/>
+<meta content="1.14.0" name="version"/>
 <meta content="E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně. Web vás naučí poznat telefonní a internetové podvody, falešná videa a dezinformace." name="description"/>
 <meta content="E-Bezpečí pro seniory" property="og:title"/>
 <meta content="Pomáháme vám pohybovat se na internetu a telefonu bezpečněji." property="og:description"/>
@@ -428,13 +428,19 @@
 <div class="view-body">
 <div class="wrap">
 <aside class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/telefon.png" width="347"/><p class="guide-bubble"><span class="sr">Děda Prokop radí:</span>Když vám někdo volá a chce peníze, nespěchejte. Klidně zavěste a zavolejte zpátky na číslo, které znáte.</p></aside>
-<div class="audio-card card" hidden id="callAudio"><span aria-hidden="true" class="audio-ico"><svg viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><div><b>Poslechněte si, jak takový hovor může znít</b><p>Nahrávka je smyšlená a oba hlasy vytvořila umělá inteligence. I to ukazuje, jak přesvědčivě dnes může znít falešný hlas.</p><audio controls preload="metadata" src="zvuk/telefonat.mp3"></audio></div></div>
+<div class="audio-card card" hidden id="callAudio"><span aria-hidden="true" class="audio-ico"><svg viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><div class="ap"><b>Poslechněte si, jak takový hovor může znít</b><p>Nahrávka je smyšlená a oba hlasy vytvořila umělá inteligence. I to ukazuje, jak přesvědčivě dnes může znít falešný hlas.</p>
+<div class="ap-row"><button class="ap-play" data-pause="Pozastavit" data-play="Přehrát hovor" id="apPlay" type="button"><svg aria-hidden="true" class="i-play" viewbox="0 0 24 24"><path d="M7 4l13 8-13 8z"></path></svg><svg aria-hidden="true" class="i-pause" viewbox="0 0 24 24"><path d="M7 4h4v16H7zM13 4h4v16h-4z"></path></svg><span class="sr" id="apLabel">Přehrát hovor</span></button>
+<canvas aria-hidden="true" class="ap-wave" height="90" id="apWave" width="900"></canvas><span class="ap-time" id="apTime">0:00</span></div>
+<p class="ap-legend"><span class="lg them">Volající (hlas z telefonu)</span><span class="lg you">Paní Marie</span><span class="lg-hint">Klepnutím na větu v rozhovoru ji přehrajete.</span></p>
+<audio id="apAudio" preload="metadata" src="zvuk/telefonat.mp3"></audio></div></div>
 <div class="call card">
-<div class="line them"><span class="who">Volající</span><span>Ahoj babi, to jsem já. Hádej kdo.</span><span class="note">Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj může začít vydávat.</span></div>
-<div class="line you"><span class="who">Paní Marie</span><span>Péťo? Ty máš nějaký divný hlas.</span></div>
-<div class="line them"><span class="who">Volající</span><span>Jsem nachlazený. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.</span><span class="note">Naléhavý příběh a vysoká částka mohou vyvolat strach. Než cokoli uděláte, ověřte si, kdo vám skutečně volá.</span></div>
-<div class="line them"><span class="who">Volající</span><span>Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.</span><span class="note">Žádost o tajnost a rychlé předání peněz cizímu člověku jsou důvodem k opatrnosti.</span></div>
-<div class="line you"><span class="who">Paní Marie</span><span>Péťo, teď zavěsím a zavolám ti zpátky na tvoje číslo.</span><span class="note">Paní Marie hovor ukončí a zavolá vnukovi na jeho obvyklé číslo. Tím si může ověřit, jestli je opravdu v pořádku.</span></div>
+<div data-seg="1" class="line them"><span class="who">Volající</span><span>Ahoj babi, to jsem já. Hádej kdo.</span><span class="note">Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj může začít vydávat.</span></div>
+<div data-seg="2" class="line you"><span class="who">Paní Marie</span><span>Péťo? Ty máš nějaký divný hlas.</span></div>
+<div data-seg="3" class="line them"><span class="who">Volající</span><span>Jsem nachlazený. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.</span><span class="note">Naléhavý příběh a vysoká částka mohou vyvolat strach. Než cokoli uděláte, ověřte si, kdo vám skutečně volá.</span></div>
+<div data-seg="4" class="line you"><span class="who">Paní Marie</span><span>Proboha, Péťo… a co se ti stalo? Jsi v pořádku?</span></div>
+<div data-seg="5" class="line them"><span class="who">Volající</span><span>Jsem v pohodě, ale nemám čas. Prosím, neříkej to mamce. Pošlu pro peníze kamaráda, ještě dnes.</span><span class="note">Žádost o tajnost a rychlé předání peněz cizímu člověku jsou důvodem k opatrnosti.</span></div>
+<div data-seg="6" class="line you"><span class="who">Paní Marie</span><span>Péťo, teď zavěsím a zavolám ti zpátky na tvoje číslo.</span><span class="note">Paní Marie hovor ukončí a zavolá vnukovi na jeho obvyklé číslo. Tím si může ověřit, jestli je opravdu v pořádku.</span></div>
+<div data-seg="7" class="line them"><span class="who">Volající</span><span>Ne, babi, počkej, to nejde, já…</span><span class="note">Podvodník se snaží hovor udržet. Paní Marie se nenechá zviklat a zavěsí. Udělala to správně.</span></div>
 </div>
 <div class="photo-band card lift lift-sm">
 <img alt="Dědeček se směje na balkoně, vnučka mu šeptá do ucha" height="788" loading="lazy" src="obrazky/tajne-slovo.jpg" width="1400"/>
@@ -845,7 +851,7 @@
 <div class="wrap foot-bottom">
 <p class="visits" hidden="" id="visits"><span class="vnum" id="visitNum">0</span> <span id="visitText">lidí si už web prohlédlo.</span></p>
 <p>Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.</p>
-<p class="ver">Verze 1.13.0 · 7. 12. 2026</p>
+<p class="ver">Verze 1.14.0 · 7. 12. 2026</p>
 </div>
 </footer>
 <button aria-controls="chat" aria-expanded="false" class="chat-fab" id="chatFab" type="button"><span aria-hidden="true" class="fab-ava"><img alt="" src="obrazky/dedecek/pratelsky.png"/></span><span>Zeptejte se poradce</span></button>
