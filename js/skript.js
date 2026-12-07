@@ -213,7 +213,8 @@
       else a.removeAttribute('aria-current');
     });
     closeMenu();
-    if (id === 'ai' && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou('umela-inteligence', document.querySelector('#ai .guide')); }, 900);
+    var UVOD_HLAS = { ai: 'umela-inteligence', ukazky: 'ukazky-uvod' };
+    if (UVOD_HLAS[id] && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou(UVOD_HLAS[id], document.querySelector('#' + id + ' .guide')); }, 900);
     else if (id !== 'uvod' && id !== 'kviz' && window.dedaHlaska) setTimeout(function () { window.dedaHlaska(); }, 2500);
     if (target) {
       setTimeout(function () { target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 30);

@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.25.4 · 7. 12. 2026
+- Při prvním vstupu do kapitoly Ukázky děda Láďa řekne „Tyhle zprávy vypadají skoro jako pravé. Zkuste nejdřív sami najít, co na nich nesedí, a pak si zapněte nápovědu.“
+
 ## 1.25.3 · 7. 12. 2026
 - Nová občasná hláška „Zeptejte se mě v četu, rád poradím. Teda… pokud budu vědět odpověď, že jo.“ – v bublině je tlačítko „Zeptat se dědy Ládi“, které otevře chat (když je chat v config.php vypnutý, hláška se nepoužije).
 
