@@ -4,7 +4,7 @@ Web **www.e-bezpeci.cz/seniori** – pomáháme seniorům pohybovat se na intern
 Připravuje Institut výzkumu a vzdělávání v oblasti digitálních technologií a kyberbezpečnosti, PdF UP Olomouc (projekt E-Bezpečí).
 
 ## Nahrávání na web
-Po každém pushi do větve `main` GitHub Actions automaticky nahraje web přes FTP do složky `seniori` (workflow `.github/workflows/deploy.yml`).
+Po každém pushi do větve `main` GitHub Actions automaticky nahraje web přes FTP do kořene FTP účtu (účet ukazuje přímo do složky webu `/seniori`) (workflow `.github/workflows/deploy.yml`).
 Na server se **nenahrává** `config.php` (nastavení a klíč OpenAI jsou jen na serveru), `data/pocitadlo.txt` (počet návštěv) ani pracovní soubory (`zdroj/`, `texty.txt`, `korektura.txt`, `*.md`).
 
 ## Soubory

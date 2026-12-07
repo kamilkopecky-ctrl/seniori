@@ -1,9 +1,9 @@
 name: Nahrání na web (FTP)
-# Po každém pushi do větve main se web nahraje na server do složky seniori.
+# Po každém pushi do větve main se web nahraje přes FTP do kořene FTP účtu (účet ukazuje přímo do složky webu /seniori).
 # Potřebné tajné údaje (Settings → Secrets and variables → Actions):
 #   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
 # Volitelně proměnná FTP_DIR (Settings → Secrets and variables → Actions → Variables),
-# cesta ke složce webu na FTP, např. /www/seniori/  (výchozí: ./seniori/)
+# cesta ke složce webu na FTP (výchozí: ./ = kořen FTP účtu, který už ukazuje do složky seniori)
 on:
   push:
     branches: [main, master]
@@ -21,7 +21,7 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: ${{ vars.FTP_DIR || './seniori/' }}
+          server-dir: ${{ vars.FTP_DIR || './' }}
           # Na server se nenahrává: nastavení s klíčem, počítadlo, pracovní soubory a podklady
           exclude: |
             **/.git*
