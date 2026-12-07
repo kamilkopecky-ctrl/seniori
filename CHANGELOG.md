@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.11.0 · 7. 12. 2026
+- Pozadí úvodu se střídá jako prezentace: šest fotek se každých 7 sekund jemně prolne a pomalu přiblíží. Další fotky se načítají až po načtení stránky; při zapnutém omezení animací v systému zůstane jen první fotka.
+- Oficiální Pan Prokoukl: odznak na kartě na úvodní stránce, celá postava na kartě v kapitole Novinky (obrazky/pan-prokoukl-odznak.png, obrazky/pan-prokoukl.png).
+- Logo Policie ČR u nadpisů novinek a u zdroje každé zprávy (obrazky/logo-policie.png).
+
 ## 1.10.0 · 7. 12. 2026
 Víc kontrastu, víc barev a realistické fotky.
 - Kromě modré a oranžové má web nově další barvy: zelenou, fialovou, zlatou, tyrkysovou, růžovou a červenou. Každá kapitola má svou barvu (dlaždice na úvodu, podtržení v menu, štítek a pruh v záhlaví kapitoly).

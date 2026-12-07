@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>{{hlavicka-stranky.001-titulek}}</title>
-<meta content="1.10.0" name="version"/>
+<meta content="1.11.0" name="version"/>
 <meta content="{{hlavicka-stranky.002-meta}}" name="description"/>
 <meta content="{{hlavicka-stranky.003-meta}}" property="og:title"/>
 <meta content="{{hlavicka-stranky.004-meta}}" property="og:description"/>
@@ -60,7 +60,14 @@
 <!-- ===================== ÚVOD ===================== -->
 <section aria-labelledby="h-uvod" class="view active" id="uvod">
 <div class="hero">
-<img alt="{{uvod.007-obrazek}}" class="hero-bg" height="1200" src="obrazky/hero-pozadi.jpg" width="2400"/>
+<div class="hero-slides" id="heroSlides">
+<img alt="{{uvod.007-obrazek}}" class="hero-bg on" height="1200" src="obrazky/hero-pozadi.jpg" width="2400"/>
+<img alt="" class="hero-bg alt" data-src="obrazky/vitejte.jpg" height="788" width="1400"/>
+<img alt="" class="hero-bg alt" data-src="obrazky/kurz-pro-seniory.jpg" height="788" width="1400"/>
+<img alt="" class="hero-bg alt" data-src="obrazky/tajne-slovo.jpg" height="788" width="1400"/>
+<img alt="" class="hero-bg alt" data-src="obrazky/volani-do-banky.jpg" height="788" width="1400"/>
+<img alt="" class="hero-bg alt" data-src="obrazky/na-policii.jpg" height="788" width="1400"/>
+</div>
 <div aria-hidden="true" class="hero-shade"></div>
 <div class="wrap hero-in">
 <div class="hero-text">
@@ -119,12 +126,12 @@
 <div class="news-band">
 <div class="wrap">
 <div class="news-head">
-<div><h2>{{novinky.015-h2}}</h2><p>{{novinky.016-p}}</p></div>
+<div class="news-title"><img alt="Policie České republiky" class="pol-logo" height="240" loading="lazy" src="obrazky/logo-policie.png" width="240"/><div><h2>{{novinky.015-h2}}</h2><p>{{novinky.016-p}}</p></div></div>
 <a class="btn primary" href="#novinky">{{novinky.017-a}}<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 <div class="news-home">
 <div class="news-list" data-limit="3" data-cela="{{novinky.020-text}}" data-zdroj="{{novinky.018-text}}" data-chyba="{{novinky.008-text}}" data-rada="{{novinky.019-text}}"></div>
-<a class="pp-card" href="https://www.panprokoukl.cz" rel="noopener" target="_blank"><span aria-hidden="true" class="pp-badge"><svg viewbox="0 0 48 48"><circle cx="24" cy="24" r="22" class="pp-bg"></circle><circle cx="17" cy="21" r="6" class="pp-ln"></circle><circle cx="31" cy="21" r="6" class="pp-ln"></circle><path d="M23 21h2M11 21H8M37 21h3" class="pp-ln"></path><path d="M17 33c4 3 10 3 14 0" class="pp-ln"></path><circle cx="17" cy="21" r="2" class="pp-dot"></circle><circle cx="31" cy="21" r="2" class="pp-dot"></circle></svg></span><span><b>{{novinky.010-b}}</b><span>{{novinky.011-text}}</span><span class="pp-go">{{novinky.012-a}}<svg aria-hidden="true" class="ext" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span></span></a>
+<a class="pp-card" href="https://www.panprokoukl.cz" rel="noopener" target="_blank"><img alt="" class="pp-badge" height="320" loading="lazy" src="obrazky/pan-prokoukl-odznak.png" width="320"/><span><b>{{novinky.010-b}}</b><span>{{novinky.011-text}}</span><span class="pp-go">{{novinky.012-a}}<svg aria-hidden="true" class="ext" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span></span></a>
 </div>
 </div>
 </div>
@@ -656,14 +663,14 @@
 <div class="view-body">
 <div class="wrap news-layout">
 <div>
-<h2 class="news-h">{{novinky.006-h2}}</h2>
-<p class="news-upd">{{novinky.007-text}} <span class="news-date"></span></p>
+<div class="news-title"><img alt="Policie České republiky" class="pol-logo" height="240" loading="lazy" src="obrazky/logo-policie.png" width="240"/><div><h2 class="news-h">{{novinky.006-h2}}</h2>
+<p class="news-upd">{{novinky.007-text}} <span class="news-date"></span></p></div></div>
 <div class="news-list" data-limit="0" data-cela="{{novinky.020-text}}" data-zdroj="{{novinky.018-text}}" data-chyba="{{novinky.008-text}}" data-rada="{{novinky.019-text}}"></div>
 <p class="news-more"><a href="https://policie.gov.cz" rel="noopener" target="_blank">{{novinky.009-a}}<svg aria-hidden="true" class="ext" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></a></p>
 </div>
 <aside class="news-side">
 <div class="card news-lesson"><b>{{novinky.013-b}}</b><p>{{novinky.014-text}}</p></div>
-<a class="pp-card" href="https://www.panprokoukl.cz" rel="noopener" target="_blank"><span aria-hidden="true" class="pp-badge"><svg viewbox="0 0 48 48"><circle cx="24" cy="24" r="22" class="pp-bg"></circle><circle cx="17" cy="21" r="6" class="pp-ln"></circle><circle cx="31" cy="21" r="6" class="pp-ln"></circle><path d="M23 21h2M11 21H8M37 21h3" class="pp-ln"></path><path d="M17 33c4 3 10 3 14 0" class="pp-ln"></path><circle cx="17" cy="21" r="2" class="pp-dot"></circle><circle cx="31" cy="21" r="2" class="pp-dot"></circle></svg></span><span><b>{{novinky.010-b}}</b><span>{{novinky.011-text}}</span><span class="pp-go">{{novinky.012-a}}<svg aria-hidden="true" class="ext" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span></span></a>
+<a class="pp-card pp-tall" href="https://www.panprokoukl.cz" rel="noopener" target="_blank"><img alt="" class="pp-figure" height="739" loading="lazy" src="obrazky/pan-prokoukl.png" width="324"/><span><b>{{novinky.010-b}}</b><span>{{novinky.011-text}}</span><span class="pp-go">{{novinky.012-a}}<svg aria-hidden="true" class="ext" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span></span></a>
 </aside>
 </div>
 </div>

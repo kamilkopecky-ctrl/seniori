@@ -119,6 +119,29 @@
   window.addEventListener('hashchange', function () { show(location.hash, true); });
   show(location.hash, false);
 
+  /* ---------- Střídání fotek v pozadí úvodu ---------- */
+  (function () {
+    var box = document.getElementById('heroSlides');
+    if (!box || reduce) return;
+    var imgs = Array.prototype.slice.call(box.querySelectorAll('.hero-bg'));
+    if (imgs.length < 2) return;
+    var i = 0, timer = null;
+    // další fotky se načtou až po načtení stránky
+    window.addEventListener('load', function () {
+      imgs.forEach(function (im) { if (im.dataset.src) { im.src = im.dataset.src; im.removeAttribute('data-src'); } });
+    });
+    var next = function () {
+      var uvod = document.getElementById('uvod');
+      if (document.hidden || (uvod && !uvod.classList.contains('active'))) return;
+      var n = (i + 1) % imgs.length;
+      if (!imgs[n].complete || !imgs[n].naturalWidth) return; // fotka ještě není načtená
+      imgs[i].classList.remove('on');
+      imgs[n].classList.add('on');
+      i = n;
+    };
+    timer = setInterval(next, 7000);
+  })();
+
   /* ---------- Vyhledávání ---------- */
   (function () {
   var form = document.getElementById('hledat');
@@ -304,7 +327,7 @@
               '<h3>' + esc(it.nadpis) + '</h3>' +
               '<p>' + esc(it.text) + '</p>' +
               (it.rada ? '<p class="news-tip"><b>' + esc(list.getAttribute('data-rada')) + '</b> ' + esc(it.rada) + '</p>' : '') +
-              (url ? '<p class="news-src">' + esc(list.getAttribute('data-zdroj')) + ' ' + esc(it.zdroj) + ' · <a href="' + esc(url) + '" rel="noopener" target="_blank">' + esc(list.getAttribute('data-cela')) + '</a></p>' : '') +
+              (url ? '<p class="news-src"><img alt="" class="src-logo" height="20" src="obrazky/logo-policie.png" width="20"> ' + esc(list.getAttribute('data-zdroj')) + ' ' + esc(it.zdroj) + ' · <a href="' + esc(url) + '" rel="noopener" target="_blank">' + esc(list.getAttribute('data-cela')) + '</a></p>' : '') +
               '</article>';
           }).join('');
         });

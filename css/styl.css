@@ -1204,3 +1204,30 @@ body.chat-open .chat-fab { display: none; }
 /* Silnější text v těle stránek */
 .card { border-color: var(--line); }
 body { color: var(--ink); }
+
+/* Pan Prokoukl – oficiální postava */
+.pp-card { grid-template-columns: 88px minmax(0, 1fr); align-items: center; }
+img.pp-badge { width: 88px; height: 88px; display: block; filter: drop-shadow(0 6px 12px rgba(0,0,0,.35)); transition: transform .3s ease; }
+.pp-card:hover img.pp-badge { transform: rotate(-6deg) scale(1.06); }
+.pp-tall { grid-template-columns: 120px minmax(0, 1fr); align-items: end; padding-bottom: 0; overflow: hidden; }
+.pp-tall > span:last-child { padding-bottom: 22px; align-self: center; }
+.pp-figure { width: 120px; height: auto; display: block; margin-top: -10px; filter: drop-shadow(0 8px 14px rgba(0,0,0,.35)); }
+@media (max-width: 1100px) { .pp-tall { grid-template-columns: 110px minmax(0, 1fr); } }
+/* Logo Policie ČR u novinek */
+.news-title { display: flex; align-items: center; gap: 18px; text-align: left; }
+.pol-logo { width: 72px; height: 72px; flex: none; border-radius: 50%; background: #FFFFFF; box-shadow: 0 6px 18px -8px rgba(13,43,82,.5); }
+.news-layout .news-title { margin-bottom: 20px; }
+.news-layout .news-upd { margin-bottom: 0; }
+.news-src { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.src-logo { width: 20px; height: 20px; border-radius: 50%; background: #FFFFFF; }
+/* Pan Prokoukl na úvodu: odznak nahoře */
+.news-home .pp-card { grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 12px; }
+.news-home img.pp-badge { width: 110px; height: 110px; }
+@media (max-width: 1100px) { .news-home .pp-card { grid-template-columns: 110px minmax(0, 1fr); align-items: center; } }
+@media (max-width: 560px) { .pol-logo { width: 56px; height: 56px; } .news-title { gap: 12px; } }
+/* Střídání fotek v pozadí úvodu */
+.hero-slides { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
+.hero-slides .hero-bg { z-index: auto; opacity: 0; transition: opacity 1.8s ease; animation: none; transform: scale(1.02); }
+.hero-slides .hero-bg.on { opacity: 1; animation: heroZoom 9s ease-out both; }
+.hero-slides .hero-bg.alt { object-position: center 35%; }
+@media (prefers-reduced-motion: reduce) { .hero-slides .hero-bg.on { animation: none; } .hero-slides .hero-bg { transition: none; } }
