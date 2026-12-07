@@ -1,0 +1,7 @@
+# Nastavení a pomocné soubory nejsou z webu přístupné
+<FilesMatch "^(config|nastaveni)\.php$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "\.(md|txt)$">
+    Require all denied
+</FilesMatch>

@@ -351,6 +351,13 @@
       document.body.classList.toggle('chat-open', on);
       if (on) setTimeout(function () { input.focus(); }, 50); else fab.focus();
     };
+    // Když je chatbot v config.php vypnutý, tlačítko se schová
+    if (location.protocol !== 'file:') {
+      fetch('chat.php?stav=1', { cache: 'no-store' })
+        .then(function (r) { return (r.headers.get('content-type') || '').indexOf('json') > -1 ? r.json() : null; })
+        .then(function (d) { if (d && d.zapnuto === false) fab.hidden = true; })
+        .catch(function () {});
+    }
     fab.addEventListener('click', function () { open(panel.hidden); });
     closeBtn.addEventListener('click', function () { open(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) open(false); });
@@ -378,7 +385,7 @@
         .catch(function (e) {
           history.pop();
           var k = e && e.kod;
-          done('<p>' + esc(k === 'limit' || k === 'denni-limit' ? t('chat-limit') : (k === 'server' || k === 'nenastaveno') ? t('chat-server') : t('chat-chyba')) + '</p>');
+          done('<p>' + esc(k === 'limit' || k === 'denni-limit' ? t('chat-limit') : (k === 'server' || k === 'nenastaveno' || k === 'vypnuto') ? t('chat-server') : t('chat-chyba')) + '</p>');
         });
     };
     form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });

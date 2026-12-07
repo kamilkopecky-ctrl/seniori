@@ -3,6 +3,9 @@
 // Stejný prohlížeč se během 30 minut započítá jen jednou.
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
+require __DIR__ . '/nastaveni.php';
+$n = ebs_nastaveni();
+if (!$n['pocitadlo_zapnuto']) { echo json_encode(['vypnuto' => true]); exit; }
 
 $soubor = __DIR__ . '/data/pocitadlo.txt';
 if (!is_dir(dirname($soubor))) { @mkdir(dirname($soubor), 0755, true); }
@@ -21,7 +24,7 @@ if (!$jenCist && empty($_COOKIE['ebs_navsteva'])) {
     fwrite($fp, (string) $pocet);
     fflush($fp);
     setcookie('ebs_navsteva', '1', [
-        'expires' => time() + 1800, 'path' => '/', 'samesite' => 'Lax',
+        'expires' => time() + 60 * max(1, (int) $n['pocitadlo_minut']), 'path' => '/', 'samesite' => 'Lax',
         'secure' => !empty($_SERVER['HTTPS']), 'httponly' => true,
     ]);
 }

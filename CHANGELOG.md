@@ -8,9 +8,15 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.9.1 · 7. 12. 2026
+- Veškeré nastavení serveru je v jednom souboru **config.php**: chatbot (zapnutí, klíč OpenAI, model, délka odpovědí, limity dotazů, soubor s pokyny) i počítadlo návštěv (zapnutí, interval). Popis je v NASTAVENI.md.
+- Když je chatbot v config.php vypnutý, tlačítko poradce se na webu neukáže.
+- Nový soubor .htaccess v kořeni: config.php, pomocné soubory a texty (.md, .txt) nejsou z webu přístupné.
+- Zrušen soubor data/chat-nastaveni.vzor.php (nahrazen config.php).
+
 ## 1.9.0 · 7. 12. 2026
 Chatbot a novinky od policie.
-- **Poradce E-Bezpečí:** chatbot s umělou inteligencí (OpenAI) v pravém dolním rohu každé stránky. Odpovídá klidně a srozumitelně jen na témata podvodů a bezpečnosti, nabízí tři úvodní otázky a upozorňuje, ať lidé nepíší PIN, hesla ani čísla karet. Klíč OpenAI je jen na serveru (chat.php + data/chat-nastaveni.php), počet dotazů je omezený. Návod: NASTAVENI-CHATBOTA.md.
+- **Poradce E-Bezpečí:** chatbot s umělou inteligencí (OpenAI) v pravém dolním rohu každé stránky. Odpovídá klidně a srozumitelně jen na témata podvodů a bezpečnosti, nabízí tři úvodní otázky a upozorňuje, ať lidé nepíší PIN, hesla ani čísla karet. Klíč OpenAI je jen na serveru (chat.php + data/chat-nastaveni.php), počet dotazů je omezený. Návod: NASTAVENI.md.
 - **Novinky od policie:** nová kapitola (v menu „Novinky“) a pás se třemi nejnovějšími případy na úvodní stránce. Případy jsou převyprávěné pro seniory, každý má radu policie a odkaz na původní zprávu. Data jsou v souboru novinky.json, který se jednou týdně nahrazuje novým.
 - **Pan Prokoukl radí:** karta s ikonou a odkazem na www.panprokoukl.cz na úvodu i v novinkách.
 - Vyhledávání prohledává i novinky.

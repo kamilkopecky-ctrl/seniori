@@ -1,13 +1,19 @@
 <?php
 // Poradce E-Bezpečí – chatbot pro seniory.
 // Prohlížeč posílá otázky sem, tento skript je předá OpenAI.
-// Klíč OpenAI je jen na serveru v souboru data/chat-nastaveni.php a na stránku se nikdy nedostane.
+// Klíč OpenAI a další nastavení jsou v souboru config.php; na stránku se klíč nikdy nedostane.
 // Konverzace se nikam neukládají.
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
 
 function konec($kod, $data) { http_response_code($kod); echo json_encode($data, JSON_UNESCAPED_UNICODE); exit; }
+
+require __DIR__ . '/nastaveni.php';
+$n = ebs_nastaveni();
+
+// Stav pro stránku: má se tlačítko poradce ukázat?
+if (isset($_GET['stav'])) konec(200, ['zapnuto' => (bool) $n['chat_zapnuto']]);
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') konec(405, ['chyba' => 'metoda']);
 
@@ -16,14 +22,14 @@ $puvod = $_SERVER['HTTP_ORIGIN'] ?? '';
 $host = $_SERVER['HTTP_HOST'] ?? '';
 if ($puvod !== '' && parse_url($puvod, PHP_URL_HOST) !== preg_replace('/:\d+$/', '', $host)) konec(403, ['chyba' => 'puvod']);
 
-$nastaveniSoubor = __DIR__ . '/data/chat-nastaveni.php';
-if (!is_file($nastaveniSoubor)) konec(503, ['chyba' => 'nenastaveno']);
-$n = require $nastaveniSoubor;
-$klic = getenv('OPENAI_API_KEY') ?: ($n['klic'] ?? '');
+if (!$n['chat_zapnuto']) konec(503, ['chyba' => 'vypnuto']);
+$klic = (string) $n['openai_klic'];
 if (!$klic || strpos($klic, 'sk-') !== 0) konec(503, ['chyba' => 'nenastaveno']);
-$model = $n['model'] ?? 'gpt-4o-mini';
-$limit = (int) ($n['dotazu_za_hodinu'] ?? 30);
-$denniLimit = (int) ($n['dotazu_za_den_celkem'] ?? 2000);
+$model = (string) $n['openai_model'];
+$limit = max(1, (int) $n['dotazu_za_hodinu']);
+$denniLimit = max(1, (int) $n['dotazu_za_den_celkem']);
+$maxOtazka = max(100, (int) $n['max_delka_otazky']);
+$pamet = max(2, (int) $n['pamet_zprav']);
 
 // Omezení počtu dotazů: na jednu IP adresu za hodinu a celkem za den (ochrana před zneužitím klíče)
 $slozka = __DIR__ . '/data/chat-limity';
@@ -46,18 +52,18 @@ if ($fp) {
 if (mt_rand(1, 50) === 1) foreach (glob($slozka . '/*.txt') as $f) if (filemtime($f) < $ted - 172800) @unlink($f);
 
 // Zpráva z prohlížeče
-$vstup = json_decode((string) file_get_contents('php://input', false, null, 0, 40000), true);
+$vstup = json_decode((string) file_get_contents('php://input', false, null, 0, 200000), true);
 $zpravy = [];
 if (is_array($vstup['zpravy'] ?? null)) {
-    foreach (array_slice($vstup['zpravy'], -12) as $z) {
+    foreach (array_slice($vstup['zpravy'], -$pamet) as $z) {
         $role = ($z['role'] ?? '') === 'assistant' ? 'assistant' : 'user';
-        $text = trim(mb_substr((string) ($z['text'] ?? ''), 0, 1500));
+        $text = trim(mb_substr((string) ($z['text'] ?? ''), 0, $maxOtazka));
         if ($text !== '') $zpravy[] = ['role' => $role, 'content' => $text];
     }
 }
 if (!$zpravy || end($zpravy)['role'] !== 'user') konec(400, ['chyba' => 'prazdne']);
 
-$pokyny = (string) @file_get_contents(__DIR__ . '/data/chat-pokyny.txt');
+$pokyny = (string) @file_get_contents(__DIR__ . '/' . ltrim((string) $n['pokyny_soubor'], '/'));
 array_unshift($zpravy, ['role' => 'system', 'content' => $pokyny]);
 
 $ch = curl_init('https://api.openai.com/v1/chat/completions');
@@ -69,8 +75,8 @@ curl_setopt_array($ch, [
     CURLOPT_POSTFIELDS => json_encode([
         'model' => $model,
         'messages' => $zpravy,
-        'temperature' => 0.3,
-        'max_tokens' => 600,
+        'temperature' => (float) $n['teplota'],
+        'max_tokens' => max(50, (int) $n['max_delka_odpovedi']),
     ], JSON_UNESCAPED_UNICODE),
 ]);
 $odpoved = curl_exec($ch);
