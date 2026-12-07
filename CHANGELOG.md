@@ -8,6 +8,10 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.20.0 · 7. 12. 2026
+- E-mail od „banky“ je na **tabletu v rukou** (fotka z ChatGPT, displej nahrazen snímkem).
+- Zvýraznění řádku po klepnutí na číslo je přesně ve výšce čísla (u telefonu i tabletu).
+
 ## 1.19.0 · 7. 12. 2026
 - Ukázky SMS, bazaru, „Ahoj mami“, zázračné rady a investic jsou na **telefonu v ruce staršího člověka** (fotka z ChatGPT, displej doplněn o snímek ukázky). Varovná čísla a zvýraznění řádků fungují dál. E-mail zůstává v tabletu.
 

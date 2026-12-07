@@ -613,7 +613,8 @@
     if (box2 && hp) {
       var band = box2.querySelector('.hl-band');
       if (!band) { band = document.createElement('span'); band.className = 'hl-band'; band.setAttribute('aria-hidden', 'true'); box2.appendChild(band); }
-      band.style.top = hp.style.top;
+      var r1 = hp.getBoundingClientRect(), r2 = box2.getBoundingClientRect();
+      band.style.top = ((r1.top + r1.height / 2 - r2.top) / r2.height * 100) + '%';
     }
     say.innerHTML = '<b>' + t('deda-znak', { n: n }) + '</b> ' + li.querySelector('span').innerHTML;
     if (f.tagName === 'MARK') say.closest('.deda-say').scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });

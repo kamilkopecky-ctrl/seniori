@@ -1451,3 +1451,18 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
   -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent 99%); mask-image: linear-gradient(to bottom, #000 86%, transparent 99%); }
 .shot2.is-phone mark.flag { z-index: 3; }
 @media (max-width: 600px) { .shot2.is-phone { --scr: 72%; overflow-x: clip; } }
+
+/* 1.20 – tablet v rukou */
+.shot2.is-desk { --scr: min(700px, 72%); }
+.shot2.is-desk .shot2-in { width: var(--scr); margin: calc(var(--scr) * .104) 0 calc(var(--scr) * .20); }
+.shot2.is-desk .shot2-frame { border: 0; border-radius: 2.6% / 4.4%; box-shadow: none; background: #fff; }
+.shot2.is-desk .shot2-frame img { border-radius: 0; }
+.shot2.is-desk .shot2-frame::before { display: none; }
+.shot2.is-desk img.ruka { position: absolute; z-index: 2; left: -16.93%; top: -17.4%; width: 134%; max-width: none; height: auto; pointer-events: none; }
+.shot2.is-desk mark.flag { z-index: 3; }
+.shot2.is-desk mark.flag.hot { margin-top: 0; }
+@media (max-width: 600px) { .shot2.is-desk { --scr: 80%; overflow-x: clip; } }
+.shot2.is-desk .shot2-in .hl-band { height: 6%; margin-top: -3%; }
+.shot2-in .hl-band, .shot2.is-desk .shot2-in .hl-band { margin-top: 0; transform: translateY(-50%); }
+.shot2.is-phone .shot2-in .hl-band { height: 4.2%; }
+.shot2.is-desk .shot2-in .hl-band { height: 7.5%; }
