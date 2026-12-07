@@ -1598,3 +1598,22 @@ body:not([data-view="ukazky"]) #dedaUkazky { display: none; }
 .eshop-out.info { background: #fff; }
 .eshop-src { margin: 0; font-size: .85rem; color: #C7D7EE; }
 @media (max-width: 900px) { .eshop-wrap { grid-template-columns: 1fr; } .eshop-row { flex-direction: column; } .eshop-row .btn { padding: 14px; justify-content: center; } }
+
+/* 1.32 – nastavení pod ozubeným kolečkem */
+.u-tools { position: relative; }
+.gear-btn { display: inline-flex; align-items: center; gap: 8px; width: auto !important; padding: 0 14px 0 10px !important; border-radius: 999px; font-weight: 700; font-size: .9rem; }
+.gear-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .4s; }
+.gear-btn[aria-expanded="true"] svg { transform: rotate(90deg); }
+.set-panel { position: absolute; right: 0; top: calc(100% + 10px); z-index: 80; width: 330px; padding: 18px; border-radius: 20px; background: var(--surface, #fff); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 24px 50px -18px rgba(13,43,82,.45); display: grid; gap: 14px; text-align: left; }
+.set-panel[hidden] { display: none; }
+.set-h { margin: 0; font-family: var(--font-head); font-size: 1.1rem; font-weight: 700; }
+.set-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.set-l { font-weight: 600; font-size: .98rem; }
+.set-panel .tbtn { color: var(--ink); background: var(--bg, #F2F6FB); border: 1px solid var(--line); }
+.set-panel .tbtn[aria-pressed="true"] { background: #2F6FDB; border-color: #2F6FDB; color: #fff; }
+.set-panel .sizer { display: flex; gap: 6px; }
+.set-panel .theme-btn[aria-pressed="true"] { background: #0F2747; border-color: #0F2747; color: #FFD24A; }
+@media (max-width: 700px) { .gear-l { display: none; } .gear-btn { padding: 0 !important; width: 44px !important; justify-content: center; } .set-panel { width: min(330px, calc(100vw - 24px)); } }
+.set-panel .theme-btn, .set-panel .voice-btn { width: 50px; height: 40px; border-radius: 12px; color: var(--ink); background: var(--bg, #F2F6FB); border: 1px solid var(--line); }
+.set-panel .theme-btn svg { width: 22px; height: 22px; }
+.set-panel .voice-btn[aria-pressed="true"] { background: #2F6FDB; border-color: #2F6FDB; color: #fff; }

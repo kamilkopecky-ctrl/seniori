@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>{{hlavicka-stranky.001-titulek}}</title>
-<meta content="1.31.1" name="version"/>
+<meta content="1.32.0" name="version"/>
 <meta content="{{hlavicka-stranky.002-meta}}" name="description"/>
 <meta content="{{hlavicka-stranky.003-meta}}" property="og:title"/>
 <meta content="{{hlavicka-stranky.004-meta}}" property="og:description"/>
@@ -28,21 +28,24 @@
 <div class="wrap">
 <p class="u-msg"><a class="u-badge" href="https://www.e-bezpeci.cz" rel="noopener" target="_blank">{{horni-lista.011-text}}</a><span class="u-text">{{horni-lista.012-text}}</span><a class="u-link" href="https://www.napisnam.cz" rel="noopener" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg>{{horni-lista.025-a}}</a><a class="u-link u-gl" href="#slovnicek"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path></svg>{{horni-lista.026-a}}</a></p>
 <div class="u-tools">
-<div aria-label="{{horni-lista.006-popis}}" class="sizer" role="group">
-<span>{{horni-lista.007-span}}</span>
+<button aria-controls="setPanel" aria-expanded="false" aria-label="{{horni-lista.028-popis}}" class="tbtn gear-btn" id="gearBtn" title="{{horni-lista.028-popis}}" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="3.2"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg><span class="gear-l">{{horni-lista.029-span}}</span></button>
+<div aria-label="{{horni-lista.028-popis}}" class="set-panel" hidden="" id="setPanel" role="dialog">
+<p class="set-h">{{horni-lista.029-span}}</p>
+<div class="set-row"><span class="set-l">{{horni-lista.007-span}}</span><div aria-label="{{horni-lista.006-popis}}" class="sizer" role="group">
 <button aria-label="{{horni-lista.008-popis}}" aria-pressed="true" class="tbtn" data-size="1" id="size1" type="button">A</button>
 <button aria-label="{{horni-lista.009-popis}}" aria-pressed="false" class="tbtn" data-size="2" id="size2" type="button">A</button>
 <button aria-label="{{horni-lista.010-popis}}" aria-pressed="false" class="tbtn" data-size="3" id="size3" type="button">A</button>
-</div>
-<button aria-label="{{horni-lista.027-popis}}" aria-pressed="true" class="tbtn voice-btn" id="voiceBtn" title="{{horni-lista.027-popis}}" type="button">
+</div></div>
+<div class="set-row"><span class="set-l">{{horni-lista.030-span}}</span><button aria-label="{{horni-lista.027-popis}}" aria-pressed="true" class="tbtn voice-btn" id="voiceBtn" title="{{horni-lista.027-popis}}" type="button">
 <svg aria-hidden="true" class="i-on" viewbox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg>
 <svg aria-hidden="true" class="i-off" viewbox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M16 9.5l5 5M21 9.5l-5 5"></path></svg>
-</button>
-<button aria-label="{{horni-lista.004-popis}}" aria-pressed="false" class="tbtn theme-btn" id="themeBtn" title="{{horni-lista.003-popis}}" type="button">
+</button></div>
+<div class="set-row"><span class="set-l">{{horni-lista.031-span}}</span><button aria-label="{{horni-lista.004-popis}}" aria-pressed="false" class="tbtn theme-btn" id="themeBtn" title="{{horni-lista.003-popis}}" type="button">
 <svg aria-hidden="true" class="i-moon" viewbox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
 <svg aria-hidden="true" class="i-sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg>
 <span class="sr" id="themeLabel">{{horni-lista.005-span}}</span>
-</button>
+</button></div>
+</div>
 </div>
 </div>
 </div>

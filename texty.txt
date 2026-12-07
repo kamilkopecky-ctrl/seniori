@@ -119,6 +119,18 @@ Slovníček pojmů
 [horni-lista.027-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Vypnout hlas dědy Ládi
 
+[horni-lista.028-popis] POPIS PRO NEVIDOMÉ (ozubené kolečko)
+Nastavení: velikost písma, hlas dědy, tmavý režim
+
+[horni-lista.029-span] NADPIS / TEXT U KOLEČKA
+Nastavení
+
+[horni-lista.030-span] POPISEK (nastavení)
+Hlas dědy Ládi
+
+[horni-lista.031-span] POPISEK (nastavení)
+Tmavý režim
+
 [horni-lista.021-a] TLAČÍTKO
 Potřebuji pomoc
 
@@ -2269,7 +2281,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.31.1 · 7. 12. 2026
+Verze 1.32.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.

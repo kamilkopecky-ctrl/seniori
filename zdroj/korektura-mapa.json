@@ -3923,6 +3923,27 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Nastavení",
+  "klice": [
+   "horni-lista.029-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hlas dědy Ládi",
+  "klice": [
+   "horni-lista.030-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tmavý režim",
+  "klice": [
+   "horni-lista.031-span"
+  ]
+ },
+ {
   "druh": "pevny",
   "text": "Patička webu",
   "klice": []
@@ -3951,7 +3972,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.31.1 · 7. 12. 2026",
+  "text": "Verze 1.32.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4989,6 +5010,13 @@
   "klice": [
    "horni-lista.027-popis",
    "skript.hlas-vypnout"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nastavení: velikost písma, hlas dědy, tmavý režim",
+  "klice": [
+   "horni-lista.028-popis"
   ]
  },
  {

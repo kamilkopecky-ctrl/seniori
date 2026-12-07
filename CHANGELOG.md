@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.32.0 · 7. 12. 2026
+- Velikost písma, hlas dědy a tmavý režim jsou schované pod **ozubeným kolečkem „Nastavení“** vpravo nahoře.
+
 ## 1.31.1 · 7. 12. 2026
 - Odběr novinek zatím bez potvrzovacího e-mailu (volba odber_potvrzovat v config.php, výchozí vypnuto); po přihlášení se ukáže „Děkujeme, adresu jsme si zapsali.“
 

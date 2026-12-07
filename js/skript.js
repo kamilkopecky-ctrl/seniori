@@ -260,6 +260,15 @@
     });
   })();
 
+  /* ---------- Ozubené kolečko s nastavením ---------- */
+  (function () {
+    var g = document.getElementById('gearBtn'), pnl = document.getElementById('setPanel'); if (!g || !pnl) return;
+    var otevri = function (on) { pnl.hidden = !on; g.setAttribute('aria-expanded', on ? 'true' : 'false'); };
+    g.addEventListener('click', function (e) { e.stopPropagation(); otevri(pnl.hidden); });
+    document.addEventListener('click', function (e) { if (!pnl.hidden && !pnl.contains(e.target) && e.target !== g) otevri(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pnl.hidden) { otevri(false); g.focus(); } });
+  })();
+
   /* ---------- Horní menu ---------- */
   var topbar = document.getElementById('topbar');
   var menuBtn = document.getElementById('menuBtn');

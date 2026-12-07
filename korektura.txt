@@ -1228,6 +1228,12 @@ Online poradna napisnam.cz
 
 Slovníček pojmů
 
+Nastavení
+
+Hlas dědy Ládi
+
+Tmavý režim
+
 
 PATIČKA WEBU
 ============
@@ -1238,7 +1244,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.31.1 · 7. 12. 2026
+Verze 1.32.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1540,6 +1546,8 @@ Použijte největší písmo
 Hlavní menu
 
 Vypnout hlas dědy Ládi
+
+Nastavení: velikost písma, hlas dědy, tmavý režim
 
 Otevřít menu
 
