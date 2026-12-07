@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.28.3 · 7. 12. 2026
+- Děda se slovníčkem („Nerozumíte nějakému slovu?“) se omylem zobrazoval v Potřebuji pomoc. Teď je ve Slovníčku nad vyhledávacím políčkem.
+
 ## 1.28.2 · 7. 12. 2026
 - Při prvním vstupu do kapitoly děda Láďa říká přesně to, co má v bublině (dřív u některých kapitol jinou hlášku). Hlášky o AI, případech a dezinformacích se přesunuly mezi občasné.
 - Mapa podvodů: pulzující kruh je přesně kolem svého bodu (dřív „odlétal“ ke středu mapy).
