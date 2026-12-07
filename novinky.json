@@ -130,6 +130,23 @@
      "lon": 17.2046
     }
    ]
+  },
+  {
+   "datum": "2026-06-10",
+   "kraj": "Olomoucký kraj",
+   "stitek": "Falešný bankéř",
+   "nadpis": "Bankovní úřednice zbystřila, za kurýrem „sklapla klec“",
+   "text": "83leté ženě z Olomouce volal falešný bankovní úředník, že má investiční účet s velkými úsporami. Část peněz prý má převést na svůj účet a zbytek znovu investovat. Pak ji navedl, ať vybere 100 000 Kč a předá je kurýrovi, který řekne heslo. Pracovnice banky si výběru všimla a zavolala policii. Kurýra policisté zadrželi krátce poté, co si peníze převzal. Hrozí mu 1 až 5 let vězení.",
+   "rada": "Skutečný bankéř vás nikdy nepošle vybírat hotovost a předávat ji kurýrovi, ani s „tajným heslem“. Hovor ukončete a zavolejte do banky na číslo, které sami znáte.",
+   "zdroj": "Policie ČR – Olomoucký kraj",
+   "odkaz": "https://policie.gov.cz/olomoucky-kraj/za-kuryrem-sklapla-klec",
+   "mista": [
+    {
+     "nazev": "Olomouc",
+     "lat": 49.5938,
+     "lon": 17.2509
+    }
+   ]
   }
  ]
 }
