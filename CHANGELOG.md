@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.27.4 · 7. 12. 2026
+- Lupa už nezmizí, když se myší najede na označené místo nebo varovné číslo ve zprávě.
+
 ## 1.27.3 · 7. 12. 2026
 - Kvíz: „Výborně, na tohle jste nenaletěli!“ místo slova „prokoukli“ (nepoužívat kvůli záměně s Panem Prokouklem). Hláška o třech krocích říká „v esemesce“.
 

@@ -110,11 +110,10 @@
       function uvnitr(cx, cy) { var ri = img.getBoundingClientRect(); return cx >= ri.left && cx <= ri.right && cy >= ri.top && cy <= ri.bottom; }
       box.addEventListener('pointermove', function (e) {
         if (e.pointerType === 'touch') return;
-        if (e.target.closest('mark')) { skryj(); return; }
         if (uvnitr(e.clientX, e.clientY)) ukaz(e.clientX, e.clientY, false); else skryj();
       });
       box.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'touch') skryj(); });
-      box.addEventListener('touchstart', function (e) { var p = e.touches[0]; if (e.target.closest('mark') || !uvnitr(p.clientX, p.clientY)) return; ukaz(p.clientX, p.clientY, true); }, { passive: true });
+      box.addEventListener('touchstart', function (e) { var p = e.touches[0]; if (e.target.closest('mark.side') || !uvnitr(p.clientX, p.clientY)) return; ukaz(p.clientX, p.clientY, true); }, { passive: true });
       box.addEventListener('touchmove', function (e) { var p = e.touches[0]; if (!lens.classList.contains('on')) return; e.preventDefault(); ukaz(p.clientX, p.clientY, true); }, { passive: false });
       box.addEventListener('touchend', function () { setTimeout(skryj, 900); });
       // po výběru varovného čísla ukáže lupu na jeho řádku
