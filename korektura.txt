@@ -1053,6 +1053,8 @@ Vishing (podvodný telefonát)
 
 Podvod po telefonu. Volající se vydává za bankéře, policistu nebo úředníka a tlačí vás k rychlé akci.
 
+Poslechněte si mě
+
 Dobrý den, já jsem děda Láďa. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.
 
 Tyhle tři kroky si zapamatujte. Fungují skoro na každý podvod, ať přijde po telefonu, v SMS nebo e-mailem.
@@ -1197,7 +1199,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.17.0 · 7. 12. 2026
+Verze 1.18.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1406,6 +1408,8 @@ Použijte největší písmo
 
 Hlavní menu
 
+Vypnout hlas dědy Ládi
+
 Otevřít menu
 
 Hledat na webu
@@ -1415,5 +1419,7 @@ Zavřít menu
 Vy:
 
 Poradce:
+
+Zapnout hlas dědy Ládi
 
 Zapněte světlý režim

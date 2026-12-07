@@ -8,6 +8,10 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.18.0 · 7. 12. 2026
+- **Děda Láďa mluví** (nahrané hlášky, hrají jen po kliknutí): při prvním otevření chatu „Nazdárek, s čím bych vám mohl pomoct?“, při první zapnuté nápovědě v ukázkách „Prevítů je plný internet“, po povedeném kvízu „Nás nenachytáte“ a na úvodu tlačítko „Poslechněte si mě“ („Se mnou se nudit nebudete“). Děda se při mluvení pohupuje.
+- V horní liště je tlačítko pro vypnutí a zapnutí hlasu dědy (prohlížeč si volbu pamatuje).
+
 ## 1.17.0 · 7. 12. 2026
 - Ukázky zpráv vypadají jako skutečný telefon (výřez s kamerou, kovový rámeček, boční tlačítka, spodní lišta) a e-mail jako tablet (tenký rámeček s kamerou) místo obyčejného rámečku.
 

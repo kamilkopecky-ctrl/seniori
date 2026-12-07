@@ -3356,6 +3356,13 @@
  },
  {
   "druh": "text",
+  "text": "Poslechněte si mě",
+  "klice": [
+   "pruvodce.014-span"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Dobrý den, já jsem děda Láďa. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.",
   "klice": [
    "pruvodce.002-p"
@@ -3811,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.17.0 · 7. 12. 2026",
+  "text": "Verze 1.18.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4519,6 +4526,14 @@
  },
  {
   "druh": "text",
+  "text": "Vypnout hlas dědy Ládi",
+  "klice": [
+   "horni-lista.027-popis",
+   "skript.hlas-vypnout"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Otevřít menu",
   "klice": [
    "horni-lista.022-span",
@@ -4551,6 +4566,13 @@
   "text": "Poradce:",
   "klice": [
    "skript.chat-on"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zapnout hlas dědy Ládi",
+  "klice": [
+   "skript.hlas-zapnout"
   ]
  },
  {

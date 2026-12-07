@@ -1424,3 +1424,18 @@ mark.flag.hot { width: 28px; height: 28px; margin: -14px 0 0 -14px; line-height:
   .shot2.is-phone .shot2-frame::before { height: 18px; top: 6px; }
   .shot2.is-desk .shot2-frame { border-width: 9px; border-radius: 20px; }
 }
+
+/* 1.18 – hlas dědy Ládi */
+.voice-btn { width: 50px; padding: 0; border-radius: 50%; }
+.voice-btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.voice-btn svg path:first-child { fill: currentColor; }
+.voice-btn .i-off { display: none; }
+.voice-btn[aria-pressed="false"] .i-on { display: none; }
+.voice-btn[aria-pressed="false"] .i-off { display: block; }
+.deda-play { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; padding: 7px 14px 7px 10px; border: 2px solid var(--c2); border-radius: 999px; background: transparent; color: inherit; font: inherit; font-size: .95rem; font-weight: 700; cursor: pointer; }
+.deda-play svg { width: 18px; height: 18px; fill: var(--c2); }
+.deda-play:hover, .deda-play:focus-visible { background: var(--c2); color: #fff; }
+.deda-play:hover svg, .deda-play:focus-visible svg { fill: #fff; }
+img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-origin: 50% 100%; }
+@keyframes dedaMluvi { from { transform: rotate(-1.5deg) scale(1); } to { transform: rotate(1.5deg) scale(1.02); } }
+@media (prefers-reduced-motion: reduce) { img.mluvi { animation: none; } }

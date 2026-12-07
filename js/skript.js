@@ -42,6 +42,42 @@
   });
   syncTheme();
 
+
+  /* ---------- Hlas dědy Ládi (krátké hlášky, jen po kliknutí, dá se vypnout) ---------- */
+  var voiceBtn = document.getElementById('voiceBtn');
+  var hlasZap = true; try { hlasZap = localStorage.getItem('hlas-dedy') !== 'off'; } catch (e) {}
+  var hlasAudio = null;
+  function syncVoice() {
+    if (!voiceBtn) return;
+    voiceBtn.setAttribute('aria-pressed', hlasZap ? 'true' : 'false');
+    var lbl = hlasZap ? t('hlas-vypnout') : t('hlas-zapnout');
+    voiceBtn.setAttribute('aria-label', lbl); voiceBtn.setAttribute('title', lbl);
+  }
+  window.dedaHlas = function (jmeno, el, vzdy) {
+    if (!hlasZap && !vzdy) return;
+    try {
+      if (hlasAudio) { hlasAudio.pause(); }
+      hlasAudio = new Audio('zvuk/deda/' + jmeno + '.mp3');
+      var img = el && (el.querySelector ? el.querySelector('img') : null);
+      if (img) { img.classList.add('mluvi'); hlasAudio.onended = hlasAudio.onpause = function () { img.classList.remove('mluvi'); }; }
+      var pr = hlasAudio.play(); if (pr && pr.catch) pr.catch(function () {});
+    } catch (e) {}
+  };
+  window.dedaHlasJednou = function (jmeno, el) {
+    var k = 'hlas-' + jmeno; try { if (sessionStorage.getItem(k)) return; sessionStorage.setItem(k, '1'); } catch (e) {}
+    window.dedaHlas(jmeno, el);
+  };
+  if (voiceBtn) voiceBtn.addEventListener('click', function () {
+    hlasZap = !hlasZap; try { localStorage.setItem('hlas-dedy', hlasZap ? 'on' : 'off'); } catch (e) {}
+    if (!hlasZap && hlasAudio) hlasAudio.pause();
+    syncVoice();
+  });
+  syncVoice();
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.deda-play');
+    if (b) window.dedaHlas(b.dataset.hlas, b.closest('.guide') || b, true);
+  });
+
   /* ---------- Horní menu ---------- */
   var topbar = document.getElementById('topbar');
   var menuBtn = document.getElementById('menuBtn');
@@ -421,6 +457,7 @@
       fab.setAttribute('aria-expanded', on ? 'true' : 'false');
       document.body.classList.toggle('chat-open', on);
       if (on) setTimeout(function () { input.focus(); }, 50); else fab.focus();
+      if (on && window.dedaHlasJednou) window.dedaHlasJednou('nazdarek', panel.querySelector('.chat-ava') || panel);
     };
     // Když je chatbot v config.php vypnutý, tlačítko se schová
     if (location.protocol !== 'file:') {
@@ -553,7 +590,8 @@
       ex.querySelectorAll('.flags li.on, mark.hot.on').forEach(function (l) { l.classList.remove('on'); });
       if (on) {
         var w = document.createElement('div'); w.innerHTML = deda('ukazuje', t('deda-napoveda'), 'hint');
-        host.insertBefore(w.firstChild, host.querySelector('.flags') || host.firstChild);
+        var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.flags') || host.firstChild);
+        if (window.dedaHlasJednou) window.dedaHlasJednou('previtu-je-plny-internet', bub);
       }
     });
   });
@@ -626,6 +664,7 @@
         deda(ok === Q.length ? 'mava' : ok >= Q.length - 2 ? 'pratelsky' : 'kniha', t(ok === Q.length ? 'deda-konec-vse' : ok >= Q.length - 2 ? 'deda-konec-dobre' : 'deda-konec-slabsi'), 'big') +
         '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + msg + '</p>' +
         '<button class="btn primary" type="button" id="qagain">' + t('kviz-znovu') + '</button></div>';
+      if (ok >= Q.length - 2 && window.dedaHlas) window.dedaHlas('nas-nenachytate', box.querySelector('.deda-say'));
       document.getElementById('qagain').onclick = function () { i = 0; results = []; render(); };
       return;
     }
