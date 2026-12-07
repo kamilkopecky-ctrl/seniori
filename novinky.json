@@ -98,6 +98,23 @@
    ]
   },
   {
+   "datum": "2026-10-02",
+   "kraj": "Královéhradecký kraj",
+   "stitek": "Zneužitá důvěra",
+   "nadpis": "Dva muži zneužili osamělého a nemocného seniora, škoda téměř 5 milionů",
+   "text": "Dva muži ve věku 50 a 57 let si na Náchodsku získali důvěru 78letého osamělého a vážně nemocného muže. Nechali si od něj podepsat plnou moc k právním a finančním záležitostem a převedli na sebe několik nemovitostí a družstevní byt, škoda je nejméně 4,8 milionu korun. Jeden z nich navíc používal jeho platební kartu, prý na nákupy, a vybral z ní přes 110 tisíc korun. Na podezřelé okolnosti upozornili pracovníci domova pro seniory a policie majetek zajistila.",
+   "rada": "Zbystřete, když se kolem staršího člověka náhle objeví lidé, kteří se snaží získat jeho důvěru, a chtějí plné moci, přepisy majetku nebo platební kartu. Při podezření se obraťte na policii.",
+   "zdroj": "Policie ČR – Královéhradecký kraj",
+   "odkaz": "https://policie.gov.cz/kralovehradecky-kraj/zneuzili-duveru-osamelost-i-zdravotni-stav-seniora",
+   "mista": [
+    {
+     "nazev": "Náchodsko",
+     "lat": 50.4167,
+     "lon": 16.1629
+    }
+   ]
+  },
+  {
    "datum": "2026-08-27",
    "kraj": "Olomoucký kraj",
    "stitek": "Falešná investice",
