@@ -10,6 +10,7 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 
 ## 1.15.1 · 7. 12. 2026
 - Průvodce se jmenuje **děda Láďa** (dříve Prokop, což se pletlo s Panem Prokouklem). Je zároveň chatbotem: tlačítko „Zeptejte se dědy Ládi“, v okně „Děda Láďa – Poradce E-Bezpečí · odpovídá umělá inteligence“. Pokyny pro chatbota (data/chat-pokyny.txt): mluví jako vlídný dědeček a na přímou otázku vždy přizná, že je umělá inteligence.
+- Děda Láďa s pytlem peněz v kapitole Případy.
 - Telefonát: nová nahrávka s přemluvenými replikami volajícího, přesné časy replik; v textu rozhovoru „Já jsem nachlazenej.“ podle nahrávky.
 
 ## 1.15.0 · 7. 12. 2026
