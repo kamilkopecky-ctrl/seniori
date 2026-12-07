@@ -127,7 +127,7 @@
 
 
   /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
-  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms']];
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat']];
   var hlaskyZbyva = [];
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
@@ -140,14 +140,19 @@
     }
     hlaskaPosledni = ted; hlaskaPocet++;
     if (!hlaskyZbyva.length) hlaskyZbyva = HLASKY.slice().sort(function () { return Math.random() - 0.5; });
+    var fabEl = document.getElementById('chatFab');
+    if (!fabEl || fabEl.hidden) hlaskyZbyva = hlaskyZbyva.filter(function (x) { return x[2] !== 'chat'; });
+    if (!hlaskyZbyva.length) return;
     var h = hlaskyZbyva.pop();
     var old = document.getElementById('dedaToast'); if (old) old.remove();
     var el = document.createElement('div'); el.id = 'dedaToast'; el.className = 'deda-toast'; el.setAttribute('role', 'status');
-    el.innerHTML = '<img alt="" src="obrazky/dedecek/pratelsky.png"><p><b>' + t('hlaska-kdo') + '</b> ' + t(h[1]) + '<button type="button" aria-label="' + t('hlaska-zavrit') + '">×</button></p>';
+    el.innerHTML = '<img alt="" src="obrazky/dedecek/pratelsky.png"><p><b>' + t('hlaska-kdo') + '</b> ' + t(h[1]) + (h[2] === 'chat' ? '<span class="toast-akce"><a class="btn primary" href="#" data-otevri-chat>' + t('hlaska-chat-btn') + '</a></span>' : '') + '<button type="button" class="toast-x" aria-label="' + t('hlaska-zavrit') + '">×</button></p>';
     document.body.appendChild(el);
     requestAnimationFrame(function () { el.classList.add('on'); });
     var pryc = function () { el.classList.remove('on'); setTimeout(function () { el.remove(); }, 400); };
-    el.querySelector('button').onclick = pryc; setTimeout(pryc, 7000);
+    el.querySelector('.toast-x').onclick = pryc; setTimeout(pryc, h[2] === 'chat' ? 11000 : 7000);
+    var oc = el.querySelector('[data-otevri-chat]');
+    if (oc) oc.onclick = function (e) { e.preventDefault(); pryc(); if (fabEl) fabEl.click(); };
     if (window.dedaHlas) window.dedaHlas(h[0], el);
   };
 

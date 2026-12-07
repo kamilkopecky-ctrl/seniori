@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.25.3 · 7. 12. 2026
+- Nová občasná hláška „Zeptejte se mě v četu, rád poradím. Teda… pokud budu vědět odpověď, že jo.“ – v bublině je tlačítko „Zeptat se dědy Ládi“, které otevře chat (když je chat v config.php vypnutý, hláška se nepoužije).
+
 ## 1.25.2 · 7. 12. 2026
 - Nová hláška „Neklikejte na odkazy v esemeskách. Kdo ví, jaký bordel byste si natáhli do mobilu.“ – zazní u ukázky SMS a je i mezi občasnými. „Prevítů je plný internet“ se přesunulo k ukázce se zázračnou radou.
 

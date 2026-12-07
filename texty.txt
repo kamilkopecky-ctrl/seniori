@@ -2202,7 +2202,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.25.2 · 7. 12. 2026
+Verze 1.25.3 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2454,6 +2454,12 @@ Nejdřív prostě zavěste a pak zavolejte zpátky.
 
 [skript.hlaska-sms] DĚDA LÁĎA – občasná hláška (zvuk neklikejte-v-sms)
 Neklikejte na odkazy v esemeskách. Kdo ví, jaký bordel byste si natáhli do mobilu.
+
+[skript.hlaska-chat] DĚDA LÁĎA – občasná hláška (zvuk zeptejte-se-v-chatu)
+Zeptejte se mě v četu, rád poradím. Teda… pokud budu vědět odpověď, že jo.
+
+[skript.hlaska-chat-btn] TLAČÍTKO v bublině (otevře chat)
+Zeptat se dědy Ládi
 
 [skript.hlaska-zavrit] POPIS PRO NEVIDOMÉ (zavření bubliny dědy)
 Zavřít bublinu

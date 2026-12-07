@@ -3818,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.25.2 · 7. 12. 2026",
+  "text": "Verze 1.25.3 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4001,6 +4001,20 @@
   "text": "Neklikejte na odkazy v esemeskách. Kdo ví, jaký bordel byste si natáhli do mobilu.",
   "klice": [
    "skript.hlaska-sms"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zeptejte se mě v četu, rád poradím. Teda… pokud budu vědět odpověď, že jo.",
+  "klice": [
+   "skript.hlaska-chat"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zeptat se dědy Ládi",
+  "klice": [
+   "skript.hlaska-chat-btn"
   ]
  },
  {
