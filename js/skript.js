@@ -127,7 +127,7 @@
 
 
   /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
-  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat']];
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat']];
   var hlaskyZbyva = [];
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
@@ -672,7 +672,7 @@
       if (on) {
         var w = document.createElement('div'); w.innerHTML = deda('ukazuje', t('deda-napoveda'), 'hint');
         var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.flags') || host.firstChild);
-        var HL = { 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet' };
+        var HL = { 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet', 'ex-invest': 'moc-vyhodne' };
         if (window.dedaHlasJednou) window.dedaHlasJednou(HL[btn.dataset.toggle] || 'typicky-podvod', bub, btn.dataset.toggle);
       }
     });

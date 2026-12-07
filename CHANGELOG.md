@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.25.6 · 7. 12. 2026
+- Nová hláška „Co je až moc výhodné, to bývá podvod. Jasný?“ – zazní u ukázky s investiční reklamou a je i mezi občasnými.
+
 ## 1.25.5 · 7. 12. 2026
 - Nová občasná hláška „PIN je jako klíče od bytu. Ty taky nikomu nedáváte.“
 

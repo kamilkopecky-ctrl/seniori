@@ -3818,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.25.5 · 7. 12. 2026",
+  "text": "Verze 1.25.6 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4022,6 +4022,13 @@
   "text": "PIN je jako klíče od bytu. Ty taky nikomu nedáváte.",
   "klice": [
    "skript.hlaska-pin"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Co je až moc výhodné, to bývá podvod. Jasný?",
+  "klice": [
+   "skript.hlaska-vyhodne"
   ]
  },
  {
