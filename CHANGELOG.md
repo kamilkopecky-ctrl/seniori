@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.33.3 · 7. 12. 2026
+- Děda u počítače (kvíz) a děda s pytlem peněz jsou oříznutí bez prázdných okrajů a děda u počítače je výrazně větší.
+
 ## 1.33.2 · 7. 12. 2026
 - Dezinformace: nová fotka seniora s tabletem – displej je správně otočený k němu.
 

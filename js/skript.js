@@ -916,7 +916,7 @@
     box.innerHTML = '<div class="qprog"><span>' + t('kviz-otazka', { cislo: i + 1, celkem: Q.length }) + '</span>' + dots() + '</div>' +
       '<div class="qcard"><span class="src">' + q.src + '</span><p class="msg">' + q.msg + '</p></div>' +
       '<div class="qbtns"><button type="button" class="bad" id="qbad">' + t('kviz-podezrele') + '</button><button type="button" class="good" id="qgood">' + t('kviz-v-poradku') + '</button></div>' +
-      '<div id="qout">' + (i === 0 ? deda('pocitac', t('deda-start'), '', 'kviz-start') : '') + '</div>';
+      '<div id="qout">' + (i === 0 ? deda('pocitac2', t('deda-start'), '', 'kviz-start') : '') + '</div>';
     document.getElementById('qbad').onclick = function () { answer(true, this); };
     document.getElementById('qgood').onclick = function () { answer(false, this); };
   }

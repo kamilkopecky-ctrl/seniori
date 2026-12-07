@@ -1624,3 +1624,8 @@ body:not([data-view="ukazky"]) #dedaUkazky { display: none; }
 .video .vid-play { position: absolute; left: 50%; top: 42%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(0,0,0,.45); display: grid; place-items: center; border: 2px solid rgba(255,255,255,.7); }
 .video .vid-play svg { width: 30px; height: 30px; fill: #fff; margin-left: 4px; }
 .video .live, .video .lower { z-index: 2; }
+
+/* 1.33.3 – děda u počítače větší (obrázek je na šířku) */
+.guide-img[src*="pocitac2"] { width: 210px; }
+.deda-say img[src*="pocitac2"] { width: 130px; }
+@media (max-width: 700px) { .guide-img[src*="pocitac2"] { width: 140px; } .deda-say img[src*="pocitac2"] { width: 96px; } }
