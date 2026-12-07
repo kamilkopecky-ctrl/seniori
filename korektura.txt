@@ -1199,7 +1199,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.25.0 · 7. 12. 2026
+Verze 1.25.1 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1253,6 +1253,8 @@ Heslo nikomu neříkejte, ani vnukovi. Jasný?
 Když na vás na internetu moc spěchají, je to podezřelé.
 
 Banka vám nikdy nevolá kvůli převodu peněz. To je přece jasný.
+
+Nejdřív prostě zavěste a pak zavolejte zpátky.
 
 Skryjte další videa
 

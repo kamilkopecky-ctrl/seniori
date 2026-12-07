@@ -127,7 +127,7 @@
 
 
   /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
-  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka']];
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste']];
   var hlaskyZbyva = [];
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
@@ -631,7 +631,7 @@
       btn.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
       au.addEventListener('play', function () { setBtn(); if (!raf) loop(); });
       au.addEventListener('pause', function () { setBtn(); draw(); });
-      au.addEventListener('ended', function () { setBtn(); draw(); if (window.dedaHlas) window.dedaHlas('nenechte-se-nachytat', document.querySelector('#telefon .guide')); });
+      au.addEventListener('ended', function () { setBtn(); draw(); if (window.dedaHlas) window.dedaHlas('nenechte-se-nachytat,zaveste-a-zavolejte', document.querySelector('#telefon .guide')); });
       au.addEventListener('seeked', draw);
       cv.addEventListener('click', function (e) { var r = cv.getBoundingClientRect(); au.currentTime = (e.clientX - r.left) / r.width * data.delka; if (au.paused) au.play(); });
       lines.forEach(function (l) {
