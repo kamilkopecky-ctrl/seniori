@@ -588,7 +588,7 @@
     document.querySelectorAll('.vid video').forEach(function (v) { if (v !== e.target) v.pause(); });
   }, true);
 
-  /* ---------- Děda Prokop reaguje ---------- */
+  /* ---------- Děda Láďa reaguje ---------- */
   var deda = function (poza, text, cls) {
     return '<div class="deda-say ' + (cls || '') + '"><img alt="" src="obrazky/dedecek/' + poza + '.png" width="347" height="520"><p>' + text + '</p></div>';
   };

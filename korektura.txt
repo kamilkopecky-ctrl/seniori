@@ -546,7 +546,7 @@ Volající neřekne jméno. Čeká, jestli ho sami doplníte, a pak se za něj m
 
 > Péťo? Ty máš nějaký divný hlas.
 
-> Jsem nachlazený. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.
+> Já jsem nachlazenej. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.
 
 Naléhavý příběh a vysoká částka mohou vyvolat strach. Než cokoli uděláte, ověřte si, kdo vám skutečně volá.
 
@@ -945,7 +945,7 @@ V článcích a zprávách o podvodech často narazíte na cizí nebo odborná s
 
 Napište slovo, třeba „phishing“
 
-Takové slovo ve slovníčku zatím nemáme. Zkuste ho napsat jinak, nebo se zeptejte poradce.
+Takové slovo ve slovníčku zatím nemáme. Zkuste ho napsat jinak, nebo se zeptejte dědy Ládi v chatu.
 
 Ahoj mami (podvod)
 
@@ -1057,7 +1057,7 @@ Vishing (podvodný telefonát)
 
 Podvod po telefonu. Volající se vydává za bankéře, policistu nebo úředníka a tlačí vás k rychlé akci.
 
-Dobrý den, já jsem děda Prokop. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.
+Dobrý den, já jsem děda Láďa. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.
 
 Tyhle tři kroky si zapamatujte. Fungují skoro na každý podvod, ať přijde po telefonu, v SMS nebo e-mailem.
 
@@ -1081,14 +1081,14 @@ Nerozumíte nějakému slovu? Napište ho do políčka a já vám ho vysvětlím
 
 Hlavně se neobviňujte, stát se to může každému. Teď je důležité jednat rychle. Postupujte krok za krokem.
 
-Zeptejte se poradce
+Zeptejte se dědy Ládi
 
-Poradce E-Bezpečí
------------------
+Děda Láďa
+---------
 
-Odpovídá umělá inteligence
+Poradce E-Bezpečí · odpovídá umělá inteligence
 
-Dobrý den, jsem Poradce E-Bezpečí. Zeptejte se mě na cokoli o podvodech, podezřelých zprávách nebo bezpečném používání telefonu a internetu. Odpovím vám jednoduše a v klidu.
+Dobrý den, já jsem děda Láďa, poradce E-Bezpečí. Zeptejte se mě na cokoli o podvodech, podezřelých zprávách nebo bezpečném používání telefonu a internetu. Odpovím vám jednoduše a v klidu.
 
 Můžete začít třeba takto:
 
@@ -1199,7 +1199,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.15.0 · 7. 12. 2026
+Verze 1.15.1 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1390,9 +1390,9 @@ Lektorka ukazuje seniorům v kurzu, jak se používá telefon
 
 Hledat ve slovníčku
 
-Děda Prokop radí:
+Děda Láďa radí:
 
-Zavřít poradce
+Zavřít rozhovor s dědou Láďou
 
 Vaše otázka
 

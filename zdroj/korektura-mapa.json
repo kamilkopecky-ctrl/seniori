@@ -1756,7 +1756,7 @@
  },
  {
   "druh": "priklad",
-  "text": "Jsem nachlazený. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.",
+  "text": "Já jsem nachlazenej. Babi, stala se mi hrozná věc, naboural jsem auto a potřebuju 80 tisíc, jinak mě zavřou.",
   "klice": [
    "telefon.012-span"
   ]
@@ -2983,7 +2983,7 @@
  },
  {
   "druh": "text",
-  "text": "Takové slovo ve slovníčku zatím nemáme. Zkuste ho napsat jinak, nebo se zeptejte poradce.",
+  "text": "Takové slovo ve slovníčku zatím nemáme. Zkuste ho napsat jinak, nebo se zeptejte dědy Ládi v chatu.",
   "klice": [
    "slovnicek.008-text"
   ]
@@ -3375,7 +3375,7 @@
  },
  {
   "druh": "text",
-  "text": "Dobrý den, já jsem děda Prokop. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.",
+  "text": "Dobrý den, já jsem děda Láďa. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.",
   "klice": [
    "pruvodce.002-p"
   ]
@@ -3459,28 +3459,28 @@
  },
  {
   "druh": "text",
-  "text": "Zeptejte se poradce",
+  "text": "Zeptejte se dědy Ládi",
   "klice": [
    "chat.001-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Poradce E-Bezpečí",
+  "text": "Děda Láďa",
   "klice": [
    "chat.002-b"
   ]
  },
  {
   "druh": "text",
-  "text": "Odpovídá umělá inteligence",
+  "text": "Poradce E-Bezpečí · odpovídá umělá inteligence",
   "klice": [
    "chat.003-small"
   ]
  },
  {
   "druh": "text",
-  "text": "Dobrý den, jsem Poradce E-Bezpečí. Zeptejte se mě na cokoli o podvodech, podezřelých zprávách nebo bezpečném používání telefonu a internetu. Odpovím vám jednoduše a v klidu.",
+  "text": "Dobrý den, já jsem děda Láďa, poradce E-Bezpečí. Zeptejte se mě na cokoli o podvodech, podezřelých zprávách nebo bezpečném používání telefonu a internetu. Odpovím vám jednoduše a v klidu.",
   "klice": [
    "chat.005-text"
   ]
@@ -3823,7 +3823,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.15.0 · 7. 12. 2026",
+  "text": "Verze 1.15.1 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4465,14 +4465,14 @@
  },
  {
   "druh": "text",
-  "text": "Děda Prokop radí:",
+  "text": "Děda Láďa radí:",
   "klice": [
    "pruvodce.001-text"
   ]
  },
  {
   "druh": "text",
-  "text": "Zavřít poradce",
+  "text": "Zavřít rozhovor s dědou Láďou",
   "klice": [
    "chat.004-span"
   ]
