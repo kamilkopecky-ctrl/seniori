@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>{{hlavicka-stranky.001-titulek}}</title>
-<meta content="1.28.3" name="version"/>
+<meta content="1.29.0" name="version"/>
 <meta content="{{hlavicka-stranky.002-meta}}" name="description"/>
 <meta content="{{hlavicka-stranky.003-meta}}" property="og:title"/>
 <meta content="{{hlavicka-stranky.004-meta}}" property="og:description"/>
@@ -50,7 +50,7 @@
 <div class="wrap">
 <a class="brand" href="#uvod">
 <span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
-<span><b>{{horni-lista.001-b}}</b><small>{{horni-lista.002-small}}</small></span>
+<span><b>{{horni-lista.001-b}}</b></span>
 </a>
 <nav aria-label="{{horni-lista.013-popis}}" class="mainnav" id="mainnav">
 <ul><li><a data-view="podvody" href="#podvody">{{horni-lista.014-a}}</a></li><li><a data-view="ukazky" href="#ukazky">{{horni-lista.015-a}}</a></li><li><a data-view="telefon" href="#telefon">{{horni-lista.016-a}}</a></li><li><a data-view="ai" href="#ai">{{horni-lista.017-a}}</a></li><li><a data-view="pripady" href="#pripady">{{horni-lista.018-a}}</a></li><li><a data-view="dezinformace" href="#dezinformace">{{horni-lista.019-a}}</a></li><li><a data-view="kviz" href="#kviz">{{horni-lista.020-a}}</a></li><li><a data-view="novinky" href="#novinky">{{horni-lista.024-a}}</a></li></ul>
@@ -363,6 +363,7 @@
 <p class="tryit">{{ukazky.100-p}}</p>
 <div class="verdict">{{ukazky.101-div}}</div>
 <button class="btn" data-toggle="ex-mami" type="button">{{ukazky.102-button}}</button>
+<a class="cross-card cross-sm" href="#telefon"><span class="cross-ico" aria-hidden="true"><svg viewbox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg></span><span><small>{{ukazky.118-small}}</small><b>{{ukazky.119-b}}</b><span class="cross-go">{{ukazky.120-text}} →</span></span></a>
 </div>
 </div>
 <div aria-labelledby="tab-invest" class="example card" hidden="" id="ex-invest" role="tabpanel">
@@ -383,11 +384,9 @@
 <button class="btn" data-toggle="ex-invest" type="button">{{ukazky.113-button}}</button>
 </div>
 </div>
-<div aria-labelledby="tab-zas" class="example card show-flags" hidden="" id="ex-zas" role="tabpanel">
-<figure class="shot">
-<img alt="{{ukazky.072-obrazek}}" height="450" loading="lazy" src="obrazky/ukazka-falesna-zasilkovna.jpg" width="471"/>
-<figcaption>{{ukazky.073-figcaption}}</figcaption>
-</figure>
+<div aria-labelledby="tab-zas" class="example card" hidden="" id="ex-zas" role="tabpanel">
+<figure class="shot2 is-phone"><div class="shot2-in"><img alt="" aria-hidden="true" class="ruka" src="obrazky/ruka-telefon.webp" width="1024" height="1536"/><div class="shot2-frame"><img alt="{{ukazky.072-obrazek}}" height="1911" loading="lazy" src="obrazky/ukazky/zasilkovna-tel.jpg" width="942"/></div><mark class="flag hot side" data-n="1" style="left:-9%;top:2.2%"></mark><mark class="flag hot side" data-n="2" style="left:109%;top:5.4%"></mark><mark class="flag hot side" data-n="3" style="left:-9%;top:21.6%"></mark><mark class="flag hot side" data-n="4" style="left:109%;top:26.2%"></mark><mark class="flag hot side" data-n="5" style="left:-9%;top:28.0%"></mark></div></figure>
+<p class="shot-note">{{ukazky.073-figcaption}}</p>
 <div class="explain">
 <h2>{{ukazky.074-h2}}</h2>
 <p class="verdikt">{{ukazky.115-p}}</p>
@@ -398,14 +397,14 @@
 <li><b class="n">4</b><span>{{ukazky.078-span}}</span></li>
 <li><b class="n">5</b><span>{{ukazky.079-span}}</span></li>
 </ol>
+<p class="tryit">{{ukazky.116-p}}</p>
 <div class="verdict">{{ukazky.080-div}}</div>
+<button class="btn" data-toggle="ex-zas" type="button">{{ukazky.025-button}}</button>
 </div>
 </div>
-<div aria-labelledby="tab-web" class="example card show-flags" hidden="" id="ex-web" role="tabpanel">
-<figure class="shot">
-<img alt="{{ukazky.081-obrazek}}" height="749" loading="lazy" src="obrazky/ukazka-falesny-web.jpg" width="1000"/>
-<figcaption>{{ukazky.082-figcaption}}</figcaption>
-</figure>
+<div aria-labelledby="tab-web" class="example card" hidden="" id="ex-web" role="tabpanel">
+<figure class="shot2 is-desk"><div class="shot2-in"><img alt="" aria-hidden="true" class="ruka" src="obrazky/ruce-tablet.webp" width="1536" height="1024"/><div class="shot2-frame"><img alt="{{ukazky.081-obrazek}}" height="597" loading="lazy" src="obrazky/ukazky/falesny-web-tab.jpg" width="1000"/></div><mark class="flag hot" data-n="1" style="left:30%;top:9%"></mark><mark class="flag hot" data-n="2" style="left:89%;top:57%"></mark><mark class="flag hot" data-n="3" style="left:76%;top:81%"></mark><mark class="flag hot" data-n="4" style="left:50%;top:95%"></mark></div></figure>
+<p class="shot-note">{{ukazky.082-figcaption}}</p>
 <div class="explain">
 <h2>{{ukazky.083-h2}}</h2>
 <p class="verdikt">{{ukazky.115-p}}</p>
@@ -415,7 +414,9 @@
 <li><b class="n">3</b><span>{{ukazky.086-span}}</span></li>
 <li><b class="n">4</b><span>{{ukazky.087-span}}</span></li>
 </ol>
+<p class="tryit">{{ukazky.117-p}}</p>
 <div class="verdict">{{ukazky.088-div}}</div>
+<button class="btn" data-toggle="ex-web" type="button">{{ukazky.025-button}}</button>
 </div>
 </div>
 <div class="next"><p>{{ukazky.089-p}}</p><div class="btns"><a class="btn" href="#uvod">{{ukazky.090-a}}</a><a class="btn primary" href="#telefon">{{ukazky.091-a}}</a></div></div>
@@ -461,6 +462,7 @@
 <p>{{telefon.022-p}}</p>
 </div>
 </div>
+<a class="cross-card" data-tab="mami" href="#ukazky"><img alt="" height="1350" loading="lazy" src="obrazky/ukazky/ahoj-mami.png" width="1080"/><span><small>{{telefon.038-small}}</small><b>{{telefon.039-b}}</b><span>{{telefon.040-text}}</span><span class="cross-go">{{telefon.041-text}} →</span></span></a>
 <div class="next"><p>{{telefon.023-p}}</p><div class="btns"><a class="btn" href="#uvod">{{telefon.024-a}}</a><a class="btn primary" href="#ai">{{telefon.025-a}}</a></div></div>
 </div>
 </div>
@@ -727,6 +729,7 @@
 <p class="news-more"><a href="https://policie.gov.cz" rel="noopener" target="_blank">{{novinky.009-a}}<svg aria-hidden="true" class="ext" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></a></p>
 </div>
 <aside class="news-side">
+<form class="card odber" id="odber" novalidate><b class="odber-h"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 7l9 6 9-6"></path></svg>{{novinky.027-b}}</b><p>{{novinky.028-text}}</p><label class="sr" for="odberEmail">{{novinky.029-popis}}</label><input autocomplete="email" id="odberEmail" inputmode="email" name="email" placeholder="{{novinky.029-popis}}" required="" type="email"/><input aria-hidden="true" autocomplete="off" class="odber-past" name="web" tabindex="-1" type="text"/><button class="btn primary" type="submit">{{novinky.030-button}}</button><p class="odber-msg" role="status"></p><small>{{novinky.031-text}}</small></form>
 <div class="card news-lesson"><b>{{novinky.013-b}}</b><p>{{novinky.014-text}}</p></div>
 <a class="pp-card pp-tall" href="https://www.panprokoukl.cz" rel="noopener" target="_blank"><img alt="" class="pp-figure" height="739" loading="lazy" src="obrazky/pan-prokoukl.png" width="324"/><span><b>{{novinky.010-b}}</b><span>{{novinky.011-text}}</span><span class="pp-go">{{novinky.012-a}}<svg aria-hidden="true" class="ext" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span></span></a>
 </aside>

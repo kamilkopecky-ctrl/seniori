@@ -189,6 +189,38 @@
     document.querySelectorAll('.deda-say[data-hlas]').forEach(function (g) { if (!g.querySelector('.deda-repro')) window.dedaRepro(g, g.getAttribute('data-hlas')); });
   }).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
 
+
+  /* ---------- Odběr novinek e-mailem ---------- */
+  (function () {
+    var f = document.getElementById('odber'); if (!f) return;
+    var msg = f.querySelector('.odber-msg'), inp = f.querySelector('#odberEmail'), btn = f.querySelector('button');
+    if (location.protocol !== 'file:') fetch('odber.php?stav=1', { cache: 'no-store' })
+      .then(function (r) { return (r.headers.get('content-type') || '').indexOf('json') > -1 ? r.json() : null; })
+      .then(function (d) { if (d && d.zapnuto === false) f.hidden = true; }).catch(function () {});
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = inp.value.trim();
+      msg.className = 'odber-msg';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = t('odber-email'); msg.classList.add('chyba'); inp.focus(); return; }
+      btn.disabled = true;
+      fetch('odber.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, web: f.web.value }) })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+        .then(function (x) {
+          if (x.ok && x.d.ok) { msg.textContent = x.d.uz ? t('odber-uz') : t('odber-ok'); msg.classList.add('ok'); inp.value = ''; }
+          else { msg.textContent = x.d && x.d.chyba === 'email' ? t('odber-email') : t('odber-chyba'); msg.classList.add('chyba'); }
+        })
+        .catch(function () { msg.textContent = t('odber-chyba'); msg.classList.add('chyba'); })
+        .then(function () { btn.disabled = false; });
+    });
+  })();
+
+  /* ---------- Odkazy na konkrétní ukázku (data-tab) ---------- */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-tab]'); if (!a) return;
+    var tab = a.getAttribute('data-tab');
+    setTimeout(function () { var b = document.getElementById('tab-' + tab); if (b) { b.click(); var ex = document.getElementById('ex-' + tab); if (ex) ex.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, 80);
+  });
+
   /* ---------- Horní menu ---------- */
   var topbar = document.getElementById('topbar');
   var menuBtn = document.getElementById('menuBtn');
@@ -544,6 +576,8 @@
         input = document.getElementById('chatInput'), sugg = document.getElementById('chatSugg'),
         closeBtn = document.getElementById('chatClose');
     var history = [], busy = false;
+    var relace = ''; try { relace = sessionStorage.getItem('chat-relace') || ''; } catch (e) {}
+    if (!/^[a-f0-9]{16}$/.test(relace)) { relace = Array.from({ length: 16 }, function () { return '0123456789abcdef'[Math.floor(Math.random() * 16)]; }).join(''); try { sessionStorage.setItem('chat-relace', relace); } catch (e) {} }
     var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     // jednoduché formátování odpovědi: odstavce, odrážky, tučné písmo a odkazy
     var format = function (txt) {
@@ -578,7 +612,10 @@
     if (location.protocol !== 'file:') {
       fetch('chat.php?stav=1', { cache: 'no-store' })
         .then(function (r) { return (r.headers.get('content-type') || '').indexOf('json') > -1 ? r.json() : null; })
-        .then(function (d) { if (d && d.zapnuto === false) fab.hidden = true; })
+        .then(function (d) {
+          if (d && d.zapnuto === false) fab.hidden = true;
+          if (d && d.ukladani) { var note = panel.querySelector('.chat-ai span'); if (note) note.insertAdjacentHTML('beforeend', ' ' + t('chat-ukladani')); }
+        })
         .catch(function () {});
     }
     fab.addEventListener('click', function () { open(panel.hidden); });
@@ -595,7 +632,7 @@
       var wait = add('bot wait', '<p><span class="dots"><i></i><i></i><i></i></span> ' + esc(t('chat-pise')) + '</p>');
       var done = function (html, ok) { wait.remove(); add(ok ? 'bot' : 'bot err', html); busy = false; form.classList.remove('busy'); input.focus(); };
       if (location.protocol === 'file:') { done('<p>' + esc(t('chat-server')) + '</p>'); return; }
-      fetch('chat.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ zpravy: history.slice(-12) }) })
+      fetch('chat.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ zpravy: history.slice(-12), relace: relace }) })
         .then(function (r) {
           var ct = r.headers.get('content-type') || '';
           if (ct.indexOf('json') === -1) throw { kod: 'server' };
@@ -709,7 +746,7 @@
       if (on) {
         var w = document.createElement('div'); w.innerHTML = deda('ukazuje-vpravo', t('deda-napoveda'), 'hint', 'bublina-napoveda');
         var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.verdikt') || host.querySelector('.flags') || host.firstChild);
-        var HL = { 'ex-mami': 'ahoj-mami', 'ex-video': 'deepfake', 'ex-zas': 'zasilka', 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet', 'ex-invest': 'moc-vyhodne' };
+        var HL = { 'ex-mami': 'ahoj-mami', 'ex-video': 'deepfake', 'ex-zas': 'zasilka', 'ex-web': 'moc-vyhodne', 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet', 'ex-invest': 'moc-vyhodne' };
         window.dedaRepro(bub, 'bublina-napoveda');
         if (window.dedaHlasJednou) window.dedaHlasJednou(HL[btn.dataset.toggle] || 'typicky-podvod', bub, btn.dataset.toggle);
       }

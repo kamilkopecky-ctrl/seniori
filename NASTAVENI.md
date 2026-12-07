@@ -40,3 +40,33 @@ Model `gpt-6.1-terra` stojí 1 $ za milion vstupních a 5 $ za milion výstupní
 
 ## Co je potřeba na serveru
 PHP 7.4 nebo novější s rozšířením curl, Apache s povoleným `.htaccess`, právo PHP zapisovat do složky `data/`.
+
+## Databáze, ukládání rozhovorů, odběr novinek a administrace (od verze 1.29)
+
+Do `config.php` doplňte (hodnoty podle vašeho hostingu; prefix tabulek si zvolte, aby se nepletly s ostatními tabulkami v databázi):
+
+```php
+    // Databáze MySQL/MariaDB
+    'db_host' => 'localhost',
+    'db_jmeno' => 'nazev_databaze',
+    'db_uzivatel' => 'uzivatel',
+    'db_heslo' => 'heslo',
+    'db_prefix' => 'seniori_',        // tabulky: seniori_chat_zpravy, seniori_odber
+
+    // Ukládat rozhovory s chatbotem? (anonymizovaně, bez IP; čísla karet, RČ, telefony, e-maily a kódy se mažou)
+    'chat_ukladat' => true,
+    'chat_ukladat_dni' => 180,         // starší rozhovory se samy mažou
+
+    // Odběr novinek e-mailem (formulář v kapitole Novinky, potvrzení e-mailem)
+    'odber_zapnuto' => true,
+    'odber_odesilatel' => 'seniori@e-bezpeci.cz',   // adresa na vaší doméně, ze které se posílá potvrzení
+    'web_adresa' => 'https://www.e-bezpeci.cz/seniori/',
+
+    // Administrace: www.e-bezpeci.cz/seniori/admin.php (bez hesla je vypnutá)
+    'admin_heslo' => 'dlouhe-silne-heslo',
+```
+
+Tabulky se vytvoří samy při prvním použití. Administrace ukazuje rozhovory (s hledáním) a odběratele; potvrzené odběratele lze stáhnout jako CSV i s odkazem na odhlášení pro každý e-mail (do hromadného e-mailu vložte ke každému příjemci jeho odkaz).
+
+Potvrzovací e-mail se posílá PHP funkcí `mail()`. Pokud nechodí, ověřte u hostingu odesílání pošty a SPF/DKIM pro adresu odesílatele.
+Když je ukládání rozhovorů zapnuté, chat to návštěvníkům sám oznámí v upozornění nad konverzací.

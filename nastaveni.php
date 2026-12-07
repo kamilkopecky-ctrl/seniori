@@ -20,6 +20,19 @@ function ebs_nastaveni() {
         'pokyny_soubor' => 'data/chat-pokyny.txt',
         'pocitadlo_zapnuto' => true,
         'pocitadlo_minut' => 30,
+        // Ukládání rozhovorů s chatbotem do databáze MySQL/MariaDB (výchozí: vypnuto)
+        'chat_ukladat' => false,
+        'chat_ukladat_dni' => 180,
+        'db_host' => 'localhost',
+        'db_jmeno' => '',
+        'db_uzivatel' => '',
+        'db_heslo' => '',
+        'db_prefix' => 'seniori_',
+        'admin_heslo' => '',
+        // Odběr novinek e-mailem (potřebuje databázi výše)
+        'odber_zapnuto' => true,
+        'odber_odesilatel' => 'seniori@e-bezpeci.cz',
+        'web_adresa' => 'https://www.e-bezpeci.cz/seniori/',
     ];
     $soubor = __DIR__ . '/config.php';
     $vlastni = is_file($soubor) ? (require $soubor) : [];
@@ -27,4 +40,46 @@ function ebs_nastaveni() {
     // klíč lze dát i do proměnné prostředí serveru
     if (!$n['openai_klic'] && getenv('OPENAI_API_KEY')) $n['openai_klic'] = getenv('OPENAI_API_KEY');
     return $n;
+}
+
+// Připojení k databázi (nebo null, když ukládání není zapnuté či databáze nejde)
+function ebs_db() {
+    static $db = false;
+    if ($db !== false) return $db;
+    $n = ebs_nastaveni(); $db = null;
+    if (!$n['db_jmeno'] || !class_exists('PDO')) return $db;
+    try {
+        $db = new PDO('mysql:host=' . $n['db_host'] . ';dbname=' . $n['db_jmeno'] . ';charset=utf8mb4', $n['db_uzivatel'], $n['db_heslo'],
+            [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_TIMEOUT => 3]);
+        $t = ebs_tabulka(); $o = ebs_tabulka('odber');
+        $db->exec("CREATE TABLE IF NOT EXISTS `$t` (
+            id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+            relace CHAR(16) NOT NULL,
+            cas DATETIME NOT NULL,
+            role ENUM('user','assistant') NOT NULL,
+            text TEXT NOT NULL,
+            model VARCHAR(60) NOT NULL DEFAULT '',
+            INDEX (relace), INDEX (cas)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $db->exec("CREATE TABLE IF NOT EXISTS `$o` (
+            id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+            email VARCHAR(190) NOT NULL UNIQUE,
+            token CHAR(32) NOT NULL UNIQUE,
+            stav ENUM('ceka','potvrzeno') NOT NULL DEFAULT 'ceka',
+            prihlaseno DATETIME NOT NULL,
+            potvrzeno DATETIME NULL
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+    } catch (Throwable $e) { error_log('E-Bezpečí: databáze nejde: ' . $e->getMessage()); $db = null; }
+    return $db;
+}
+function ebs_tabulka($co = 'chat') { $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']); return $p . ($co === 'odber' ? 'odber' : 'chat_zpravy'); }
+
+// Z textu odstraní čísla karet, rodná čísla, kódy, e-maily a telefony, než se uloží
+function ebs_anonymizuj($t) {
+    $t = preg_replace('/\b(?:\d[ -]?){13,19}\b/u', '[číslo karty]', $t);
+    $t = preg_replace('/\b\d{6}\s*\/?\s*\d{3,4}\b/u', '[rodné číslo]', $t);
+    $t = preg_replace('/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/u', '[e-mail]', $t);
+    $t = preg_replace('/(?:\+?420[ ]?)?\b\d{3}[ ]?\d{3}[ ]?\d{3}\b/u', '[telefon]', $t);
+    $t = preg_replace('/\b\d{4,8}\b/u', '[číslo]', $t);
+    return $t;
 }

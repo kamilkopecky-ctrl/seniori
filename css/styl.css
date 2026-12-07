@@ -1528,3 +1528,34 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
 .pin .halo, .pin .dot { transform-box: fill-box; transform-origin: center; }
 .pp-tall { align-items: center; padding-bottom: 22px; }
 .pp-tall .pp-figure { align-self: center; margin-bottom: 0; }
+
+/* 1.29 – odběr novinek e-mailem */
+.odber { display: grid; gap: 10px; padding: 22px; border-top: 5px solid var(--c3, #179E73); text-align: left; }
+.odber[hidden] { display: none; }
+.odber-h { display: flex; align-items: center; gap: 10px; font-family: var(--font-head); font-size: 1.2rem; }
+.odber-h svg { width: 28px; height: 28px; flex: none; fill: none; stroke: var(--c3, #179E73); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.odber p { margin: 0; font-size: .98rem; }
+.odber input[type=email] { font: inherit; font-size: 1.05rem; padding: 13px 16px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); width: 100%; box-sizing: border-box; }
+.odber input[type=email]:focus { outline: none; border-color: var(--c3, #179E73); box-shadow: 0 0 0 4px rgba(23,158,115,.18); }
+.odber .btn { justify-self: stretch; justify-content: center; background: var(--c3, #179E73); border-color: var(--c3, #179E73); }
+.odber .btn:hover { filter: brightness(.92); }
+.odber-past { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.odber-msg:empty { display: none; }
+.odber-msg { padding: 10px 12px; border-radius: 12px; font-weight: 600; }
+.odber-msg.ok { background: #E3F6EE; color: #0D6B4C; }
+.odber-msg.chyba { background: #FDE8E8; color: #9B231B; }
+.odber small { color: var(--muted, #5A6B82); font-size: .85rem; }
+.shot-note { margin: 4px auto 14px; max-width: 34em; font-size: .9rem; color: var(--muted, #5A6B82); text-align: center; }
+
+/* 1.29 – propojení telefonátu a ukázky Ahoj mami */
+.cross-card { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 18px; align-items: center; max-width: 720px; margin: 28px auto; padding: 16px 20px; border-radius: 22px; background: var(--surface); border: 2px solid var(--c7, #D23D86); color: var(--ink); text-decoration: none; text-align: left; box-shadow: var(--shadow); transition: transform .2s; }
+.cross-card:hover { transform: translateY(-3px); }
+.cross-card img { width: 120px; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.cross-card > span:last-child { display: grid; gap: 6px; }
+.cross-card small { text-transform: uppercase; letter-spacing: .05em; font-weight: 700; color: var(--c7, #D23D86); font-size: .8rem; }
+.cross-card b { font-family: var(--font-head); font-size: 1.2rem; }
+.cross-go { font-weight: 700; color: var(--c7, #D23D86); }
+.cross-sm { grid-template-columns: 56px minmax(0, 1fr); margin: 18px auto 0; width: 100%; box-sizing: border-box; }
+.cross-ico { width: 56px; height: 56px; border-radius: 50%; background: var(--c7, #D23D86); display: grid; place-items: center; }
+.cross-ico svg { width: 28px; height: 28px; fill: none; stroke: #fff; stroke-width: 2; stroke-linejoin: round; }
+@media (max-width: 600px) { .cross-card { grid-template-columns: 80px minmax(0, 1fr); } .cross-card img { width: 80px; } .cross-sm { grid-template-columns: 48px minmax(0,1fr); } .cross-ico { width: 48px; height: 48px; } }

@@ -1590,6 +1590,41 @@
  },
  {
   "druh": "text",
+  "text": "Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, zapněte si nápovědu.",
+  "klice": [
+   "ukazky.116-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zkuste si všimnout, co je na stránce podezřelé. Až budete chtít, zapněte si nápovědu.",
+  "klice": [
+   "ukazky.117-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Stejný trik, jen po telefonu",
+  "klice": [
+   "ukazky.118-small"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Poslechněte si podvodný telefonát",
+  "klice": [
+   "ukazky.119-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přejít na telefonát",
+  "klice": [
+   "ukazky.120-text"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Najdete šest míst, která by vás měla zarazit?",
   "klice": [
    "ukazky.111-p"
@@ -1712,6 +1747,34 @@
   "text": "Klepnutím na větu v rozhovoru ji přehrajete.",
   "klice": [
    "telefon.037-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Stejný trik, jen ve zprávě",
+  "klice": [
+   "telefon.038-small"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zpráva „Ahoj mami, tohle je moje nové číslo“",
+  "klice": [
+   "telefon.039-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvodník se nevydává jen za bankéře. Často píše jako syn nebo vnuk, který prý rozbil mobil a nutně potřebuje peníze.",
+  "klice": [
+   "telefon.040-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Prohlédnout ukázku",
+  "klice": [
+   "telefon.041-text"
   ]
  },
  {
@@ -2936,6 +2999,41 @@
  },
  {
   "druh": "text",
+  "text": "Novinky e-mailem",
+  "klice": [
+   "novinky.027-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pošleme vám upozornění na nové podvody, nejvýš jednou týdně. Odhlásit se můžete kdykoli.",
+  "klice": [
+   "novinky.028-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Váš e-mail",
+  "klice": [
+   "novinky.029-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přihlásit odběr",
+  "klice": [
+   "novinky.030-button"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Adresu použijeme jen k zasílání novinek a nikomu ji nedáme.",
+  "klice": [
+   "novinky.031-text"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Slovníček",
   "klice": [
    "slovnicek.002-span"
@@ -3818,7 +3916,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.28.3 · 7. 12. 2026",
+  "text": "Verze 1.29.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4085,6 +4183,41 @@
   "text": "Než to pošlete dál, chvilku počkejte. Pravda neuteče.",
   "klice": [
    "skript.hlaska-dezinfo"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Otázky a odpovědi ukládáme bez jména a IP adresy, abychom poradce mohli zlepšovat. Čísla karet, rodná čísla, telefony a e-maily se před uložením mažou. Přesto sem žádné osobní údaje nepište.",
+  "klice": [
+   "skript.chat-ukladani"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hotovo! Poslali jsme vám e-mail. Odběr potvrďte kliknutím na odkaz v něm. Když ho nenajdete, podívejte se i do složky Hromadné nebo Spam.",
+  "klice": [
+   "skript.odber-ok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tuto adresu už máme. Novinky vám chodí.",
+  "klice": [
+   "skript.odber-uz"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tohle nevypadá jako e-mailová adresa. Zkontrolujte ji prosím.",
+  "klice": [
+   "skript.odber-email"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přihlášení se teď nepovedlo. Zkuste to prosím později.",
+  "klice": [
+   "skript.odber-chyba"
   ]
  },
  {

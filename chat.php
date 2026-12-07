@@ -2,7 +2,7 @@
 // Poradce E-Bezpečí – chatbot pro seniory.
 // Prohlížeč posílá otázky sem, tento skript je předá OpenAI.
 // Klíč OpenAI a další nastavení jsou v souboru config.php; na stránku se klíč nikdy nedostane.
-// Konverzace se nikam neukládají.
+// Rozhovory se ukládají jen když je v config.php zapnuté 'chat_ukladat' (anonymizovaně, bez IP adresy).
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
@@ -13,7 +13,7 @@ require __DIR__ . '/nastaveni.php';
 $n = ebs_nastaveni();
 
 // Stav pro stránku: má se tlačítko poradce ukázat?
-if (isset($_GET['stav'])) konec(200, ['zapnuto' => (bool) $n['chat_zapnuto']]);
+if (isset($_GET['stav'])) konec(200, ['zapnuto' => (bool) $n['chat_zapnuto'], 'ukladani' => (bool) $n['chat_ukladat']]);
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') konec(405, ['chyba' => 'metoda']);
 
@@ -106,4 +106,17 @@ if ($stav !== 200) error_log('Poradce E-Bezpečí: OpenAI vrátilo ' . $stav . '
 $d = json_decode((string) $odpoved, true);
 $text = $d['choices'][0]['message']['content'] ?? '';
 if ($stav !== 200 || $text === '') konec(502, ['chyba' => 'openai']);
+// Uložení otázky a odpovědi (jen když je to zapnuté)
+if (!empty($n['chat_ukladat']) && ($db = ebs_db())) {
+    try {
+        $relace = preg_replace('/[^a-f0-9]/', '', strtolower((string) ($vstup['relace'] ?? '')));
+        if (strlen($relace) !== 16) $relace = bin2hex(random_bytes(8));
+        $t = ebs_tabulka();
+        $q = $db->prepare("INSERT INTO `$t` (relace, cas, role, text, model) VALUES (?, NOW(), ?, ?, ?)");
+        $posledni = end($zpravy);
+        $q->execute([$relace, 'user', ebs_anonymizuj((string) $posledni['content']), $model]);
+        $q->execute([$relace, 'assistant', $text, $model]);
+        if (mt_rand(1, 50) === 1) $db->exec("DELETE FROM `$t` WHERE cas < NOW() - INTERVAL " . max(1, (int) $n['chat_ukladat_dni']) . " DAY");
+    } catch (Throwable $e) { error_log('E-Bezpečí: uložení rozhovoru selhalo: ' . $e->getMessage()); }
+}
 konec(200, ['odpoved' => $text]);

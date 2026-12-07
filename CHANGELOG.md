@@ -8,6 +8,15 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.29.0 · 7. 12. 2026
+- **Odběr novinek e-mailem**: formulář v kapitole Novinky (s potvrzením e-mailem, ochranou proti robotům a odhlášením jedním odkazem). Adresy se ukládají do databáze.
+- **Ukládání rozhovorů s chatbotem** do databáze (volitelné, výchozí vypnuto): bez IP adresy, čísla karet, rodná čísla, telefony, e-maily a kódy se před uložením mažou, staré rozhovory se samy mažou. Chat to při zapnutí oznámí.
+- **Jednoduchá administrace** admin.php (heslo z config.php): rozhovory s hledáním, odběratelé, export CSV.
+- Databáze a prefix tabulek se nastavují v config.php (viz NASTAVENI.md).
+- Ukázky „Podvodný e-mail o zásilce“ (v telefonu) a „Falešný zpravodajský web“ (v tabletu) jsou v ruce jako ostatní, s čísly, lupou a tlačítkem nápovědy.
+- V záhlaví u loga zůstal jen název „E-Bezpečí pro seniory“ (věta „Pomáháme…“ je v liště nad ním).
+- Telefonát a ukázka „Ahoj mami“ se navzájem odkazují (stejný trik po telefonu a ve zprávě).
+
 ## 1.28.3 · 7. 12. 2026
 - Děda se slovníčkem („Nerozumíte nějakému slovu?“) se omylem zobrazoval v Potřebuji pomoc. Teď je ve Slovníčku nad vyhledávacím políčkem.
 

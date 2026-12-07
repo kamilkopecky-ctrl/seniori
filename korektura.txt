@@ -499,6 +499,16 @@ Odkaz vede na neznámou adresu s koncovkou .online, ne na známý zpravodajský 
 
 **Tohle je podvod.** Poznáte ho podle těchto znaků:
 
+Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, zapněte si nápovědu.
+
+Zkuste si všimnout, co je na stránce podezřelé. Až budete chtít, zapněte si nápovědu.
+
+Stejný trik, jen po telefonu
+
+Poslechněte si podvodný telefonát
+
+Přejít na telefonát
+
 Najdete šest míst, která by vás měla zarazit?
 
 **Co můžete udělat:** Na reklamu neklikejte a nikam nezadávejte své údaje. O investicích se raďte jen se svou bankou nebo poradcem, kterého znáte osobně. Reklamu můžete sociální síti nahlásit.
@@ -535,6 +545,14 @@ Volající (hlas z telefonu)
 Paní Marie
 
 Klepnutím na větu v rozhovoru ji přehrajete.
+
+Stejný trik, jen ve zprávě
+
+Zpráva „Ahoj mami, tohle je moje nové číslo“
+
+Podvodník se nevydává jen za bankéře. Často píše jako syn nebo vnuk, který prý rozbil mobil a nutně potřebuje peníze.
+
+Prohlédnout ukázku
 
 > Ahoj babi, to jsem já. Hádej kdo.
 
@@ -931,6 +949,16 @@ Hranice krajů: © ČÚZK
 
 Mapa podvodů
 
+Novinky e-mailem
+
+Pošleme vám upozornění na nové podvody, nejvýš jednou týdně. Odhlásit se můžete kdykoli.
+
+Váš e-mail
+
+Přihlásit odběr
+
+Adresu použijeme jen k zasílání novinek a nikomu ji nedáme.
+
 Slovníček
 
 
@@ -1199,7 +1227,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.28.3 · 7. 12. 2026
+Verze 1.29.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1281,6 +1309,16 @@ No jasně, umělá inteligence. Ale my jsme inteligentnější.
 Tohle se stalo opravdovým lidem. A nebyli o nic hloupější než my.
 
 Než to pošlete dál, chvilku počkejte. Pravda neuteče.
+
+Otázky a odpovědi ukládáme bez jména a IP adresy, abychom poradce mohli zlepšovat. Čísla karet, rodná čísla, telefony a e-maily se před uložením mažou. Přesto sem žádné osobní údaje nepište.
+
+Hotovo! Poslali jsme vám e-mail. Odběr potvrďte kliknutím na odkaz v něm. Když ho nenajdete, podívejte se i do složky Hromadné nebo Spam.
+
+Tuto adresu už máme. Novinky vám chodí.
+
+Tohle nevypadá jako e-mailová adresa. Zkontrolujte ji prosím.
+
+Přihlášení se teď nepovedlo. Zkuste to prosím později.
 
 Skrýt nápovědu
 

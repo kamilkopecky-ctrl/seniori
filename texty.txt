@@ -1034,6 +1034,21 @@ Odkaz vede na neznámou adresu s koncovkou .online, ne na známý zpravodajský 
 [ukazky.115-p] VERDIKT nad varovnými znaky (u všech ukázek, po zapnutí nápovědy)
 **Tohle je podvod.** Poznáte ho podle těchto znaků:
 
+[ukazky.116-p] VÝZVA (zásilka)
+Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, zapněte si nápovědu.
+
+[ukazky.117-p] VÝZVA (falešný web)
+Zkuste si všimnout, co je na stránce podezřelé. Až budete chtít, zapněte si nápovědu.
+
+[ukazky.118-small] ODKAZ Z UKÁZKY AHOJ MAMI – štítek
+Stejný trik, jen po telefonu
+
+[ukazky.119-b] ODKAZ Z UKÁZKY AHOJ MAMI – nadpis
+Poslechněte si podvodný telefonát
+
+[ukazky.120-text] ODKAZ Z UKÁZKY AHOJ MAMI – tlačítko
+Přejít na telefonát
+
 [ukazky.111-p] ÚKOL PRO ČTENÁŘE
 Najdete šest míst, která by vás měla zarazit?
 
@@ -1100,6 +1115,18 @@ Paní Marie
 
 [telefon.037-span] POPISEK
 Klepnutím na větu v rozhovoru ji přehrajete.
+
+[telefon.038-small] ODKAZ NA DALŠÍ UKÁZKU – štítek
+Stejný trik, jen ve zprávě
+
+[telefon.039-b] ODKAZ NA DALŠÍ UKÁZKU – nadpis
+Zpráva „Ahoj mami, tohle je moje nové číslo“
+
+[telefon.040-text] ODKAZ NA DALŠÍ UKÁZKU – text
+Podvodník se nevydává jen za bankéře. Často píše jako syn nebo vnuk, který prý rozbil mobil a nutně potřebuje peníze.
+
+[telefon.041-text] ODKAZ NA DALŠÍ UKÁZKU – tlačítko
+Prohlédnout ukázku
 
 --- Rozhovor ---
 
@@ -1898,6 +1925,21 @@ Mapa podvodů
 [novinky.026-text] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Případ podvodu:
 
+[novinky.027-b] NADPIS (odběr novinek e-mailem)
+Novinky e-mailem
+
+[novinky.028-text] TEXT
+Pošleme vám upozornění na nové podvody, nejvýš jednou týdně. Odhlásit se můžete kdykoli.
+
+[novinky.029-popis] POPISEK POLE
+Váš e-mail
+
+[novinky.030-button] TLAČÍTKO
+Přihlásit odběr
+
+[novinky.031-text] DROBNÝ TEXT
+Adresu použijeme jen k zasílání novinek a nikomu ji nedáme.
+
 
 ======================================================================
 KAPITOLA 10: SLOVNÍČEK POJMŮ
@@ -2205,7 +2247,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.28.3 · 7. 12. 2026
+Verze 1.29.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2499,6 +2541,21 @@ Než to pošlete dál, chvilku počkejte. Pravda neuteče.
 
 [skript.hlaska-zavrit] POPIS PRO NEVIDOMÉ (zavření bubliny dědy)
 Zavřít bublinu
+
+[skript.chat-ukladani] TEXT v upozornění chatu (jen když je v config.php zapnuté ukládání rozhovorů)
+Otázky a odpovědi ukládáme bez jména a IP adresy, abychom poradce mohli zlepšovat. Čísla karet, rodná čísla, telefony a e-maily se před uložením mažou. Přesto sem žádné osobní údaje nepište.
+
+[skript.odber-ok] ODBĚR – po přihlášení
+Hotovo! Poslali jsme vám e-mail. Odběr potvrďte kliknutím na odkaz v něm. Když ho nenajdete, podívejte se i do složky Hromadné nebo Spam.
+
+[skript.odber-uz] ODBĚR – adresa už je přihlášená
+Tuto adresu už máme. Novinky vám chodí.
+
+[skript.odber-email] ODBĚR – špatná adresa
+Tohle nevypadá jako e-mailová adresa. Zkontrolujte ji prosím.
+
+[skript.odber-chyba] ODBĚR – chyba
+Přihlášení se teď nepovedlo. Zkuste to prosím později.
 
 [skript.hlas-vypnout] POPIS PRO NEVIDOMÉ (tlačítko hlasu dědy)
 Vypnout hlas dědy Ládi
