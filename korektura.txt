@@ -1199,7 +1199,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.26.1 · 7. 12. 2026
+Verze 1.27.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1240,7 +1240,7 @@ Poradce bude fungovat, až bude web nahraný na serveru e-bezpeci.cz. V tomto n�
 
 Písmo je malé? Najeďte myší nebo prstem na displej a ukáže se lupa.
 
-Prevítů je plný internet! Tak pozor na ně.
+Prevítů je plný internet. Ale my se nedáme, že jo?
 
 Nenechte se nachytat!
 
@@ -1267,6 +1267,14 @@ PIN je jako klíče od bytu. Ty taky nikomu nedáváte.
 Co je až moc výhodné, to bývá podvod. Jasný?
 
 Nevíte si rady? Zeptejte se vnoučat. Nebo radši mě.
+
+Policie vám nikdy neřekne, ať převedete peníze na bezpečný účet.
+
+Kód z esemesky nikomu nepřeposílejte. Ani když se tváří jako banka.
+
+Hezká slečna z internetu, co chce peníze na letenku? Ta k vám nepřiletí.
+
+Na internetu se nikam nespěchá. Spěchají jen podvodníci.
 
 Skryjte další videa
 
@@ -1309,6 +1317,8 @@ Správně! Jen tak dál.
 Nevadí, tohle splete spousta lidí. Přečtěte si vysvětlení pod odpovědí.
 
 To nic, i mě by to málem napálilo. Hlavně že to víte teď.
+
+Ale ale, tady by vás dostali. Nevadí, proto to zkoušíme.
 
 Přečtěte si zprávu a rozhodněte: je podezřelá, nebo v pořádku?
 

@@ -127,7 +127,7 @@
 
 
   /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
-  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat'], ['zeptejte-se-vnoucat', 'hlaska-vnoucata', 'chat']];
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat'], ['zeptejte-se-vnoucat', 'hlaska-vnoucata', 'chat'], ['policie-ucet', 'hlaska-policie'], ['kod-z-sms', 'hlaska-kod'], ['slecna-letenka', 'hlaska-slecna'], ['nespecha', 'hlaska-nespecha']];
   var hlaskyZbyva = [];
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
@@ -186,6 +186,9 @@
     wrap.appendChild(b);
   };
   document.querySelectorAll('.guide[data-hlas]').forEach(function (g) { window.dedaRepro(g, g.getAttribute('data-hlas')); });
+  try { new MutationObserver(function () {
+    document.querySelectorAll('.deda-say[data-hlas]').forEach(function (g) { if (!g.querySelector('.deda-repro')) window.dedaRepro(g, g.getAttribute('data-hlas')); });
+  }).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
 
   /* ---------- Horní menu ---------- */
   var topbar = document.getElementById('topbar');
@@ -244,7 +247,7 @@
       else a.removeAttribute('aria-current');
     });
     closeMenu();
-    var UVOD_HLAS = { ai: 'umela-inteligence', ukazky: 'ukazky-uvod' };
+    var UVOD_HLAS = { ai: 'umela-inteligence', ukazky: 'ukazky-uvod', pomoc: 'pomoc-klid', novinky: (target ? 'mapa' : 'novinky'), slovnicek: 'slovnicek', pripady: 'pripady', dezinformace: 'dezinformace', kviz: 'kviz-zacatek' };
     if (UVOD_HLAS[id] && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou(UVOD_HLAS[id], document.querySelector('#' + id + ' .guide')); }, 900);
     else if (id !== 'uvod' && id !== 'kviz' && window.dedaHlaska) setTimeout(function () { window.dedaHlaska(); }, 2500);
     if (target) {
@@ -701,10 +704,10 @@
       ex.querySelectorAll('.hl-band').forEach(function (b) { b.remove(); });
       ex.querySelectorAll('.flags li.on, mark.hot.on').forEach(function (l) { l.classList.remove('on'); });
       if (on) {
-        var w = document.createElement('div'); w.innerHTML = deda('ukazuje', t('deda-napoveda'), 'hint');
+        var w = document.createElement('div'); w.innerHTML = deda('ukazuje', t('deda-napoveda'), 'hint', 'bublina-napoveda');
         var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.flags') || host.firstChild);
-        var HL = { 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet', 'ex-invest': 'moc-vyhodne' };
-        window.dedaRepro(bub, HL[btn.dataset.toggle] || 'typicky-podvod');
+        var HL = { 'ex-mami': 'ahoj-mami', 'ex-video': 'deepfake', 'ex-zas': 'zasilka', 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet', 'ex-invest': 'moc-vyhodne' };
+        window.dedaRepro(bub, 'bublina-napoveda');
         if (window.dedaHlasJednou) window.dedaHlasJednou(HL[btn.dataset.toggle] || 'typicky-podvod', bub, btn.dataset.toggle);
       }
     });
@@ -752,8 +755,8 @@
   }, true);
 
   /* ---------- Děda Láďa reaguje ---------- */
-  var deda = function (poza, text, cls) {
-    return '<div class="deda-say ' + (cls || '') + '"><img alt="" src="obrazky/dedecek/' + poza + '.png" width="347" height="520"><p>' + text + '</p></div>';
+  var deda = function (poza, text, cls, hlas) {
+    return '<div class="deda-say ' + (cls || '') + '"' + (hlas ? ' data-hlas="' + hlas + '"' : '') + '><img alt="" src="obrazky/dedecek/' + poza + '.png" width="347" height="520"><p>' + text + '</p></div>';
   };
   var nahodne = function (k, n) { return t(k + '-' + (1 + Math.floor(Math.random() * n))); };
 
@@ -777,10 +780,9 @@
         : ok >= Q.length - 2 ? t('kviz-vysledek-dobre')
         : t('kviz-vysledek-slabsi');
       box.innerHTML = '<div class="qprog"><span>' + t('kviz-hotovo') + '</span>' + dots() + '</div>' +
-        deda(ok === Q.length ? 'mava' : ok >= Q.length - 2 ? 'pratelsky' : 'kniha', t(ok === Q.length ? 'deda-konec-vse' : ok >= Q.length - 2 ? 'deda-konec-dobre' : 'deda-konec-slabsi'), 'big') +
+        deda(ok === Q.length ? 'mava' : ok >= Q.length - 2 ? 'pratelsky' : 'kniha', t(ok === Q.length ? 'deda-konec-vse' : ok >= Q.length - 2 ? 'deda-konec-dobre' : 'deda-konec-slabsi'), 'big', ok === Q.length ? 'kviz-konec-vse' : ok >= Q.length - 2 ? 'kviz-konec-dobre' : 'kviz-konec-slabsi') +
         '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + msg + '</p>' +
         '<button class="btn primary" type="button" id="qagain">' + t('kviz-znovu') + '</button></div>';
-      if (ok >= Q.length - 2) window.dedaRepro(box.querySelector('.deda-say'), 'nas-nenachytate');
       if (ok >= Q.length - 2 && window.dedaHlas) window.dedaHlas('nas-nenachytate', box.querySelector('.deda-say'));
       document.getElementById('qagain').onclick = function () { i = 0; results = []; render(); };
       return;
@@ -789,7 +791,7 @@
     box.innerHTML = '<div class="qprog"><span>' + t('kviz-otazka', { cislo: i + 1, celkem: Q.length }) + '</span>' + dots() + '</div>' +
       '<div class="qcard"><span class="src">' + q.src + '</span><p class="msg">' + q.msg + '</p></div>' +
       '<div class="qbtns"><button type="button" class="bad" id="qbad">' + t('kviz-podezrele') + '</button><button type="button" class="good" id="qgood">' + t('kviz-v-poradku') + '</button></div>' +
-      '<div id="qout">' + (i === 0 ? deda('pocitac', t('deda-start')) : '') + '</div>';
+      '<div id="qout">' + (i === 0 ? deda('pocitac', t('deda-start'), '', 'kviz-start') : '') + '</div>';
     document.getElementById('qbad').onclick = function () { answer(true, this); };
     document.getElementById('qgood').onclick = function () { answer(false, this); };
   }
@@ -800,7 +802,7 @@
     el.classList.add('picked');
     box.querySelector('.qdots').outerHTML = dots();
     document.getElementById('qout').innerHTML =
-      deda(right ? 'mava' : 'vydeseny', right ? nahodne('deda-spravne', 3) : nahodne('deda-spatne', 2), right ? 'ok' : 'oops') +
+      (function () { var k = right ? 'spravne-' + (1 + Math.floor(Math.random() * 3)) : 'spatne-' + (1 + Math.floor(Math.random() * 3)); return deda(right ? 'mava' : 'vydeseny', t('deda-' + k), right ? 'ok' : 'oops', 'kviz-' + k); })() +
       '<div class="qfeed ' + (right ? 'right' : 'wrong') + '"><b>' +
       (right ? t('kviz-spravne') : t('kviz-spatne')) + ' ' + (q.bad ? t('kviz-situace-podezrela') : t('kviz-situace-v-poradku')) +
       '</b><span>' + q.why + '</span></div>' +

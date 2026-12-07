@@ -8,6 +8,12 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.27.0 · 7. 12. 2026
+- **Reproduktor u dědy přečte přesně text jeho bubliny** (všechny kapitoly, nápověda v ukázkách, kvíz – začátek, reakce na odpovědi i výsledek). Hlasy vygenerované v ElevenLabs v4, hlas Jon Peters, tón „cheerful, relaxed“ (u pomoci a chyb v kvízu „calm, warm“).
+- Děda, který ukazuje prstem, je otočený doprava k bublině.
+- Nové hlášky při prvním vstupu do kapitol Potřebuji pomoc, Novinky, Mapa podvodů, Slovníček, Případy, Dezinformace a Kvíz; u ukázek „Ahoj mami“, falešného videa a zásilky. Čtyři nové občasné hlášky (policie a bezpečný účet, kód z SMS, slečna a letenka, na internetu se nespěchá). Kvíz má třetí reakci na chybu.
+- Nová verze „Prevítů je plný internet. Ale my se nedáme, že jo?“
+
 ## 1.26.1 · 7. 12. 2026
 - Děda Láďa už není na obrazovce dvakrát: občasná bublina vlevo dole se neukáže, když je děda vidět v obsahu stránky, a zmizí, jakmile se k němu člověk doposouvá.
 

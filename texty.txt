@@ -2202,7 +2202,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.26.1 · 7. 12. 2026
+Verze 1.27.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2429,7 +2429,7 @@ Poradce:
 Písmo je malé? Najeďte myší nebo prstem na displej a ukáže se lupa.
 
 [skript.hlaska-previtu] DĚDA LÁĎA – občasná hláška (zvuk previtu-je-plny-internet)
-Prevítů je plný internet! Tak pozor na ně.
+Prevítů je plný internet. Ale my se nedáme, že jo?
 
 [skript.hlaska-nachytat] DĚDA LÁĎA – občasná hláška (zvuk nenechte-se-nachytat)
 Nenechte se nachytat!
@@ -2472,6 +2472,18 @@ Pustit, co říká děda Láďa
 
 [skript.hlaska-vnoucata] DĚDA LÁĎA – občasná hláška (zvuk zeptejte-se-vnoucat)
 Nevíte si rady? Zeptejte se vnoučat. Nebo radši mě.
+
+[skript.hlaska-policie] DĚDA LÁĎA – občasná hláška (zvuk policie-ucet)
+Policie vám nikdy neřekne, ať převedete peníze na bezpečný účet.
+
+[skript.hlaska-kod] DĚDA LÁĎA – občasná hláška (zvuk kod-z-sms)
+Kód z esemesky nikomu nepřeposílejte. Ani když se tváří jako banka.
+
+[skript.hlaska-slecna] DĚDA LÁĎA – občasná hláška (zvuk slecna-letenka)
+Hezká slečna z internetu, co chce peníze na letenku? Ta k vám nepřiletí.
+
+[skript.hlaska-nespecha] DĚDA LÁĎA – občasná hláška (zvuk nespecha)
+Na internetu se nikam nespěchá. Spěchají jen podvodníci.
 
 [skript.hlaska-zavrit] POPIS PRO NEVIDOMÉ (zavření bubliny dědy)
 Zavřít bublinu
@@ -2559,6 +2571,9 @@ Nevadí, tohle splete spousta lidí. Přečtěte si vysvětlení pod odpovědí.
 
 [skript.deda-spatne-2] DĚDA LÁĎA (kvíz, chybná odpověď)
 To nic, i mě by to málem napálilo. Hlavně že to víte teď.
+
+[skript.deda-spatne-3] DĚDA LÁĎA (kvíz, chybná odpověď)
+Ale ale, tady by vás dostali. Nevadí, proto to zkoušíme.
 
 [skript.deda-start] DĚDA LÁĎA (kvíz, začátek)
 Přečtěte si zprávu a rozhodněte: je podezřelá, nebo v pořádku?

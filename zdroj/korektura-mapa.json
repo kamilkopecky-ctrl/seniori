@@ -3818,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.26.1 · 7. 12. 2026",
+  "text": "Verze 1.27.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -3942,7 +3942,7 @@
  },
  {
   "druh": "text",
-  "text": "Prevítů je plný internet! Tak pozor na ně.",
+  "text": "Prevítů je plný internet. Ale my se nedáme, že jo?",
   "klice": [
    "skript.hlaska-previtu"
   ]
@@ -4036,6 +4036,34 @@
   "text": "Nevíte si rady? Zeptejte se vnoučat. Nebo radši mě.",
   "klice": [
    "skript.hlaska-vnoucata"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Policie vám nikdy neřekne, ať převedete peníze na bezpečný účet.",
+  "klice": [
+   "skript.hlaska-policie"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kód z esemesky nikomu nepřeposílejte. Ani když se tváří jako banka.",
+  "klice": [
+   "skript.hlaska-kod"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hezká slečna z internetu, co chce peníze na letenku? Ta k vám nepřiletí.",
+  "klice": [
+   "skript.hlaska-slecna"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Na internetu se nikam nespěchá. Spěchají jen podvodníci.",
+  "klice": [
+   "skript.hlaska-nespecha"
   ]
  },
  {
@@ -4183,6 +4211,13 @@
   "text": "To nic, i mě by to málem napálilo. Hlavně že to víte teď.",
   "klice": [
    "skript.deda-spatne-2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ale ale, tady by vás dostali. Nevadí, proto to zkoušíme.",
+  "klice": [
+   "skript.deda-spatne-3"
   ]
  },
  {
