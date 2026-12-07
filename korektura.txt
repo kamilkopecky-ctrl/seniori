@@ -370,7 +370,7 @@ Objevila se reklama na rychlý výdělek
 SMS o zásilce chce číslo vaší karty
 -----------------------------------
 
-Píše vám neznámé číslo a tváří se jako přepravní firma. Jméno ani číslo odesílatele nic nedokazují – podvodníci je umí snadno zfalšovat. Rozhoduje, co po vás zpráva chce.
+Zpráva chce, abyste za balík doplatili přes odkaz. To je podvod. Přepravce nepoznáte podle jména ani čísla odesílatele – to podvodníci umí zfalšovat. Za balík nikdy neplaťte přes odkaz z SMS.
 
 Chtějí doplatit jen 38 Kč. Malá částka má vypadat nevinně. Ve skutečnosti chtějí podvodníci údaje z vaší platební karty a pak z ní vyberou mnohem víc.
 
@@ -496,6 +496,8 @@ Známá tvář, která „prozradila“, jak zbohatnout. Podvodníci zneužívaj
 Fotka moderátora je vytvořená umělou inteligencí nebo ukradená. Skutečný člověk o reklamě vůbec neví.
 
 Odkaz vede na neznámou adresu s koncovkou .online, ne na známý zpravodajský web. Tam vás čeká registrace a „poradce“, který chce vaše peníze.
+
+**Tohle je podvod.** Poznáte ho podle těchto znaků:
 
 Najdete šest míst, která by vás měla zarazit?
 
@@ -1197,7 +1199,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.28.0 · 7. 12. 2026
+Verze 1.28.1 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 

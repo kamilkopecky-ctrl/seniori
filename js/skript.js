@@ -707,7 +707,7 @@
       ex.querySelectorAll('.flags li.on, mark.hot.on').forEach(function (l) { l.classList.remove('on'); });
       if (on) {
         var w = document.createElement('div'); w.innerHTML = deda('ukazuje-vpravo', t('deda-napoveda'), 'hint', 'bublina-napoveda');
-        var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.flags') || host.firstChild);
+        var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.verdikt') || host.querySelector('.flags') || host.firstChild);
         var HL = { 'ex-mami': 'ahoj-mami', 'ex-video': 'deepfake', 'ex-zas': 'zasilka', 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet', 'ex-invest': 'moc-vyhodne' };
         window.dedaRepro(bub, 'bublina-napoveda');
         if (window.dedaHlasJednou) window.dedaHlasJednou(HL[btn.dataset.toggle] || 'typicky-podvod', bub, btn.dataset.toggle);

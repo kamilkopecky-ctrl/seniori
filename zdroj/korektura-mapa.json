@@ -1156,7 +1156,7 @@
  },
  {
   "druh": "text",
-  "text": "Píše vám neznámé číslo a tváří se jako přepravní firma. Jméno ani číslo odesílatele nic nedokazují – podvodníci je umí snadno zfalšovat. Rozhoduje, co po vás zpráva chce.",
+  "text": "Zpráva chce, abyste za balík doplatili přes odkaz. To je podvod. Přepravce nepoznáte podle jména ani čísla odesílatele – to podvodníci umí zfalšovat. Za balík nikdy neplaťte přes odkaz z SMS.",
   "klice": [
    "ukazky.019-span"
   ]
@@ -1579,6 +1579,13 @@
   "text": "Odkaz vede na neznámou adresu s koncovkou .online, ne na známý zpravodajský web. Tam vás čeká registrace a „poradce“, který chce vaše peníze.",
   "klice": [
    "ukazky.110-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Tohle je podvod.** Poznáte ho podle těchto znaků:",
+  "klice": [
+   "ukazky.115-p"
   ]
  },
  {
@@ -3811,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.28.0 · 7. 12. 2026",
+  "text": "Verze 1.28.1 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
