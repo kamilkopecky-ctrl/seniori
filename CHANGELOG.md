@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.27.3 · 7. 12. 2026
+- Kvíz: „Výborně, na tohle jste nenaletěli!“ místo slova „prokoukli“ (nepoužívat kvůli záměně s Panem Prokouklem). Hláška o třech krocích říká „v esemesce“.
+
 ## 1.27.2 · 7. 12. 2026
 - Tlačítko nápovědy u ukázek nejdřív nabízí **„Zobrazit nápovědu“** (dřív omylem „Skryjte nápovědu“), po zapnutí „Skrýt nápovědu“. Je výrazné – oranžové se žárovkou a jemně pulzuje, dokud se nápověda nezapne.
 
