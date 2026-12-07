@@ -1077,10 +1077,10 @@ Nerozumíte nějakému slovu? Napište ho do políčka a já vám ho vysvětlím
 
 Hlavně se neobviňujte, stát se to může každému. Teď je důležité jednat rychle. Postupujte krok za krokem.
 
-Zeptejte se AI dědy Ládi
+Děda Láďa (AI)
 
-AI děda Láďa
-------------
+Děda Láďa (AI)
+--------------
 
 Poradce E-Bezpečí · odpovídá umělá inteligence
 
@@ -1100,7 +1100,7 @@ Odeslat
 
 Nepište sem čísla karet, PIN, hesla, kódy z SMS ani rodné číslo. Poradce je umělá inteligence a může se splést. V naléhavé situaci volejte policii 158.
 
-**Píšete si s umělou inteligencí, ne se živým člověkem.** AI děda Láďa je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).
+**Píšete si s umělou inteligencí, ne se živým člověkem.** Děda Láďa (AI) je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).
 
 Přišla vám SMS z neznámého čísla
 --------------------------------
@@ -1197,7 +1197,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.16.0 · 7. 12. 2026
+Verze 1.16.1 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 

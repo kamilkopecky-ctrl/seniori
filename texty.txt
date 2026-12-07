@@ -2140,10 +2140,10 @@ PORADCE E-BEZPEČÍ (CHATBOT)
 ======================================================================
 
 [chat.001-span] TLAČÍTKO
-Zeptejte se AI dědy Ládi
+Děda Láďa (AI)
 
 [chat.002-b] NADPIS
-AI děda Láďa
+Děda Láďa (AI)
 
 [chat.003-small] TEXT
 Poradce E-Bezpečí · odpovídá umělá inteligence
@@ -2179,7 +2179,7 @@ Odeslat
 Nepište sem čísla karet, PIN, hesla, kódy z SMS ani rodné číslo. Poradce je umělá inteligence a může se splést. V naléhavé situaci volejte policii 158.
 
 [chat.014-text] UPOZORNĚNÍ (AI Act)
-**Píšete si s umělou inteligencí, ne se živým člověkem.** AI děda Láďa je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).
+**Píšete si s umělou inteligencí, ne se živým člověkem.** Děda Láďa (AI) je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).
 
 
 ======================================================================
@@ -2196,7 +2196,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.16.0 · 7. 12. 2026
+Verze 1.16.1 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.

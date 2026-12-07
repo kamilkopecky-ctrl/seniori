@@ -3440,14 +3440,14 @@
  },
  {
   "druh": "text",
-  "text": "Zeptejte se AI dědy Ládi",
+  "text": "Děda Láďa (AI)",
   "klice": [
    "chat.001-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "AI děda Láďa",
+  "text": "Děda Láďa (AI)",
   "klice": [
    "chat.002-b"
   ]
@@ -3517,7 +3517,7 @@
  },
  {
   "druh": "text",
-  "text": "**Píšete si s umělou inteligencí, ne se živým člověkem.** AI děda Láďa je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).",
+  "text": "**Píšete si s umělou inteligencí, ne se živým člověkem.** Děda Láďa (AI) je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).",
   "klice": [
    "chat.014-text"
   ]
@@ -3811,7 +3811,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.16.0 · 7. 12. 2026",
+  "text": "Verze 1.16.1 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]

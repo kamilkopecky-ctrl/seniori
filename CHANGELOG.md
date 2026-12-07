@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.16.1 · 7. 12. 2026
+- Chatbot vpravo dole se jmenuje **Děda Láďa (AI)** – na tlačítku, v záhlaví okna i v upozornění podle AI Act.
+
 ## 1.16.0 · 7. 12. 2026
 - **Ukázky zpráv jako realistické snímky obrazovky** (vygenerované v ChatGPT, smyšlené firmy a osoby): SMS o balíku, e-mail od „banky“, chat z bazaru a příspěvek se zázračnou radou. Snímky jsou v rámečku telefonu nebo okna prohlížeče.
 - Po zapnutí nápovědy se vedle snímku objeví čísla varovných znaků u příslušných řádků. Klepnutím na číslo (nebo na bod v seznamu) se řádek ve snímku zvýrazní a děda Láďa znak vysvětlí.
