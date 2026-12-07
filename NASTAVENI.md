@@ -57,12 +57,13 @@ Do `config.php` doplňte (hodnoty podle vašeho hostingu; prefix tabulek si zvol
     'chat_ukladat' => true,
     'chat_ukladat_dni' => 180,         // starší rozhovory se samy mažou
 
-    // Odběr novinek e-mailem (formulář v kapitole Novinky, potvrzení e-mailem)
+    // Odběr novinek e-mailem (formulář v kapitole Novinky)
     'odber_zapnuto' => true,
+    'odber_potvrzovat' => false,   // true až bude funkční odesílání pošty (SMTP)
     'odber_odesilatel' => 'seniori@e-bezpeci.cz',   // adresa na vaší doméně, ze které se posílá potvrzení
     'web_adresa' => 'https://www.e-bezpeci.cz/seniori/',
 
-    // Administrace: www.e-bezpeci.cz/seniori/admin.php (bez hesla je vypnutá)
+    // Administrace: www.e-bezpeci.cz/seniori/admin/ (bez hesla je vypnutá)
     'admin_heslo' => 'dlouhe-silne-heslo',
 ```
 
