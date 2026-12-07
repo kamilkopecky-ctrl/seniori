@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.19.0 · 7. 12. 2026
+- Ukázky SMS, bazaru, „Ahoj mami“, zázračné rady a investic jsou na **telefonu v ruce staršího člověka** (fotka z ChatGPT, displej doplněn o snímek ukázky). Varovná čísla a zvýraznění řádků fungují dál. E-mail zůstává v tabletu.
+
 ## 1.18.0 · 7. 12. 2026
 - **Děda Láďa mluví** (nahrané hlášky, hrají jen po kliknutí): při prvním otevření chatu „Nazdárek, s čím bych vám mohl pomoct?“, při první zapnuté nápovědě v ukázkách „Prevítů je plný internet“, po povedeném kvízu „Nás nenachytáte“ a na úvodu tlačítko „Poslechněte si mě“ („Se mnou se nudit nebudete“). Děda se při mluvení pohupuje.
 - V horní liště je tlačítko pro vypnutí a zapnutí hlasu dědy (prohlížeč si volbu pamatuje).

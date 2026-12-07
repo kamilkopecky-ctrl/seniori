@@ -1439,3 +1439,15 @@ mark.flag.hot { width: 28px; height: 28px; margin: -14px 0 0 -14px; line-height:
 img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-origin: 50% 100%; }
 @keyframes dedaMluvi { from { transform: rotate(-1.5deg) scale(1); } to { transform: rotate(1.5deg) scale(1.02); } }
 @media (prefers-reduced-motion: reduce) { img.mluvi { animation: none; } }
+
+/* 1.19 – telefon v ruce (fotka ruky s průhledným displejem nad snímkem) */
+.shot2.is-phone { --scr: min(380px, 56%); }
+.shot2.is-phone .shot2-in { width: var(--scr); margin: calc(var(--scr) * .096) 0 calc(var(--scr) * .30); }
+.shot2.is-phone .shot2-frame { border: 0; border-radius: 9% / 4.4%; box-shadow: none; background: #fff; }
+.shot2.is-phone .shot2-frame img { border-radius: 0; }
+.shot2.is-phone .shot2-frame::before, .shot2.is-phone .shot2-frame::after,
+.shot2.is-phone .shot2-in::before, .shot2.is-phone .shot2-in::after { display: none; }
+.shot2.is-phone img.ruka { position: absolute; z-index: 2; left: -37.1%; top: -4.71%; width: 166%; max-width: none; height: auto; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent 99%); mask-image: linear-gradient(to bottom, #000 86%, transparent 99%); }
+.shot2.is-phone mark.flag { z-index: 3; }
+@media (max-width: 600px) { .shot2.is-phone { --scr: 72%; overflow-x: clip; } }
