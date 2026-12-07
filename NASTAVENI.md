@@ -36,7 +36,7 @@ Model `gpt-6.1-terra` stojí 1 $ za milion vstupních a 5 $ za milion výstupní
 - Otázky návštěvníků zpracovává OpenAI – doporučujeme to uvést v zásadách ochrany osobních údajů.
 
 ## Při aktualizaci webu
-`config.php` je v balíčku naposledy ve verzi 1.9.2. **Další balíčky ho neobsahují**, takže se vaše nastavení a klíč nepřepíšou. Pokud přibude nová volba, web použije výchozí hodnotu a v poznámce k verzi bude uvedeno, co si můžete do `config.php` doplnit.
+Balíčky webu `config.php` neobsahují. **Další balíčky ho neobsahují**, takže se vaše nastavení a klíč nepřepíšou. Pokud přibude nová volba, web použije výchozí hodnotu a v poznámce k verzi bude uvedeno, co si můžete do `config.php` doplnit.
 
 ## Co je potřeba na serveru
 PHP 7.4 nebo novější s rozšířením curl, Apache s povoleným `.htaccess`, právo PHP zapisovat do složky `data/`.
