@@ -1,0 +1,37 @@
+name: Nahrání na web (FTP)
+# Po každém pushi do větve main se web nahraje na server do složky seniori.
+# Potřebné tajné údaje (Settings → Secrets and variables → Actions):
+#   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+# Volitelně proměnná FTP_DIR (Settings → Secrets and variables → Actions → Variables),
+# cesta ke složce webu na FTP, např. /www/seniori/  (výchozí: ./seniori/)
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+concurrency:
+  group: ftp-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ vars.FTP_DIR || './seniori/' }}
+          # Na server se nenahrává: nastavení s klíčem, počítadlo, pracovní soubory a podklady
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            config.php
+            data/pocitadlo.txt
+            data/chat-limity/**
+            zdroj/**
+            texty.txt
+            korektura.txt
+            *.md
+            nahled.html
