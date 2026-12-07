@@ -2196,7 +2196,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.16.1 · 7. 12. 2026
+Verze 1.16.2 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2510,7 +2510,7 @@ To se povedlo! Pár chytáků vás potrápilo, ale jste dobře připravení.
 Nic si z toho nedělejte. Projděte si Druhy podvodů a zkuste kvíz znovu, uvidíte, že to půjde líp.
 
 [skript.deda-napoveda] DĚDA LÁĎA (ukázky, zapnutá nápověda)
-Červeně jsou podtržená místa, která by vás měla zarazit. Klepněte na číslo a já vám ho vysvětlím.
+Červená čísla vedle zprávy ukazují místa, která by vás měla zarazit. Klepněte na číslo a já vám ho vysvětlím.
 
 [skript.deda-znak] DĚDA LÁĎA (ukázky, vybraný varovný znak; {n} = číslo)
 Znak {n}:
