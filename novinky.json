@@ -1,101 +1,118 @@
 {
-  "aktualizovano": "2026-12-07",
-  "poznamka": "Novinky z webu Policie ČR převyprávěné pro seniory. Nejnovější zpráva je první. Pole \"mista\" určuje body na mapě podvodů (název obce nebo okresu, zeměpisná šířka a délka). Soubor se jednou týdně nahradí novou verzí.",
-  "polozky": [
+ "aktualizovano": "2026-12-07",
+ "poznamka": "Novinky z webu Policie ČR převyprávěné pro seniory. Nejnovější zpráva je první. Pole \"mista\" určuje body na mapě podvodů (název obce nebo okresu, zeměpisná šířka a délka). Soubor se jednou týdně nahradí novou verzí.",
+ "polozky": [
+  {
+   "datum": "2026-12-07",
+   "kraj": "Kraj Vysočina",
+   "stitek": "Falešná investice",
+   "nadpis": "Seniorka měla „investovat“, nakonec nesla úspory kurýrce",
+   "text": "Podvodníci nabídli 83leté ženě z Jihlavy výhodné investování. Nejdřív zaplatila malý vklad, pak získali přístup k jejímu internetovému bankovnictví a kartě. Nakonec ji kurýrka odvezla do banky, kde vybrala 200 tisíc korun v hotovosti. Když přišla pro dalších 200 tisíc, pracovníci banky pojali podezření, zastavili výběr a zavolali policii. Kurýrka je obviněná.",
+   "rada": "Nikdy nevybírejte hotovost na pokyn někoho, koho znáte jen z telefonu nebo internetu. Kdo vás tlačí k výběru peněz, je podvodník.",
+   "zdroj": "Policie ČR – Kraj Vysočina",
+   "odkaz": "https://policie.gov.cz/vysocina-kraj/kriminaliste-obvinili-zenu-ktera-jako-kuryrka-pomahala-podvodnikum",
+   "mista": [
     {
-      "datum": "2026-12-07",
-      "kraj": "Kraj Vysočina",
-      "stitek": "Falešná investice",
-      "nadpis": "Seniorka měla „investovat“, nakonec nesla úspory kurýrce",
-      "text": "Podvodníci nabídli 83leté ženě z Jihlavy výhodné investování. Nejdřív zaplatila malý vklad, pak získali přístup k jejímu internetovému bankovnictví a kartě. Nakonec ji kurýrka odvezla do banky, kde vybrala 200 tisíc korun v hotovosti. Když přišla pro dalších 200 tisíc, pracovníci banky pojali podezření, zastavili výběr a zavolali policii. Kurýrka je obviněná.",
-      "rada": "Nikdy nevybírejte hotovost na pokyn někoho, koho znáte jen z telefonu nebo internetu. Kdo vás tlačí k výběru peněz, je podvodník.",
-      "zdroj": "Policie ČR – Kraj Vysočina",
-      "odkaz": "https://policie.gov.cz/vysocina-kraj/kriminaliste-obvinili-zenu-ktera-jako-kuryrka-pomahala-podvodnikum",
-      "mista": [
-        {
-          "nazev": "Jihlava",
-          "lat": 49.396,
-          "lon": 15.591
-        }
-      ]
-    },
-    {
-      "datum": "2026-11-23",
-      "kraj": "Středočeský kraj",
-      "stitek": "Falešný bankéř",
-      "nadpis": "Taxikář zachránil ženu před další ztrátou",
-      "text": "Ženě z Příbramska volal „bankéř“, že si na její jméno někdo bere úvěr. Během několika dní vybrala desetkrát hotovost a kurýrům předala 2,2 milionu korun. Podvodník ji celou dobu držel na telefonu. Když jela taxíkem za dalším kurýrem, řidič poznal, že jde o podvod, a odvezl ji rovnou na policii. Dalších 300 tisíc korun jí tak zůstalo.",
-      "rada": "Skutečný bankéř po vás nikdy nebude chtít vybírat úspory pro kurýra. Hovor ukončete a zavolejte do banky na číslo, které sami znáte.",
-      "zdroj": "Policie ČR – Středočeský kraj",
-      "odkaz": "https://policie.gov.cz/stredocesky-kraj/falesny-banker-zenu-z-pribramska-pripravil-o-vice-nez-dva-miliony",
-      "mista": [
-        {
-          "nazev": "Příbramsko",
-          "lat": 49.69,
-          "lon": 14.01
-        }
-      ]
-    },
-    {
-      "datum": "2026-11-12",
-      "kraj": "Královéhradecký kraj",
-      "stitek": "Láska na dálku",
-      "nadpis": "„Lodní inženýr“ připravil seniorku o téměř 900 tisíc",
-      "text": "Na Facebooku si 76leté ženě z Náchodska napsal muž, který se vydával za inženýra na lodi. Několik měsíců si psali a získal si její důvěru. Pak tvrdil, že má loď poruchu, okolo jsou piráti a své úspory jí pošle v balíku. Falešná přepravní firma pak chtěla jeden poplatek za druhým. Žena postupně zaplatila skoro 900 tisíc korun.",
-      "rada": "Kdo vás žádá o peníze a nikdy jste ho neviděli osobně, je s velkou pravděpodobností podvodník – ať je příběh jakkoli dojemný.",
-      "zdroj": "Policie ČR – Královéhradecký kraj",
-      "odkaz": "https://policie.gov.cz/kralovehradecky-kraj/vetrel-se-do-prizne-seniorky",
-      "mista": [
-        {
-          "nazev": "Náchodsko",
-          "lat": 50.417,
-          "lon": 16.163
-        }
-      ]
-    },
-    {
-      "datum": "2026-11-11",
-      "kraj": "Karlovarský kraj",
-      "stitek": "Kurýr u dveří",
-      "nadpis": "Tři domácnosti přišly během pár dní o statisíce",
-      "text": "Seniorce z Chebska volali, že má na účtu peníze navíc. Krátce před půlnocí jí řekli, že před domem čeká kurýr, a ona mu předala 150 tisíc korun. Manželé ze Sokolovska uvěřili falešnému bankéři a policistovi a převedli 440 tisíc na „záchranný účet“. Seniorka z Karlovarska kvůli údajné výhře předala cizí ženě kartu i s PINem a přišla o 300 tisíc.",
-      "rada": "Kartu, PIN ani hotovost nikdy nedávejte cizím lidem – ani „kurýrovi“, „bankéři“ nebo „policistovi“. Než cokoli uděláte, poraďte se s někým blízkým.",
-      "zdroj": "Policie ČR – Karlovarský kraj",
-      "odkaz": "https://policie.gov.cz/karlovarsky-kraj/pozor-na-podvodna-jednani",
-      "mista": [
-        {
-          "nazev": "Chebsko",
-          "lat": 50.08,
-          "lon": 12.374
-        },
-        {
-          "nazev": "Sokolovsko",
-          "lat": 50.181,
-          "lon": 12.64
-        },
-        {
-          "nazev": "Karlovarsko",
-          "lat": 50.231,
-          "lon": 12.872
-        }
-      ]
-    },
-    {
-      "datum": "2026-11-05",
-      "kraj": "Královéhradecký kraj",
-      "stitek": "Bezpečný účet",
-      "nadpis": "Banka varovala, podvodník byl přesvědčivější",
-      "text": "Ženě z Jičínska volal „pracovník banky“, že si na její jméno někdo zřizuje kreditní kartu. Přesvědčil ji, aby peníze převedla na „zabezpečený účet“, a pohrozil jí pokutou, když o hovoru někomu řekne. Žena poslala téměř 200 tisíc korun, i když ji vlastní banka na podvod upozorňovala. Pak se podvodníci odmlčeli.",
-      "rada": "Bezpečný účet neexistuje. Banka ani úřady po vás nikdy nebudou chtít převod peněz ani mlčení o hovoru.",
-      "zdroj": "Policie ČR – Královéhradecký kraj",
-      "odkaz": "https://policie.gov.cz/kralovehradecky-kraj/falesny-banker-opet-v-akci",
-      "mista": [
-        {
-          "nazev": "Jičínsko",
-          "lat": 50.437,
-          "lon": 15.352
-        }
-      ]
+     "nazev": "Jihlava",
+     "lat": 49.396,
+     "lon": 15.591
     }
-  ]
+   ]
+  },
+  {
+   "datum": "2026-11-23",
+   "kraj": "Středočeský kraj",
+   "stitek": "Falešný bankéř",
+   "nadpis": "Taxikář zachránil ženu před další ztrátou",
+   "text": "Ženě z Příbramska volal „bankéř“, že si na její jméno někdo bere úvěr. Během několika dní vybrala desetkrát hotovost a kurýrům předala 2,2 milionu korun. Podvodník ji celou dobu držel na telefonu. Když jela taxíkem za dalším kurýrem, řidič poznal, že jde o podvod, a odvezl ji rovnou na policii. Dalších 300 tisíc korun jí tak zůstalo.",
+   "rada": "Skutečný bankéř po vás nikdy nebude chtít vybírat úspory pro kurýra. Hovor ukončete a zavolejte do banky na číslo, které sami znáte.",
+   "zdroj": "Policie ČR – Středočeský kraj",
+   "odkaz": "https://policie.gov.cz/stredocesky-kraj/falesny-banker-zenu-z-pribramska-pripravil-o-vice-nez-dva-miliony",
+   "mista": [
+    {
+     "nazev": "Příbramsko",
+     "lat": 49.69,
+     "lon": 14.01
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-12",
+   "kraj": "Královéhradecký kraj",
+   "stitek": "Láska na dálku",
+   "nadpis": "„Lodní inženýr“ připravil seniorku o téměř 900 tisíc",
+   "text": "Na Facebooku si 76leté ženě z Náchodska napsal muž, který se vydával za inženýra na lodi. Několik měsíců si psali a získal si její důvěru. Pak tvrdil, že má loď poruchu, okolo jsou piráti a své úspory jí pošle v balíku. Falešná přepravní firma pak chtěla jeden poplatek za druhým. Žena postupně zaplatila skoro 900 tisíc korun.",
+   "rada": "Kdo vás žádá o peníze a nikdy jste ho neviděli osobně, je s velkou pravděpodobností podvodník – ať je příběh jakkoli dojemný.",
+   "zdroj": "Policie ČR – Královéhradecký kraj",
+   "odkaz": "https://policie.gov.cz/kralovehradecky-kraj/vetrel-se-do-prizne-seniorky",
+   "mista": [
+    {
+     "nazev": "Náchodsko",
+     "lat": 50.417,
+     "lon": 16.163
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-11",
+   "kraj": "Karlovarský kraj",
+   "stitek": "Kurýr u dveří",
+   "nadpis": "Tři domácnosti přišly během pár dní o statisíce",
+   "text": "Seniorce z Chebska volali, že má na účtu peníze navíc. Krátce před půlnocí jí řekli, že před domem čeká kurýr, a ona mu předala 150 tisíc korun. Manželé ze Sokolovska uvěřili falešnému bankéři a policistovi a převedli 440 tisíc na „záchranný účet“. Seniorka z Karlovarska kvůli údajné výhře předala cizí ženě kartu i s PINem a přišla o 300 tisíc.",
+   "rada": "Kartu, PIN ani hotovost nikdy nedávejte cizím lidem – ani „kurýrovi“, „bankéři“ nebo „policistovi“. Než cokoli uděláte, poraďte se s někým blízkým.",
+   "zdroj": "Policie ČR – Karlovarský kraj",
+   "odkaz": "https://policie.gov.cz/karlovarsky-kraj/pozor-na-podvodna-jednani",
+   "mista": [
+    {
+     "nazev": "Chebsko",
+     "lat": 50.08,
+     "lon": 12.374
+    },
+    {
+     "nazev": "Sokolovsko",
+     "lat": 50.181,
+     "lon": 12.64
+    },
+    {
+     "nazev": "Karlovarsko",
+     "lat": 50.231,
+     "lon": 12.872
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-05",
+   "kraj": "Královéhradecký kraj",
+   "stitek": "Bezpečný účet",
+   "nadpis": "Banka varovala, podvodník byl přesvědčivější",
+   "text": "Ženě z Jičínska volal „pracovník banky“, že si na její jméno někdo zřizuje kreditní kartu. Přesvědčil ji, aby peníze převedla na „zabezpečený účet“, a pohrozil jí pokutou, když o hovoru někomu řekne. Žena poslala téměř 200 tisíc korun, i když ji vlastní banka na podvod upozorňovala. Pak se podvodníci odmlčeli.",
+   "rada": "Bezpečný účet neexistuje. Banka ani úřady po vás nikdy nebudou chtít převod peněz ani mlčení o hovoru.",
+   "zdroj": "Policie ČR – Královéhradecký kraj",
+   "odkaz": "https://policie.gov.cz/kralovehradecky-kraj/falesny-banker-opet-v-akci",
+   "mista": [
+    {
+     "nazev": "Jičínsko",
+     "lat": 50.437,
+     "lon": 15.352
+    }
+   ]
+  },
+  {
+   "datum": "2026-08-11",
+   "kraj": "Olomoucký kraj",
+   "stitek": "Falešná investice",
+   "nadpis": "„Investor“ slíbil rychlé zisky, 17 lidí přišlo skoro o 4 miliony",
+   "text": "Sedmadvacetiletý muž z Jesenicka nabízel lidem investice do komodit, na burze nebo do nemovitostí v zahraničí a sliboval vysoký zisk za pár týdnů. Peníze ale utrácel za sebe. Někteří lidé nedostali zpět nic, jiní jen část vkladu. Sedmnácti poškozeným způsobil škodu téměř 4 miliony korun. Jesenickým kriminalistům čelí obvinění z podvodu a hrozí mu až 8 let vězení.",
+   "rada": "Kdo slibuje vysoký zisk za pár týdnů, slibuje nemožné. Peníze do investic nesvěřujte nikomu, koho si nemůžete ověřit, a vždy si zkontrolujte, zda má povolení od České národní banky.",
+   "zdroj": "Policie ČR – Olomoucký kraj",
+   "odkaz": "https://policie.gov.cz/olomoucky-kraj/podvodnik-doinvestoval",
+   "mista": [
+    {
+     "nazev": "Jeseník",
+     "lat": 50.2295,
+     "lon": 17.2046
+    }
+   ]
+  }
+ ]
 }
