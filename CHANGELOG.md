@@ -14,6 +14,7 @@ Chatbot a novinky od policie.
 - **Novinky od policie:** nová kapitola (v menu „Novinky“) a pás se třemi nejnovějšími případy na úvodní stránce. Případy jsou převyprávěné pro seniory, každý má radu policie a odkaz na původní zprávu. Data jsou v souboru novinky.json, který se jednou týdně nahrazuje novým.
 - **Pan Prokoukl radí:** karta s ikonou a odkazem na www.panprokoukl.cz na úvodu i v novinkách.
 - Vyhledávání prohledává i novinky.
+- **První realistické fotky** (z Google Disku, složka web-senioři): nové pozadí úvodu hero-pozadi.jpg a fotky vitejte, falesny-policista, babicka-falesna-banka, vnuk-v-nouzi, dezinformace, falesny-bankar-telefonat, falesne-video-krypto. Ostatní obrázky jsou zatím kreslené.
 - Menu se na obrazovkách od 1200 px vejde do jednoho řádku i s novou položkou.
 
 ## 1.8.0 · 7. 12. 2026

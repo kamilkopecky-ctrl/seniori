@@ -1119,3 +1119,9 @@ body.chat-open .chat-fab { display: none; }
 .mainnav ul a { padding: 10px 8px; font-size: .9rem; }
 .mainnav ul a::after { left: 8px; right: 8px; }
 .help-btn { padding: 10px 15px; font-size: .9rem; }
+/* hero s fotkou hero-pozadi.jpg: pár je vpravo, fotka je sama tmavší */
+.hero-bg { object-position: 70% 30%; }
+.hero-shade { background:
+  linear-gradient(90deg, rgba(7,20,42,.72) 0%, rgba(7,20,42,.5) 45%, rgba(7,20,42,.18) 100%),
+  linear-gradient(180deg, rgba(7,20,42,.35) 0%, rgba(7,20,42,.1) 40%, rgba(7,20,42,.85) 100%); }
+@media (max-width: 700px) { .hero-bg { object-position: 72% 30%; } .hero-shade { background: linear-gradient(180deg, rgba(7,20,42,.55), rgba(7,20,42,.75) 60%, rgba(7,20,42,.9)); } }
