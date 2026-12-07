@@ -1199,7 +1199,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.25.6 · 7. 12. 2026
+Verze 1.26.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1265,6 +1265,8 @@ Zeptat se dědy Ládi
 PIN je jako klíče od bytu. Ty taky nikomu nedáváte.
 
 Co je až moc výhodné, to bývá podvod. Jasný?
+
+Nevíte si rady? Zeptejte se vnoučat. Nebo radši mě.
 
 Skryjte další videa
 
@@ -1447,6 +1449,8 @@ Zavřít menu
 Vy:
 
 Poradce:
+
+Pustit, co říká děda Láďa
 
 Zavřít bublinu
 

@@ -127,7 +127,7 @@
 
 
   /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
-  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat']];
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat'], ['zeptejte-se-vnoucat', 'hlaska-vnoucata', 'chat']];
   var hlaskyZbyva = [];
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
@@ -153,8 +153,25 @@
     el.querySelector('.toast-x').onclick = pryc; setTimeout(pryc, h[2] === 'chat' ? 11000 : 7000);
     var oc = el.querySelector('[data-otevri-chat]');
     if (oc) oc.onclick = function (e) { e.preventDefault(); pryc(); if (fabEl) fabEl.click(); };
+    window.dedaRepro(el, h[0]);
     if (window.dedaHlas) window.dedaHlas(h[0], el);
   };
+
+
+  /* ---------- Blikající reproduktor u dědy: po klepnutí řekne svou hlášku ---------- */
+  window.dedaRepro = function (box, hlas) {
+    if (!box || !hlas) return;
+    box.setAttribute('data-hlas', hlas);
+    var img = box.querySelector('img'); if (!img || box.querySelector('.deda-repro')) return;
+    var wrap = document.createElement('span'); wrap.className = 'ava-wrap';
+    img.parentNode.insertBefore(wrap, img); wrap.appendChild(img);
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'deda-repro';
+    b.setAttribute('aria-label', t('hlas-pustit')); b.title = t('hlas-pustit');
+    b.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg>';
+    b.addEventListener('click', function (e) { e.stopPropagation(); b.classList.add('hrano'); window.dedaHlas(box.getAttribute('data-hlas'), wrap, true); });
+    wrap.appendChild(b);
+  };
+  document.querySelectorAll('.guide[data-hlas]').forEach(function (g) { window.dedaRepro(g, g.getAttribute('data-hlas')); });
 
   /* ---------- Horní menu ---------- */
   var topbar = document.getElementById('topbar');
@@ -673,6 +690,7 @@
         var w = document.createElement('div'); w.innerHTML = deda('ukazuje', t('deda-napoveda'), 'hint');
         var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.flags') || host.firstChild);
         var HL = { 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet', 'ex-invest': 'moc-vyhodne' };
+        window.dedaRepro(bub, HL[btn.dataset.toggle] || 'typicky-podvod');
         if (window.dedaHlasJednou) window.dedaHlasJednou(HL[btn.dataset.toggle] || 'typicky-podvod', bub, btn.dataset.toggle);
       }
     });
@@ -748,6 +766,7 @@
         deda(ok === Q.length ? 'mava' : ok >= Q.length - 2 ? 'pratelsky' : 'kniha', t(ok === Q.length ? 'deda-konec-vse' : ok >= Q.length - 2 ? 'deda-konec-dobre' : 'deda-konec-slabsi'), 'big') +
         '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + msg + '</p>' +
         '<button class="btn primary" type="button" id="qagain">' + t('kviz-znovu') + '</button></div>';
+      if (ok >= Q.length - 2) window.dedaRepro(box.querySelector('.deda-say'), 'nas-nenachytate');
       if (ok >= Q.length - 2 && window.dedaHlas) window.dedaHlas('nas-nenachytate', box.querySelector('.deda-say'));
       document.getElementById('qagain').onclick = function () { i = 0; results = []; render(); };
       return;

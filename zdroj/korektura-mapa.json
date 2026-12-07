@@ -3818,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.25.6 · 7. 12. 2026",
+  "text": "Verze 1.26.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4029,6 +4029,13 @@
   "text": "Co je až moc výhodné, to bývá podvod. Jasný?",
   "klice": [
    "skript.hlaska-vyhodne"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nevíte si rady? Zeptejte se vnoučat. Nebo radši mě.",
+  "klice": [
+   "skript.hlaska-vnoucata"
   ]
  },
  {
@@ -4664,6 +4671,13 @@
   "text": "Poradce:",
   "klice": [
    "skript.chat-on"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pustit, co říká děda Láďa",
+  "klice": [
+   "skript.hlas-pustit"
   ]
  },
  {
