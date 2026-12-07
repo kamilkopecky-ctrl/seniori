@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.25.2 · 7. 12. 2026
+- Nová hláška „Neklikejte na odkazy v esemeskách. Kdo ví, jaký bordel byste si natáhli do mobilu.“ – zazní u ukázky SMS a je i mezi občasnými. „Prevítů je plný internet“ se přesunulo k ukázce se zázračnou radou.
+
 ## 1.25.1 · 7. 12. 2026
 - Po dohrání podvodného telefonátu děda Láďa řekne „Nenechte se nachytat!“ a hned „Nejdřív prostě zavěste a pak zavolejte zpátky.“ Tato hláška je i mezi občasnými.
 

@@ -3818,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.25.1 · 7. 12. 2026",
+  "text": "Verze 1.25.2 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -3994,6 +3994,13 @@
   "text": "Nejdřív prostě zavěste a pak zavolejte zpátky.",
   "klice": [
    "skript.hlaska-zaveste"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Neklikejte na odkazy v esemeskách. Kdo ví, jaký bordel byste si natáhli do mobilu.",
+  "klice": [
+   "skript.hlaska-sms"
   ]
  },
  {
