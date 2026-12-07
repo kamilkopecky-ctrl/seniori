@@ -3,6 +3,8 @@
 // (Tento soubor neupravujte – vše se nastavuje v config.php.)
 if (basename($_SERVER['SCRIPT_FILENAME'] ?? '') === basename(__FILE__)) { http_response_code(404); exit; }
 
+if (!ini_get('date.timezone') || date_default_timezone_get() === 'UTC') date_default_timezone_set('Europe/Prague');
+
 function ebs_nastaveni() {
     static $n = null;
     if ($n !== null) return $n;
@@ -71,6 +73,14 @@ function ebs_db() {
             prihlaseno DATETIME NOT NULL,
             potvrzeno DATETIME NULL
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $st = ebs_tabulka('stat');
+        $db->exec("CREATE TABLE IF NOT EXISTS `$st` (
+            den DATE NOT NULL,
+            hodina TINYINT UNSIGNED NOT NULL DEFAULT 0,
+            klic VARCHAR(40) NOT NULL,
+            pocet INT UNSIGNED NOT NULL DEFAULT 0,
+            PRIMARY KEY (den, hodina, klic), INDEX (klic, den)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
     } catch (Throwable $e) {
         error_log('E-Bezpečí: databáze nejde: ' . $e->getMessage()); $db = null;
         $kod = ($e instanceof PDOException && isset($e->errorInfo[1])) ? $e->errorInfo[1] : (preg_match('/\[(\d{4})\]/', $e->getMessage(), $m) ? $m[1] : $e->getCode());
@@ -78,7 +88,13 @@ function ebs_db() {
     }
     return $db;
 }
-function ebs_tabulka($co = 'chat') { $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']); return $p . ($co === 'odber' ? 'odber' : 'chat_zpravy'); }
+function ebs_tabulka($co = 'chat') { $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']); return $p . ($co === 'odber' ? 'odber' : ($co === 'stat' ? 'statistiky' : 'chat_zpravy')); }
+
+// Denní statistika (počítadla po dnech). Bez databáze nedělá nic.
+function ebs_stat($klic, $o = 1) {
+    $db = ebs_db(); if (!$db) return;
+    try { $t = ebs_tabulka('stat'); $q = $db->prepare("INSERT INTO `$t` (den, hodina, klic, pocet) VALUES (?, ?, ?, ?) ON DUPLICATE KEY UPDATE pocet = pocet + VALUES(pocet)"); $q->execute([date('Y-m-d'), (int) date('G'), substr((string) $klic, 0, 40), (int) $o]); } catch (Throwable $e) {}
+}
 
 // Z textu odstraní čísla karet, rodná čísla, kódy, e-maily a telefony, než se uloží
 function ebs_anonymizuj($t) {

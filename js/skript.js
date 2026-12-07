@@ -1,6 +1,13 @@
 /* E-Bezpečí pro seniory */
 (function () {
   'use strict';
+  // Anonymní statistika (jen počty po hodinách, každá událost nejvýš jednou za návštěvu)
+  var ping = function (k) {
+    try { if (sessionStorage.getItem('st-' + k)) return; sessionStorage.setItem('st-' + k, '1'); } catch (e) {}
+    if (location.protocol === 'file:') return;
+    try { if (navigator.sendBeacon) navigator.sendBeacon('stat.php?k=' + encodeURIComponent(k)); else fetch('stat.php?k=' + encodeURIComponent(k), { keepalive: true }); } catch (e) {}
+  };
+  window.ebsPing = ping;
   var root = document.documentElement;
   /* Texty jsou v souboru texty.json, stránka je dostane jako window.TEXTY */
   var TX = (window.TEXTY && window.TEXTY.skript) || {};
@@ -55,6 +62,7 @@
   }
   window.dedaHlas = function (jmeno, el, vzdy) {
     if (!hlasZap && !vzdy) return;
+    if (vzdy) ping('hlas-pusten');
     try {
       if (hlasAudio) { hlasAudio.pause(); }
       var fronta = String(jmeno).split(',');
@@ -104,7 +112,7 @@
         var lx = ri.left - rb.left + x - rw, ly = ri.top - rb.top + y - rh + (dotyk === 'pod' ? rh + 26 : dotyk ? -(rh + 40) : 0);
         lx = Math.max(-rb.width * 0.15, Math.min(rb.width * 1.15 - 2 * rw, lx));
         lens.style.left = lx + 'px'; lens.style.top = ly + 'px';
-        lens.classList.add('on');
+        lens.classList.add('on'); ping('lupa');
       }
       function skryj() { lens.classList.remove('on'); }
       function uvnitr(cx, cy) { var ri = img.getBoundingClientRect(); return cx >= ri.left && cx <= ri.right && cy >= ri.top && cy <= ri.bottom; }
@@ -322,6 +330,7 @@
     if (ids.indexOf(id) === -1) id = 'uvod';
     views.forEach(function (v) { v.classList.toggle('active', v.id === id); });
     document.body.setAttribute('data-view', id);
+    ping(id);
     document.querySelectorAll('[data-view]').forEach(function (a) {
       if (a.getAttribute('data-view') === id) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -491,7 +500,7 @@
       return target || el;
     };
     var timer;
-    q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 150); });
+    q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 150); if (q.value.trim().length > 2) ping('hledani'); });
     q.addEventListener('focus', function () { if (q.value.trim()) run(); });
     form.addEventListener('submit', function (e) {
       e.preventDefault(); run();
@@ -655,6 +664,7 @@
       fab.setAttribute('aria-expanded', on ? 'true' : 'false');
       document.body.classList.toggle('chat-open', on);
       if (on) setTimeout(function () { input.focus(); }, 50); else fab.focus();
+      if (on) ping('chat-otevren');
       if (on && window.dedaHlasJednou) window.dedaHlasJednou('nazdarek', panel.querySelector('.chat-ava') || panel);
     };
     // Když je chatbot v config.php vypnutý, tlačítko se schová
@@ -755,7 +765,7 @@
     fetch('zvuk/telefonat.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
       data = d; card.hidden = false; requestAnimationFrame(draw);
       btn.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
-      au.addEventListener('play', function () { setBtn(); if (!raf) loop(); });
+      au.addEventListener('play', function () { setBtn(); if (!raf) loop(); ping('telefonat-prehran'); });
       au.addEventListener('pause', function () { setBtn(); draw(); });
       au.addEventListener('ended', function () { setBtn(); draw(); if (window.dedaHlas) window.dedaHlas('nenechte-se-nachytat,zaveste-a-zavolejte', document.querySelector('#telefon .guide')); });
       au.addEventListener('seeked', draw);
@@ -807,6 +817,7 @@
       var on = document.getElementById(btn.dataset.toggle).classList.toggle('show-flags');
       btn.textContent = on ? t('napoveda-skryt') : t('napoveda-ukazat');
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) ping('napoveda');
       var ex = document.getElementById(btn.dataset.toggle), host = btn.closest('.explain') || ex;
       var old = host.querySelector('.deda-say'); if (old) old.remove();
       ex.querySelectorAll('.hl-band').forEach(function (b) { b.remove(); });
@@ -897,6 +908,7 @@
         '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + msg + '</p>' +
         '<button class="btn primary" type="button" id="qagain">' + t('kviz-znovu') + '</button></div>';
       if (ok >= Q.length - 2 && window.dedaHlas) window.dedaHlas('nas-nenachytate', box.querySelector('.deda-say'));
+      ping('kviz-hotovo');
       document.getElementById('qagain').onclick = function () { i = 0; results = []; render(); };
       return;
     }

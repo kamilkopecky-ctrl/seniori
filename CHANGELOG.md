@@ -8,6 +8,10 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.33.0 · 7. 12. 2026
+- **Statistiky v administraci** (první záložka): návštěvy, zobrazení, dotazy v chatu, prověřené e-shopy, nové odběry za dnes / 7 dní / 30 dní / 12 měsíců / celkem; grafy návštěv po hodinách, dnech a měsících, profil návštěv podle hodin dne, zařízení (mobil / počítač / tablet), nejnavštěvovanější kapitoly a co lidé na webu dělali (kvíz, telefonát, lupa, nápověda, chat, hledání).
+- Sbírají se jen anonymní počty po hodinách do tabulky {prefix}statistiky (stat.php, pocitadlo.php). Žádné cookies třetích stran ani osobní údaje.
+
 ## 1.32.0 · 7. 12. 2026
 - Velikost písma, hlas dědy a tmavý režim jsou schované pod **ozubeným kolečkem „Nastavení“** vpravo nahoře.
 

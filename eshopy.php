@@ -81,6 +81,7 @@ function ebs_seznam($cache, $zaloha, $zdroje, $vynutit = false) {
     return $data ?: ['cas' => 0, 'zdroj' => '', 'polozky' => []];
 }
 
+require __DIR__ . '/nastaveni.php';
 $data = ebs_seznam($cache, $zaloha, $zdroje);
 $info = ['pocet' => count($data['polozky']), 'aktualizace' => $data['cas'] ? date('j. n. Y', (int) $data['cas']) : ''];
 if (isset($_GET['stav'])) konec(200, $info);
@@ -98,4 +99,5 @@ foreach ($data['polozky'] as $p) {
     elseif (substr($wHost, -strlen('.' . $qHost)) === '.' . $qHost || substr($qHost, -strlen('.' . $wHost)) === '.' . $wHost) $podobne[] = $p; // subdoména
 }
 if (!$presne && count($podobne) && ebs_host($podobne[0]['web']) === $qHost) $presne = $podobne[0];
+if (!empty(ebs_nastaveni()['db_jmeno'])) { ebs_stat('eshop-dotazy'); if ($presne) ebs_stat('eshop-nalezeno'); }
 konec(200, ['dotaz' => $qHost, 'nalezeno' => (bool) $presne, 'zaznam' => $presne, 'podobne' => $presne ? [] : array_slice($podobne, 0, 3)] + $info);

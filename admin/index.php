@@ -36,6 +36,11 @@ table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px so
 .login .mark{width:56px;height:56px;border-radius:16px;margin:0 auto}.login .mark svg{width:30px;height:30px}
 .login h1{margin:4px 0 0;font-size:1.35rem}.login h1 span{color:#E0700F}.login p{margin:0;color:#5A6B82}
 .login input{font-size:1.05rem;padding:13px 15px}.login button{font-size:1.05rem;padding:13px}.login .chyba{color:#C7382F;font-weight:600}
+.per{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px}.per a{padding:7px 14px;border-radius:999px;background:#fff;border:1px solid #dde5f0;text-decoration:none;color:#16233a;font-weight:600;font-size:.9rem}.per a.on{background:#2F6FDB;border-color:#2F6FDB;color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin:12px 0}.card{background:#fff;border:1px solid #dde5f0;border-radius:14px;padding:14px 16px}.card b{display:block;font-family:"Space Grotesk",sans-serif;font-size:1.8rem;line-height:1.1}.card span{color:#5A6B82;font-size:.88rem}.card small{color:#179E73;font-weight:600}
+.graf{width:100%;height:auto;display:block}.graf text{font:11px Inter,system-ui,sans-serif;fill:#6b7a90}.graf rect.b{fill:#2F6FDB}.graf rect.b2{fill:#EE7D1A}.graf rect.b:hover,.graf rect.b2:hover{opacity:.75}
+h2{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:0 0 8px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:800px){.two{grid-template-columns:1fr}}
+.bar{display:grid;grid-template-columns:150px 1fr 60px;gap:10px;align-items:center;margin:5px 0}.bar i{display:block;height:12px;border-radius:6px;background:#2F6FDB}.bar em{font-style:normal;text-align:right;font-weight:600}
 </style></head><body>
 <?php if (empty($_SESSION['ok'])): ?>
 <div class="login"><form method="post"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h1>E-Bezpečí <span>pro seniory</span></h1><p>Administrace webu</p>
@@ -45,7 +50,7 @@ table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px so
 <?php
 $db = ebs_db();
 if (!$db) { echo '<main><div class="box">Databáze není dostupná. Zkontrolujte v config.php volby db_host, db_jmeno, db_uzivatel a db_heslo.<br><small>Hláška serveru: ' . $h($GLOBALS['ebs_db_chyba'][1] ?? '') . '</small></div></main></body></html>'; exit; }
-$co = ($_GET['co'] ?? '') === 'odber' ? 'odber' : 'chat';
+$co = in_array($_GET['co'] ?? '', ['odber', 'chat'], true) ? $_GET['co'] : 'stat';
 $o = ebs_tabulka('odber');
 if ($co === 'odber' && isset($_GET['export'])) {
     while (ob_get_level()) ob_end_clean();
@@ -56,7 +61,8 @@ if ($co === 'odber' && isset($_GET['export'])) {
     exit;
 }
 if ($co === 'odber' && isset($_POST['smazat'])) { $q = $db->prepare("DELETE FROM `$o` WHERE id=?"); $q->execute([(int) $_POST['smazat']]); }
-echo '<p class="nav"><a href="./"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a></p>';
+echo '<p class="nav"><a href="./"' . ($co === 'stat' ? ' class="on"' : '') . '>Statistiky</a><a href="?co=chat"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a></p>';
+if ($co === 'stat') { require __DIR__ . '/statistiky.inc.php'; echo '</main></body></html>'; exit; }
 if ($co === 'odber') {
     $pot = (int) $db->query("SELECT COUNT(*) FROM `$o` WHERE stav='potvrzeno'")->fetchColumn();
     $ceka = (int) $db->query("SELECT COUNT(*) FROM `$o` WHERE stav='ceka'")->fetchColumn();
@@ -74,7 +80,7 @@ $celkem = (int) $db->query("SELECT COUNT(DISTINCT relace) FROM `$t`")->fetchColu
 $zprav = (int) $db->query("SELECT COUNT(*) FROM `$t` WHERE role='user'")->fetchColumn();
 $dnes = (int) $db->query("SELECT COUNT(*) FROM `$t` WHERE role='user' AND cas >= CURDATE()")->fetchColumn();
 echo '<div class="box">Rozhovorů celkem: <b>' . $celkem . '</b> · otázek: <b>' . $zprav . '</b> · dnes otázek: <b>' . $dnes . '</b> · ukládá se ' . (int) $n['chat_ukladat_dni'] . ' dní</div>';
-echo '<form class="box f" method="get"><input name="q" value="' . $h($hledat) . '" placeholder="Hledat v otázkách a odpovědích"><button>Hledat</button></form>';
+echo '<form class="box f" method="get"><input name="q" value="' . $h($hledat) . '" placeholder="Hledat v otázkách a odpovědích"><input type="hidden" name="co" value="chat"><button>Hledat</button></form>';
 if ($hledat !== '') {
     $q = $db->prepare("SELECT DISTINCT relace FROM `$t` WHERE text LIKE ? ORDER BY relace LIMIT 200");
     $q->execute(['%' . $hledat . '%']); $relace = $q->fetchAll(PDO::FETCH_COLUMN);
@@ -90,6 +96,6 @@ foreach ($relace as $r) {
     foreach ($zz as $z) echo '<div class="m ' . $h($z['role']) . '"><b>' . ($z['role'] === 'user' ? 'Senior' : 'Děda Láďa (AI)') . ':</b> ' . $h($z['text']) . '</div>';
     echo '</div>';
 }
-if ($hledat === '' && $celkem > $strana * $naStranu) echo '<p><a href="?s=' . ($strana + 1) . '">Starší rozhovory →</a></p>';
+if ($hledat === '' && $celkem > $strana * $naStranu) echo '<p><a href="?co=chat&amp;s=' . ($strana + 1) . '">Starší rozhovory →</a></p>';
 ?>
 </main></body></html>

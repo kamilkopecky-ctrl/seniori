@@ -27,8 +27,20 @@ if (!$jenCist && empty($_COOKIE['ebs_navsteva'])) {
         'expires' => time() + 60 * max(1, (int) $n['pocitadlo_minut']), 'path' => '/', 'samesite' => 'Lax',
         'secure' => !empty($_SERVER['HTTPS']), 'httponly' => true,
     ]);
+    $novaNavsteva = true;
 }
 flock($fp, LOCK_UN);
 fclose($fp);
 
+// denní statistika do databáze (když je nastavená)
+if (!$jenCist && !empty($n['db_jmeno'])) {
+    $ua = strtolower($_SERVER['HTTP_USER_AGENT'] ?? '');
+    if (!preg_match('/bot|crawl|spider|slurp|preview|monitor/', $ua)) {
+        ebs_stat('zobrazeni');
+        if (!empty($novaNavsteva)) {
+            ebs_stat('navstevy');
+            ebs_stat(preg_match('/ipad|tablet/', $ua) ? 'zarizeni-tablet' : (preg_match('/mobi|android|iphone/', $ua) ? 'zarizeni-mobil' : 'zarizeni-pocitac'));
+        }
+    }
+}
 echo json_encode(['pocet' => $pocet]);

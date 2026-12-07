@@ -106,6 +106,7 @@ if ($stav !== 200) error_log('Poradce E-Bezpečí: OpenAI vrátilo ' . $stav . '
 $d = json_decode((string) $odpoved, true);
 $text = $d['choices'][0]['message']['content'] ?? '';
 if ($stav !== 200 || $text === '') konec(502, ['chyba' => 'openai']);
+if (!empty($n['db_jmeno'])) ebs_stat('chat-dotazy');
 // Uložení otázky a odpovědi (jen když je to zapnuté)
 if (!empty($n['chat_ukladat']) && ($db = ebs_db())) {
     try {

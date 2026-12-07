@@ -59,7 +59,7 @@ $o = ebs_tabulka('odber');
 $q = $db->prepare("SELECT token, stav FROM `$o` WHERE email=?"); $q->execute([$email]); $byl = $q->fetch(PDO::FETCH_ASSOC);
 if ($byl && $byl['stav'] === 'potvrzeno') json_konec(200, ['ok' => true, 'uz' => true]);
 $token = $byl ? $byl['token'] : bin2hex(random_bytes(16));
-if (!$byl) { $q = $db->prepare("INSERT INTO `$o` (email, token, prihlaseno) VALUES (?, ?, NOW())"); $q->execute([$email, $token]); }
+if (!$byl) { $q = $db->prepare("INSERT INTO `$o` (email, token, prihlaseno) VALUES (?, ?, NOW())"); $q->execute([$email, $token]); ebs_stat('odber-prihlaseni'); }
 
 if (empty($n['odber_potvrzovat'])) json_konec(200, ['ok' => true, 'odeslano' => false, 'bez_potvrzeni' => true]);
 $base = rtrim((string) $n['web_adresa'], '/') . '/odber.php';
