@@ -147,6 +147,23 @@
      "lon": 17.2509
     }
    ]
+  },
+  {
+   "datum": "2024-12-10",
+   "kraj": "Olomoucký kraj",
+   "stitek": "Falešné video",
+   "nadpis": "Falešné video se známým politikem stálo seniora téměř 450 tisíc",
+   "text": "73letý muž z Hranicka uviděl na sociální síti video, ve kterém bývalý český premiér doporučoval investice do kryptoměn. Video bylo podvržené. Ozval se mu falešný „makléř“, pomohl mu založit účet a přemlouval ho k dalším vkladům. Muž nejdřív poslal 6 000 Kč a během dvou týdnů dalších zhruba 445 000 Kč. Podezřelé převody si všimla pracovnice banky a účet zablokovala.",
+   "rada": "Nenechte se zlákat vidinou rychlého a vysokého zisku. Podvodníci velice často zneužívají známé osobnosti k získání důvěry a podvrženou reklamou lákají další oběti.",
+   "zdroj": "Policie ČR – Olomoucký kraj",
+   "odkaz": "https://archiv.policie.gov.cz/clanek/chudak-cesky-politik.aspx",
+   "mista": [
+    {
+     "nazev": "Hranicko",
+     "lat": 49.548,
+     "lon": 17.7347
+    }
+   ]
   }
  ]
 }
