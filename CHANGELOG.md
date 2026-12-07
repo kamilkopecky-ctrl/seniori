@@ -8,6 +8,12 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.16.0 · 7. 12. 2026
+- **Ukázky zpráv jako realistické snímky obrazovky** (vygenerované v ChatGPT, smyšlené firmy a osoby): SMS o balíku, e-mail od „banky“, chat z bazaru a příspěvek se zázračnou radou. Snímky jsou v rámečku telefonu nebo okna prohlížeče.
+- Po zapnutí nápovědy se vedle snímku objeví čísla varovných znaků u příslušných řádků. Klepnutím na číslo (nebo na bod v seznamu) se řádek ve snímku zvýrazní a děda Láďa znak vysvětlí.
+- **Dvě nové ukázky:** zpráva „Ahoj mami“ z nového čísla a reklama na rychlý výdělek se „známou tváří“, obě s varovnými znaky, úkolem a radou. Na úvodu je nově „8 ukázek“.
+- Patička má vyšší kontrast, chat má upozornění podle AI Act, děda Láďa s pytlem peněz v kapitole Případy.
+
 ## 1.15.1 · 7. 12. 2026
 - Průvodce se jmenuje **děda Láďa** (dříve Prokop, což se pletlo s Panem Prokouklem). Je zároveň chatbotem: tlačítko „Zeptejte se dědy Ládi“, v okně „Děda Láďa – Poradce E-Bezpečí · odpovídá umělá inteligence“. Pokyny pro chatbota (data/chat-pokyny.txt): mluví jako vlídný dědeček a na přímou otázku vždy přizná, že je umělá inteligence.
 - Děda Láďa s pytlem peněz v kapitole Případy.

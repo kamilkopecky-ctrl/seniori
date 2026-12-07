@@ -52,7 +52,7 @@
  },
  {
   "druh": "text",
-  "text": "6",
+  "text": "8",
   "klice": [
    "uvod.100-text"
   ]
@@ -248,7 +248,7 @@
  },
  {
   "druh": "text",
-  "text": "6 ukázek",
+  "text": "8 ukázek",
   "klice": [
    "uvod.022-text"
   ]
@@ -1134,31 +1134,17 @@
   ]
  },
  {
-  "druh": "priklad",
-  "text": "+420 731 448 902",
+  "druh": "text",
+  "text": "Přišla zpráva „Ahoj mami“",
   "klice": [
-   "ukazky.014-mark"
+   "ukazky.092-button"
   ]
  },
  {
-  "druh": "priklad",
-  "text": "Textová zpráva",
+  "druh": "text",
+  "text": "Objevila se reklama na rychlý výdělek",
   "klice": [
-   "ukazky.015-small"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Dnes 9:41",
-  "klice": [
-   "ukazky.016-span"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "BalíkExpres: Vaše zásilka nemohla být doručena kvůli [[2: nedoplatku 38 Kč]]. [[3: Zaplaťte do 24 hodin]], jinak bude vrácena odesílateli: [[4: balikexpres-cz.doruceni-platba.com]]",
-  "klice": [
-   "ukazky.017-div"
+   "ukazky.093-button"
   ]
  },
  {
@@ -1223,55 +1209,6 @@
   ]
  },
  {
-  "druh": "priklad",
-  "text": "{Od:} Vaše Banka [[1: <podpora@vasebanka-overeni.net>]]",
-  "klice": [
-   "ukazky.027-div"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Předmět:",
-  "klice": [
-   "ukazky.028-span"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "URGENTNÍ: Váš účet byl zablokován!!!",
-  "klice": [
-   "ukazky.029-mark"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Vážený kliente,",
-  "klice": [
-   "ukazky.030-mark"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "zaznamenali jsme podezřelé přihlášení k vašemu účtu. Z bezpečnostních důvodů byl účet dočasně zablokován. Pro obnovení přístupu [[4: ověřte svou totožnost zadáním čísla karty a PIN kódu]].",
-  "klice": [
-   "ukazky.031-p"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Odblokovat účet",
-  "klice": [
-   "ukazky.032-span"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Pokud ověření neprovedete do 12 hodin, [[5: účet bude trvale zrušen]].",
-  "klice": [
-   "ukazky.033-p"
-  ]
- },
- {
   "druh": "n2",
   "text": "E-mail se jen vydává za vaši banku",
   "klice": [
@@ -1328,55 +1265,6 @@
   ]
  },
  {
-  "druh": "priklad",
-  "text": "Kupující Jana",
-  "klice": [
-   "ukazky.044-b"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Zpráva k inzerátu: šicí stroj, 1 500 Kč",
-  "klice": [
-   "ukazky.045-small"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Dnes 14:05",
-  "klice": [
-   "ukazky.046-span"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Dobrý den, stroj beru! [[1: Jsem teď v zahraničí]], tak to vyřešíme přes přepravce. Zaplatila jsem i dopravu.",
-  "klice": [
-   "ukazky.047-div"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Peníze si převezměte tady: [[2: prepravce-cz.prijem-platby.info]] [[3: Stačí zadat údaje vaší karty]], aby vám to mohli poslat.",
-  "klice": [
-   "ukazky.048-div"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Ještě se podívám.",
-  "klice": [
-   "ukazky.049-div"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Prosím rychle, jinak to propadne!",
-  "klice": [
-   "ukazky.050-mark"
-  ]
- },
- {
   "druh": "n2",
   "text": "Kupující na bazaru chce údaje z vaší karty",
   "klice": [
@@ -1423,34 +1311,6 @@
   "text": "**Co můžete udělat:** Odkaz neotvírejte a s kupujícím se domluvte na bezpečném způsobu předání a platby, například osobně nebo na dobírku, kterou si zařídíte sami.",
   "klice": [
    "ukazky.057-div"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Pravda o zdraví",
-  "klice": [
-   "ukazky.060-b"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "Sdílená stránka · před 3 h",
-  "klice": [
-   "ukazky.061-mark"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "[[2: TOHLE VÁM LÉKAŘI NEŘEKNOU!]] Obyčejný ocet z kuchyně [[3: vyléčí cukrovku za 14 dní]]. Farmaceutické firmy to tají, protože by přišly o miliardy. [[4: Sdílejte, než to smažou!]]",
-  "klice": [
-   "ukazky.062-p"
-  ]
- },
- {
-  "druh": "priklad",
-  "text": "12 tisíc sdílení · 3 tisíce komentářů",
-  "klice": [
-   "ukazky.063-p"
   ]
  },
  {
@@ -1619,6 +1479,127 @@
   "text": "Pokračujte telefonátem",
   "klice": [
    "ukazky.091-a"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "„Ahoj mami“ z nového čísla chce zaplatit fakturu",
+  "klice": [
+   "ukazky.095-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zpráva přišla z čísla, které neznáte. Kdo píše, nedokazuje jen tím, že vás oslovuje „mami“.",
+  "klice": [
+   "ukazky.096-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "„Rozbitý mobil a nové číslo“ je nejčastější začátek tohoto podvodu. Vysvětluje, proč neznáte číslo.",
+  "klice": [
+   "ukazky.097-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Brzy přijde prosba o peníze: faktura, která se musí zaplatit ještě dnes.",
+  "klice": [
+   "ukazky.098-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "„Nevolej, nemůžu mluvit“ má zabránit tomu, abyste si to ověřili hlasem.",
+  "klice": [
+   "ukazky.099-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Najdete, podle čeho poznáte, že nepíše vaše dítě?",
+  "klice": [
+   "ukazky.100-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Co můžete udělat:** Nic neplaťte. Zavolejte svému dítěti nebo vnoučeti na staré číslo, které znáte. Pokud to opravdu byl on, nic se nestane, když počká pár minut.",
+  "klice": [
+   "ukazky.101-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ukažte mi varovné znaky",
+  "klice": [
+   "ukazky.102-button",
+   "ukazky.113-button",
+   "skript.napoveda-ukazat"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Reklama slibuje snadný výdělek se „známou tváří“",
+  "klice": [
+   "ukazky.104-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to placená reklama. Zaplatit si ji může kdokoli, i podvodník.",
+  "klice": [
+   "ukazky.105-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Známá osobnost, která „prozradila tajemství“. Slavné tváře podvodníci zneužívají bez jejich vědomí.",
+  "klice": [
+   "ukazky.106-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vysoký zisk bez práce a „chytrý program“. Takové zhodnocení nikdo poctivě neslíbí.",
+  "klice": [
+   "ukazky.107-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "„Platí jen dnes“ vás má donutit jednat rychle a bez rozmyslu.",
+  "klice": [
+   "ukazky.108-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Fotka může být vytvořená umělou inteligencí nebo ukradená. Skutečná osobnost o reklamě často vůbec neví.",
+  "klice": [
+   "ukazky.109-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Neznámá adresa s koncovkou .online místo známého zpravodajského webu.",
+  "klice": [
+   "ukazky.110-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Najdete šest míst, která by vás měla zarazit?",
+  "klice": [
+   "ukazky.111-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Co můžete udělat:** Na reklamu neklikejte a nikam nezadávejte své údaje. O investicích se raďte jen se svou bankou nebo poradcem, kterého znáte osobně. Reklamu můžete sociální síti nahlásit.",
+  "klice": [
+   "ukazky.112-div"
   ]
  },
  {
@@ -3830,7 +3811,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.15.1 · 7. 12. 2026",
+  "text": "Verze 1.16.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -3943,13 +3924,6 @@
   "text": "Poradce bude fungovat, až bude web nahraný na serveru e-bezpeci.cz. V tomto náhledu zatím neodpovídá.",
   "klice": [
    "skript.chat-server"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Ukažte mi varovné znaky",
-  "klice": [
-   "skript.napoveda-ukazat"
   ]
  },
  {
@@ -4363,6 +4337,20 @@
   "text": "Snímek skutečné podvodné stránky, která napodobuje zpravodajský web Novinky.cz a píše o známém moderátorovi a zázračném výdělku",
   "klice": [
    "ukazky.081-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zpráva z neznámého čísla: Ahoj mami, rozbil se mi mobil, tohle je moje nové číslo. Potom žádost o zaplacení faktury 18 600 Kč a prosba, ať mu nevolá.",
+  "klice": [
+   "ukazky.094-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Sponzorovaný příspěvek na sociální síti: známý moderátor prý vydělává 80 000 Kč měsíčně z domova, stačí vložit 6 000 Kč. Fotka usměvavého muže ve studiu s rostoucím grafem a zelené tlačítko Chci začít vydělávat.",
+  "klice": [
+   "ukazky.103-obrazek"
   ]
  },
  {

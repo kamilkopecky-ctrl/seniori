@@ -154,7 +154,7 @@ Potřebuji pomoc
 triků podvodníků
 
 [uvod.100-text] ČÍSLO
-6
+8
 
 [uvod.101-text] TEXT
 ukázek podvodných zpráv
@@ -258,7 +258,7 @@ Ukázky zpráv
 Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.
 
 [uvod.022-text] TEXT
-6 ukázek
+8 ukázek
 
 --- Dlaždice 3 ---
 
@@ -786,22 +786,16 @@ Přišel podvodný e-mail o zásilce
 [ukazky.012-button] TLAČÍTKO
 Otevřel se falešný zpravodajský web
 
+[ukazky.092-button] TLAČÍTKO
+Přišla zpráva „Ahoj mami“
+
+[ukazky.093-button] TLAČÍTKO
+Objevila se reklama na rychlý výdělek
+
 --- Ukázka 1 ---
 
 [ukazky.013-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Ukázka podvodné SMS
-
-[ukazky.014-mark] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-+420 731 448 902
-
-[ukazky.015-small] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Textová zpráva
-
-[ukazky.016-span] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Dnes 9:41
-
-[ukazky.017-div] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-BalíkExpres: Vaše zásilka nemohla být doručena kvůli [[2: nedoplatku 38 Kč]]. [[3: Zaplaťte do 24 hodin]], jinak bude vrácena odesílateli: [[4: balikexpres-cz.doruceni-platba.com]]
 
 [ukazky.018-h2] NADPIS
 SMS o zásilce chce číslo vaší karty
@@ -831,27 +825,6 @@ Skryjte nápovědu
 
 [ukazky.026-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Ukázka podvodného e-mailu
-
-[ukazky.027-div] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-{Od:} Vaše Banka [[1: <podpora@vasebanka-overeni.net>]]
-
-[ukazky.028-span] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Předmět:
-
-[ukazky.029-mark] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-URGENTNÍ: Váš účet byl zablokován!!!
-
-[ukazky.030-mark] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Vážený kliente,
-
-[ukazky.031-p] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-zaznamenali jsme podezřelé přihlášení k vašemu účtu. Z bezpečnostních důvodů byl účet dočasně zablokován. Pro obnovení přístupu [[4: ověřte svou totožnost zadáním čísla karty a PIN kódu]].
-
-[ukazky.032-span] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Odblokovat účet
-
-[ukazky.033-p] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Pokud ověření neprovedete do 12 hodin, [[5: účet bude trvale zrušen]].
 
 [ukazky.034-h2] NADPIS
 E-mail se jen vydává za vaši banku
@@ -885,27 +858,6 @@ Skryjte nápovědu
 [ukazky.043-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Ukázka podvodu na bazaru
 
-[ukazky.044-b] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Kupující Jana
-
-[ukazky.045-small] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Zpráva k inzerátu: šicí stroj, 1 500 Kč
-
-[ukazky.046-span] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Dnes 14:05
-
-[ukazky.047-div] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Dobrý den, stroj beru! [[1: Jsem teď v zahraničí]], tak to vyřešíme přes přepravce. Zaplatila jsem i dopravu.
-
-[ukazky.048-div] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Peníze si převezměte tady: [[2: prepravce-cz.prijem-platby.info]] [[3: Stačí zadat údaje vaší karty]], aby vám to mohli poslat.
-
-[ukazky.049-div] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Ještě se podívám.
-
-[ukazky.050-mark] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Prosím rychle, jinak to propadne!
-
 [ukazky.051-h2] NADPIS
 Kupující na bazaru chce údaje z vaší karty
 
@@ -934,18 +886,6 @@ Skryjte nápovědu
 
 [ukazky.059-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Ukázka zavádějícího příspěvku
-
-[ukazky.060-b] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Pravda o zdraví
-
-[ukazky.061-mark] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-Sdílená stránka · před 3 h
-
-[ukazky.062-p] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-[[2: TOHLE VÁM LÉKAŘI NEŘEKNOU!]] Obyčejný ocet z kuchyně [[3: vyléčí cukrovku za 14 dní]]. Farmaceutické firmy to tají, protože by přišly o miliardy. [[4: Sdílejte, než to smažou!]]
-
-[ukazky.063-p] PŘÍKLAD (ukázka podvodu, píše se jako podvodník)
-12 tisíc sdílení · 3 tisíce komentářů
 
 [ukazky.064-h2] NADPIS
 Příspěvek slibuje zázračný lék
@@ -1036,6 +976,66 @@ Zpět na úvod
 
 [ukazky.091-a] TLAČÍTKO
 Pokračujte telefonátem
+
+[ukazky.094-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Zpráva z neznámého čísla: Ahoj mami, rozbil se mi mobil, tohle je moje nové číslo. Potom žádost o zaplacení faktury 18 600 Kč a prosba, ať mu nevolá.
+
+[ukazky.095-h2] NADPIS
+„Ahoj mami“ z nového čísla chce zaplatit fakturu
+
+[ukazky.096-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+Zpráva přišla z čísla, které neznáte. Kdo píše, nedokazuje jen tím, že vás oslovuje „mami“.
+
+[ukazky.097-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+„Rozbitý mobil a nové číslo“ je nejčastější začátek tohoto podvodu. Vysvětluje, proč neznáte číslo.
+
+[ukazky.098-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+Brzy přijde prosba o peníze: faktura, která se musí zaplatit ještě dnes.
+
+[ukazky.099-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+„Nevolej, nemůžu mluvit“ má zabránit tomu, abyste si to ověřili hlasem.
+
+[ukazky.100-p] ÚKOL PRO ČTENÁŘE
+Najdete, podle čeho poznáte, že nepíše vaše dítě?
+
+[ukazky.101-div] RADA
+**Co můžete udělat:** Nic neplaťte. Zavolejte svému dítěti nebo vnoučeti na staré číslo, které znáte. Pokud to opravdu byl on, nic se nestane, když počká pár minut.
+
+[ukazky.102-button] TLAČÍTKO
+Ukažte mi varovné znaky
+
+[ukazky.103-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Sponzorovaný příspěvek na sociální síti: známý moderátor prý vydělává 80 000 Kč měsíčně z domova, stačí vložit 6 000 Kč. Fotka usměvavého muže ve studiu s rostoucím grafem a zelené tlačítko Chci začít vydělávat.
+
+[ukazky.104-h2] NADPIS
+Reklama slibuje snadný výdělek se „známou tváří“
+
+[ukazky.105-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+Je to placená reklama. Zaplatit si ji může kdokoli, i podvodník.
+
+[ukazky.106-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+Známá osobnost, která „prozradila tajemství“. Slavné tváře podvodníci zneužívají bez jejich vědomí.
+
+[ukazky.107-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+Vysoký zisk bez práce a „chytrý program“. Takové zhodnocení nikdo poctivě neslíbí.
+
+[ukazky.108-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+„Platí jen dnes“ vás má donutit jednat rychle a bez rozmyslu.
+
+[ukazky.109-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+Fotka může být vytvořená umělou inteligencí nebo ukradená. Skutečná osobnost o reklamě často vůbec neví.
+
+[ukazky.110-span] VYSVĚTLENÍ VAROVNÉHO ZNAKU
+Neznámá adresa s koncovkou .online místo známého zpravodajského webu.
+
+[ukazky.111-p] ÚKOL PRO ČTENÁŘE
+Najdete šest míst, která by vás měla zarazit?
+
+[ukazky.112-div] RADA
+**Co můžete udělat:** Na reklamu neklikejte a nikam nezadávejte své údaje. O investicích se raďte jen se svou bankou nebo poradcem, kterého znáte osobně. Reklamu můžete sociální síti nahlásit.
+
+[ukazky.113-button] TLAČÍTKO
+Ukažte mi varovné znaky
 
 
 ======================================================================
@@ -2196,7 +2196,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.15.1 · 7. 12. 2026
+Verze 1.16.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.

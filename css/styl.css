@@ -1371,3 +1371,30 @@ footer .foot-bottom p { color: #C9D6EA; }
 .chat-ai { display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 12px 14px; border-radius: 14px; background: #FFF4E0; border: 1px solid #F3C978; color: #5A3A05; font-size: .86rem; line-height: 1.45; text-align: left; }
 .chat-ai svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; margin-top: 1px; }
 :root[data-theme="dark"] .chat-ai { background: #3A2A10; border-color: #7A5A20; color: #FFE2B0; }
+
+/* ---------- 1.16.0 · Ukázky jako realistické snímky obrazovky ---------- */
+.shot2 { margin: 0 auto 8px; display: flex; justify-content: center; }
+.shot2-in { position: relative; line-height: 0; }
+.shot2 img { display: block; width: 100%; height: auto; }
+.shot2.is-phone .shot2-in { width: min(400px, 100%); border: 10px solid #1A2232; border-radius: 34px; overflow: hidden; box-shadow: 0 24px 48px -24px rgba(13,43,82,.55); background: #FFFFFF; }
+.shot2.is-desk .shot2-in { width: min(820px, 100%); border: 1px solid var(--line); border-top: 26px solid #E5EAF1; border-radius: 12px; overflow: hidden; box-shadow: 0 24px 48px -24px rgba(13,43,82,.45); }
+.shot2.is-desk .shot2-in::before { content: ""; position: absolute; top: -17px; left: 12px; width: 44px; height: 9px; background: radial-gradient(circle at 4px 4.5px, #F26B5E 4px, transparent 4.5px), radial-gradient(circle at 20px 4.5px, #F4BE4F 4px, transparent 4.5px), radial-gradient(circle at 36px 4.5px, #61C554 4px, transparent 4.5px); }
+mark.flag.hot { position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; padding: 0; border: 0; border-radius: 50%; background: transparent; opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .2s ease; line-height: 30px; }
+.show-flags mark.flag.hot { opacity: 1; pointer-events: auto; background: var(--danger, #C7382F); border-bottom: 0; box-shadow: 0 0 0 4px rgba(255,255,255,.9), 0 6px 14px rgba(0,0,0,.35); animation: hotPulse 2s ease-out infinite; }
+.show-flags mark.flag.hot::after { content: attr(data-n); position: static; display: grid; place-items: center; width: 100%; height: 100%; margin: 0; padding: 0; background: none; color: #FFFFFF; font: 700 15px/30px var(--font-head); transform: none; border-radius: 50%; }
+.show-flags mark.flag.hot:hover, .show-flags mark.flag.hot.on { transform: scale(1.2); background: var(--c2); }
+@keyframes hotPulse { 0% { box-shadow: 0 0 0 4px rgba(255,255,255,.9), 0 0 0 4px rgba(199,56,47,.5); } 100% { box-shadow: 0 0 0 4px rgba(255,255,255,.9), 0 0 0 18px rgba(199,56,47,0); } }
+@media (prefers-reduced-motion: reduce) { .show-flags mark.flag.hot { animation: none; } }
+/* čísla vedle obrázku, rámeček zvlášť */
+.shot2.is-phone .shot2-in { width: min(460px, 82%); border: 0; border-radius: 0; overflow: visible; box-shadow: none; background: none; }
+.shot2.is-phone .shot2-frame { border: 10px solid #1A2232; border-radius: 34px; overflow: hidden; box-shadow: 0 24px 48px -24px rgba(13,43,82,.55); background: #FFFFFF; }
+.shot2.is-desk .shot2-in { overflow: visible; border: 0; border-radius: 0; box-shadow: none; }
+.shot2.is-desk .shot2-frame { position: relative; border: 1px solid var(--line); border-top: 26px solid #E5EAF1; border-radius: 12px; overflow: hidden; box-shadow: 0 24px 48px -24px rgba(13,43,82,.45); }
+.shot2.is-desk .shot2-in::before { display: none; }
+.shot2.is-desk .shot2-frame::before { content: ""; position: absolute; top: -17px; left: 12px; width: 44px; height: 9px; background: radial-gradient(circle at 4px 4.5px, #F26B5E 4px, transparent 4.5px), radial-gradient(circle at 20px 4.5px, #F4BE4F 4px, transparent 4.5px), radial-gradient(circle at 36px 4.5px, #61C554 4px, transparent 4.5px); }
+mark.flag.hot { width: 28px; height: 28px; margin: -14px 0 0 -14px; line-height: 28px; z-index: 2; }
+.show-flags mark.flag.hot::after { font-size: 14px; line-height: 28px; }
+.shot2.is-desk mark.flag.hot { margin-top: -11px; }
+/* zvýraznění řádku po výběru */
+.shot2-in .hl-band { position: absolute; left: 0; right: 0; height: 7%; margin-top: -3.5%; background: rgba(245,154,60,.22); border-top: 2px solid rgba(245,154,60,.9); border-bottom: 2px solid rgba(245,154,60,.9); pointer-events: none; z-index: 1; transition: top .25s ease; }
+.shot2.is-desk .shot2-in .hl-band { height: 9%; margin-top: -4.5%; }

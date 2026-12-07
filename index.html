@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>E-Bezpečí pro seniory</title>
-<meta content="1.15.1" name="version"/>
+<meta content="1.16.0" name="version"/>
 <meta content="E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně. Web vás naučí poznat telefonní a internetové podvody, falešná videa a dezinformace." name="description"/>
 <meta content="E-Bezpečí pro seniory" property="og:title"/>
 <meta content="Pomáháme vám pohybovat se na internetu a telefonu bezpečněji." property="og:description"/>
@@ -92,7 +92,7 @@
 <h2 class="ht-title">Vyberte si téma</h2>
 <div class="hcards">
 <a class="hcard" href="#podvody"><img alt="" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/><span class="hc-body"><b>Druhy podvodů</b><span class="desc">Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.</span></span><span class="hc-go"><span class="sr">15 příkladů</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
-<a class="hcard" href="#ukazky"><img alt="" height="788" loading="lazy" src="obrazky/babicka-falesna-banka.jpg" width="1400"/><span class="hc-body"><b>Ukázky zpráv</b><span class="desc">Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.</span></span><span class="hc-go"><span class="sr">6 ukázek</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#ukazky"><img alt="" height="788" loading="lazy" src="obrazky/babicka-falesna-banka.jpg" width="1400"/><span class="hc-body"><b>Ukázky zpráv</b><span class="desc">Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.</span></span><span class="hc-go"><span class="sr">8 ukázek</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="hcard" href="#telefon"><img alt="" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/><span class="hc-body"><b>Podvodný telefonát</b><span class="desc">Přečtěte si rozhovor a všimněte si, jak podvodník vytváří tlak.</span></span><span class="hc-go"><span class="sr">Celý rozhovor</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="hcard" href="#ai"><img alt="" height="788" loading="lazy" src="obrazky/falesne-video-krypto.jpg" width="1400"/><span class="hc-body"><b>Umělá inteligence</b><span class="desc">Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.</span></span><span class="hc-go"><span class="sr">Falešná videa a hlasy</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="hcard" href="#pripady"><img alt="" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/><span class="hc-body"><b>Skutečné případy</b><span class="desc">Přečtěte si příběhy lidí, kteří se s podvodem setkali.</span></span><span class="hc-go"><span class="sr">6 případů</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
@@ -118,7 +118,7 @@
 </div>
 <dl class="stats">
 <div><dt>15</dt><dd>triků podvodníků</dd></div>
-<div><dt>6</dt><dd>ukázek podvodných zpráv</dd></div>
+<div><dt>8</dt><dd>ukázek podvodných zpráv</dd></div>
 <div><dt>9</dt><dd>otázek v kvízu</dd></div>
 </dl>
 </div>
@@ -276,18 +276,12 @@
 <button aria-controls="ex-bazar" aria-selected="false" class="tab" id="tab-bazar" role="tab" type="button">Ozval se kupující z bazaru</button>
 <button aria-controls="ex-post" aria-selected="false" class="tab" id="tab-post" role="tab" type="button">Šíří se zázračná zdravotní rada</button>
 <button aria-controls="ex-zas" aria-selected="false" class="tab" id="tab-zas" role="tab" type="button">Přišel podvodný e-mail o zásilce</button>
+<button aria-controls="ex-mami" aria-selected="false" class="tab" id="tab-mami" role="tab" type="button">Přišla zpráva „Ahoj mami“</button>
+<button aria-controls="ex-invest" aria-selected="false" class="tab" id="tab-invest" role="tab" type="button">Objevila se reklama na rychlý výdělek</button>
 <button aria-controls="ex-web" aria-selected="false" class="tab" id="tab-web" role="tab" type="button">Otevřel se falešný zpravodajský web</button>
 </div>
 <div aria-labelledby="tab-sms" class="example card" id="ex-sms" role="tabpanel">
-<div aria-label="Ukázka podvodné SMS" class="phone">
-<div class="screen">
-<div class="bar"><b><mark class="flag" data-n="1">+420 731 448 902</mark></b><small>Textová zpráva</small></div>
-<div class="msgs">
-<span class="time">Dnes 9:41</span>
-<div class="bubble">BalíkExpres: Vaše zásilka nemohla být doručena kvůli <mark class="flag" data-n="2">nedoplatku 38 Kč</mark>. <mark class="flag" data-n="3">Zaplaťte do 24 hodin</mark>, jinak bude vrácena odesílateli: <mark class="flag" data-n="4">balikexpres-cz.doruceni-platba.com</mark></div>
-</div>
-</div>
-</div>
+<figure class="shot2 is-phone"><div class="shot2-in"><div class="shot2-frame"><img alt="Ukázka podvodné SMS" height="1350" loading="lazy" src="obrazky/ukazky/sms-balik.png" width="1080"/></div><mark class="flag hot side" data-n="1" style="left:-7%;top:10%"></mark><mark class="flag hot side" data-n="2" style="left:107%;top:28.8%"></mark><mark class="flag hot side" data-n="3" style="left:-7%;top:32.3%"></mark><mark class="flag hot side" data-n="4" style="left:-7%;top:39.3%"></mark></div></figure>
 <div class="explain">
 <h2>SMS o zásilce chce číslo vaší karty</h2>
 <ol class="flags">
@@ -302,18 +296,7 @@
 </div>
 </div>
 <div aria-labelledby="tab-mail" class="example card" hidden="" id="ex-mail" role="tabpanel">
-<div aria-label="Ukázka podvodného e-mailu" class="mail">
-<div class="head">
-<div><span class="lbl">Od:</span> Vaše Banka <mark class="flag" data-n="1">&lt;podpora@vasebanka-overeni.net&gt;</mark></div>
-<div><span class="lbl">Předmět:</span> <mark class="flag" data-n="2">URGENTNÍ: Váš účet byl zablokován!!!</mark></div>
-</div>
-<div class="body">
-<p><mark class="flag" data-n="3">Vážený kliente,</mark></p>
-<p>zaznamenali jsme podezřelé přihlášení k vašemu účtu. Z bezpečnostních důvodů byl účet dočasně zablokován. Pro obnovení přístupu <mark class="flag" data-n="4">ověřte svou totožnost zadáním čísla karty a PIN kódu</mark>.</p>
-<span class="fakebtn">Odblokovat účet</span>
-<p>Pokud ověření neprovedete do 12 hodin, <mark class="flag" data-n="5">účet bude trvale zrušen</mark>.</p>
-</div>
-</div>
+<figure class="shot2 is-desk"><div class="shot2-in"><div class="shot2-frame"><img alt="Ukázka podvodného e-mailu" height="780" loading="lazy" src="obrazky/ukazky/email-banka.png" width="1600"/></div><mark class="flag hot" data-n="1" style="left:61%;top:26%"></mark><mark class="flag hot" data-n="2" style="left:65.5%;top:19.2%"></mark><mark class="flag hot" data-n="3" style="left:34.5%;top:49.9%"></mark><mark class="flag hot" data-n="4" style="left:88%;top:62.4%"></mark><mark class="flag hot" data-n="5" style="left:69%;top:83.5%"></mark></div></figure>
 <div class="explain">
 <h2>E-mail se jen vydává za vaši banku</h2>
 <ol class="flags">
@@ -329,18 +312,7 @@
 </div>
 </div>
 <div aria-labelledby="tab-bazar" class="example card" hidden="" id="ex-bazar" role="tabpanel">
-<div aria-label="Ukázka podvodu na bazaru" class="phone">
-<div class="screen">
-<div class="bar"><b>Kupující Jana</b><small>Zpráva k inzerátu: šicí stroj, 1 500 Kč</small></div>
-<div class="msgs">
-<span class="time">Dnes 14:05</span>
-<div class="bubble">Dobrý den, stroj beru! <mark class="flag" data-n="1">Jsem teď v zahraničí</mark>, tak to vyřešíme přes přepravce. Zaplatila jsem i dopravu.</div>
-<div class="bubble">Peníze si převezměte tady: <mark class="flag" data-n="2">prepravce-cz.prijem-platby.info</mark> <mark class="flag" data-n="3">Stačí zadat údaje vaší karty</mark>, aby vám to mohli poslat.</div>
-<div class="bubble me">Ještě se podívám.</div>
-<div class="bubble"><mark class="flag" data-n="4">Prosím rychle, jinak to propadne!</mark></div>
-</div>
-</div>
-</div>
+<figure class="shot2 is-phone"><div class="shot2-in"><div class="shot2-frame"><img alt="Ukázka podvodu na bazaru" height="1350" loading="lazy" src="obrazky/ukazky/bazar-chat.png" width="1080"/></div><mark class="flag hot side" data-n="1" style="left:107%;top:31.6%"></mark><mark class="flag hot side" data-n="2" style="left:-7%;top:49.3%"></mark><mark class="flag hot side" data-n="3" style="left:107%;top:52.7%"></mark><mark class="flag hot side" data-n="4" style="left:-7%;top:68%"></mark></div></figure>
 <div class="explain">
 <h2>Kupující na bazaru chce údaje z vaší karty</h2>
 <ol class="flags">
@@ -355,11 +327,7 @@
 </div>
 </div>
 <div aria-labelledby="tab-post" class="example card" hidden="" id="ex-post" role="tabpanel">
-<div aria-label="Ukázka zavádějícího příspěvku" class="post">
-<div class="who"><span aria-hidden="true" class="avatar">P</span><div><b>Pravda o zdraví</b><small><mark class="flag" data-n="1">Sdílená stránka · před 3 h</mark></small></div></div>
-<p><mark class="flag" data-n="2">TOHLE VÁM LÉKAŘI NEŘEKNOU!</mark> Obyčejný ocet z kuchyně <mark class="flag" data-n="3">vyléčí cukrovku za 14 dní</mark>. Farmaceutické firmy to tají, protože by přišly o miliardy. <mark class="flag" data-n="4">Sdílejte, než to smažou!</mark></p>
-<p class="stats">12 tisíc sdílení · 3 tisíce komentářů</p>
-</div>
+<figure class="shot2 is-phone"><div class="shot2-in"><div class="shot2-frame"><img alt="Ukázka zavádějícího příspěvku" height="1203" loading="lazy" src="obrazky/ukazky/zazracna-rada.jpg" width="1080"/></div><mark class="flag hot side" data-n="1" style="left:107%;top:20.9%"></mark><mark class="flag hot side" data-n="2" style="left:-7%;top:25.7%"></mark><mark class="flag hot side" data-n="3" style="left:107%;top:29%"></mark><mark class="flag hot side" data-n="4" style="left:-7%;top:32.3%"></mark></div></figure>
 <div class="explain">
 <h2>Příspěvek slibuje zázračný lék</h2>
 <ol class="flags">
@@ -371,6 +339,38 @@
 <p class="tryit">Zkuste si všimnout, co je na příspěvku podezřelé. Až budete chtít, otevřete si nápovědu.</p>
 <div class="verdict"><b>Co můžete udělat:</b> Příspěvek zatím nesdílejte. O léčbě se poraďte se svým lékařem.</div>
 <button class="btn" data-toggle="ex-post" type="button">Skryjte nápovědu</button>
+</div>
+</div>
+<div aria-labelledby="tab-mami" class="example card" hidden="" id="ex-mami" role="tabpanel">
+<figure class="shot2 is-phone"><div class="shot2-in"><div class="shot2-frame"><img alt="Zpráva z neznámého čísla: Ahoj mami, rozbil se mi mobil, tohle je moje nové číslo. Potom žádost o zaplacení faktury 18 600 Kč a prosba, ať mu nevolá." height="1350" loading="lazy" src="obrazky/ukazky/ahoj-mami.png" width="1080"/></div><mark class="flag hot side" data-n="1" style="left:-7%;top:10%"></mark><mark class="flag hot side" data-n="2" style="left:107%;top:24%"></mark><mark class="flag hot side" data-n="3" style="left:-7%;top:46.5%"></mark><mark class="flag hot side" data-n="4" style="left:107%;top:61%"></mark></div></figure>
+<div class="explain">
+<h2>„Ahoj mami“ z nového čísla chce zaplatit fakturu</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Zpráva přišla z čísla, které neznáte. Kdo píše, nedokazuje jen tím, že vás oslovuje „mami“.</span></li>
+<li><b class="n">2</b><span>„Rozbitý mobil a nové číslo“ je nejčastější začátek tohoto podvodu. Vysvětluje, proč neznáte číslo.</span></li>
+<li><b class="n">3</b><span>Brzy přijde prosba o peníze: faktura, která se musí zaplatit ještě dnes.</span></li>
+<li><b class="n">4</b><span>„Nevolej, nemůžu mluvit“ má zabránit tomu, abyste si to ověřili hlasem.</span></li>
+</ol>
+<p class="tryit">Najdete, podle čeho poznáte, že nepíše vaše dítě?</p>
+<div class="verdict"><b>Co můžete udělat:</b> Nic neplaťte. Zavolejte svému dítěti nebo vnoučeti na staré číslo, které znáte. Pokud to opravdu byl on, nic se nestane, když počká pár minut.</div>
+<button class="btn" data-toggle="ex-mami" type="button">Ukažte mi varovné znaky</button>
+</div>
+</div>
+<div aria-labelledby="tab-invest" class="example card" hidden="" id="ex-invest" role="tabpanel">
+<figure class="shot2 is-phone"><div class="shot2-in"><div class="shot2-frame"><img alt="Sponzorovaný příspěvek na sociální síti: známý moderátor prý vydělává 80 000 Kč měsíčně z domova, stačí vložit 6 000 Kč. Fotka usměvavého muže ve studiu s rostoucím grafem a zelené tlačítko Chci začít vydělávat." height="1234" loading="lazy" src="obrazky/ukazky/investice-reklama.jpg" width="1080"/></div><mark class="flag hot side" data-n="1" style="left:-7%;top:20.3%"></mark><mark class="flag hot side" data-n="2" style="left:107%;top:24.8%"></mark><mark class="flag hot side" data-n="3" style="left:-7%;top:27.9%"></mark><mark class="flag hot side" data-n="4" style="left:107%;top:31%"></mark><mark class="flag hot side" data-n="5" style="left:107%;top:56.7%"></mark><mark class="flag hot side" data-n="6" style="left:-7%;top:94.4%"></mark></div></figure>
+<div class="explain">
+<h2>Reklama slibuje snadný výdělek se „známou tváří“</h2>
+<ol class="flags">
+<li><b class="n">1</b><span>Je to placená reklama. Zaplatit si ji může kdokoli, i podvodník.</span></li>
+<li><b class="n">2</b><span>Známá osobnost, která „prozradila tajemství“. Slavné tváře podvodníci zneužívají bez jejich vědomí.</span></li>
+<li><b class="n">3</b><span>Vysoký zisk bez práce a „chytrý program“. Takové zhodnocení nikdo poctivě neslíbí.</span></li>
+<li><b class="n">4</b><span>„Platí jen dnes“ vás má donutit jednat rychle a bez rozmyslu.</span></li>
+<li><b class="n">5</b><span>Fotka může být vytvořená umělou inteligencí nebo ukradená. Skutečná osobnost o reklamě často vůbec neví.</span></li>
+<li><b class="n">6</b><span>Neznámá adresa s koncovkou .online místo známého zpravodajského webu.</span></li>
+</ol>
+<p class="tryit">Najdete šest míst, která by vás měla zarazit?</p>
+<div class="verdict"><b>Co můžete udělat:</b> Na reklamu neklikejte a nikam nezadávejte své údaje. O investicích se raďte jen se svou bankou nebo poradcem, kterého znáte osobně. Reklamu můžete sociální síti nahlásit.</div>
+<button class="btn" data-toggle="ex-invest" type="button">Ukažte mi varovné znaky</button>
 </div>
 </div>
 <div aria-labelledby="tab-zas" class="example card show-flags" hidden="" id="ex-zas" role="tabpanel">
@@ -851,7 +851,7 @@
 <div class="wrap foot-bottom">
 <p class="visits" hidden="" id="visits"><span class="vnum" id="visitNum">0</span> <span id="visitText">lidí si už web prohlédlo.</span></p>
 <p>Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.</p>
-<p class="ver">Verze 1.15.1 · 7. 12. 2026</p>
+<p class="ver">Verze 1.16.0 · 7. 12. 2026</p>
 </div>
 </footer>
 <button aria-controls="chat" aria-expanded="false" class="chat-fab" id="chatFab" type="button"><span aria-hidden="true" class="fab-ava"><img alt="" src="obrazky/dedecek/pratelsky.png"/></span><span>Zeptejte se AI dědy Ládi</span></button>

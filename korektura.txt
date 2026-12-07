@@ -18,7 +18,7 @@ Potřebuji pomoc
 
 triků podvodníků
 
-6
+8
 
 ukázek podvodných zpráv
 
@@ -81,7 +81,7 @@ Ukázky zpráv
 
 Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.
 
-6 ukázek
+8 ukázek
 
 Podvodný telefonát
 ------------------
@@ -363,13 +363,9 @@ Přišel podvodný e-mail o zásilce
 
 Otevřel se falešný zpravodajský web
 
-> +420 731 448 902
+Přišla zpráva „Ahoj mami“
 
-> Textová zpráva
-
-> Dnes 9:41
-
-> BalíkExpres: Vaše zásilka nemohla být doručena kvůli [[2: nedoplatku 38 Kč]]. [[3: Zaplaťte do 24 hodin]], jinak bude vrácena odesílateli: [[4: balikexpres-cz.doruceni-platba.com]]
+Objevila se reklama na rychlý výdělek
 
 SMS o zásilce chce číslo vaší karty
 -----------------------------------
@@ -388,20 +384,6 @@ Zkuste si všimnout, co je na zprávě podezřelé. Až budete chtít, otevřete
 
 Skryjte nápovědu
 
-> {Od:} Vaše Banka [[1: <podpora@vasebanka-overeni.net>]]
-
-> Předmět:
-
-> URGENTNÍ: Váš účet byl zablokován!!!
-
-> Vážený kliente,
-
-> zaznamenali jsme podezřelé přihlášení k vašemu účtu. Z bezpečnostních důvodů byl účet dočasně zablokován. Pro obnovení přístupu [[4: ověřte svou totožnost zadáním čísla karty a PIN kódu]].
-
-> Odblokovat účet
-
-> Pokud ověření neprovedete do 12 hodin, [[5: účet bude trvale zrušen]].
-
 E-mail se jen vydává za vaši banku
 ----------------------------------
 
@@ -419,20 +401,6 @@ Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, otevřete 
 
 **Co můžete udělat:** Na tlačítko v e-mailu neklikejte. Pokud si nejste jistí, zavolejte do banky na číslo ze zadní strany platební karty nebo se podívejte do její oficiální aplikace.
 
-> Kupující Jana
-
-> Zpráva k inzerátu: šicí stroj, 1 500 Kč
-
-> Dnes 14:05
-
-> Dobrý den, stroj beru! [[1: Jsem teď v zahraničí]], tak to vyřešíme přes přepravce. Zaplatila jsem i dopravu.
-
-> Peníze si převezměte tady: [[2: prepravce-cz.prijem-platby.info]] [[3: Stačí zadat údaje vaší karty]], aby vám to mohli poslat.
-
-> Ještě se podívám.
-
-> Prosím rychle, jinak to propadne!
-
 Kupující na bazaru chce údaje z vaší karty
 ------------------------------------------
 
@@ -447,14 +415,6 @@ Kupující opět spěchá. Skutečný kupující počká.
 Zkuste si všimnout, co je na rozhovoru podezřelé. Až budete chtít, otevřete si nápovědu.
 
 **Co můžete udělat:** Odkaz neotvírejte a s kupujícím se domluvte na bezpečném způsobu předání a platby, například osobně nebo na dobírku, kterou si zařídíte sami.
-
-> Pravda o zdraví
-
-> Sdílená stránka · před 3 h
-
-> [[2: TOHLE VÁM LÉKAŘI NEŘEKNOU!]] Obyčejný ocet z kuchyně [[3: vyléčí cukrovku za 14 dní]]. Farmaceutické firmy to tají, protože by přišly o miliardy. [[4: Sdílejte, než to smažou!]]
-
-> 12 tisíc sdílení · 3 tisíce komentářů
 
 Příspěvek slibuje zázračný lék
 ------------------------------
@@ -506,6 +466,42 @@ Na konci článku vás stránka pošle k registraci. Pak se ozve „poradce“ a
 Chcete vědět, jak zní podvodný telefonát?
 
 Pokračujte telefonátem
+
+„Ahoj mami“ z nového čísla chce zaplatit fakturu
+------------------------------------------------
+
+Zpráva přišla z čísla, které neznáte. Kdo píše, nedokazuje jen tím, že vás oslovuje „mami“.
+
+„Rozbitý mobil a nové číslo“ je nejčastější začátek tohoto podvodu. Vysvětluje, proč neznáte číslo.
+
+Brzy přijde prosba o peníze: faktura, která se musí zaplatit ještě dnes.
+
+„Nevolej, nemůžu mluvit“ má zabránit tomu, abyste si to ověřili hlasem.
+
+Najdete, podle čeho poznáte, že nepíše vaše dítě?
+
+**Co můžete udělat:** Nic neplaťte. Zavolejte svému dítěti nebo vnoučeti na staré číslo, které znáte. Pokud to opravdu byl on, nic se nestane, když počká pár minut.
+
+Ukažte mi varovné znaky
+
+Reklama slibuje snadný výdělek se „známou tváří“
+------------------------------------------------
+
+Je to placená reklama. Zaplatit si ji může kdokoli, i podvodník.
+
+Známá osobnost, která „prozradila tajemství“. Slavné tváře podvodníci zneužívají bez jejich vědomí.
+
+Vysoký zisk bez práce a „chytrý program“. Takové zhodnocení nikdo poctivě neslíbí.
+
+„Platí jen dnes“ vás má donutit jednat rychle a bez rozmyslu.
+
+Fotka může být vytvořená umělou inteligencí nebo ukradená. Skutečná osobnost o reklamě často vůbec neví.
+
+Neznámá adresa s koncovkou .online místo známého zpravodajského webu.
+
+Najdete šest míst, která by vás měla zarazit?
+
+**Co můžete udělat:** Na reklamu neklikejte a nikam nezadávejte své údaje. O investicích se raďte jen se svou bankou nebo poradcem, kterého znáte osobně. Reklamu můžete sociální síti nahlásit.
 
 Telefonát
 
@@ -1201,7 +1197,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.15.1 · 7. 12. 2026
+Verze 1.16.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1239,8 +1235,6 @@ Odpověď se nepodařilo získat. Zkuste to prosím za chvíli znovu. Pokud jde 
 Položili jste hodně otázek za krátkou dobu. Zkuste to prosím později, nebo napište do poradny www.napisnam.cz.
 
 Poradce bude fungovat, až bude web nahraný na serveru e-bezpeci.cz. V tomto náhledu zatím neodpovídá.
-
-Ukažte mi varovné znaky
 
 Skryjte další videa
 
@@ -1361,6 +1355,10 @@ Ukázka zavádějícího příspěvku
 Snímek skutečného podvodného e-mailu, který se vydává za Zásilkovnu a žádá poplatek 99 Kč
 
 Snímek skutečné podvodné stránky, která napodobuje zpravodajský web Novinky.cz a píše o známém moderátorovi a zázračném výdělku
+
+Zpráva z neznámého čísla: Ahoj mami, rozbil se mi mobil, tohle je moje nové číslo. Potom žádost o zaplacení faktury 18 600 Kč a prosba, ať mu nevolá.
+
+Sponzorovaný příspěvek na sociální síti: známý moderátor prý vydělává 80 000 Kč měsíčně z domova, stačí vložit 6 000 Kč. Fotka usměvavého muže ve studiu s rostoucím grafem a zelené tlačítko Chci začít vydělávat.
 
 Starší žena v kuchyni ustaraně telefonuje, na polici stojí fotka mladého muže
 

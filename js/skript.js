@@ -549,6 +549,8 @@
       btn.textContent = on ? t('napoveda-skryt') : t('napoveda-ukazat');
       var ex = document.getElementById(btn.dataset.toggle), host = btn.closest('.explain') || ex;
       var old = host.querySelector('.deda-say'); if (old) old.remove();
+      ex.querySelectorAll('.hl-band').forEach(function (b) { b.remove(); });
+      ex.querySelectorAll('.flags li.on, mark.hot.on').forEach(function (l) { l.classList.remove('on'); });
       if (on) {
         var w = document.createElement('div'); w.innerHTML = deda('ukazuje', t('deda-napoveda'), 'hint');
         host.insertBefore(w.firstChild, host.querySelector('.flags') || host.firstChild);
@@ -566,8 +568,15 @@
     var li = Array.prototype.slice.call(ex.querySelectorAll('.flags li')).filter(function (l) { return l.querySelector('.n').textContent.trim() === String(n).trim(); })[0];
     var say = ex.querySelector('.deda-say.hint p');
     if (!li || !say) return;
-    ex.querySelectorAll('.flags li.on').forEach(function (l) { l.classList.remove('on'); });
+    ex.querySelectorAll('.flags li.on, mark.hot.on').forEach(function (l) { l.classList.remove('on'); });
     li.classList.add('on');
+    var hp = ex.querySelector('mark.hot[data-n="' + n + '"]'); if (hp) hp.classList.add('on');
+    var box2 = ex.querySelector('.shot2-in');
+    if (box2 && hp) {
+      var band = box2.querySelector('.hl-band');
+      if (!band) { band = document.createElement('span'); band.className = 'hl-band'; band.setAttribute('aria-hidden', 'true'); box2.appendChild(band); }
+      band.style.top = hp.style.top;
+    }
     say.innerHTML = '<b>' + t('deda-znak', { n: n }) + '</b> ' + li.querySelector('span').innerHTML;
     if (f.tagName === 'MARK') say.closest('.deda-say').scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
   });
