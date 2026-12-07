@@ -1227,7 +1227,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.29.0 · 7. 12. 2026
+Verze 1.30.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1319,6 +1319,16 @@ Tuto adresu už máme. Novinky vám chodí.
 Tohle nevypadá jako e-mailová adresa. Zkontrolujte ji prosím.
 
 Přihlášení se teď nepovedlo. Zkuste to prosím později.
+
+Falešný e-mail z banky? To já poznám.
+
+Kupující z bazaru chce kurýra? Tak na to nás nenachytají.
+
+Kurýr, co chce zaplatit předem? To mi nějak smrdí.
+
+Nové číslo a hned chce peníze? Tak to zavolám na to staré, ať se vysvětlí.
+
+Falešný web vypadá skoro jako ten pravý. Vždycky se podívejte na adresu nahoře.
 
 Skrýt nápovědu
 
@@ -1509,6 +1519,8 @@ Poradce:
 Pustit, co říká děda Láďa
 
 Zavřít bublinu
+
+Schovat bublinu
 
 Zapnout hlas dědy Ládi
 

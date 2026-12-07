@@ -3916,7 +3916,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.29.0 · 7. 12. 2026",
+  "text": "Verze 1.30.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4042,7 +4042,8 @@
   "druh": "text",
   "text": "Prevítů je plný internet. Ale my se nedáme, že jo?",
   "klice": [
-   "skript.hlaska-previtu"
+   "skript.hlaska-previtu",
+   "skript.zalozka-post"
   ]
  },
  {
@@ -4098,7 +4099,8 @@
   "druh": "text",
   "text": "Neklikejte na odkazy v esemeskách. Kdo ví, jaký bordel byste si natáhli do mobilu.",
   "klice": [
-   "skript.hlaska-sms"
+   "skript.hlaska-sms",
+   "skript.zalozka-sms"
   ]
  },
  {
@@ -4126,7 +4128,8 @@
   "druh": "text",
   "text": "Co je až moc výhodné, to bývá podvod. Jasný?",
   "klice": [
-   "skript.hlaska-vyhodne"
+   "skript.hlaska-vyhodne",
+   "skript.zalozka-invest"
   ]
  },
  {
@@ -4218,6 +4221,41 @@
   "text": "Přihlášení se teď nepovedlo. Zkuste to prosím později.",
   "klice": [
    "skript.odber-chyba"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Falešný e-mail z banky? To já poznám.",
+  "klice": [
+   "skript.zalozka-mail"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kupující z bazaru chce kurýra? Tak na to nás nenachytají.",
+  "klice": [
+   "skript.zalozka-bazar"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kurýr, co chce zaplatit předem? To mi nějak smrdí.",
+  "klice": [
+   "skript.zalozka-zas"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nové číslo a hned chce peníze? Tak to zavolám na to staré, ať se vysvětlí.",
+  "klice": [
+   "skript.zalozka-mami"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Falešný web vypadá skoro jako ten pravý. Vždycky se podívejte na adresu nahoře.",
+  "klice": [
+   "skript.zalozka-web"
   ]
  },
  {
@@ -4770,7 +4808,8 @@
   "druh": "text",
   "text": "Děda Láďa radí:",
   "klice": [
-   "pruvodce.001-text"
+   "pruvodce.001-text",
+   "skript.deda-radi"
   ]
  },
  {
@@ -4881,6 +4920,13 @@
   "text": "Zavřít bublinu",
   "klice": [
    "skript.hlaska-zavrit"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Schovat bublinu",
+  "klice": [
+   "skript.deda-skryt"
   ]
  },
  {

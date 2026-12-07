@@ -1559,3 +1559,18 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
 .cross-ico { width: 56px; height: 56px; border-radius: 50%; background: var(--c7, #D23D86); display: grid; place-items: center; }
 .cross-ico svg { width: 28px; height: 28px; fill: none; stroke: #fff; stroke-width: 2; stroke-linejoin: round; }
 @media (max-width: 600px) { .cross-card { grid-template-columns: 80px minmax(0, 1fr); } .cross-card img { width: 80px; } .cross-sm { grid-template-columns: 48px minmax(0,1fr); } .cross-ico { width: 48px; height: 48px; } }
+
+/* 1.30 – děda v ukázkách připevněný vlevo dole */
+.guide-fix { position: fixed; left: 14px; bottom: 14px; z-index: 55; max-width: min(440px, calc(100vw - 120px)); margin: 0; align-items: flex-end; pointer-events: auto; }
+.guide-fix .guide-img { width: 96px; animation: none; }
+.guide-fix .guide-bubble { margin: 0 0 34px 10px; padding: 14px 40px 14px 18px; font-size: 1rem; line-height: 1.45; max-height: 40vh; overflow: auto; box-shadow: 0 16px 34px -14px rgba(13,43,82,.5); }
+.guide-fix.nove .guide-bubble { animation: bublinaNova .35s ease-out; }
+@keyframes bublinaNova { from { transform: translateY(8px) scale(.97); opacity: .4; } to { transform: none; opacity: 1; } }
+.guide-fix .guide-x { position: absolute; left: calc(96px + 10px + 100% - 96px - 10px - 34px); top: auto; bottom: calc(100% - 46px); width: 30px; height: 30px; border: 0; border-radius: 50%; background: transparent; color: var(--ink); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.guide-fix .guide-x { right: 6px; left: auto; bottom: auto; top: 6px; }
+.guide-fix.zavreno .guide-bubble, .guide-fix.zavreno .guide-x { display: none; }
+.guide-fix.zavreno { cursor: pointer; }
+#ukazky .view-body { padding-bottom: 120px; }
+@media (max-width: 900px) { .guide-fix .guide-img { width: 70px; } .guide-fix .guide-bubble { font-size: .92rem; margin-bottom: 22px; } .guide-fix { max-width: calc(100vw - 100px); } }
+@media (prefers-reduced-motion: reduce) { .guide-fix.nove .guide-bubble { animation: none; } }
+body:not([data-view="ukazky"]) #dedaUkazky { display: none; }

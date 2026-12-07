@@ -2247,7 +2247,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.29.0 · 7. 12. 2026
+Verze 1.30.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2556,6 +2556,36 @@ Tohle nevypadá jako e-mailová adresa. Zkontrolujte ji prosím.
 
 [skript.odber-chyba] ODBĚR – chyba
 Přihlášení se teď nepovedlo. Zkuste to prosím později.
+
+[skript.zalozka-sms] DĚDA LÁĎA – ukázky, záložka SMS o zásilce (zvuk neklikejte-v-sms)
+Neklikejte na odkazy v esemeskách. Kdo ví, jaký bordel byste si natáhli do mobilu.
+
+[skript.zalozka-mail] DĚDA LÁĎA – ukázky, záložka e-mail od banky (zvuk email-z-banky)
+Falešný e-mail z banky? To já poznám.
+
+[skript.zalozka-bazar] DĚDA LÁĎA – ukázky, záložka bazar (zvuk bazar-kuryr)
+Kupující z bazaru chce kurýra? Tak na to nás nenachytají.
+
+[skript.zalozka-post] DĚDA LÁĎA – ukázky, záložka zázračná rada (zvuk previtu-je-plny-internet)
+Prevítů je plný internet. Ale my se nedáme, že jo?
+
+[skript.zalozka-zas] DĚDA LÁĎA – ukázky, záložka e-mail o zásilce (zvuk zasilka)
+Kurýr, co chce zaplatit předem? To mi nějak smrdí.
+
+[skript.zalozka-mami] DĚDA LÁĎA – ukázky, záložka Ahoj mami (zvuk ahoj-mami)
+Nové číslo a hned chce peníze? Tak to zavolám na to staré, ať se vysvětlí.
+
+[skript.zalozka-invest] DĚDA LÁĎA – ukázky, záložka reklama na výdělek (zvuk moc-vyhodne)
+Co je až moc výhodné, to bývá podvod. Jasný?
+
+[skript.zalozka-web] DĚDA LÁĎA – ukázky, záložka falešný zpravodajský web (zvuk falesny-web)
+Falešný web vypadá skoro jako ten pravý. Vždycky se podívejte na adresu nahoře.
+
+[skript.deda-radi] POPIS PRO NEVIDOMÉ
+Děda Láďa radí:
+
+[skript.deda-skryt] POPIS PRO NEVIDOMÉ (schovat bublinu dědy v ukázkách)
+Schovat bublinu
 
 [skript.hlas-vypnout] POPIS PRO NEVIDOMÉ (tlačítko hlasu dědy)
 Vypnout hlas dědy Ládi

@@ -273,6 +273,7 @@
     if (id === 'mapa') { id = 'novinky'; target = document.getElementById('mapa'); }
     if (ids.indexOf(id) === -1) id = 'uvod';
     views.forEach(function (v) { v.classList.toggle('active', v.id === id); });
+    document.body.setAttribute('data-view', id);
     document.querySelectorAll('[data-view]').forEach(function (a) {
       if (a.getAttribute('data-view') === id) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -722,14 +723,33 @@
   })();
 
   /* ---------- Ukázky: záložky a nápověda ---------- */
+  /* Děda v ukázkách je připevněný vlevo dole a komentuje vybranou ukázku */
+  var ZALOZKA_HLAS = { sms: 'neklikejte-v-sms', mail: 'email-z-banky', bazar: 'bazar-kuryr', post: 'previtu-je-plny-internet', zas: 'zasilka', mami: 'ahoj-mami', invest: 'moc-vyhodne', web: 'falesny-web' };
+  var dedaU = document.getElementById('dedaUkazky');
+  var dedaFix = function (html, hlas, mluv) {
+    if (!dedaU) return;
+    var p = dedaU.querySelector('.guide-bubble');
+    p.innerHTML = '<span class="sr">' + t('deda-radi') + '</span>' + html;
+    dedaU.classList.remove('zavreno'); dedaU.classList.remove('nove'); void dedaU.offsetWidth; dedaU.classList.add('nove');
+    if (hlas) { dedaU.setAttribute('data-hlas', hlas); var r = dedaU.querySelector('.deda-repro'); if (r) r.classList.remove('hrano'); if (mluv && window.dedaHlas) window.dedaHlas(hlas, dedaU.querySelector('.ava-wrap') || dedaU); }
+  };
+  if (dedaU) {
+    document.body.appendChild(dedaU);
+    var zb = document.createElement('button'); zb.type = 'button'; zb.className = 'guide-x'; zb.setAttribute('aria-label', t('deda-skryt')); zb.textContent = '×';
+    zb.addEventListener('click', function (e) { e.stopPropagation(); dedaU.classList.add('zavreno'); });
+    dedaU.appendChild(zb);
+    dedaU.addEventListener('click', function (e) { if (dedaU.classList.contains('zavreno') && !e.target.closest('.deda-repro')) dedaU.classList.remove('zavreno'); });
+  }
   var tabs = document.querySelectorAll('.tab');
-  tabs.forEach(function (t) {
-    t.addEventListener('click', function () {
+  tabs.forEach(function (tb) {
+    tb.addEventListener('click', function () {
       tabs.forEach(function (o) {
-        var on = o === t;
+        var on = o === tb;
         o.setAttribute('aria-selected', on ? 'true' : 'false');
         document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
       });
+      var tab = (tb.id || '').replace('tab-', '');
+      if (ZALOZKA_HLAS[tab]) dedaFix(t('zalozka-' + tab), ZALOZKA_HLAS[tab], true);
     });
   });
   document.querySelectorAll('[data-toggle]').forEach(function (btn) {
@@ -743,7 +763,8 @@
       var old = host.querySelector('.deda-say'); if (old) old.remove();
       ex.querySelectorAll('.hl-band').forEach(function (b) { b.remove(); });
       ex.querySelectorAll('.flags li.on, mark.hot.on').forEach(function (l) { l.classList.remove('on'); });
-      if (on) {
+      if (on && dedaU && ex.closest('#ukazky')) { dedaFix(t('deda-napoveda'), 'bublina-napoveda', false); }
+      else if (on) {
         var w = document.createElement('div'); w.innerHTML = deda('ukazuje-vpravo', t('deda-napoveda'), 'hint', 'bublina-napoveda');
         var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.verdikt') || host.querySelector('.flags') || host.firstChild);
         var HL = { 'ex-mami': 'ahoj-mami', 'ex-video': 'deepfake', 'ex-zas': 'zasilka', 'ex-web': 'moc-vyhodne', 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'neklikejte-v-sms', 'ex-post': 'previtu-je-plny-internet', 'ex-invest': 'moc-vyhodne' };
@@ -761,7 +782,8 @@
     var n = f.dataset.n || (f.querySelector('.n') && f.querySelector('.n').textContent);
     if (!n || !ex) return;
     var li = Array.prototype.slice.call(ex.querySelectorAll('.flags li')).filter(function (l) { return l.querySelector('.n').textContent.trim() === String(n).trim(); })[0];
-    var say = ex.querySelector('.deda-say.hint p');
+    var vUkazkach = dedaU && ex.closest('#ukazky');
+    var say = vUkazkach ? dedaU.querySelector('.guide-bubble') : ex.querySelector('.deda-say.hint p');
     if (!li || !say) return;
     ex.querySelectorAll('.flags li.on, mark.hot.on').forEach(function (l) { l.classList.remove('on'); });
     li.classList.add('on');
@@ -774,8 +796,11 @@
       band.style.top = ((r1.top + r1.height / 2 - r2.top) / r2.height * 100) + '%';
       try { box2.closest('.shot2').dispatchEvent(new CustomEvent('ebs-znak', { detail: { y: r1.top + r1.height / 2 } })); } catch (e2) {}
     }
-    say.innerHTML = '<b>' + t('deda-znak', { n: n }) + '</b> ' + li.querySelector('span').innerHTML;
-    if (f.tagName === 'MARK') say.closest('.deda-say').scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+    if (vUkazkach) dedaFix('<b>' + t('deda-znak', { n: n }) + '</b> ' + li.querySelector('span').innerHTML, null, false);
+    else {
+      say.innerHTML = '<b>' + t('deda-znak', { n: n }) + '</b> ' + li.querySelector('span').innerHTML;
+      if (f.tagName === 'MARK') say.closest('.deda-say').scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+    }
   });
 
   /* ---------- Skutečná podvodná videa ---------- */

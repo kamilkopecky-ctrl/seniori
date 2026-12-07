@@ -8,6 +8,10 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.30.0 · 7. 12. 2026
+- **Děda v Ukázkách je připevněný vlevo dole** a je vidět při posouvání. Při přepnutí na jinou ukázku k ní řekne a napíše vlastní hlášku; po zapnutí nápovědy a klepnutí na číslo vysvětluje varovné znaky ve stejné bublině. Bublinu lze schovat křížkem a klepnutím na dědu znovu otevřít.
+- Nová hláška k falešnému zpravodajskému webu.
+
 ## 1.29.0 · 7. 12. 2026
 - **Odběr novinek e-mailem**: formulář v kapitole Novinky (s potvrzením e-mailem, ochranou proti robotům a odhlášením jedním odkazem). Adresy se ukládají do databáze.
 - **Ukládání rozhovorů s chatbotem** do databáze (volitelné, výchozí vypnuto): bez IP adresy, čísla karet, rodná čísla, telefony, e-maily a kódy se před uložením mažou, staré rozhovory se samy mažou. Chat to při zapnutí oznámí.
