@@ -2140,16 +2140,16 @@ PORADCE E-BEZPEČÍ (CHATBOT)
 ======================================================================
 
 [chat.001-span] TLAČÍTKO
-Zeptejte se dědy Ládi
+Zeptejte se AI dědy Ládi
 
 [chat.002-b] NADPIS
-Děda Láďa
+AI děda Láďa
 
 [chat.003-small] TEXT
 Poradce E-Bezpečí · odpovídá umělá inteligence
 
 [chat.004-span] POPIS PRO NEVIDOMÉ (na stránce není vidět)
-Zavřít rozhovor s dědou Láďou
+Zavřít rozhovor s AI dědou Láďou
 
 [chat.005-text] TEXT
 Dobrý den, já jsem děda Láďa, poradce E-Bezpečí. Zeptejte se mě na cokoli o podvodech, podezřelých zprávách nebo bezpečném používání telefonu a internetu. Odpovím vám jednoduše a v klidu.

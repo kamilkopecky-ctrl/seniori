@@ -3459,14 +3459,14 @@
  },
  {
   "druh": "text",
-  "text": "Zeptejte se dědy Ládi",
+  "text": "Zeptejte se AI dědy Ládi",
   "klice": [
    "chat.001-span"
   ]
  },
  {
   "druh": "n2",
-  "text": "Děda Láďa",
+  "text": "AI děda Láďa",
   "klice": [
    "chat.002-b"
   ]
@@ -4472,7 +4472,7 @@
  },
  {
   "druh": "text",
-  "text": "Zavřít rozhovor s dědou Láďou",
+  "text": "Zavřít rozhovor s AI dědou Láďou",
   "klice": [
    "chat.004-span"
   ]

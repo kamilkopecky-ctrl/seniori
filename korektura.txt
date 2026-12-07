@@ -1081,10 +1081,10 @@ Nerozumíte nějakému slovu? Napište ho do políčka a já vám ho vysvětlím
 
 Hlavně se neobviňujte, stát se to může každému. Teď je důležité jednat rychle. Postupujte krok za krokem.
 
-Zeptejte se dědy Ládi
+Zeptejte se AI dědy Ládi
 
-Děda Láďa
----------
+AI děda Láďa
+------------
 
 Poradce E-Bezpečí · odpovídá umělá inteligence
 
@@ -1392,7 +1392,7 @@ Hledat ve slovníčku
 
 Děda Láďa radí:
 
-Zavřít rozhovor s dědou Láďou
+Zavřít rozhovor s AI dědou Láďou
 
 Vaše otázka
 
