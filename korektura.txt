@@ -8,8 +8,6 @@ E-Bezpečí _pro seniory_
 
 Pomáháme vám pohybovat se na internetu a telefonu bezpečněji.
 
-Vítejte na našem webu
-
 Internet a telefon nám každý den usnadňují život. Občas se ale někdo pokusí jejich prostřednictvím získat naše peníze nebo osobní údaje. Na tomto webu si můžete v klidu projít, jak takové triky vypadají, jak je rozpoznat a co dělat, když se s nimi setkáte. Vyberte si téma, které vás zajímá. Můžete postupovat vlastním tempem a kdykoli se vrátit na začátek.
 
 Vybrat téma
@@ -1019,7 +1017,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.9.0 · 7. 12. 2026
+Verze 1.9.2 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 

@@ -132,9 +132,6 @@ E-Bezpečí _pro seniory_
 [uvod.002-p] PODTITUL
 Pomáháme vám pohybovat se na internetu a telefonu bezpečněji.
 
-[uvod.003-text] ŠTÍTEK
-Vítejte na našem webu
-
 [uvod.004-p] TEXT
 Internet a telefon nám každý den usnadňují život. Občas se ale někdo pokusí jejich prostřednictvím získat naše peníze nebo osobní údaje. Na tomto webu si můžete v klidu projít, jak takové triky vypadají, jak je rozpoznat a co dělat, když se s nimi setkáte. Vyberte si téma, které vás zajímá. Můžete postupovat vlastním tempem a kdykoli se vrátit na začátek.
 

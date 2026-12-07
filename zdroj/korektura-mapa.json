@@ -16,13 +16,6 @@
  },
  {
   "druh": "text",
-  "text": "Vítejte na našem webu",
-  "klice": [
-   "uvod.003-text"
-  ]
- },
- {
-  "druh": "text",
   "text": "Internet a telefon nám každý den usnadňují život. Občas se ale někdo pokusí jejich prostřednictvím získat naše peníze nebo osobní údaje. Na tomto webu si můžete v klidu projít, jak takové triky vypadají, jak je rozpoznat a co dělat, když se s nimi setkáte. Vyberte si téma, které vás zajímá. Můžete postupovat vlastním tempem a kdykoli se vrátit na začátek.",
   "klice": [
    "uvod.004-p"
@@ -3202,7 +3195,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.9.0 · 7. 12. 2026",
+  "text": "Verze 1.9.2 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
