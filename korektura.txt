@@ -1199,7 +1199,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.28.1 · 7. 12. 2026
+Verze 1.28.2 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1275,6 +1275,12 @@ Kód z esemesky nikomu nepřeposílejte. Ani když se tváří jako banka.
 Hezká slečna z internetu, co chce peníze na letenku? Ta k vám nepřiletí.
 
 Na internetu se nikam nespěchá. Spěchají jen podvodníci.
+
+No jasně, umělá inteligence. Ale my jsme inteligentnější.
+
+Tohle se stalo opravdovým lidem. A nebyli o nic hloupější než my.
+
+Než to pošlete dál, chvilku počkejte. Pravda neuteče.
 
 Skrýt nápovědu
 

@@ -2205,7 +2205,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.28.1 · 7. 12. 2026
+Verze 1.28.2 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2487,6 +2487,15 @@ Hezká slečna z internetu, co chce peníze na letenku? Ta k vám nepřiletí.
 
 [skript.hlaska-nespecha] DĚDA LÁĎA – občasná hláška (zvuk nespecha)
 Na internetu se nikam nespěchá. Spěchají jen podvodníci.
+
+[skript.hlaska-ai] DĚDA LÁĎA – občasná hláška (zvuk umela-inteligence)
+No jasně, umělá inteligence. Ale my jsme inteligentnější.
+
+[skript.hlaska-pripady] DĚDA LÁĎA – občasná hláška (zvuk pripady)
+Tohle se stalo opravdovým lidem. A nebyli o nic hloupější než my.
+
+[skript.hlaska-dezinfo] DĚDA LÁĎA – občasná hláška (zvuk dezinformace)
+Než to pošlete dál, chvilku počkejte. Pravda neuteče.
 
 [skript.hlaska-zavrit] POPIS PRO NEVIDOMÉ (zavření bubliny dědy)
 Zavřít bublinu

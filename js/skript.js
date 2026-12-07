@@ -126,7 +126,7 @@
 
 
   /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
-  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat'], ['zeptejte-se-vnoucat', 'hlaska-vnoucata', 'chat'], ['policie-ucet', 'hlaska-policie'], ['kod-z-sms', 'hlaska-kod'], ['slecna-letenka', 'hlaska-slecna'], ['nespecha', 'hlaska-nespecha']];
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat'], ['zeptejte-se-vnoucat', 'hlaska-vnoucata', 'chat'], ['policie-ucet', 'hlaska-policie'], ['kod-z-sms', 'hlaska-kod'], ['slecna-letenka', 'hlaska-slecna'], ['nespecha', 'hlaska-nespecha'], ['umela-inteligence', 'hlaska-ai'], ['pripady', 'hlaska-pripady'], ['dezinformace', 'hlaska-dezinfo']];
   var hlaskyZbyva = [];
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
@@ -246,8 +246,9 @@
       else a.removeAttribute('aria-current');
     });
     closeMenu();
-    var UVOD_HLAS = { ai: 'umela-inteligence', ukazky: 'ukazky-uvod', pomoc: 'pomoc-klid', novinky: (target ? 'mapa' : 'novinky'), slovnicek: 'slovnicek', pripady: 'pripady', dezinformace: 'dezinformace', kviz: 'kviz-zacatek' };
-    if (UVOD_HLAS[id] && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou(UVOD_HLAS[id], document.querySelector('#' + id + ' .guide')); }, 900);
+    // při prvním vstupu do kapitoly děda přečte text své bubliny (stejný zvuk jako reproduktor)
+    var gUvod = document.querySelector('#' + id + ' .guide[data-hlas]');
+    if (id !== 'uvod' && gUvod && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou(gUvod.getAttribute('data-hlas'), gUvod, 'kapitola-' + id); }, 900);
     else if (id !== 'uvod' && id !== 'kviz' && window.dedaHlaska) setTimeout(function () { window.dedaHlaska(); }, 2500);
     if (target) {
       setTimeout(function () { target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 30);

@@ -1523,3 +1523,8 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
 .example:not(.show-flags) .verdikt { display: none; }
 [data-theme="dark"] .verdikt { background: #3A1614; color: #FFD9D6; }
 [data-theme="dark"] .verdikt b, [data-theme="dark"] .verdikt strong { color: #FF9C94; }
+
+/* 1.28.2 – mapa: pulzující kruh kolem vlastního bodu; Pan Prokoukl výš */
+.pin .halo, .pin .dot { transform-box: fill-box; transform-origin: center; }
+.pp-tall { align-items: center; padding-bottom: 22px; }
+.pp-tall .pp-figure { align-self: center; margin-bottom: 0; }

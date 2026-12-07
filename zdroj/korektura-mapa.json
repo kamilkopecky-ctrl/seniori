@@ -3818,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.28.1 · 7. 12. 2026",
+  "text": "Verze 1.28.2 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4064,6 +4064,27 @@
   "text": "Na internetu se nikam nespěchá. Spěchají jen podvodníci.",
   "klice": [
    "skript.hlaska-nespecha"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "No jasně, umělá inteligence. Ale my jsme inteligentnější.",
+  "klice": [
+   "skript.hlaska-ai"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tohle se stalo opravdovým lidem. A nebyli o nic hloupější než my.",
+  "klice": [
+   "skript.hlaska-pripady"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Než to pošlete dál, chvilku počkejte. Pravda neuteče.",
+  "klice": [
+   "skript.hlaska-dezinfo"
   ]
  },
  {

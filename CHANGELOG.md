@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.28.2 · 7. 12. 2026
+- Při prvním vstupu do kapitoly děda Láďa říká přesně to, co má v bublině (dřív u některých kapitol jinou hlášku). Hlášky o AI, případech a dezinformacích se přesunuly mezi občasné.
+- Mapa podvodů: pulzující kruh je přesně kolem svého bodu (dřív „odlétal“ ke středu mapy).
+- Pan Prokoukl v kartě u novinek je posazený výš.
+
 ## 1.28.1 · 7. 12. 2026
 - Po zapnutí nápovědy je nad varovnými znaky jasně napsáno **„Tohle je podvod.“** První znak u SMS o balíku říká jednoznačně: za balík nikdy neplaťte přes odkaz z SMS.
 
