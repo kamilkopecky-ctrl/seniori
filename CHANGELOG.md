@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.28.0 · 7. 12. 2026
+- **Přepsané varovné znaky u ukázek** (SMS, e-mail, bazar, zázračná rada, Ahoj mami, investice, falešné video): každý znak říká konkrétně, co ve zprávě je a proč jde o podvod. Opraveno zavádějící „přepravní firmy posílají SMS ze zkráceného čísla“ – odesílatel se dá zfalšovat, rozhoduje, co zpráva chce.
+
 ## 1.27.4 · 7. 12. 2026
 - Lupa už nezmizí, když se myší najede na označené místo nebo varovné číslo ve zprávě.
 

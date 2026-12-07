@@ -1156,28 +1156,28 @@
  },
  {
   "druh": "text",
-  "text": "Přepravní firmy posílají SMS ze zkráceného čísla nebo s názvem firmy, ne z běžného mobilu.",
+  "text": "Píše vám neznámé číslo a tváří se jako přepravní firma. Jméno ani číslo odesílatele nic nedokazují – podvodníci je umí snadno zfalšovat. Rozhoduje, co po vás zpráva chce.",
   "klice": [
    "ukazky.019-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Malá částka má uspat vaši ostražitost. Podvodník ve skutečnosti chce číslo karty.",
+  "text": "Chtějí doplatit jen 38 Kč. Malá částka má vypadat nevinně. Ve skutečnosti chtějí podvodníci údaje z vaší platební karty a pak z ní vyberou mnohem víc.",
   "klice": [
    "ukazky.020-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Časový tlak vás má přimět jednat dřív, než se zamyslíte.",
+  "text": "„Zaplaťte do 24 hodin, jinak…“ Podvodníci vás schválně tlačí do spěchu, abyste nestihli přemýšlet nebo se někoho zeptat.",
   "klice": [
    "ukazky.021-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Adresa obsahuje pomlčky a cizí koncovku. Pravá firma má krátkou, známou adresu.",
+  "text": "Odkaz vede na podivnou adresu s pomlčkami. Je to falešná stránka podvodníků, ne web přepravní firmy. Co na ní vyplníte, dostanou podvodníci.",
   "klice": [
    "ukazky.022-span"
   ]
@@ -1219,35 +1219,35 @@
  },
  {
   "druh": "text",
-  "text": "Adresa odesílatele bance nepatří. Jméno „Vaše Banka“ si může napsat kdokoli.",
+  "text": "Odesílatel je podpora@vasebanka-overeni.net. Tahle adresa bance nepatří. Jméno „Vaše Banka“ si může do e-mailu napsat kdokoli.",
   "klice": [
    "ukazky.035-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Velká písmena a vykřičníky mají vyvolat strach.",
+  "text": "„URGENTNÍ“ a tři vykřičníky. Podvodníci vás chtějí vyděsit, abyste jednali bez rozmyslu.",
   "klice": [
    "ukazky.036-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Oslovení je neosobní. Vaše banka zná vaše jméno.",
+  "text": "„Vážený kliente“ – podvodník vaše jméno nezná. Vaše banka by vás oslovila jménem.",
   "klice": [
    "ukazky.037-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Banka vás e-mailem nebude žádat o PIN.",
+  "text": "Chtějí číslo karty a PIN. O to vás skutečná banka nikdy nežádá, ani e-mailem, ani po telefonu. Kdo chce PIN, je podvodník.",
   "klice": [
    "ukazky.038-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Skutečná banka účet kvůli neodpovězenému e-mailu nezruší.",
+  "text": "Výhrůžka, že účet do 12 hodin zruší. Banka nic takového nedělá. Je to jen nátlak, abyste klikli.",
   "klice": [
    "ukazky.039-span"
   ]
@@ -1275,28 +1275,28 @@
  },
  {
   "druh": "text",
-  "text": "Kupující nemůže přijet osobně a věc nechce vidět.",
+  "text": "Kupující je „v zahraničí“, nepřijede a zboží nechce ani vidět. Skutečný zájemce se na věc chce podívat nebo se aspoň vyptává.",
   "klice": [
    "ukazky.052-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Odkaz vede na stránku, která se jen tváří jako přepravní firma.",
+  "text": "Posílá odkaz, kde si máte „převzít peníze“. Je to falešná stránka podvodníků, která se jen tváří jako přepravní firma.",
   "klice": [
    "ukazky.053-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Když prodáváte, kartu nezadáváte. K přijetí peněz stačí číslo účtu.",
+  "text": "Chce údaje vaší karty. Když něco prodáváte, peníze vám přijdou na účet a kartu zadávat nemusíte. Kdo o ni žádá, chce vám peníze vzít, ne poslat.",
   "klice": [
    "ukazky.054-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Kupující opět spěchá. Skutečný kupující počká.",
+  "text": "„Prosím rychle, jinak to propadne!“ Podvodník spěchá, abyste se nestihli zamyslet. Skutečný kupující počká.",
   "klice": [
    "ukazky.055-span"
   ]
@@ -1324,28 +1324,28 @@
  },
  {
   "druh": "text",
-  "text": "Zdroj je neznámý a autor se nepodepsal.",
+  "text": "Příspěvek je od stránky „Pravda o zdraví“. Nevíte, kdo za ní stojí. Není tam podepsaný žádný lékař ani uvedený zdroj.",
   "klice": [
    "ukazky.065-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Tajemství, které „oni“ skrývají, je typický znak dezinformace.",
+  "text": "„Tohle vám lékaři neřeknou“ a „firmy to tají“. Řeči o tajemství, které „oni“ skrývají, jsou typický znak lživé zprávy.",
   "klice": [
    "ukazky.066-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Skutečně účinná léčba by se neprosazovala jen přes sdílený příspěvek.",
+  "text": "Ocet cukrovku nevyléčí. Kdyby nějaký lék opravdu fungoval, věděl by o něm váš lékař. Kdo podle takové rady vysadí léky, může si vážně ublížit.",
   "klice": [
    "ukazky.067-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Autor chce, abyste zprávu šířili dřív, než si ji ověříte.",
+  "text": "„Sdílejte, než to smažou!“ Autor chce, abyste zprávu šířili dřív, než si ji ověříte. Tisíce sdílení neznamenají, že je pravdivá.",
   "klice": [
    "ukazky.068-span"
   ]
@@ -1492,28 +1492,28 @@
  },
  {
   "druh": "text",
-  "text": "Zpráva přišla z čísla, které neznáte. Kdo píše, nedokazuje jen tím, že vás oslovuje „mami“.",
+  "text": "Píše neznámé číslo a oslovuje vás „mami“. To dokáže kdokoli – podvodníci takové zprávy rozesílají hromadně.",
   "klice": [
    "ukazky.096-span"
   ]
  },
  {
   "druh": "text",
-  "text": "„Rozbitý mobil a nové číslo“ je nejčastější začátek tohoto podvodu. Vysvětluje, proč neznáte číslo.",
+  "text": "„Rozbil se mi mobil, tohle je nové číslo.“ Tak začíná skoro každý tento podvod. Vysvětluje, proč číslo neznáte.",
   "klice": [
    "ukazky.097-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Brzy přijde prosba o peníze: faktura, která se musí zaplatit ještě dnes.",
+  "text": "Hned přijde prosba o peníze: faktura, kterou je prý nutné zaplatit ještě dnes. Tady je jasné, že jde o podvod.",
   "klice": [
    "ukazky.098-span"
   ]
  },
  {
   "druh": "text",
-  "text": "„Nevolej, nemůžu mluvit“ má zabránit tomu, abyste si to ověřili hlasem.",
+  "text": "„Nevolej, nemůžu mluvit.“ Podvodník nechce, abyste zavolali – hned byste poznali, že to není vaše dítě.",
   "klice": [
    "ukazky.099-span"
   ]
@@ -1541,42 +1541,42 @@
  },
  {
   "druh": "text",
-  "text": "Je to placená reklama. Zaplatit si ji může kdokoli, i podvodník.",
+  "text": "Je to placená reklama („Sponzorováno“). Zaplatit si ji může kdokoli, i podvodník.",
   "klice": [
    "ukazky.105-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Známá osobnost, která „prozradila tajemství“. Slavné tváře podvodníci zneužívají bez jejich vědomí.",
+  "text": "Známá tvář, která „prozradila“, jak zbohatnout. Podvodníci zneužívají fotky slavných lidí bez jejich vědomí.",
   "klice": [
    "ukazky.106-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Vysoký zisk bez práce a „chytrý program“. Takové zhodnocení nikdo poctivě neslíbí.",
+  "text": "80 000 Kč měsíčně za 6 000 Kč vkladu a „chytrý program“. Tak velký zisk bez práce nikdo poctivý neslíbí. Vložené peníze už neuvidíte.",
   "klice": [
    "ukazky.107-span"
   ]
  },
  {
   "druh": "text",
-  "text": "„Platí jen dnes“ vás má donutit jednat rychle a bez rozmyslu.",
+  "text": "„Platí jen dnes!“ Spěch má zabránit tomu, abyste se poradili s rodinou.",
   "klice": [
    "ukazky.108-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Fotka může být vytvořená umělou inteligencí nebo ukradená. Skutečná osobnost o reklamě často vůbec neví.",
+  "text": "Fotka moderátora je vytvořená umělou inteligencí nebo ukradená. Skutečný člověk o reklamě vůbec neví.",
   "klice": [
    "ukazky.109-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Neznámá adresa s koncovkou .online místo známého zpravodajského webu.",
+  "text": "Odkaz vede na neznámou adresu s koncovkou .online, ne na známý zpravodajský web. Tam vás čeká registrace a „poradce“, který chce vaše peníze.",
   "klice": [
    "ukazky.110-span"
   ]
@@ -1872,28 +1872,28 @@
  },
  {
   "druh": "text",
-  "text": "Video může zobrazovat známou tvář, aniž by dotyčný s reklamou souhlasil.",
+  "text": "Ve videu mluví známá tvář. Umělá inteligence dnes umí vyrobit video, ve kterém kdokoli „řekne“ cokoli. Skutečný člověk o něm nemusí vůbec vědět.",
   "klice": [
    "ai.014-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Slib vysokého zisku za krátkou dobu je důvodem k opatrnosti.",
+  "text": "„Vložte 6 000 Kč a do měsíce máte 50 000.“ Takový zisk je nesmysl. Slibují ho jen podvodníci.",
   "klice": [
    "ai.015-span"
   ]
  },
  {
   "druh": "text",
-  "text": "Odkaz si neotevírejte, dokud neověříte, kam vede.",
+  "text": "Neznámá adresa s koncovkou .online. Není to známý web, ale stránka podvodníků.",
   "klice": [
    "ai.016-span"
   ]
  },
  {
   "druh": "text",
-  "text": "„Poradce“ vás může později přesvědčovat k instalaci programu nebo k předání peněz.",
+  "text": "„Ozve se vám osobní poradce.“ Ten pak volá a přemlouvá vás, abyste poslali peníze nebo si nainstalovali program do počítače. Pak vám vybere účet.",
   "klice": [
    "ai.017-span"
   ]
@@ -3811,7 +3811,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.27.4 · 7. 12. 2026",
+  "text": "Verze 1.28.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]

@@ -370,13 +370,13 @@ Objevila se reklama na rychlý výdělek
 SMS o zásilce chce číslo vaší karty
 -----------------------------------
 
-Přepravní firmy posílají SMS ze zkráceného čísla nebo s názvem firmy, ne z běžného mobilu.
+Píše vám neznámé číslo a tváří se jako přepravní firma. Jméno ani číslo odesílatele nic nedokazují – podvodníci je umí snadno zfalšovat. Rozhoduje, co po vás zpráva chce.
 
-Malá částka má uspat vaši ostražitost. Podvodník ve skutečnosti chce číslo karty.
+Chtějí doplatit jen 38 Kč. Malá částka má vypadat nevinně. Ve skutečnosti chtějí podvodníci údaje z vaší platební karty a pak z ní vyberou mnohem víc.
 
-Časový tlak vás má přimět jednat dřív, než se zamyslíte.
+„Zaplaťte do 24 hodin, jinak…“ Podvodníci vás schválně tlačí do spěchu, abyste nestihli přemýšlet nebo se někoho zeptat.
 
-Adresa obsahuje pomlčky a cizí koncovku. Pravá firma má krátkou, známou adresu.
+Odkaz vede na podivnou adresu s pomlčkami. Je to falešná stránka podvodníků, ne web přepravní firmy. Co na ní vyplníte, dostanou podvodníci.
 
 Zkuste si všimnout, co je na zprávě podezřelé. Až budete chtít, otevřete si nápovědu.
 
@@ -387,15 +387,15 @@ Zobrazit nápovědu
 E-mail se jen vydává za vaši banku
 ----------------------------------
 
-Adresa odesílatele bance nepatří. Jméno „Vaše Banka“ si může napsat kdokoli.
+Odesílatel je podpora@vasebanka-overeni.net. Tahle adresa bance nepatří. Jméno „Vaše Banka“ si může do e-mailu napsat kdokoli.
 
-Velká písmena a vykřičníky mají vyvolat strach.
+„URGENTNÍ“ a tři vykřičníky. Podvodníci vás chtějí vyděsit, abyste jednali bez rozmyslu.
 
-Oslovení je neosobní. Vaše banka zná vaše jméno.
+„Vážený kliente“ – podvodník vaše jméno nezná. Vaše banka by vás oslovila jménem.
 
-Banka vás e-mailem nebude žádat o PIN.
+Chtějí číslo karty a PIN. O to vás skutečná banka nikdy nežádá, ani e-mailem, ani po telefonu. Kdo chce PIN, je podvodník.
 
-Skutečná banka účet kvůli neodpovězenému e-mailu nezruší.
+Výhrůžka, že účet do 12 hodin zruší. Banka nic takového nedělá. Je to jen nátlak, abyste klikli.
 
 Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, otevřete si nápovědu.
 
@@ -404,13 +404,13 @@ Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, otevřete 
 Kupující na bazaru chce údaje z vaší karty
 ------------------------------------------
 
-Kupující nemůže přijet osobně a věc nechce vidět.
+Kupující je „v zahraničí“, nepřijede a zboží nechce ani vidět. Skutečný zájemce se na věc chce podívat nebo se aspoň vyptává.
 
-Odkaz vede na stránku, která se jen tváří jako přepravní firma.
+Posílá odkaz, kde si máte „převzít peníze“. Je to falešná stránka podvodníků, která se jen tváří jako přepravní firma.
 
-Když prodáváte, kartu nezadáváte. K přijetí peněz stačí číslo účtu.
+Chce údaje vaší karty. Když něco prodáváte, peníze vám přijdou na účet a kartu zadávat nemusíte. Kdo o ni žádá, chce vám peníze vzít, ne poslat.
 
-Kupující opět spěchá. Skutečný kupující počká.
+„Prosím rychle, jinak to propadne!“ Podvodník spěchá, abyste se nestihli zamyslet. Skutečný kupující počká.
 
 Zkuste si všimnout, co je na rozhovoru podezřelé. Až budete chtít, otevřete si nápovědu.
 
@@ -419,13 +419,13 @@ Zkuste si všimnout, co je na rozhovoru podezřelé. Až budete chtít, otevřet
 Příspěvek slibuje zázračný lék
 ------------------------------
 
-Zdroj je neznámý a autor se nepodepsal.
+Příspěvek je od stránky „Pravda o zdraví“. Nevíte, kdo za ní stojí. Není tam podepsaný žádný lékař ani uvedený zdroj.
 
-Tajemství, které „oni“ skrývají, je typický znak dezinformace.
+„Tohle vám lékaři neřeknou“ a „firmy to tají“. Řeči o tajemství, které „oni“ skrývají, jsou typický znak lživé zprávy.
 
-Skutečně účinná léčba by se neprosazovala jen přes sdílený příspěvek.
+Ocet cukrovku nevyléčí. Kdyby nějaký lék opravdu fungoval, věděl by o něm váš lékař. Kdo podle takové rady vysadí léky, může si vážně ublížit.
 
-Autor chce, abyste zprávu šířili dřív, než si ji ověříte.
+„Sdílejte, než to smažou!“ Autor chce, abyste zprávu šířili dřív, než si ji ověříte. Tisíce sdílení neznamenají, že je pravdivá.
 
 Zkuste si všimnout, co je na příspěvku podezřelé. Až budete chtít, otevřete si nápovědu.
 
@@ -470,13 +470,13 @@ Pokračujte telefonátem
 „Ahoj mami“ z nového čísla chce zaplatit fakturu
 ------------------------------------------------
 
-Zpráva přišla z čísla, které neznáte. Kdo píše, nedokazuje jen tím, že vás oslovuje „mami“.
+Píše neznámé číslo a oslovuje vás „mami“. To dokáže kdokoli – podvodníci takové zprávy rozesílají hromadně.
 
-„Rozbitý mobil a nové číslo“ je nejčastější začátek tohoto podvodu. Vysvětluje, proč neznáte číslo.
+„Rozbil se mi mobil, tohle je nové číslo.“ Tak začíná skoro každý tento podvod. Vysvětluje, proč číslo neznáte.
 
-Brzy přijde prosba o peníze: faktura, která se musí zaplatit ještě dnes.
+Hned přijde prosba o peníze: faktura, kterou je prý nutné zaplatit ještě dnes. Tady je jasné, že jde o podvod.
 
-„Nevolej, nemůžu mluvit“ má zabránit tomu, abyste si to ověřili hlasem.
+„Nevolej, nemůžu mluvit.“ Podvodník nechce, abyste zavolali – hned byste poznali, že to není vaše dítě.
 
 Najdete, podle čeho poznáte, že nepíše vaše dítě?
 
@@ -485,17 +485,17 @@ Najdete, podle čeho poznáte, že nepíše vaše dítě?
 Reklama slibuje snadný výdělek se „známou tváří“
 ------------------------------------------------
 
-Je to placená reklama. Zaplatit si ji může kdokoli, i podvodník.
+Je to placená reklama („Sponzorováno“). Zaplatit si ji může kdokoli, i podvodník.
 
-Známá osobnost, která „prozradila tajemství“. Slavné tváře podvodníci zneužívají bez jejich vědomí.
+Známá tvář, která „prozradila“, jak zbohatnout. Podvodníci zneužívají fotky slavných lidí bez jejich vědomí.
 
-Vysoký zisk bez práce a „chytrý program“. Takové zhodnocení nikdo poctivě neslíbí.
+80 000 Kč měsíčně za 6 000 Kč vkladu a „chytrý program“. Tak velký zisk bez práce nikdo poctivý neslíbí. Vložené peníze už neuvidíte.
 
-„Platí jen dnes“ vás má donutit jednat rychle a bez rozmyslu.
+„Platí jen dnes!“ Spěch má zabránit tomu, abyste se poradili s rodinou.
 
-Fotka může být vytvořená umělou inteligencí nebo ukradená. Skutečná osobnost o reklamě často vůbec neví.
+Fotka moderátora je vytvořená umělou inteligencí nebo ukradená. Skutečný člověk o reklamě vůbec neví.
 
-Neznámá adresa s koncovkou .online místo známého zpravodajského webu.
+Odkaz vede na neznámou adresu s koncovkou .online, ne na známý zpravodajský web. Tam vás čeká registrace a „poradce“, který chce vaše peníze.
 
 Najdete šest míst, která by vás měla zarazit?
 
@@ -584,13 +584,13 @@ Podvodníci mohou pomocí umělé inteligence upravit video nebo napodobit něč
 Falešné video nabízí kryptoměny
 -------------------------------
 
-Video může zobrazovat známou tvář, aniž by dotyčný s reklamou souhlasil.
+Ve videu mluví známá tvář. Umělá inteligence dnes umí vyrobit video, ve kterém kdokoli „řekne“ cokoli. Skutečný člověk o něm nemusí vůbec vědět.
 
-Slib vysokého zisku za krátkou dobu je důvodem k opatrnosti.
+„Vložte 6 000 Kč a do měsíce máte 50 000.“ Takový zisk je nesmysl. Slibují ho jen podvodníci.
 
-Odkaz si neotevírejte, dokud neověříte, kam vede.
+Neznámá adresa s koncovkou .online. Není to známý web, ale stránka podvodníků.
 
-„Poradce“ vás může později přesvědčovat k instalaci programu nebo k předání peněz.
+„Ozve se vám osobní poradce.“ Ten pak volá a přemlouvá vás, abyste poslali peníze nebo si nainstalovali program do počítače. Pak vám vybere účet.
 
 Zkuste si všimnout, co je na reklamě podezřelé. Nápovědu otevřete, až budete chtít.
 
@@ -1197,7 +1197,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.27.4 · 7. 12. 2026
+Verze 1.28.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
