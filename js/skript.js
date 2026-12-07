@@ -84,6 +84,71 @@
     if (b) window.dedaHlas(b.dataset.hlas, b.closest('.guide') || b, true);
   });
 
+
+  /* ---------- Lupa na snímcích ukázek (myš i prst) ---------- */
+  (function () {
+    var ZOOM = 2;
+    document.querySelectorAll('.shot2').forEach(function (fig) {
+      var box = fig.querySelector('.shot2-in'), frame = fig.querySelector('.shot2-frame'), img = frame && frame.querySelector('img');
+      if (!box || !img) return;
+      var lens = document.createElement('span'); lens.className = 'lupa'; lens.setAttribute('aria-hidden', 'true'); box.appendChild(lens);
+      var tip = document.createElement('p'); tip.className = 'lupa-tip'; tip.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L21 21M8 10.5h5M10.5 8v5"></path></svg>' + t('lupa-tip');
+      fig.parentNode.insertBefore(tip, fig.nextSibling);
+      function ukaz(cx, cy, dotyk) {
+        var ri = img.getBoundingClientRect(), rb = box.getBoundingClientRect();
+        var x = Math.max(0, Math.min(ri.width, cx - ri.left)), y = Math.max(0, Math.min(ri.height, cy - ri.top));
+        var rw = (lens.offsetWidth || 320) / 2, rh = (lens.offsetHeight || 130) / 2;
+        lens.style.backgroundImage = 'url("' + (img.currentSrc || img.src) + '")';
+        lens.style.backgroundSize = (ri.width * ZOOM) + 'px ' + (ri.height * ZOOM) + 'px';
+        lens.style.backgroundPosition = (rw - x * ZOOM) + 'px ' + (rh - y * ZOOM) + 'px';
+        var lx = ri.left - rb.left + x - rw, ly = ri.top - rb.top + y - rh + (dotyk === 'pod' ? rh + 26 : dotyk ? -(rh + 40) : 0);
+        lx = Math.max(-rb.width * 0.15, Math.min(rb.width * 1.15 - 2 * rw, lx));
+        lens.style.left = lx + 'px'; lens.style.top = ly + 'px';
+        lens.classList.add('on');
+      }
+      function skryj() { lens.classList.remove('on'); }
+      function uvnitr(cx, cy) { var ri = img.getBoundingClientRect(); return cx >= ri.left && cx <= ri.right && cy >= ri.top && cy <= ri.bottom; }
+      box.addEventListener('pointermove', function (e) {
+        if (e.pointerType === 'touch') return;
+        if (e.target.closest('mark')) { skryj(); return; }
+        if (uvnitr(e.clientX, e.clientY)) ukaz(e.clientX, e.clientY, false); else skryj();
+      });
+      box.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'touch') skryj(); });
+      box.addEventListener('touchstart', function (e) { var p = e.touches[0]; if (e.target.closest('mark') || !uvnitr(p.clientX, p.clientY)) return; ukaz(p.clientX, p.clientY, true); }, { passive: true });
+      box.addEventListener('touchmove', function (e) { var p = e.touches[0]; if (!lens.classList.contains('on')) return; e.preventDefault(); ukaz(p.clientX, p.clientY, true); }, { passive: false });
+      box.addEventListener('touchend', function () { setTimeout(skryj, 900); });
+      // po výběru varovného čísla ukáže lupu na jeho řádku
+      fig.addEventListener('ebs-znak', function (e) {
+        var ri = img.getBoundingClientRect(); ukaz(ri.left + ri.width * 0.45, e.detail.y, 'pod');
+        clearTimeout(fig._lt); fig._lt = setTimeout(skryj, 4000);
+      });
+    });
+  })();
+
+
+  /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit']];
+  var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
+  document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
+  document.addEventListener('keydown', function () { interakce = true; }, { once: true });
+  window.dedaHlaska = function (vynutit) {
+    var ted = Date.now();
+    if (!vynutit) {
+      if (!interakce || hlaskaPocet >= 4 || ted - hlaskaPosledni < 90000 || Math.random() < 0.45) return;
+      if (document.body.classList.contains('chat-open')) return;
+    }
+    hlaskaPosledni = ted; hlaskaPocet++;
+    var h = HLASKY[Math.floor(Math.random() * HLASKY.length)];
+    var old = document.getElementById('dedaToast'); if (old) old.remove();
+    var el = document.createElement('div'); el.id = 'dedaToast'; el.className = 'deda-toast'; el.setAttribute('role', 'status');
+    el.innerHTML = '<img alt="" src="obrazky/dedecek/pratelsky.png"><p><b>' + t('hlaska-kdo') + '</b> ' + t(h[1]) + '<button type="button" aria-label="' + t('hlaska-zavrit') + '">×</button></p>';
+    document.body.appendChild(el);
+    requestAnimationFrame(function () { el.classList.add('on'); });
+    var pryc = function () { el.classList.remove('on'); setTimeout(function () { el.remove(); }, 400); };
+    el.querySelector('button').onclick = pryc; setTimeout(pryc, 7000);
+    if (window.dedaHlas) window.dedaHlas(h[0], el);
+  };
+
   /* ---------- Horní menu ---------- */
   var topbar = document.getElementById('topbar');
   var menuBtn = document.getElementById('menuBtn');
@@ -141,6 +206,7 @@
       else a.removeAttribute('aria-current');
     });
     closeMenu();
+    if (id !== 'uvod' && id !== 'kviz' && window.dedaHlaska) setTimeout(function () { window.dedaHlaska(); }, 2500);
     if (target) {
       setTimeout(function () { target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 30);
     } else {
@@ -621,6 +687,7 @@
       if (!band) { band = document.createElement('span'); band.className = 'hl-band'; band.setAttribute('aria-hidden', 'true'); box2.appendChild(band); }
       var r1 = hp.getBoundingClientRect(), r2 = box2.getBoundingClientRect();
       band.style.top = ((r1.top + r1.height / 2 - r2.top) / r2.height * 100) + '%';
+      try { box2.closest('.shot2').dispatchEvent(new CustomEvent('ebs-znak', { detail: { y: r1.top + r1.height / 2 } })); } catch (e2) {}
     }
     say.innerHTML = '<b>' + t('deda-znak', { n: n }) + '</b> ' + li.querySelector('span').innerHTML;
     if (f.tagName === 'MARK') say.closest('.deda-say').scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });

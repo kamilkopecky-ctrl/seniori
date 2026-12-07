@@ -2202,7 +2202,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.21.0 · 7. 12. 2026
+Verze 1.23.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2424,6 +2424,24 @@ Vy:
 
 [skript.chat-on] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Poradce:
+
+[skript.lupa-tip] TEXT (pod telefonem a tabletem v ukázkách)
+Písmo je malé? Najeďte myší nebo prstem na displej a ukáže se lupa.
+
+[skript.hlaska-previtu] DĚDA LÁĎA – občasná hláška (zvuk previtu-je-plny-internet)
+Prevítů je plný internet! Tak pozor na ně.
+
+[skript.hlaska-nachytat] DĚDA LÁĎA – občasná hláška (zvuk nenechte-se-nachytat)
+Nenechte se nachytat!
+
+[skript.hlaska-nudit] DĚDA LÁĎA – občasná hláška (zvuk nudit-nebudete)
+Se mnou se nudit nebudete!
+
+[skript.hlaska-kdo] JMÉNO V BUBLINĚ
+Děda Láďa
+
+[skript.hlaska-zavrit] POPIS PRO NEVIDOMÉ (zavření bubliny dědy)
+Zavřít bublinu
 
 [skript.hlas-vypnout] POPIS PRO NEVIDOMÉ (tlačítko hlasu dědy)
 Vypnout hlas dědy Ládi

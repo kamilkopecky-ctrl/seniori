@@ -8,6 +8,12 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.23.0 · 7. 12. 2026
+- Děda Láďa **občas sám promluví**: při přechodu do kapitoly se vlevo dole objeví bublina s hláškou (a zazní, je-li hlas zapnutý). Jen po první interakci s webem, nejvýš 4× za návštěvu a nejdřív po 1,5 minutě od předchozí; ne na úvodu, v kvízu ani při otevřeném chatu.
+
+## 1.22.0 · 7. 12. 2026
+- **Lupa** na snímcích ukázek: po najetí myší nebo prstem na displej telefonu či tabletu se ukáže zvětšený text. Po klepnutí na varovné číslo se lupa sama ukáže pod zvýrazněným řádkem. Pod snímkem je nápověda „Písmo je malé? …“.
+
 ## 1.21.0 · 7. 12. 2026
 - Nové hlášky dědy Ládi: tlačítko „Poslechněte si mě“ na úvodu přehraje „Ahoj, já jsem děda Láďa…“ a pak „Se mnou se nudit nebudete“; po dohrání podvodného telefonátu děda řekne „Nenechte se nachytat!“.
 
