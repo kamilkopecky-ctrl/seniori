@@ -98,6 +98,23 @@
    ]
   },
   {
+   "datum": "2026-11-03",
+   "kraj": "Zlínský kraj",
+   "stitek": "Vzdálený přístup",
+   "nadpis": "Falešná investice a aplikace v mobilu: senior předal přes 1,25 milionu",
+   "text": "Staršímu muži ze Zlínského kraje volal „pracovník investiční společnosti“, že má na investičním účtu skoro 400 tisíc korun. Zisk si prý může převést, jen musí přes odkaz nainstalovat „investiční program“. Ten ale podvodníkům otevřel přístup do jeho telefonu a internetového bankovnictví. Pak po něm chtěli „daně“ za převod. Muž šestkrát vybral hotovost a předal ji kurýrovi, celkem přes 1,25 milionu korun. „Půjčka“, ze které to měl platit, byly ve skutečnosti jeho vlastní úspory. Podvod mu nakonec vysvětlil někdo z rodiny.",
+   "rada": "Nikdy nedovolte vzdálený přístup do počítače nebo telefonu nikomu, komu zcela nedůvěřujete, a neinstalujte neznámé aplikace. Když si nejste jistí, ověřte si vše jinou cestou.",
+   "zdroj": "Policie ČR – Zlínský kraj",
+   "odkaz": "https://policie.gov.cz/zlinsky-kraj/neznamym-volajicim-byl-presvedcen-o-tom-ze-v-minulosti-dobre-investoval",
+   "mista": [
+    {
+     "nazev": "Zlínský kraj",
+     "lat": 49.2265,
+     "lon": 17.6707
+    }
+   ]
+  },
+  {
    "datum": "2026-10-02",
    "kraj": "Královéhradecký kraj",
    "stitek": "Zneužitá důvěra",
