@@ -718,7 +718,8 @@
    "kviz.001-text",
    "kviz.008-a",
    "pomoc.001-text",
-   "pomoc.048-a"
+   "pomoc.048-a",
+   "novinky.001-text"
   ]
  },
  {
@@ -2724,6 +2725,210 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Novinky od policie",
+  "klice": [
+   "novinky.002-span",
+   "paticka.020-a"
+  ]
+ },
+ {
+  "druh": "n1",
+  "text": "Co se právě děje: varování policie",
+  "klice": [
+   "novinky.003-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Každý týden vybíráme ze zpráv Policie ČR nové případy podvodů. Podvodníci své triky stále obměňují. Když víte, co se právě děje, snáz je poznáte.",
+  "klice": [
+   "novinky.004-p"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Nejnovější případy",
+  "klice": [
+   "novinky.006-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Naposledy doplněno:",
+  "klice": [
+   "novinky.007-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Novinky se nepodařilo načíst. Zkuste stránku obnovit, nebo se podívejte přímo na web policie.",
+  "klice": [
+   "novinky.008-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Další zprávy na webu Policie ČR",
+  "klice": [
+   "novinky.009-a"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Pan Prokoukl radí",
+  "klice": [
+   "novinky.010-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pan Prokoukl je postava preventivní kampaně, která srozumitelně ukazuje, jak podvodníci pracují a jak se jim ubránit. Najdete tam krátká videa i rady pro sebe a své blízké.",
+  "klice": [
+   "novinky.011-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Otevřít web Pana Prokoukla",
+  "klice": [
+   "novinky.012-a"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Co z toho plyne",
+  "klice": [
+   "novinky.013-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Banka ani policie po vás nikdy nebude chtít převést peníze na „bezpečný účet“, vybrat hotovost pro kurýra ani sdělit PIN. Když vám někdo něco takového řekne, zavěste a zavolejte na policii 158.",
+  "klice": [
+   "novinky.014-text"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Novinky od policie",
+  "klice": [
+   "novinky.015-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Co se v posledních dnech stalo a na co si teď dát pozor.",
+  "klice": [
+   "novinky.016-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Všechny novinky",
+  "klice": [
+   "novinky.017-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zdroj:",
+  "klice": [
+   "novinky.018-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Rada policie:",
+  "klice": [
+   "novinky.019-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Celá zpráva na webu policie",
+  "klice": [
+   "novinky.020-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zeptejte se poradce",
+  "klice": [
+   "chat.001-span"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Poradce E-Bezpečí",
+  "klice": [
+   "chat.002-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Odpovídá umělá inteligence",
+  "klice": [
+   "chat.003-small"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Dobrý den, jsem Poradce E-Bezpečí. Zeptejte se mě na cokoli o podvodech, podezřelých zprávách nebo bezpečném používání telefonu a internetu. Odpovím vám jednoduše a v klidu.",
+  "klice": [
+   "chat.005-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Můžete začít třeba takto:",
+  "klice": [
+   "chat.006-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Volal mi někdo z banky. Co mám dělat?",
+  "klice": [
+   "chat.007-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přišla mi SMS o nezaplaceném balíku.",
+  "klice": [
+   "chat.008-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Jak poznám falešné video?",
+  "klice": [
+   "chat.009-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Napište svou otázku…",
+  "klice": [
+   "chat.011-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Odeslat",
+  "klice": [
+   "chat.012-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nepište sem čísla karet, PIN, hesla, kódy z SMS ani rodné číslo. Poradce je umělá inteligence a může se splést. V naléhavé situaci volejte policii 158.",
+  "klice": [
+   "chat.013-text"
+  ]
+ },
+ {
   "druh": "n2",
   "text": "Přišla vám SMS z neznámého čísla",
   "klice": [
@@ -2962,6 +3167,13 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Novinky",
+  "klice": [
+   "horni-lista.024-a"
+  ]
+ },
+ {
   "druh": "pevny",
   "text": "Patička webu",
   "klice": []
@@ -2990,7 +3202,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.8.0 · 7. 12. 2026",
+  "text": "Verze 1.9.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -3075,6 +3287,34 @@
   "text": "Napište aspoň dvě písmena.",
   "klice": [
    "skript.hledat-kratke"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Poradce píše odpověď…",
+  "klice": [
+   "skript.chat-pise"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Odpověď se nepodařilo získat. Zkuste to prosím za chvíli znovu. Pokud jde o něco naléhavého, volejte policii 158.",
+  "klice": [
+   "skript.chat-chyba"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Položili jste hodně otázek za krátkou dobu. Zkuste to prosím později, nebo napište do poradny www.napisnam.cz.",
+  "klice": [
+   "skript.chat-limit"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Poradce bude fungovat, až bude web nahraný na serveru e-bezpeci.cz. V tomto náhledu zatím neodpovídá.",
+  "klice": [
+   "skript.chat-server"
   ]
  },
  {
@@ -3499,6 +3739,27 @@
  },
  {
   "druh": "text",
+  "text": "Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo",
+  "klice": [
+   "novinky.005-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zavřít poradce",
+  "klice": [
+   "chat.004-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vaše otázka",
+  "klice": [
+   "chat.010-popis"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Zapněte tmavý režim",
   "klice": [
    "horni-lista.003-popis",
@@ -3555,6 +3816,20 @@
   "text": "Zavřít menu",
   "klice": [
    "skript.menu-zavrit"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vy:",
+  "klice": [
+   "skript.chat-ty"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Poradce:",
+  "klice": [
+   "skript.chat-on"
   ]
  },
  {

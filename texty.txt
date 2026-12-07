@@ -107,6 +107,9 @@ Dezinformace
 [horni-lista.020-a] ODKAZ
 Kvíz
 
+[horni-lista.024-a] ODKAZ
+Novinky
+
 [horni-lista.021-a] TLAČÍTKO
 Potřebuji pomoc
 
@@ -1768,6 +1771,116 @@ Zpět na úvod
 
 
 ======================================================================
+KAPITOLA 9: NOVINKY OD POLICIE
+# Samotné novinky jsou v souboru novinky.json a mění se jednou týdně.
+======================================================================
+
+[novinky.001-text] TLAČÍTKO
+Zpět na úvod
+
+[novinky.002-span] ŠTÍTEK
+Novinky od policie
+
+[novinky.003-h1] NADPIS KAPITOLY
+Co se právě děje: varování policie
+
+[novinky.004-p] ÚVODNÍ TEXT (perex)
+Každý týden vybíráme ze zpráv Policie ČR nové případy podvodů. Podvodníci své triky stále obměňují. Když víte, co se právě děje, snáz je poznáte.
+
+[novinky.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo
+
+[novinky.006-h2] NADPIS
+Nejnovější případy
+
+[novinky.007-text] TEXT
+Naposledy doplněno:
+
+[novinky.008-text] TEXT
+Novinky se nepodařilo načíst. Zkuste stránku obnovit, nebo se podívejte přímo na web policie.
+
+[novinky.009-a] ODKAZ
+Další zprávy na webu Policie ČR
+
+[novinky.010-b] NADPIS KARTY
+Pan Prokoukl radí
+
+[novinky.011-text] TEXT
+Pan Prokoukl je postava preventivní kampaně, která srozumitelně ukazuje, jak podvodníci pracují a jak se jim ubránit. Najdete tam krátká videa i rady pro sebe a své blízké.
+
+[novinky.012-a] ODKAZ
+Otevřít web Pana Prokoukla
+
+[novinky.013-b] NADPIS KARTY
+Co z toho plyne
+
+[novinky.014-text] TEXT
+Banka ani policie po vás nikdy nebude chtít převést peníze na „bezpečný účet“, vybrat hotovost pro kurýra ani sdělit PIN. Když vám někdo něco takového řekne, zavěste a zavolejte na policii 158.
+
+[novinky.015-h2] NADPIS
+Novinky od policie
+
+[novinky.016-p] TEXT
+Co se v posledních dnech stalo a na co si teď dát pozor.
+
+[novinky.017-a] TLAČÍTKO
+Všechny novinky
+
+[novinky.018-text] TEXT
+Zdroj:
+
+[novinky.019-text] TEXT
+Rada policie:
+
+[novinky.020-text] TEXT
+Celá zpráva na webu policie
+
+
+======================================================================
+PORADCE E-BEZPEČÍ (CHATBOT)
+======================================================================
+
+[chat.001-span] TLAČÍTKO
+Zeptejte se poradce
+
+[chat.002-b] NADPIS
+Poradce E-Bezpečí
+
+[chat.003-small] TEXT
+Odpovídá umělá inteligence
+
+[chat.004-span] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Zavřít poradce
+
+[chat.005-text] TEXT
+Dobrý den, jsem Poradce E-Bezpečí. Zeptejte se mě na cokoli o podvodech, podezřelých zprávách nebo bezpečném používání telefonu a internetu. Odpovím vám jednoduše a v klidu.
+
+[chat.006-text] TEXT
+Můžete začít třeba takto:
+
+[chat.007-a] ODKAZ
+Volal mi někdo z banky. Co mám dělat?
+
+[chat.008-a] ODKAZ
+Přišla mi SMS o nezaplaceném balíku.
+
+[chat.009-a] ODKAZ
+Jak poznám falešné video?
+
+[chat.010-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Vaše otázka
+
+[chat.011-text] TEXT V PRÁZDNÉM POLÍČKU
+Napište svou otázku…
+
+[chat.012-span] TLAČÍTKO
+Odeslat
+
+[chat.013-text] TEXT
+Nepište sem čísla karet, PIN, hesla, kódy z SMS ani rodné číslo. Poradce je umělá inteligence a může se splést. V naléhavé situaci volejte policii 158.
+
+
+======================================================================
 PATIČKA
 ======================================================================
 
@@ -1781,7 +1894,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.8.0 · 7. 12. 2026
+Verze 1.9.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -1812,6 +1925,9 @@ Dezinformace
 
 [paticka.014-a] ODKAZ
 Kvíz
+
+[paticka.020-a] ODKAZ
+Novinky od policie
 
 [paticka.015-b] NADPIS
 Rychlá pomoc
@@ -1979,6 +2095,24 @@ Počet nalezených míst: {n}
 
 [skript.hledat-kratke] HLÁŠKA
 Napište aspoň dvě písmena.
+
+[skript.chat-pise] HLÁŠKA
+Poradce píše odpověď…
+
+[skript.chat-chyba] HLÁŠKA
+Odpověď se nepodařilo získat. Zkuste to prosím za chvíli znovu. Pokud jde o něco naléhavého, volejte policii 158.
+
+[skript.chat-limit] HLÁŠKA
+Položili jste hodně otázek za krátkou dobu. Zkuste to prosím později, nebo napište do poradny www.napisnam.cz.
+
+[skript.chat-server] HLÁŠKA
+Poradce bude fungovat, až bude web nahraný na serveru e-bezpeci.cz. V tomto náhledu zatím neodpovídá.
+
+[skript.chat-ty] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Vy:
+
+[skript.chat-on] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Poradce:
 
 [skript.rezim-tmavy] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Zapněte tmavý režim

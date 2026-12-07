@@ -8,6 +8,14 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.9.0 · 7. 12. 2026
+Chatbot a novinky od policie.
+- **Poradce E-Bezpečí:** chatbot s umělou inteligencí (OpenAI) v pravém dolním rohu každé stránky. Odpovídá klidně a srozumitelně jen na témata podvodů a bezpečnosti, nabízí tři úvodní otázky a upozorňuje, ať lidé nepíší PIN, hesla ani čísla karet. Klíč OpenAI je jen na serveru (chat.php + data/chat-nastaveni.php), počet dotazů je omezený. Návod: NASTAVENI-CHATBOTA.md.
+- **Novinky od policie:** nová kapitola (v menu „Novinky“) a pás se třemi nejnovějšími případy na úvodní stránce. Případy jsou převyprávěné pro seniory, každý má radu policie a odkaz na původní zprávu. Data jsou v souboru novinky.json, který se jednou týdně nahrazuje novým.
+- **Pan Prokoukl radí:** karta s ikonou a odkazem na www.panprokoukl.cz na úvodu i v novinkách.
+- Vyhledávání prohledává i novinky.
+- Menu se na obrazovkách od 1200 px vejde do jednoho řádku i s novou položkou.
+
 ## 1.8.0 · 7. 12. 2026
 Modernizace vzhledu.
 - Základní písmo má běžnou webovou velikost 16 px. Tlačítky A / A / A ho lze zvětšit na 18 a 20 px.

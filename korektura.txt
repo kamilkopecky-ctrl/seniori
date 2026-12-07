@@ -863,6 +863,71 @@ Informace pro spotřebitele a seznam rizikových e-shopů.
 
 Chcete projít další téma?
 
+Novinky od policie
+
+
+Co se právě děje: varování policie
+==================================
+
+Každý týden vybíráme ze zpráv Policie ČR nové případy podvodů. Podvodníci své triky stále obměňují. Když víte, co se právě děje, snáz je poznáte.
+
+Nejnovější případy
+------------------
+
+Naposledy doplněno:
+
+Novinky se nepodařilo načíst. Zkuste stránku obnovit, nebo se podívejte přímo na web policie.
+
+Další zprávy na webu Policie ČR
+
+Pan Prokoukl radí
+-----------------
+
+Pan Prokoukl je postava preventivní kampaně, která srozumitelně ukazuje, jak podvodníci pracují a jak se jim ubránit. Najdete tam krátká videa i rady pro sebe a své blízké.
+
+Otevřít web Pana Prokoukla
+
+Co z toho plyne
+---------------
+
+Banka ani policie po vás nikdy nebude chtít převést peníze na „bezpečný účet“, vybrat hotovost pro kurýra ani sdělit PIN. Když vám někdo něco takového řekne, zavěste a zavolejte na policii 158.
+
+Novinky od policie
+------------------
+
+Co se v posledních dnech stalo a na co si teď dát pozor.
+
+Všechny novinky
+
+Zdroj:
+
+Rada policie:
+
+Celá zpráva na webu policie
+
+Zeptejte se poradce
+
+Poradce E-Bezpečí
+-----------------
+
+Odpovídá umělá inteligence
+
+Dobrý den, jsem Poradce E-Bezpečí. Zeptejte se mě na cokoli o podvodech, podezřelých zprávách nebo bezpečném používání telefonu a internetu. Odpovím vám jednoduše a v klidu.
+
+Můžete začít třeba takto:
+
+Volal mi někdo z banky. Co mám dělat?
+
+Přišla mi SMS o nezaplaceném balíku.
+
+Jak poznám falešné video?
+
+Napište svou otázku…
+
+Odeslat
+
+Nepište sem čísla karet, PIN, hesla, kódy z SMS ani rodné číslo. Poradce je umělá inteligence a může se splést. V naléhavé situaci volejte policii 158.
+
 Přišla vám SMS z neznámého čísla
 --------------------------------
 
@@ -942,6 +1007,8 @@ Podezřelý telefonát? Zavěste a zavolejte na policii 158.
 
 Případy
 
+Novinky
+
 
 PATIČKA WEBU
 ============
@@ -952,7 +1019,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.8.0 · 7. 12. 2026
+Verze 1.9.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -982,6 +1049,14 @@ Nic jsme nenašli. Zkuste jiné slovo, třeba „telefon“, „banka“ nebo �
 Počet nalezených míst: {n}
 
 Napište aspoň dvě písmena.
+
+Poradce píše odpověď…
+
+Odpověď se nepodařilo získat. Zkuste to prosím za chvíli znovu. Pokud jde o něco naléhavého, volejte policii 158.
+
+Položili jste hodně otázek za krátkou dobu. Zkuste to prosím později, nebo napište do poradny www.napisnam.cz.
+
+Poradce bude fungovat, až bude web nahraný na serveru e-bezpeci.cz. V tomto náhledu zatím neodpovídá.
 
 Ukažte mi varovné znaky
 
@@ -1105,6 +1180,12 @@ Starší žena v kuchyni klidně telefonuje a drží v ruce platební kartu
 
 Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo, policista si dělá poznámky
 
+Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo
+
+Zavřít poradce
+
+Vaše otázka
+
 Zapněte tmavý režim
 
 Použijte normální písmo
@@ -1120,5 +1201,9 @@ Otevřít menu
 Hledat na webu
 
 Zavřít menu
+
+Vy:
+
+Poradce:
 
 Zapněte světlý režim

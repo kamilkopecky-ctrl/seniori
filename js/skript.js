@@ -62,7 +62,7 @@
     var brand = topbar.querySelector('.brand'), ul = nav.querySelector('ul'), help = nav.querySelector('.help-btn');
     // potřebná šířka: logo + položky menu + tlačítko pomoci + mezery
     var sb = document.getElementById('searchBtn');
-    var need = brand.getBoundingClientRect().width + ul.scrollWidth + 12 + help.getBoundingClientRect().width + 24 + (sb ? sb.offsetWidth + 24 : 0) + 4;
+    var need = brand.getBoundingClientRect().width + ul.scrollWidth + 12 + help.getBoundingClientRect().width + 16 + (sb ? sb.offsetWidth + 16 : 0) + 4;
     var tooWide = need > available || window.innerWidth < 760;
     topbar.classList.toggle('compact', tooWide);
     if (!tooWide) closeMenu();
@@ -277,6 +277,113 @@
       setTimeout(function () { q.focus({ preventScroll: true }); form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); }, 60);
     });
   }
+  })();
+
+  /* ---------- Novinky od policie (soubor novinky.json) ---------- */
+  (function () {
+    var lists = document.querySelectorAll('.news-list');
+    if (!lists.length || !window.fetch) return;
+    var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var datum = function (iso) {
+      var d = new Date(iso + 'T12:00:00');
+      return isNaN(d) ? esc(iso) : d.getDate() + '. ' + (d.getMonth() + 1) + '. ' + d.getFullYear();
+    };
+    var bezpecnyOdkaz = function (u) { return /^https:\/\//.test(u || '') ? u : ''; };
+    fetch('novinky.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (data) {
+        var items = (data && data.polozky) || [];
+        items.sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); });
+        document.querySelectorAll('.news-date').forEach(function (el) { el.textContent = datum(data.aktualizovano || (items[0] && items[0].datum) || ''); });
+        lists.forEach(function (list) {
+          var limit = +list.getAttribute('data-limit') || items.length;
+          list.innerHTML = items.slice(0, limit).map(function (it) {
+            var url = bezpecnyOdkaz(it.odkaz);
+            return '<article class="news-card">' +
+              '<p class="news-meta"><span class="news-tag">' + esc(it.stitek) + '</span><time datetime="' + esc(it.datum) + '">' + datum(it.datum) + '</time><span>' + esc(it.kraj) + '</span></p>' +
+              '<h3>' + esc(it.nadpis) + '</h3>' +
+              '<p>' + esc(it.text) + '</p>' +
+              (it.rada ? '<p class="news-tip"><b>' + esc(list.getAttribute('data-rada')) + '</b> ' + esc(it.rada) + '</p>' : '') +
+              (url ? '<p class="news-src">' + esc(list.getAttribute('data-zdroj')) + ' ' + esc(it.zdroj) + ' · <a href="' + esc(url) + '" rel="noopener" target="_blank">' + esc(list.getAttribute('data-cela')) + '</a></p>' : '') +
+              '</article>';
+          }).join('');
+        });
+      })
+      .catch(function () {
+        lists.forEach(function (list) { list.innerHTML = '<p class="news-err">' + esc(list.getAttribute('data-chyba')) + '</p>'; });
+      });
+  })();
+
+  /* ---------- Poradce E-Bezpečí (chat přes chat.php) ---------- */
+  (function () {
+    var fab = document.getElementById('chatFab'), panel = document.getElementById('chat');
+    if (!fab || !panel) return;
+    var log = document.getElementById('chatLog'), form = document.getElementById('chatForm'),
+        input = document.getElementById('chatInput'), sugg = document.getElementById('chatSugg'),
+        closeBtn = document.getElementById('chatClose');
+    var history = [], busy = false;
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    // jednoduché formátování odpovědi: odstavce, odrážky, tučné písmo a odkazy
+    var format = function (txt) {
+      return esc(txt).split(/\n{2,}/).map(function (blk) {
+        var lines = blk.split('\n');
+        var isList = lines.every(function (l) { return /^\s*([-*•]|\d+[.)])\s+/.test(l); });
+        var inline = function (l) {
+          return l.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+            .replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)])/g, '<a href="$1" rel="noopener" target="_blank">$1</a>')
+            .replace(/(^|[\s(])(www\.[a-z0-9-]+\.[a-z.]{2,}[^\s<]*[^\s<.,;:!?)])/gi, '$1<a href="https://$2" rel="noopener" target="_blank">$2</a>');
+        };
+        if (isList) return '<ul>' + lines.map(function (l) { return '<li>' + inline(l.replace(/^\s*([-*•]|\d+[.)])\s+/, '')) + '</li>'; }).join('') + '</ul>';
+        return '<p>' + lines.map(inline).join('<br>') + '</p>';
+      }).join('');
+    };
+    var add = function (who, html) {
+      var d = document.createElement('div');
+      d.className = 'msg ' + who;
+      d.innerHTML = '<span class="sr">' + esc(t(who === 'me' ? 'chat-ty' : 'chat-on')) + '</span>' + html;
+      log.appendChild(d);
+      log.scrollTop = log.scrollHeight;
+      return d;
+    };
+    var open = function (on) {
+      panel.hidden = !on;
+      fab.setAttribute('aria-expanded', on ? 'true' : 'false');
+      document.body.classList.toggle('chat-open', on);
+      if (on) setTimeout(function () { input.focus(); }, 50); else fab.focus();
+    };
+    fab.addEventListener('click', function () { open(panel.hidden); });
+    closeBtn.addEventListener('click', function () { open(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) open(false); });
+    var send = function (text) {
+      text = text.trim();
+      if (!text || busy) return;
+      if (sugg) { sugg.remove(); sugg = null; }
+      add('me', '<p>' + esc(text) + '</p>');
+      history.push({ role: 'user', text: text });
+      input.value = '';
+      busy = true; form.classList.add('busy');
+      var wait = add('bot wait', '<p><span class="dots"><i></i><i></i><i></i></span> ' + esc(t('chat-pise')) + '</p>');
+      var done = function (html, ok) { wait.remove(); add(ok ? 'bot' : 'bot err', html); busy = false; form.classList.remove('busy'); input.focus(); };
+      if (location.protocol === 'file:') { done('<p>' + esc(t('chat-server')) + '</p>'); return; }
+      fetch('chat.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ zpravy: history.slice(-12) }) })
+        .then(function (r) {
+          var ct = r.headers.get('content-type') || '';
+          if (ct.indexOf('json') === -1) throw { kod: 'server' };
+          return r.json().then(function (d) { if (!r.ok) throw { kod: d && d.chyba }; return d; });
+        })
+        .then(function (d) {
+          history.push({ role: 'assistant', text: d.odpoved });
+          done(format(d.odpoved), true);
+        })
+        .catch(function (e) {
+          history.pop();
+          var k = e && e.kod;
+          done('<p>' + esc(k === 'limit' || k === 'denni-limit' ? t('chat-limit') : (k === 'server' || k === 'nenastaveno') ? t('chat-server') : t('chat-chyba')) + '</p>');
+        });
+    };
+    form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input.value); } });
+    if (sugg) sugg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { send(b.textContent); }); });
   })();
 
   /* ---------- Ukázky: záložky a nápověda ---------- */
