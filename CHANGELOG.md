@@ -8,6 +8,14 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.10.0 · 7. 12. 2026
+Víc kontrastu, víc barev a realistické fotky.
+- Kromě modré a oranžové má web nově další barvy: zelenou, fialovou, zlatou, tyrkysovou, růžovou a červenou. Každá kapitola má svou barvu (dlaždice na úvodu, podtržení v menu, štítek a pruh v záhlaví kapitoly).
+- Vyšší kontrast: tmavší pozadí za nadpisem a dlaždicemi na úvodu, bílé texty, výraznější tlačítka hledání, tmavší šedý text v těle stránek.
+- Barevné jsou i tři kroky (Zastavte se, Zavěste, Ověřte si to), čísla pod úvodem a karty novinek.
+- Kvíz má vlastní růžovou barvu (dřív se modrou pletl s Druhy podvodů).
+- Realistické fotky nahradily skoro všechny kreslené obrázky (z Google Disku, složka web-senioři). Kreslený zůstal jen eshop-padelek.jpg (fotka měla navíc cizí ruku).
+
 ## 1.9.2 · 7. 12. 2026
 - Chatbot používá ve výchozím nastavení model **GPT-6.1 Terra** (místo gpt-4o-mini): je výrazně chytřejší a pořád levný. V config.php přibyla volba `premysleni` (jak dlouho model přemýšlí, výchozí 'low'); `max_delka_odpovedi` je nově 2000 tokenů včetně přemýšlení.
 - chat.php sám pozná, jaké parametry daný model chce (starší gpt-4o vs. novější modely), a když nějakou volbu model nepodporuje, zkusí dotaz znovu bez ní. Chyby od OpenAI zapisuje do chybového logu serveru.
