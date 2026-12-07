@@ -20,6 +20,23 @@
    ]
   },
   {
+   "datum": "2026-12-04",
+   "kraj": "Jihomoravský kraj",
+   "stitek": "Bezpečný účet",
+   "nadpis": "Senior z Blanenska poslal na „bezpečný účet“ skoro 800 tisíc",
+   "text": "Seniorovi volala žena, že je z jeho banky. Byl opatrný a chtěl hovor ukončit, jenže ho přepojovali na další „pracovnice banky“. Tvrdily, že jeho účty jsou v ohrožení a peníze musí hned převést na bezpečný účet. Ze strachu o úspory poslal 790 tisíc korun na dva účty. Pak všechna čísla přestala fungovat.",
+   "rada": "Žádný bezpečný účet neexistuje. Banka vás nikdy nepožádá, abyste peníze převedli jinam. Zavěste a zavolejte do banky sami na číslo z karty nebo smlouvy.",
+   "zdroj": "Policie ČR – Jihomoravský kraj",
+   "odkaz": "https://policie.gov.cz/jihomoravsky-kraj/strach-z-blokace-uctu-ho-pripravil-o-temer-800-tisic-korun",
+   "mista": [
+    {
+     "nazev": "Blansko",
+     "lat": 49.3631,
+     "lon": 16.6445
+    }
+   ]
+  },
+  {
    "datum": "2026-11-23",
    "kraj": "Středočeský kraj",
    "stitek": "Falešný bankéř",
@@ -33,6 +50,23 @@
      "nazev": "Příbramsko",
      "lat": 49.69,
      "lon": 14.01
+    }
+   ]
+  },
+  {
+   "datum": "2026-11-20",
+   "kraj": "Ústecký kraj",
+   "stitek": "Falešný policista",
+   "nadpis": "Falešný kriminalista a „bankéři“ připravili ženu z Děčínska o půl milionu",
+   "text": "Ženě volal muž, že je kriminalista z Prahy a že si na její jméno někdo vzal úvěr. Pak ji přepojili na dva „pracovníky banky“. Telefonovali s ní skoro dvě hodiny, až převedla 360 tisíc korun úspor na účty, které jí nadiktovali. Pak si ještě vzala půjčku a poslala i tu. Celkem přišla o víc než 500 tisíc korun.",
+   "rada": "Nikdy nepřevádějte peníze na účet, který vám někdo nadiktuje po telefonu. Skutečný policista ani bankéř po vás nic takového nechce. Hovor ukončete.",
+   "zdroj": "Policie ČR – Ústecký kraj",
+   "odkaz": "https://policie.gov.cz/ustecky-kraj/falesni-policiste-a-bankeri-pripravili-zenu-o-vice-nez-pul-milionu-korun",
+   "mista": [
+    {
+     "nazev": "Děčín",
+     "lat": 50.7821,
+     "lon": 14.2148
     }
    ]
   },
@@ -81,6 +115,23 @@
    ]
   },
   {
+   "datum": "2026-11-11",
+   "kraj": "Hlavní město Praha",
+   "stitek": "Falešný příbuzný",
+   "nadpis": "„Syn má problém na policii“ – 85letá paní dala cizímu muži 80 tisíc",
+   "text": "Pražské seniorce zavolal neznámý člověk a tvrdil, že její syn má potíže na policii a potřebuje peníze. Paní uvěřila a u svého domu předala 80 tisíc korun muži, který si pro ně přišel. Synovi nikdo nic neudělal – byl to podvod. Policie po muži pátrá podle identikitu.",
+   "rada": "Když vám někdo volá, že je příbuzný v nesnázích, zavěste a zavolejte mu sami na číslo, které znáte. Nikdy nedávejte peníze cizím lidem jen na základě telefonátu.",
+   "zdroj": "Policie ČR – Hlavní město Praha",
+   "odkaz": "https://policie.gov.cz/hlavni-mesto-praha/patrame-po-muzi-ktery-pod-legendou-pomoci-synovi-pripravil-seniorku-o-osmdesat-tisic-korun",
+   "mista": [
+    {
+     "nazev": "Praha",
+     "lat": 50.0755,
+     "lon": 14.4378
+    }
+   ]
+  },
+  {
    "datum": "2026-11-05",
    "kraj": "Královéhradecký kraj",
    "stitek": "Bezpečný účet",
@@ -115,6 +166,23 @@
    ]
   },
   {
+   "datum": "2026-10-12",
+   "kraj": "Jihočeský kraj",
+   "stitek": "Falešná investice",
+   "nadpis": "Seniorka z Táborska „investovala“ přes 4,5 milionu – v obálkách kurýrům",
+   "text": "Seniorka uviděla na internetu reklamu na výhodné investování. Pak jí psali a volali podvodníci přes WhatsApp a přesvědčili ji, aby peníze předávala v hotovosti. Kurýři si během několika dnů vyzvedávali obálky přímo před jejím domem. Přišla o víc než 4,5 milionu korun.",
+   "rada": "Skutečná investiční firma si nikdy nepošle kurýra pro obálku s penězi. Nikomu nesdělujte kódy z esemesek a nepotvrzujte platby, o kterých vám říká cizí člověk.",
+   "zdroj": "Policie ČR – Jihočeský kraj",
+   "odkaz": "https://policie.gov.cz/jihocesky-kraj/falesne-investice",
+   "mista": [
+    {
+     "nazev": "Tábor",
+     "lat": 49.4144,
+     "lon": 14.6578
+    }
+   ]
+  },
+  {
    "datum": "2026-10-02",
    "kraj": "Královéhradecký kraj",
    "stitek": "Zneužitá důvěra",
@@ -128,6 +196,23 @@
      "nazev": "Náchodsko",
      "lat": 50.4167,
      "lon": 16.1629
+    }
+   ]
+  },
+  {
+   "datum": "2026-09-21",
+   "kraj": "Plzeňský kraj",
+   "stitek": "Falešná firma",
+   "nadpis": "Starší muž z Plzeňska zaplatil „zálohu za kotel“ – firma o ničem nevěděla",
+   "text": "S topnou sezónou přišel telefonát: neznámý muž tvrdil, že je potřeba zaplatit zálohu za opravu plynového kotle. Starší pán hned poslal 29 tisíc korun. Až potom zjistil, že firma, která u něj měla kotel opravovat, žádnou zálohu nechtěla a nikdo z ní mu nevolal.",
+   "rada": "Neplaťte pod časovým tlakem. Když vám někdo volá kvůli platbě za opravu, zavolejte nejdřív sami do firmy na číslo, které znáte.",
+   "zdroj": "Policie ČR – Plzeňský kraj",
+   "odkaz": "https://policie.gov.cz/plzensky-kraj/zacina-topna-sezona-pozor-na-podvodniky",
+   "mista": [
+    {
+     "nazev": "Plzeň",
+     "lat": 49.7384,
+     "lon": 13.3736
     }
    ]
   },
@@ -166,6 +251,23 @@
    ]
   },
   {
+   "datum": "2026-08-07",
+   "kraj": "Moravskoslezský kraj",
+   "stitek": "Ahoj mami",
+   "nadpis": "„Mami, rozbil se mi telefon“ – rodiče poslali podvodníkům přes milion",
+   "text": "Od poloviny července řešili policisté v kraji přes deset případů. Rodičům přišla esemeska nebo zpráva na WhatsAppu z nového čísla, že píše jejich syn či dcera. „Dítě“ prý nemá funkční telefon a potřebuje rychle zaplatit faktury. Rodiče posílali desítky tisíc a po první platbě přišla hned další prosba. Dohromady přišli o víc než milion korun.",
+   "rada": "Když vám dítě píše z nového čísla a chce peníze, zavolejte mu na jeho staré, obvyklé číslo. Teprve pak cokoli plaťte.",
+   "zdroj": "Policie ČR – Moravskoslezský kraj",
+   "odkaz": "https://policie.gov.cz/moravskoslezsky-kraj/mami-rozbil-se-mi-telefon",
+   "mista": [
+    {
+     "nazev": "Ostrava",
+     "lat": 49.8209,
+     "lon": 18.2625
+    }
+   ]
+  },
+  {
    "datum": "2026-06-10",
    "kraj": "Olomoucký kraj",
    "stitek": "Falešný bankéř",
@@ -179,6 +281,40 @@
      "nazev": "Olomouc",
      "lat": 49.5938,
      "lon": 17.2509
+    }
+   ]
+  },
+  {
+   "datum": "2026-03-15",
+   "kraj": "Pardubický kraj",
+   "stitek": "Kurýr",
+   "nadpis": "Policie chytila kurýrku s penězi seniorky z Chrudimska – 150 tisíc se vrátilo",
+   "text": "Seniorka z Chrudimska předala 150 tisíc korun ženě, která si pro ně přišla jako „kurýrka“. Podvodníci jí namluvili, že peníze musí dát do úschovy. Policisté kurýrku zadrželi dřív, než stihla peníze odvézt do Prahy, a paní dostala celou částku zpět. Takové štěstí ale většina lidí nemá.",
+   "rada": "Nikdy nedávejte své peníze cizím lidem, ať tvrdí cokoli. Banka ani policie si pro hotovost nikoho neposílají.",
+   "zdroj": "Policie ČR – Pardubický kraj",
+   "odkaz": "https://policie.gov.cz/clanek/z-poskozene-kuryrkou-kybersmejdu.aspx",
+   "mista": [
+    {
+     "nazev": "Chrudim",
+     "lat": 49.9511,
+     "lon": 15.7956
+    }
+   ]
+  },
+  {
+   "datum": "2025-10-07",
+   "kraj": "Liberecký kraj",
+   "stitek": "Ahoj mami",
+   "nadpis": "Seniorky z Liberecka, Českolipska a Jablonecka platily „faktury za děti“",
+   "text": "Několika ženám kolem 70 let přišla zpráva na WhatsApp z neznámého čísla: synovi nebo dceři prý spadl telefon a potřebuje nutně zaplatit fakturu. Jedna 74letá paní z Liberecka měla zaplatit přes 30 tisíc korun, další ženy posílaly peníze podle stejného scénáře. Jedna paní poslala celkem skoro 150 tisíc – podvod poznala, až když potvrzení o platbě poslala na staré číslo své dcery.",
+   "rada": "Rozbitý telefon a nové číslo jsou varování. Než pošlete peníze, zavolejte dítěti na jeho obvyklé číslo.",
+   "zdroj": "Policie ČR – Liberecký kraj",
+   "odkaz": "https://policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx",
+   "mista": [
+    {
+     "nazev": "Liberec",
+     "lat": 50.7663,
+     "lon": 15.0543
     }
    ]
   },
