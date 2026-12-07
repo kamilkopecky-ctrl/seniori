@@ -9,8 +9,9 @@ function ebs_nastaveni() {
     $vychozi = [
         'chat_zapnuto' => true,
         'openai_klic' => '',
-        'openai_model' => 'gpt-4o-mini',
-        'max_delka_odpovedi' => 600,
+        'openai_model' => 'gpt-6.1-terra',
+        'premysleni' => 'low',
+        'max_delka_odpovedi' => 2000,
         'teplota' => 0.3,
         'max_delka_otazky' => 1500,
         'pamet_zprav' => 12,

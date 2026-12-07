@@ -66,22 +66,42 @@ if (!$zpravy || end($zpravy)['role'] !== 'user') konec(400, ['chyba' => 'prazdne
 $pokyny = (string) @file_get_contents(__DIR__ . '/' . ltrim((string) $n['pokyny_soubor'], '/'));
 array_unshift($zpravy, ['role' => 'system', 'content' => $pokyny]);
 
-$ch = curl_init('https://api.openai.com/v1/chat/completions');
-curl_setopt_array($ch, [
-    CURLOPT_POST => true,
-    CURLOPT_RETURNTRANSFER => true,
-    CURLOPT_TIMEOUT => 45,
-    CURLOPT_HTTPHEADER => ['Content-Type: application/json', 'Authorization: Bearer ' . $klic],
-    CURLOPT_POSTFIELDS => json_encode([
-        'model' => $model,
-        'messages' => $zpravy,
-        'temperature' => (float) $n['teplota'],
-        'max_tokens' => max(50, (int) $n['max_delka_odpovedi']),
-    ], JSON_UNESCAPED_UNICODE),
-]);
-$odpoved = curl_exec($ch);
-$stav = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-curl_close($ch);
+// Starší modely (gpt-4…) chtějí max_tokens a temperature, novější (gpt-5 a výš) max_completion_tokens a reasoning_effort
+$stary = (bool) preg_match('/^gpt-4|^gpt-3/', $model);
+$telo = ['model' => $model, 'messages' => $zpravy];
+if ($stary) {
+    $telo['max_tokens'] = max(50, (int) $n['max_delka_odpovedi']);
+    $telo['temperature'] = (float) $n['teplota'];
+} else {
+    $telo['max_completion_tokens'] = max(200, (int) $n['max_delka_odpovedi']);
+    if (!empty($n['premysleni'])) $telo['reasoning_effort'] = (string) $n['premysleni'];
+}
+function ebs_openai($klic, $telo) {
+    $ch = curl_init('https://api.openai.com/v1/chat/completions');
+    curl_setopt_array($ch, [
+        CURLOPT_POST => true,
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT => 60,
+        CURLOPT_HTTPHEADER => ['Content-Type: application/json', 'Authorization: Bearer ' . $klic],
+        CURLOPT_POSTFIELDS => json_encode($telo, JSON_UNESCAPED_UNICODE),
+    ]);
+    $odpoved = curl_exec($ch);
+    $stav = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    curl_close($ch);
+    return [$stav, (string) $odpoved];
+}
+[$stav, $odpoved] = ebs_openai($klic, $telo);
+// Když model některou volbu nepodporuje, zkusí se dotaz jednou znovu bez ní
+if ($stav === 400) {
+    $zmena = false;
+    foreach (['reasoning_effort', 'temperature'] as $volba) {
+        if (isset($telo[$volba]) && stripos($odpoved, $volba) !== false) { unset($telo[$volba]); $zmena = true; }
+    }
+    if (stripos($odpoved, 'max_completion_tokens') !== false && isset($telo['max_completion_tokens'])) { $telo['max_tokens'] = $telo['max_completion_tokens']; unset($telo['max_completion_tokens']); $zmena = true; }
+    elseif (stripos($odpoved, 'max_tokens') !== false && isset($telo['max_tokens'])) { $telo['max_completion_tokens'] = $telo['max_tokens']; unset($telo['max_tokens']); $zmena = true; }
+    if ($zmena) [$stav, $odpoved] = ebs_openai($klic, $telo);
+}
+if ($stav !== 200) error_log('Poradce E-Bezpečí: OpenAI vrátilo ' . $stav . ': ' . substr($odpoved, 0, 300));
 
 $d = json_decode((string) $odpoved, true);
 $text = $d['choices'][0]['message']['content'] ?? '';

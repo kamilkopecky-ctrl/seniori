@@ -8,6 +8,10 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.9.2 · 7. 12. 2026
+- Chatbot používá ve výchozím nastavení model **GPT-6.1 Terra** (místo gpt-4o-mini): je výrazně chytřejší a pořád levný. V config.php přibyla volba `premysleni` (jak dlouho model přemýšlí, výchozí 'low'); `max_delka_odpovedi` je nově 2000 tokenů včetně přemýšlení.
+- chat.php sám pozná, jaké parametry daný model chce (starší gpt-4o vs. novější modely), a když nějakou volbu model nepodporuje, zkusí dotaz znovu bez ní. Chyby od OpenAI zapisuje do chybového logu serveru.
+
 ## 1.9.1 · 7. 12. 2026
 - Veškeré nastavení serveru je v jednom souboru **config.php**: chatbot (zapnutí, klíč OpenAI, model, délka odpovědí, limity dotazů, soubor s pokyny) i počítadlo návštěv (zapnutí, interval). Popis je v NASTAVENI.md.
 - Když je chatbot v config.php vypnutý, tlačítko poradce se na webu neukáže.

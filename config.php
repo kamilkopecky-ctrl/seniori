@@ -23,13 +23,21 @@ return [
     // Klíč nikomu neposílejte a nevkládejte ho nikam jinam.
     'openai_klic' => '',
 
-    // Model OpenAI. 'gpt-4o-mini' je levný a rychlý, 'gpt-4o' je chytřejší a dražší.
-    'openai_model' => 'gpt-4o-mini',
+    // Model OpenAI (stav 12/2026):
+    //   'gpt-6.1-terra' – doporučený: chytrý, rychlý, cena cca 1 $ / 5 $ za milion tokenů (vstup / výstup)
+    //   'gpt-6.1-sol'   – ještě chytřejší, zhruba dvakrát dražší
+    //   'gpt-6-luna'    – nejlevnější a nejrychlejší, méně důkladný
+    // Jedna otázka s odpovědí stojí u Terry zhruba 0,1 Kč.
+    'openai_model' => 'gpt-6.1-terra',
 
-    // Nejdelší odpověď (v tokenech; 600 ≈ 300–400 slov).
-    'max_delka_odpovedi' => 600,
+    // Jak dlouho model před odpovědí přemýšlí: 'none', 'low', 'medium', 'high'.
+    // Víc přemýšlení = pečlivější, ale pomalejší a dražší odpověď. Pro poradnu stačí 'low'.
+    'premysleni' => 'low',
 
-    // Jak „tvořivě“ chatbot odpovídá: 0 = věcně a stále stejně, 1 = volněji. Doporučeno 0.3.
+    // Nejvyšší počet tokenů na odpověď včetně přemýšlení (2000 ≈ odpověď 300–400 slov + rezerva).
+    'max_delka_odpovedi' => 2000,
+
+    // Jen pro starší modely (gpt-4o, gpt-4o-mini): 0 = věcně, 1 = volněji. Novější modely ji nepoužívají.
     'teplota' => 0.3,
 
     // Nejdelší otázka, kterou návštěvník může napsat (počet znaků).

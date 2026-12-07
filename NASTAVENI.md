@@ -7,9 +7,10 @@ Každá volba má v souboru česky popsané, co dělá.
 |---|---|---|
 | `chat_zapnuto` | zapne nebo úplně skryje chatbota | `true` |
 | `openai_klic` | klíč od OpenAI (začíná `sk-`) | prázdné |
-| `openai_model` | model OpenAI | `gpt-4o-mini` |
-| `max_delka_odpovedi` | nejdelší odpověď v tokenech | `600` |
-| `teplota` | 0 = věcné odpovědi, 1 = volnější | `0.3` |
+| `openai_model` | model OpenAI (`gpt-6.1-terra`, `gpt-6.1-sol`, `gpt-6-luna`, případně starší `gpt-4o-mini`) | `gpt-6.1-terra` |
+| `premysleni` | jak dlouho model přemýšlí: `none`, `low`, `medium`, `high` | `low` |
+| `max_delka_odpovedi` | nejvyšší počet tokenů na odpověď včetně přemýšlení | `2000` |
+| `teplota` | jen pro starší modely gpt-4o: 0 = věcně, 1 = volněji | `0.3` |
 | `max_delka_otazky` | nejdelší otázka ve znacích | `1500` |
 | `pamet_zprav` | kolik předchozích zpráv si chatbot pamatuje | `12` |
 | `dotazu_za_hodinu` | limit otázek na jednoho návštěvníka za hodinu | `30` |
@@ -25,6 +26,9 @@ Každá volba má v souboru česky popsané, co dělá.
 
 Klíč nikomu neposílejte a nevkládejte ho do chatu ani do jiných souborů. Místo souboru lze klíč nastavit i jako proměnnou prostředí serveru `OPENAI_API_KEY`.
 
+## Kolik to stojí
+Model `gpt-6.1-terra` stojí 1 $ za milion vstupních a 5 $ za milion výstupních tokenů (stav 12/2026). Jedna otázka s odpovědí vychází zhruba na 0,004 $, tedy asi 0,1 Kč. Při denním limitu 2000 otázek je nejvyšší možná útrata asi 8 $ (cca 190 Kč) za den; běžně bude mnohem nižší.
+
 ## Bezpečnost
 - `config.php` je z webu nepřístupný (zakazuje to soubor `.htaccess`) a PHP z něj nic nevypíše.
 - Konverzace se nikam neukládají; ve složce `data/chat-limity/` se ukládá jen počet dotazů (adresa návštěvníka je zahašovaná).
@@ -32,7 +36,7 @@ Klíč nikomu neposílejte a nevkládejte ho do chatu ani do jiných souborů. M
 - Otázky návštěvníků zpracovává OpenAI – doporučujeme to uvést v zásadách ochrany osobních údajů.
 
 ## Při aktualizaci webu
-`config.php` je v balíčku jen poprvé (verze 1.9.1). **Další balíčky ho neobsahují**, takže se vaše nastavení a klíč nepřepíšou. Pokud přibude nová volba, web použije výchozí hodnotu a v poznámce k verzi bude uvedeno, co si můžete do `config.php` doplnit.
+`config.php` je v balíčku naposledy ve verzi 1.9.2. **Další balíčky ho neobsahují**, takže se vaše nastavení a klíč nepřepíšou. Pokud přibude nová volba, web použije výchozí hodnotu a v poznámce k verzi bude uvedeno, co si můžete do `config.php` doplnit.
 
 ## Co je potřeba na serveru
 PHP 7.4 nebo novější s rozšířením curl, Apache s povoleným `.htaccess`, právo PHP zapisovat do složky `data/`.
