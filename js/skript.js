@@ -765,9 +765,9 @@
     fetch('zvuk/telefonat.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
       data = d; card.hidden = false; requestAnimationFrame(draw);
       btn.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
-      au.addEventListener('play', function () { setBtn(); if (!raf) loop(); ping('telefonat-prehran'); });
+      au.addEventListener('play', function () { setBtn(); if (!raf) loop(); ping('telefonat-prehran'); var dt = window.dedaTelefon; if (dt && dt.getAttribute('data-hlas') !== 'bublina-006' && window.dedaNastav) window.dedaNastav(dt, t('deda-telefon-hovor'), 'bublina-006', false); });
       au.addEventListener('pause', function () { setBtn(); draw(); });
-      au.addEventListener('ended', function () { setBtn(); draw(); if (window.dedaHlas) window.dedaHlas('nenechte-se-nachytat,zaveste-a-zavolejte', document.querySelector('#telefon .guide')); });
+      au.addEventListener('ended', function () { setBtn(); draw(); if (window.dedaNastav && window.dedaTelefon) window.dedaNastav(window.dedaTelefon, '<b>' + t('hlaska-nachytat') + '</b> ' + t('hlaska-zaveste'), 'nenechte-se-nachytat,zaveste-a-zavolejte', true); });
       au.addEventListener('seeked', draw);
       cv.addEventListener('click', function (e) { var r = cv.getBoundingClientRect(); au.currentTime = (e.clientX - r.left) / r.width * data.delka; if (au.paused) au.play(); });
       lines.forEach(function (l) {
@@ -783,21 +783,28 @@
   /* ---------- Ukázky: záložky a nápověda ---------- */
   /* Děda v ukázkách je připevněný vlevo dole a komentuje vybranou ukázku */
   var ZALOZKA_HLAS = { sms: 'neklikejte-v-sms', mail: 'email-z-banky', bazar: 'bazar-kuryr', post: 'previtu-je-plny-internet', zas: 'zasilka', mami: 'ahoj-mami', invest: 'moc-vyhodne', web: 'falesny-web' };
-  var dedaU = document.getElementById('dedaUkazky');
-  var dedaFix = function (html, hlas, mluv) {
-    if (!dedaU) return;
-    var p = dedaU.querySelector('.guide-bubble');
+  /* Připevněný děda (Ukázky, Telefonát): změní bublinu a případně promluví */
+  var dedaNastav = function (el, html, hlas, mluv) {
+    if (!el) return;
+    var p = el.querySelector('.guide-bubble');
     p.innerHTML = '<span class="sr">' + t('deda-radi') + '</span>' + html;
-    dedaU.classList.remove('zavreno'); dedaU.classList.remove('nove'); void dedaU.offsetWidth; dedaU.classList.add('nove');
-    if (hlas) { dedaU.setAttribute('data-hlas', hlas); var r = dedaU.querySelector('.deda-repro'); if (r) r.classList.remove('hrano'); if (mluv && window.dedaHlas) window.dedaHlas(hlas, dedaU.querySelector('.ava-wrap') || dedaU); }
+    el.classList.remove('zavreno'); el.classList.remove('nove'); void el.offsetWidth; el.classList.add('nove');
+    if (hlas) { el.setAttribute('data-hlas', hlas); var r = el.querySelector('.deda-repro'); if (r) r.classList.remove('hrano'); if (mluv && window.dedaHlas) window.dedaHlas(hlas, el.querySelector('.ava-wrap') || el); }
   };
-  if (dedaU) {
-    document.body.appendChild(dedaU);
+  var dedaPripevni = function (el) {
+    if (!el) return;
+    document.body.appendChild(el);
     var zb = document.createElement('button'); zb.type = 'button'; zb.className = 'guide-x'; zb.setAttribute('aria-label', t('deda-skryt')); zb.textContent = '×';
-    zb.addEventListener('click', function (e) { e.stopPropagation(); dedaU.classList.add('zavreno'); });
-    dedaU.appendChild(zb);
-    dedaU.addEventListener('click', function (e) { if (dedaU.classList.contains('zavreno') && !e.target.closest('.deda-repro')) dedaU.classList.remove('zavreno'); });
-  }
+    zb.addEventListener('click', function (e) { e.stopPropagation(); el.classList.add('zavreno'); });
+    el.appendChild(zb);
+    el.addEventListener('click', function (e) { if (el.classList.contains('zavreno') && !e.target.closest('.deda-repro')) el.classList.remove('zavreno'); });
+  };
+  var dedaU = document.getElementById('dedaUkazky');
+  var dedaFix = function (html, hlas, mluv) { dedaNastav(dedaU, html, hlas, mluv); };
+  dedaPripevni(dedaU);
+  window.dedaTelefon = document.getElementById('dedaTelefon');
+  dedaPripevni(window.dedaTelefon);
+  window.dedaNastav = dedaNastav;
   var tabs = document.querySelectorAll('.tab');
   tabs.forEach(function (tb) {
     tb.addEventListener('click', function () {

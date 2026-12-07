@@ -1574,6 +1574,7 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
 @media (max-width: 900px) { .guide-fix .guide-img { width: 70px; } .guide-fix .guide-bubble { font-size: .92rem; margin-bottom: 22px; } .guide-fix { max-width: calc(100vw - 100px); } }
 @media (prefers-reduced-motion: reduce) { .guide-fix.nove .guide-bubble { animation: none; } }
 body:not([data-view="ukazky"]) #dedaUkazky { display: none; }
+body:not([data-view="telefon"]) #dedaTelefon { display: none; }
 
 /* 1.31 – prověření e-shopu */
 .eshop-band { padding: 46px 0; background: linear-gradient(135deg, #0F2747, #1B4FA8); color: #fff; }

@@ -3526,7 +3526,8 @@
   "druh": "text",
   "text": "Když vám někdo volá a chce peníze, nespěchejte. Klidně zavěste a zavolejte zpátky na číslo, které znáte.",
   "klice": [
-   "pruvodce.006-p"
+   "pruvodce.006-p",
+   "skript.deda-telefon-hovor"
   ]
  },
  {
@@ -3972,7 +3973,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.33.3 · 7. 12. 2026",
+  "text": "Verze 1.34.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
