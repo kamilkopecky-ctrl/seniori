@@ -1344,3 +1344,18 @@ a.u-badge:hover { background: rgba(255,255,255,.25); }
 .call [data-seg].speaking .who::after { content: " 🔊"; }
 :root[data-theme="dark"] .call [data-seg]:hover { background: var(--bg); }
 @media (max-width: 560px) { .ap-time { display: none; } .ap-wave { height: 70px; } }
+/* Děda Prokop reaguje (kvíz, nápověda) */
+.deda-say { display: flex; align-items: flex-end; gap: 4px; margin: 14px 0; text-align: left; animation: guideIn .45s ease-out both; }
+.deda-say img { width: 78px; height: auto; flex: none; }
+.deda-say p { position: relative; margin: 0 0 18px 14px; background: var(--surface); border: 2px solid var(--c2); border-radius: 18px; padding: 12px 16px; font-weight: 500; line-height: 1.5; box-shadow: var(--shadow); }
+.deda-say p::before { content: ""; position: absolute; left: -11px; bottom: 16px; width: 18px; height: 18px; background: var(--surface); border-left: 2px solid var(--c2); border-bottom: 2px solid var(--c2); transform: rotate(45deg); border-radius: 0 0 0 5px; }
+.deda-say.ok p, .deda-say.ok p::before { border-color: var(--c3); }
+.deda-say.oops p, .deda-say.oops p::before { border-color: var(--c8); }
+.deda-say.big { justify-content: center; }
+.deda-say.big img { width: 120px; }
+.deda-say.big p { font-size: 1.1rem; max-width: 30em; }
+.show-flags mark.flag { cursor: pointer; }
+.flags li { cursor: default; border-radius: 12px; transition: background .2s ease; }
+.show-flags .flags li, .explain .flags li { cursor: pointer; }
+.flags li.on { background: color-mix(in srgb, var(--c2) 16%, var(--surface)); box-shadow: inset 4px 0 0 var(--c2); }
+@media (prefers-reduced-motion: reduce) { .deda-say { animation: none; } }

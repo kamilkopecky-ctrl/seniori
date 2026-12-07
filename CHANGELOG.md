@@ -8,6 +8,12 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.15.0 · 7. 12. 2026
+- **Děda Prokop v kvízu:** na začátku vysvětlí, co dělat; po každé odpovědi reaguje (při správné mává a chválí, při chybné se lekne a povzbudí); na konci podle výsledku pochválí nebo doporučí zopakovat.
+- **Děda Prokop u ukázek:** po zapnutí nápovědy ukazuje na varovné znaky. Klepnutím na podtržené místo ve zprávě nebo na číslo v seznamu vám děda daný znak vysvětlí a v seznamu se zvýrazní.
+- Oprava: ukázky zpráv se už neotevírají s rovnou zobrazenými varovnými znaky; čtenář si je nejdřív může zkusit najít sám a nápovědu zapne tlačítkem.
+- Hlášky dědy jsou v texty.txt v části HLÁŠKY (skript.deda-…).
+
 ## 1.14.0 · 7. 12. 2026
 - **Poslechová ukázka telefonátu** v kapitole Telefonát: nahrávka z ElevenLabs (vyzvánění, 7 replik, obsazovací tón), hlas volajícího upravený jako ze sluchátka. Přehrávač ukazuje křivku hlasu: červeně mluví volající, zeleně paní Marie, průběh se vybarvuje. Během přehrávání se zvýrazní věta, která právě zní; klepnutím na větu nebo na křivku se nahrávka přesune na dané místo.
 - Rozhovor má nově 7 vět (přibyla odpověď paní Marie a poslední věta podvodníka), aby odpovídal nahrávce.

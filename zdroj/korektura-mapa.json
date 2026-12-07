@@ -3823,7 +3823,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.14.0 · 7. 12. 2026",
+  "text": "Verze 1.15.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4055,6 +4055,83 @@
   "text": "Zkuste kvíz znovu",
   "klice": [
    "skript.kviz-znovu"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Výborně, tohle jste prokoukli!",
+  "klice": [
+   "skript.deda-spravne-1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přesně tak. Na vás si podvodník nepřijde.",
+  "klice": [
+   "skript.deda-spravne-2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Správně! Jen tak dál.",
+  "klice": [
+   "skript.deda-spravne-3"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nevadí, tohle splete spousta lidí. Přečtěte si vysvětlení pod odpovědí.",
+  "klice": [
+   "skript.deda-spatne-1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "To nic, i mě by to málem napálilo. Hlavně že to víte teď.",
+  "klice": [
+   "skript.deda-spatne-2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přečtěte si zprávu a rozhodněte: je podezřelá, nebo v pořádku?",
+  "klice": [
+   "skript.deda-start"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Klobouk dolů! Všechno správně. Pošlete kvíz i svým známým.",
+  "klice": [
+   "skript.deda-konec-vse"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "To se povedlo! Pár chytáků vás potrápilo, ale jste dobře připravení.",
+  "klice": [
+   "skript.deda-konec-dobre"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nic si z toho nedělejte. Projděte si Druhy podvodů a zkuste kvíz znovu, uvidíte, že to půjde líp.",
+  "klice": [
+   "skript.deda-konec-slabsi"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Červeně jsou podtržená místa, která by vás měla zarazit. Klepněte na číslo a já vám ho vysvětlím.",
+  "klice": [
+   "skript.deda-napoveda"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Znak {n}:",
+  "klice": [
+   "skript.deda-znak"
   ]
  },
  {

@@ -2193,7 +2193,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.14.0 · 7. 12. 2026
+Verze 1.15.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2478,6 +2478,39 @@ Nevadí, právě proto se to učíme. Projděte si ukázky a zkuste kvíz znovu.
 
 [skript.kviz-znovu] TLAČÍTKO
 Zkuste kvíz znovu
+
+[skript.deda-spravne-1] DĚDA PROKOP (kvíz, správná odpověď)
+Výborně, tohle jste prokoukli!
+
+[skript.deda-spravne-2] DĚDA PROKOP (kvíz, správná odpověď)
+Přesně tak. Na vás si podvodník nepřijde.
+
+[skript.deda-spravne-3] DĚDA PROKOP (kvíz, správná odpověď)
+Správně! Jen tak dál.
+
+[skript.deda-spatne-1] DĚDA PROKOP (kvíz, chybná odpověď)
+Nevadí, tohle splete spousta lidí. Přečtěte si vysvětlení pod odpovědí.
+
+[skript.deda-spatne-2] DĚDA PROKOP (kvíz, chybná odpověď)
+To nic, i mě by to málem napálilo. Hlavně že to víte teď.
+
+[skript.deda-start] DĚDA PROKOP (kvíz, začátek)
+Přečtěte si zprávu a rozhodněte: je podezřelá, nebo v pořádku?
+
+[skript.deda-konec-vse] DĚDA PROKOP (kvíz, všechno správně)
+Klobouk dolů! Všechno správně. Pošlete kvíz i svým známým.
+
+[skript.deda-konec-dobre] DĚDA PROKOP (kvíz, skoro všechno)
+To se povedlo! Pár chytáků vás potrápilo, ale jste dobře připravení.
+
+[skript.deda-konec-slabsi] DĚDA PROKOP (kvíz, víc chyb)
+Nic si z toho nedělejte. Projděte si Druhy podvodů a zkuste kvíz znovu, uvidíte, že to půjde líp.
+
+[skript.deda-napoveda] DĚDA PROKOP (ukázky, zapnutá nápověda)
+Červeně jsou podtržená místa, která by vás měla zarazit. Klepněte na číslo a já vám ho vysvětlím.
+
+[skript.deda-znak] DĚDA PROKOP (ukázky, vybraný varovný znak; {n} = číslo)
+Znak {n}:
 
 [skript.pocitadlo-1] TEXT V PATIČCE (za počtem návštěvníků)
 člověk si už web prohlédl.

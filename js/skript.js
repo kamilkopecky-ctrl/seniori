@@ -547,7 +547,29 @@
     btn.addEventListener('click', function () {
       var on = document.getElementById(btn.dataset.toggle).classList.toggle('show-flags');
       btn.textContent = on ? t('napoveda-skryt') : t('napoveda-ukazat');
+      var ex = document.getElementById(btn.dataset.toggle), host = btn.closest('.explain') || ex;
+      var old = host.querySelector('.deda-say'); if (old) old.remove();
+      if (on) {
+        var w = document.createElement('div'); w.innerHTML = deda('ukazuje', t('deda-napoveda'), 'hint');
+        host.insertBefore(w.firstChild, host.querySelector('.flags') || host.firstChild);
+      }
     });
+  });
+
+  /* Klepnutí na číslo varovného znaku: děda ho vysvětlí */
+  document.addEventListener('click', function (e) {
+    var f = e.target.closest && e.target.closest('.show-flags mark.flag, .show-flags .flags li');
+    if (!f) return;
+    var ex = f.closest('.example') || f.closest('.view');
+    var n = f.dataset.n || (f.querySelector('.n') && f.querySelector('.n').textContent);
+    if (!n || !ex) return;
+    var li = Array.prototype.slice.call(ex.querySelectorAll('.flags li')).filter(function (l) { return l.querySelector('.n').textContent.trim() === String(n).trim(); })[0];
+    var say = ex.querySelector('.deda-say.hint p');
+    if (!li || !say) return;
+    ex.querySelectorAll('.flags li.on').forEach(function (l) { l.classList.remove('on'); });
+    li.classList.add('on');
+    say.innerHTML = '<b>' + t('deda-znak', { n: n }) + '</b> ' + li.querySelector('span').innerHTML;
+    if (f.tagName === 'MARK') say.closest('.deda-say').scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
   });
 
   /* ---------- Skutečná podvodná videa ---------- */
@@ -565,6 +587,12 @@
     if (e.target.tagName !== 'VIDEO') return;
     document.querySelectorAll('.vid video').forEach(function (v) { if (v !== e.target) v.pause(); });
   }, true);
+
+  /* ---------- Děda Prokop reaguje ---------- */
+  var deda = function (poza, text, cls) {
+    return '<div class="deda-say ' + (cls || '') + '"><img alt="" src="obrazky/dedecek/' + poza + '.png" width="347" height="520"><p>' + text + '</p></div>';
+  };
+  var nahodne = function (k, n) { return t(k + '-' + (1 + Math.floor(Math.random() * n))); };
 
   /* ---------- Kvíz ---------- */
   var Q = ((window.TEXTY && window.TEXTY.kviz) || []).map(function (q) {
@@ -586,6 +614,7 @@
         : ok >= Q.length - 2 ? t('kviz-vysledek-dobre')
         : t('kviz-vysledek-slabsi');
       box.innerHTML = '<div class="qprog"><span>' + t('kviz-hotovo') + '</span>' + dots() + '</div>' +
+        deda(ok === Q.length ? 'mava' : ok >= Q.length - 2 ? 'pratelsky' : 'kniha', t(ok === Q.length ? 'deda-konec-vse' : ok >= Q.length - 2 ? 'deda-konec-dobre' : 'deda-konec-slabsi'), 'big') +
         '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + msg + '</p>' +
         '<button class="btn primary" type="button" id="qagain">' + t('kviz-znovu') + '</button></div>';
       document.getElementById('qagain').onclick = function () { i = 0; results = []; render(); };
@@ -595,7 +624,7 @@
     box.innerHTML = '<div class="qprog"><span>' + t('kviz-otazka', { cislo: i + 1, celkem: Q.length }) + '</span>' + dots() + '</div>' +
       '<div class="qcard"><span class="src">' + q.src + '</span><p class="msg">' + q.msg + '</p></div>' +
       '<div class="qbtns"><button type="button" class="bad" id="qbad">' + t('kviz-podezrele') + '</button><button type="button" class="good" id="qgood">' + t('kviz-v-poradku') + '</button></div>' +
-      '<div id="qout"></div>';
+      '<div id="qout">' + (i === 0 ? deda('pocitac', t('deda-start')) : '') + '</div>';
     document.getElementById('qbad').onclick = function () { answer(true, this); };
     document.getElementById('qgood').onclick = function () { answer(false, this); };
   }
@@ -606,6 +635,7 @@
     el.classList.add('picked');
     box.querySelector('.qdots').outerHTML = dots();
     document.getElementById('qout').innerHTML =
+      deda(right ? 'mava' : 'vydeseny', right ? nahodne('deda-spravne', 3) : nahodne('deda-spatne', 2), right ? 'ok' : 'oops') +
       '<div class="qfeed ' + (right ? 'right' : 'wrong') + '"><b>' +
       (right ? t('kviz-spravne') : t('kviz-spatne')) + ' ' + (q.bad ? t('kviz-situace-podezrela') : t('kviz-situace-v-poradku')) +
       '</b><span>' + q.why + '</span></div>' +
