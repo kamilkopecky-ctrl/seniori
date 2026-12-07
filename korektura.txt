@@ -602,7 +602,7 @@ Podvodníci mohou pomocí umělé inteligence upravit video nebo napodobit něč
 
 > ŽIVĚ
 
-> Známý politik: Tuhle aplikaci používám i já
+> Známý moderátor: Tuhle aplikaci používám i já
 
 > Vložte 6 000 Kč a do měsíce máte 50 000
 
@@ -1244,7 +1244,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.33.0 · 7. 12. 2026
+Verze 1.33.1 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
