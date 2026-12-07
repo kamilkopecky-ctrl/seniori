@@ -768,15 +768,15 @@ Co byste v těchto situacích udělali vy?
 
 Kvíz připravujeme… Za chvíli se zobrazí první otázka.
 
-Co dělat, když už se to stalo?
+Co dělat, když už jste podvodníkovi poslali peníze nebo údaje?
 
-Když už se to stalo
+Když podvodník uspěl
 
 
-Stalo se vám to? Jednejte co nejdřív a požádejte o pomoc
-========================================================
+Poslali jste podvodníkovi peníze nebo údaje? Jednejte co nejdřív a požádejte o pomoc
+====================================================================================
 
-Podvodníci umějí působit důvěryhodně a mohou zmást kohokoli. Pokud jste jim poslali peníze nebo údaje, neobviňujte se. Čím dříve začnete jednat, tím větší je šance zabránit další škodě.
+Podvodníci umějí působit důvěryhodně a mohou zmást kohokoli. Neobviňujte se. Čím dříve začnete jednat, tím větší je šance zabránit další škodě.
 
 Zavolejte do své banky.
 -----------------------
@@ -1017,7 +1017,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.10.0 · 7. 12. 2026
+Verze 1.11.1 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 

@@ -2453,28 +2453,28 @@
  },
  {
   "druh": "text",
-  "text": "Co dělat, když už se to stalo?",
+  "text": "Co dělat, když už jste podvodníkovi poslali peníze nebo údaje?",
   "klice": [
    "kviz.007-p"
   ]
  },
  {
   "druh": "text",
-  "text": "Když už se to stalo",
+  "text": "Když podvodník uspěl",
   "klice": [
    "pomoc.002-span"
   ]
  },
  {
   "druh": "n1",
-  "text": "Stalo se vám to? Jednejte co nejdřív a požádejte o pomoc",
+  "text": "Poslali jste podvodníkovi peníze nebo údaje? Jednejte co nejdřív a požádejte o pomoc",
   "klice": [
    "pomoc.003-h1"
   ]
  },
  {
   "druh": "text",
-  "text": "Podvodníci umějí působit důvěryhodně a mohou zmást kohokoli. Pokud jste jim poslali peníze nebo údaje, neobviňujte se. Čím dříve začnete jednat, tím větší je šance zabránit další škodě.",
+  "text": "Podvodníci umějí působit důvěryhodně a mohou zmást kohokoli. Neobviňujte se. Čím dříve začnete jednat, tím větší je šance zabránit další škodě.",
   "klice": [
    "pomoc.004-p"
   ]
@@ -3195,7 +3195,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.10.0 · 7. 12. 2026",
+  "text": "Verze 1.11.1 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]

@@ -8,6 +8,10 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.11.1 · 7. 12. 2026
+- Kapitola o pomoci říká konkrétně, o co jde: nadpis „Poslali jste podvodníkovi peníze nebo údaje? Jednejte co nejdřív a požádejte o pomoc“, štítek „Když podvodník uspěl“. Úvodní text pod nadpisem už stejnou větu neopakuje.
+- Konec kvízu: „Co dělat, když už jste podvodníkovi poslali peníze nebo údaje?“ (dříve „…když už se to stalo?“).
+
 ## 1.11.0 · 7. 12. 2026
 - Pozadí úvodu se střídá jako prezentace: šest fotek se každých 7 sekund jemně prolne a pomalu přiblíží. Další fotky se načítají až po načtení stránky; při zapnutém omezení animací v systému zůstane jen první fotka.
 - Oficiální Pan Prokoukl: odznak na kartě na úvodní stránce, celá postava na kartě v kapitole Novinky (obrazky/pan-prokoukl-odznak.png, obrazky/pan-prokoukl.png).
