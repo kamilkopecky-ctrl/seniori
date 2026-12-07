@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.24.0 · 7. 12. 2026
+- Hlášky dědy Ládi podle místa: v Ukázkách při první nápovědě u bazaru „Kupující z bazaru chce kurýra? Tak na to nás nenachytají“, u e-mailu „Falešný e-mail z banky, to já poznám“, u SMS „Prevítů je plný internet“, u ostatních „Tak tohle je typický podvod“ (každá jednou za návštěvu). Při prvním vstupu do kapitoly Umělá inteligence „No jasně, umělá inteligence. Ale my jsme inteligentnější.“
+
 ## 1.23.0 · 7. 12. 2026
 - Děda Láďa **občas sám promluví**: při přechodu do kapitoly se vlevo dole objeví bublina s hláškou (a zazní, je-li hlas zapnutý). Jen po první interakci s webem, nejvýš 4× za návštěvu a nejdřív po 1,5 minutě od předchozí; ne na úvodu, v kvízu ani při otevřeném chatu.
 

@@ -69,8 +69,8 @@
       var pr = hlasAudio.play(); if (pr && pr.catch) pr.catch(function () {});
     } catch (e) {}
   };
-  window.dedaHlasJednou = function (jmeno, el) {
-    var k = 'hlas-' + jmeno; try { if (sessionStorage.getItem(k)) return; sessionStorage.setItem(k, '1'); } catch (e) {}
+  window.dedaHlasJednou = function (jmeno, el, klic) {
+    var k = 'hlas-' + (klic || jmeno); try { if (sessionStorage.getItem(k)) return; sessionStorage.setItem(k, '1'); } catch (e) {}
     window.dedaHlas(jmeno, el);
   };
   if (voiceBtn) voiceBtn.addEventListener('click', function () {
@@ -206,7 +206,8 @@
       else a.removeAttribute('aria-current');
     });
     closeMenu();
-    if (id !== 'uvod' && id !== 'kviz' && window.dedaHlaska) setTimeout(function () { window.dedaHlaska(); }, 2500);
+    if (id === 'ai' && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou('umela-inteligence', document.querySelector('#ai .guide')); }, 900);
+    else if (id !== 'uvod' && id !== 'kviz' && window.dedaHlaska) setTimeout(function () { window.dedaHlaska(); }, 2500);
     if (target) {
       setTimeout(function () { target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 30);
     } else {
@@ -663,7 +664,8 @@
       if (on) {
         var w = document.createElement('div'); w.innerHTML = deda('ukazuje', t('deda-napoveda'), 'hint');
         var bub = w.firstChild; host.insertBefore(bub, host.querySelector('.flags') || host.firstChild);
-        if (window.dedaHlasJednou) window.dedaHlasJednou('previtu-je-plny-internet', bub);
+        var HL = { 'ex-bazar': 'bazar-kuryr', 'ex-mail': 'email-z-banky', 'ex-sms': 'previtu-je-plny-internet' };
+        if (window.dedaHlasJednou) window.dedaHlasJednou(HL[btn.dataset.toggle] || 'typicky-podvod', bub, btn.dataset.toggle);
       }
     });
   });
