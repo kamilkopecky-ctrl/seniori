@@ -221,6 +221,45 @@
     setTimeout(function () { var b = document.getElementById('tab-' + tab); if (b) { b.click(); var ex = document.getElementById('ex-' + tab); if (ex) ex.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, 80);
   });
 
+
+  /* ---------- Prověření e-shopu (seznam rizikových e-shopů ČOI přes eshopy.php) ---------- */
+  (function () {
+    var forms = document.querySelectorAll('.eshop-check'); if (!forms.length) return;
+    var e2 = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var naplnInfo = function (d) { if (!d || !d.pocet) return; forms.forEach(function (f) { var i = f.querySelector('.eshop-info'); if (i) i.textContent = t('eshop-info', { pocet: d.pocet.toLocaleString('cs-CZ'), datum: d.aktualizace }); }); };
+    if (location.protocol !== 'file:') fetch('eshopy.php?stav=1', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(naplnInfo).catch(function () {});
+    forms.forEach(function (f) {
+      var inp = f.querySelector('input'), out = f.querySelector('.eshop-out'), btn = f.querySelector('button');
+      f.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var q = inp.value.trim();
+        out.className = 'eshop-out';
+        if (!/[a-z0-9-]+\.[a-z]{2,}/i.test(q)) { out.innerHTML = '<p>' + e2(t('eshop-adresa')) + '</p>'; out.classList.add('info'); inp.focus(); return; }
+        btn.disabled = true;
+        fetch('eshopy.php?q=' + encodeURIComponent(q), { cache: 'no-store' })
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            naplnInfo(d);
+            if (d.chyba) { out.innerHTML = '<p>' + e2(t('eshop-adresa')) + '</p>'; out.classList.add('info'); return; }
+            if (d.nalezeno) {
+              var z = d.zaznam || {};
+              out.innerHTML = '<p class="eshop-h">' + e2(t('eshop-riziko', { web: d.dotaz })) + '</p>' +
+                (z.duvod ? '<p><b>' + e2(t('eshop-duvod')) + '</b> ' + e2(z.duvod) + '</p>' : '') +
+                (z.datum ? '<p><b>' + e2(t('eshop-datum')) + '</b> ' + e2(z.datum) + '</p>' : '') +
+                '<p>' + e2(t('eshop-riziko-rada')) + '</p>';
+              out.classList.add('riziko');
+            } else {
+              out.innerHTML = '<p class="eshop-h">' + e2(t('eshop-ne', { web: d.dotaz })) + '</p><p>' + e2(t('eshop-ne-rada')) + '</p>' +
+                (d.podobne && d.podobne.length ? '<p><b>' + e2(t('eshop-podobne')) + '</b> ' + d.podobne.map(function (p) { return e2(p.web); }).join(', ') + '</p>' : '');
+              out.classList.add('ne');
+            }
+          })
+          .catch(function () { out.innerHTML = '<p>' + e2(t('eshop-chyba')) + ' <a href="https://coi.gov.cz/pro-spotrebitele/rizikove-e-shopy/" rel="noopener" target="_blank">coi.gov.cz</a></p>'; out.classList.add('info'); })
+          .then(function () { btn.disabled = false; });
+      });
+    });
+  })();
+
   /* ---------- Horní menu ---------- */
   var topbar = document.getElementById('topbar');
   var menuBtn = document.getElementById('menuBtn');

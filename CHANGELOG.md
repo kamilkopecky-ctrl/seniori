@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.31.0 · 7. 12. 2026
+- **Prověření e-shopu** na úvodní stránce: po zadání adresy web zjistí, zda je obchod na seznamu rizikových e-shopů České obchodní inspekce (otevřená data ČOI, stahují se automaticky jednou denně – eshopy.php). Když na seznamu není, upozorní, že to ještě neznamená bezpečí, a poradí, co si ověřit.
+- **Administrace je ve složce /admin/** s novým vzhledem a vycentrovaným přihlášením. Při nedostupné databázi ukáže hlášku serveru.
+- odber.php?stav=1 hlásí důvod, proč databáze nejde (kontrola nastavení).
+
 ## 1.30.0 · 7. 12. 2026
 - **Děda v Ukázkách je připevněný vlevo dole** a je vidět při posouvání. Při přepnutí na jinou ukázku k ní řekne a napíše vlastní hlášku; po zapnutí nápovědy a klepnutí na číslo vysvětluje varovné znaky ve stejné bublině. Bublinu lze schovat křížkem a klepnutím na dědu znovu otevřít.
 - Nová hláška k falešnému zpravodajskému webu.

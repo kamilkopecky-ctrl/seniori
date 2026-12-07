@@ -501,6 +501,28 @@ Nevíte si rady? Napište do online poradny [www.napisnam.cz](https://www.napisn
 [uvod.088-a] TLAČÍTKO
 Zjistěte, jak postupovat
 
+======================================================================
+PROVĚŘENÍ E-SHOPU (seznam rizikových e-shopů ČOI)
+======================================================================
+
+[eshop.001-h2] NADPIS
+Chcete nakoupit na internetu? Prověřte si e-shop
+
+[eshop.002-p] TEXT
+Napište adresu obchodu a zjistíte, jestli ho Česká obchodní inspekce nevede mezi rizikovými e-shopy.
+
+[eshop.003-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Adresa e-shopu
+
+[eshop.004-popis] NÁPOVĚDA V POLÍČKU
+Např. obchod-s-botami.cz
+
+[eshop.005-button] TLAČÍTKO
+Prověřit
+
+[eshop.006-text] ZDROJ
+Zdroj: Česká obchodní inspekce, seznam rizikových e-shopů.
+
 
 ======================================================================
 KAPITOLA 1: DRUHY PODVODŮ
@@ -2247,7 +2269,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.30.0 · 7. 12. 2026
+Verze 1.31.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2586,6 +2608,36 @@ Děda Láďa radí:
 
 [skript.deda-skryt] POPIS PRO NEVIDOMÉ (schovat bublinu dědy v ukázkách)
 Schovat bublinu
+
+[skript.eshop-riziko] PROVĚŘENÍ E-SHOPU – nalezen (začátek zprávy, {web} = adresa)
+Pozor! E-shop {web} je na seznamu rizikových e-shopů České obchodní inspekce.
+
+[skript.eshop-riziko-rada] PROVĚŘENÍ E-SHOPU – nalezen, rada
+Nic tu nekupujte a nevyplňujte údaje o kartě. Pokud jste už zaplatili, obraťte se na svou banku a podejte podnět na ČOI.
+
+[skript.eshop-duvod] PROVĚŘENÍ E-SHOPU – nadpis důvodu
+Proč ho ČOI varuje:
+
+[skript.eshop-datum] PROVĚŘENÍ E-SHOPU – datum zařazení
+Na seznamu od:
+
+[skript.eshop-ne] PROVĚŘENÍ E-SHOPU – nenalezen ({web} = adresa)
+E-shop {web} na seznamu ČOI není.
+
+[skript.eshop-ne-rada] PROVĚŘENÍ E-SHOPU – nenalezen, rada
+To ale ještě neznamená, že je bezpečný – podvodné e-shopy vznikají každý den. Podívejte se, kdo obchod provozuje (název firmy, IČO, adresa), přečtěte si recenze na nezávislých webech a neplaťte předem převodem na neznámý účet.
+
+[skript.eshop-podobne] PROVĚŘENÍ E-SHOPU – podobné adresy
+Na seznamu jsou ale podobné adresy:
+
+[skript.eshop-adresa] PROVĚŘENÍ E-SHOPU – špatná adresa
+Napište prosím adresu e-shopu, třeba obchod-s-botami.cz.
+
+[skript.eshop-chyba] PROVĚŘENÍ E-SHOPU – chyba
+Teď se nepodařilo seznam načíst. Zkuste to prosím později, nebo se podívejte přímo na web ČOI.
+
+[skript.eshop-info] PROVĚŘENÍ E-SHOPU – stav seznamu ({pocet}, {datum})
+Seznam má {pocet} adres, aktualizováno {datum}.
 
 [skript.hlas-vypnout] POPIS PRO NEVIDOMÉ (tlačítko hlasu dědy)
 Vypnout hlas dědy Ládi

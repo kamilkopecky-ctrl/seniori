@@ -1574,3 +1574,27 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
 @media (max-width: 900px) { .guide-fix .guide-img { width: 70px; } .guide-fix .guide-bubble { font-size: .92rem; margin-bottom: 22px; } .guide-fix { max-width: calc(100vw - 100px); } }
 @media (prefers-reduced-motion: reduce) { .guide-fix.nove .guide-bubble { animation: none; } }
 body:not([data-view="ukazky"]) #dedaUkazky { display: none; }
+
+/* 1.31 – prověření e-shopu */
+.eshop-band { padding: 46px 0; background: linear-gradient(135deg, #0F2747, #1B4FA8); color: #fff; }
+.eshop-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 34px; align-items: center; text-align: left; }
+.eshop-txt { display: flex; gap: 18px; align-items: flex-start; }
+.eshop-ico { flex: none; width: 64px; height: 64px; border-radius: 18px; background: rgba(255,255,255,.12); display: grid; place-items: center; }
+.eshop-ico svg { width: 36px; height: 36px; fill: none; stroke: #FFC98A; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.eshop-txt h2 { color: #fff; margin: 0 0 8px; font-size: 1.6rem; }
+.eshop-txt p { margin: 0; color: #DCE8F8; font-size: 1.05rem; }
+.eshop-check { display: grid; gap: 12px; }
+.eshop-row { display: flex; gap: 10px; }
+.eshop-row input { flex: 1; min-width: 0; font: inherit; font-size: 1.1rem; padding: 15px 18px; border-radius: 16px; border: 2px solid transparent; background: #fff; color: #16233a; }
+.eshop-row input:focus { outline: none; border-color: #FFC98A; box-shadow: 0 0 0 4px rgba(255,201,138,.35); }
+.eshop-row .btn { flex: none; background: #EE7D1A; border-color: #EE7D1A; font-size: 1.08rem; padding: 0 26px; }
+.eshop-out:empty { display: none; }
+.eshop-out { border-radius: 16px; padding: 14px 18px; background: #fff; color: #16233a; display: grid; gap: 6px; }
+.eshop-out p { margin: 0; }
+.eshop-out .eshop-h { font-weight: 800; font-size: 1.08rem; }
+.eshop-out.riziko { background: #FDE8E8; border: 3px solid #D23B32; }
+.eshop-out.riziko .eshop-h { color: #A31F17; }
+.eshop-out.ne { background: #FFF7E8; border: 2px solid #F2C27D; }
+.eshop-out.info { background: #fff; }
+.eshop-src { margin: 0; font-size: .85rem; color: #C7D7EE; }
+@media (max-width: 900px) { .eshop-wrap { grid-template-columns: 1fr; } .eshop-row { flex-direction: column; } .eshop-row .btn { padding: 14px; justify-content: center; } }

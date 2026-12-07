@@ -693,6 +693,41 @@
   ]
  },
  {
+  "druh": "n2",
+  "text": "Chcete nakoupit na internetu? Prověřte si e-shop",
+  "klice": [
+   "eshop.001-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Napište adresu obchodu a zjistíte, jestli ho Česká obchodní inspekce nevede mezi rizikovými e-shopy.",
+  "klice": [
+   "eshop.002-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Např. obchod-s-botami.cz",
+  "klice": [
+   "eshop.004-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Prověřit",
+  "klice": [
+   "eshop.005-button"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zdroj: Česká obchodní inspekce, seznam rizikových e-shopů.",
+  "klice": [
+   "eshop.006-text"
+  ]
+ },
+ {
   "druh": "text",
   "text": "Zpět na úvod",
   "klice": [
@@ -3916,7 +3951,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.30.0 · 7. 12. 2026",
+  "text": "Verze 1.31.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4260,6 +4295,76 @@
  },
  {
   "druh": "text",
+  "text": "Pozor! E-shop {web} je na seznamu rizikových e-shopů České obchodní inspekce.",
+  "klice": [
+   "skript.eshop-riziko"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nic tu nekupujte a nevyplňujte údaje o kartě. Pokud jste už zaplatili, obraťte se na svou banku a podejte podnět na ČOI.",
+  "klice": [
+   "skript.eshop-riziko-rada"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Proč ho ČOI varuje:",
+  "klice": [
+   "skript.eshop-duvod"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Na seznamu od:",
+  "klice": [
+   "skript.eshop-datum"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "E-shop {web} na seznamu ČOI není.",
+  "klice": [
+   "skript.eshop-ne"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "To ale ještě neznamená, že je bezpečný – podvodné e-shopy vznikají každý den. Podívejte se, kdo obchod provozuje (název firmy, IČO, adresa), přečtěte si recenze na nezávislých webech a neplaťte předem převodem na neznámý účet.",
+  "klice": [
+   "skript.eshop-ne-rada"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Na seznamu jsou ale podobné adresy:",
+  "klice": [
+   "skript.eshop-podobne"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Napište prosím adresu e-shopu, třeba obchod-s-botami.cz.",
+  "klice": [
+   "skript.eshop-adresa"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Teď se nepodařilo seznam načíst. Zkuste to prosím později, nebo se podívejte přímo na web ČOI.",
+  "klice": [
+   "skript.eshop-chyba"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seznam má {pocet} adres, aktualizováno {datum}.",
+  "klice": [
+   "skript.eshop-info"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Skrýt nápovědu",
   "klice": [
    "skript.napoveda-skryt"
@@ -4515,6 +4620,13 @@
   "klice": [
    "uvod.058-obrazek",
    "telefon.020-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Adresa e-shopu",
+  "klice": [
+   "eshop.003-popis"
   ]
  },
  {

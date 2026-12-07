@@ -224,6 +224,17 @@ Nevíte si rady? Napište do online poradny [www.napisnam.cz](https://www.napisn
 
 Zjistěte, jak postupovat
 
+Chcete nakoupit na internetu? Prověřte si e-shop
+------------------------------------------------
+
+Napište adresu obchodu a zjistíte, jestli ho Česká obchodní inspekce nevede mezi rizikovými e-shopy.
+
+Např. obchod-s-botami.cz
+
+Prověřit
+
+Zdroj: Česká obchodní inspekce, seznam rizikových e-shopů.
+
 Zpět na úvod
 
 Druhy podvodů
@@ -1227,7 +1238,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.30.0 · 7. 12. 2026
+Verze 1.31.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1330,6 +1341,26 @@ Nové číslo a hned chce peníze? Tak to zavolám na to staré, ať se vysvětl
 
 Falešný web vypadá skoro jako ten pravý. Vždycky se podívejte na adresu nahoře.
 
+Pozor! E-shop {web} je na seznamu rizikových e-shopů České obchodní inspekce.
+
+Nic tu nekupujte a nevyplňujte údaje o kartě. Pokud jste už zaplatili, obraťte se na svou banku a podejte podnět na ČOI.
+
+Proč ho ČOI varuje:
+
+Na seznamu od:
+
+E-shop {web} na seznamu ČOI není.
+
+To ale ještě neznamená, že je bezpečný – podvodné e-shopy vznikají každý den. Podívejte se, kdo obchod provozuje (název firmy, IČO, adresa), přečtěte si recenze na nezávislých webech a neplaťte předem převodem na neznámý účet.
+
+Na seznamu jsou ale podobné adresy:
+
+Napište prosím adresu e-shopu, třeba obchod-s-botami.cz.
+
+Teď se nepodařilo seznam načíst. Zkuste to prosím později, nebo se podívejte přímo na web ČOI.
+
+Seznam má {pocet} adres, aktualizováno {datum}.
+
 Skrýt nápovědu
 
 Skryjte další videa
@@ -1405,6 +1436,8 @@ Vyhledávání na webu
 Starší pár sedí večer doma na pohovce a společně si prohlíží telefon
 
 Dědeček se směje na balkoně, vnučka mu šeptá do ucha
+
+Adresa e-shopu
 
 Starší muž váhá ve dveřích s obálkou, cizí muž na chodbě po ní natahuje ruku
 

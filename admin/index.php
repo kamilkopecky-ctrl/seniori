@@ -1,7 +1,7 @@
 <?php
 // Jednoduchá administrace webu: uložené rozhovory s chatbotem a odběratelé novinek.
 // Přístup jen s heslem 'admin_heslo' z config.php. Bez nastaveného hesla je stránka vypnutá.
-require __DIR__ . '/nastaveni.php';
+require __DIR__ . '/../nastaveni.php';
 $n = ebs_nastaveni();
 header('X-Robots-Tag: noindex, nofollow');
 header('Cache-Control: no-store');
@@ -16,21 +16,35 @@ if (isset($_POST['heslo'])) {
     if (hash_equals((string) $n['admin_heslo'], (string) $_POST['heslo'])) { session_regenerate_id(true); $_SESSION['ok'] = 1; }
     else $chyba = 'Špatné heslo.';
 }
-if (isset($_GET['odhlasit'])) { $_SESSION = []; session_destroy(); header('Location: admin.php'); exit; }
+if (isset($_GET['odhlasit'])) { $_SESSION = []; session_destroy(); header('Location: ./'); exit; }
 ?><!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Administrace – E-Bezpečí pro seniory</title><style>
-body{font:15px/1.5 system-ui,sans-serif;max-width:1000px;margin:24px auto;padding:0 16px;color:#16233a;background:#f4f7fb}
-h1{font-size:1.4rem}.box{background:#fff;border:1px solid #dde5f0;border-radius:12px;padding:14px 18px;margin:12px 0}
+<title>Administrace – E-Bezpečí pro seniory</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{font:15px/1.55 Inter,system-ui,sans-serif;margin:0;color:#16233a;background:#F2F6FB}
+.top{background:#0F2747;color:#fff;padding:14px 24px;display:flex;align-items:center;gap:12px}.top b{font-family:"Space Grotesk",sans-serif;font-size:1.1rem}.top b span{color:#FFB25C}
+.top .odh{margin-left:auto;color:#cfe0f7}.mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#2F6FDB,#1B4FA8);display:grid;place-items:center}
+.mark svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2}
+main{max-width:1050px;margin:24px auto;padding:0 18px}
+h1{font-family:"Space Grotesk",sans-serif;font-size:1.5rem}
+.box{background:#fff;border:1px solid #dde5f0;border-radius:14px;padding:14px 18px;margin:12px 0;box-shadow:0 6px 18px -12px rgba(13,43,82,.25)}
 .m{margin:6px 0;padding:8px 12px;border-radius:10px;white-space:pre-wrap}.user{background:#E8F0FD}.assistant{background:#FFF4E8}
-.nav a{margin-right:14px;font-weight:700}.nav a.on{color:#16233a;text-decoration:none}table{border-collapse:collapse;width:100%}td,th{padding:6px 8px;border-bottom:1px solid #eef2f7;text-align:left}.meta{color:#6b7a90;font-size:.85rem}a{color:#2F6FDB}input,button{font:inherit;padding:8px 12px}form.f{display:flex;gap:8px;flex-wrap:wrap}
+.meta{color:#6b7a90;font-size:.85rem}a{color:#2F6FDB}input,button{font:inherit;padding:9px 13px;border-radius:10px;border:1px solid #c9d5e5}button{background:#2F6FDB;color:#fff;border-color:#2F6FDB;cursor:pointer;font-weight:600}
+form.f{display:flex;gap:8px;flex-wrap:wrap}.nav{display:flex;gap:8px;margin:0 0 6px}.nav a{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid #dde5f0;text-decoration:none;font-weight:600;color:#16233a}.nav a.on{background:#0F2747;color:#fff;border-color:#0F2747}
+table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid #eef2f7;text-align:left}td form button{background:#fff;color:#C7382F;border-color:#F0C5C1;padding:5px 10px}
+.login{min-height:100vh;display:grid;place-items:center;padding:20px}
+.login form{width:min(380px,100%);background:#fff;border:1px solid #dde5f0;border-radius:22px;padding:34px 30px;box-shadow:0 24px 60px -24px rgba(13,43,82,.4);display:grid;gap:14px;text-align:center}
+.login .mark{width:56px;height:56px;border-radius:16px;margin:0 auto}.login .mark svg{width:30px;height:30px}
+.login h1{margin:4px 0 0;font-size:1.35rem}.login h1 span{color:#E0700F}.login p{margin:0;color:#5A6B82}
+.login input{font-size:1.05rem;padding:13px 15px}.login button{font-size:1.05rem;padding:13px}.login .chyba{color:#C7382F;font-weight:600}
 </style></head><body>
-<h1>Administrace – E-Bezpečí pro seniory</h1>
 <?php if (empty($_SESSION['ok'])): ?>
-<form method="post" class="box f"><input type="password" name="heslo" placeholder="Heslo" autofocus><button>Přihlásit</button><?= isset($chyba) ? '<span>' . $h($chyba) . '</span>' : '' ?></form>
+<div class="login"><form method="post"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h1>E-Bezpečí <span>pro seniory</span></h1><p>Administrace webu</p>
+<input type="password" name="heslo" placeholder="Heslo" aria-label="Heslo" autofocus required><button>Přihlásit se</button><?= isset($chyba) ? '<p class="chyba">' . $h($chyba) . '</p>' : '' ?></form></div>
 <?php exit('</body></html>'); endif; ?>
+<div class="top"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><b>E-Bezpečí <span>pro seniory</span> · administrace</b><a class="odh" href="?odhlasit=1">Odhlásit</a></div><main>
 <?php
 $db = ebs_db();
-if (!$db) { echo '<div class="box">Databáze není dostupná. Zkontrolujte v config.php volby db_host, db_jmeno, db_uzivatel a db_heslo.<br><small>Hláška serveru: ' . $h($GLOBALS['ebs_db_chyba'][1] ?? '') . '</small></div></body></html>'; exit; }
+if (!$db) { echo '<main><div class="box">Databáze není dostupná. Zkontrolujte v config.php volby db_host, db_jmeno, db_uzivatel a db_heslo.<br><small>Hláška serveru: ' . $h($GLOBALS['ebs_db_chyba'][1] ?? '') . '</small></div></main></body></html>'; exit; }
 $co = ($_GET['co'] ?? '') === 'odber' ? 'odber' : 'chat';
 $o = ebs_tabulka('odber');
 if ($co === 'odber' && isset($_GET['export'])) {
@@ -42,7 +56,7 @@ if ($co === 'odber' && isset($_GET['export'])) {
     exit;
 }
 if ($co === 'odber' && isset($_POST['smazat'])) { $q = $db->prepare("DELETE FROM `$o` WHERE id=?"); $q->execute([(int) $_POST['smazat']]); }
-echo '<p class="nav"><a href="admin.php"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a><a href="?odhlasit=1" style="float:right;font-weight:400">Odhlásit</a></p>';
+echo '<p class="nav"><a href="./"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a></p>';
 if ($co === 'odber') {
     $pot = (int) $db->query("SELECT COUNT(*) FROM `$o` WHERE stav='potvrzeno'")->fetchColumn();
     $ceka = (int) $db->query("SELECT COUNT(*) FROM `$o` WHERE stav='ceka'")->fetchColumn();
@@ -50,7 +64,7 @@ if ($co === 'odber') {
     echo '<div class="box"><table><tr><th>E-mail</th><th>Stav</th><th>Přihlášeno</th><th></th></tr>';
     foreach ($db->query("SELECT id, email, stav, prihlaseno FROM `$o` ORDER BY prihlaseno DESC LIMIT 500") as $r)
         echo '<tr><td>' . $h($r['email']) . '</td><td>' . ($r['stav'] === 'potvrzeno' ? 'potvrzeno' : 'čeká') . '</td><td>' . $h($r['prihlaseno']) . '</td><td><form method="post" onsubmit="return confirm(\'Smazat tuto adresu?\')"><input type="hidden" name="smazat" value="' . (int) $r['id'] . '"><button>Smazat</button></form></td></tr>';
-    echo '</table></div></body></html>'; exit;
+    echo '</table></div></main></body></html>'; exit;
 }
 if (empty($n['chat_ukladat'])) echo '<div class="box">Ukládání rozhovorů je vypnuté (v config.php nastavte <code>chat_ukladat => true</code>). Níže jsou jen dříve uložené rozhovory.</div>';
 $t = ebs_tabulka();
@@ -78,4 +92,4 @@ foreach ($relace as $r) {
 }
 if ($hledat === '' && $celkem > $strana * $naStranu) echo '<p><a href="?s=' . ($strana + 1) . '">Starší rozhovory →</a></p>';
 ?>
-</body></html>
+</main></body></html>

@@ -30,6 +30,7 @@ jobs:
             config.php
             data/pocitadlo.txt
             data/chat-limity/**
+            data/rizikove-eshopy.json*
             zdroj/**
             nastroje/**
             texty.txt
