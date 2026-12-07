@@ -1104,6 +1104,8 @@ Odeslat
 
 Nepište sem čísla karet, PIN, hesla, kódy z SMS ani rodné číslo. Poradce je umělá inteligence a může se splést. V naléhavé situaci volejte policii 158.
 
+**Píšete si s umělou inteligencí, ne se živým člověkem.** AI děda Láďa je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).
+
 Přišla vám SMS z neznámého čísla
 --------------------------------
 

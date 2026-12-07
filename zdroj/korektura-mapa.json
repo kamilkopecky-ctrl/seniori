@@ -3535,6 +3535,13 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "**Píšete si s umělou inteligencí, ne se živým člověkem.** AI děda Láďa je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).",
+  "klice": [
+   "chat.014-text"
+  ]
+ },
+ {
   "druh": "n2",
   "text": "Přišla vám SMS z neznámého čísla",
   "klice": [

@@ -1367,3 +1367,7 @@ footer a { color: #FFC98A; text-decoration-color: rgba(255,201,138,.6); }
 footer a:hover { color: #FFFFFF; }
 .foot-links a { color: #E8EFF9; }
 footer .foot-bottom p { color: #C9D6EA; }
+/* Upozornění AI Act v chatu */
+.chat-ai { display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 12px 14px; border-radius: 14px; background: #FFF4E0; border: 1px solid #F3C978; color: #5A3A05; font-size: .86rem; line-height: 1.45; text-align: left; }
+.chat-ai svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; margin-top: 1px; }
+:root[data-theme="dark"] .chat-ai { background: #3A2A10; border-color: #7A5A20; color: #FFE2B0; }
