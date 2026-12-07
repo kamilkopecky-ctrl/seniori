@@ -1231,3 +1231,72 @@ img.pp-badge { width: 88px; height: 88px; display: block; filter: drop-shadow(0 
 .hero-slides .hero-bg.on { opacity: 1; animation: heroZoom 9s ease-out both; }
 .hero-slides .hero-bg.alt { object-position: center 35%; }
 @media (prefers-reduced-motion: reduce) { .hero-slides .hero-bg.on { animation: none; } .hero-slides .hero-bg { transition: none; } }
+/* Horní pruh: projekt + poradna */
+a.u-badge { text-decoration: none; transition: background .2s ease; }
+a.u-badge:hover { background: rgba(255,255,255,.25); }
+.u-link { display: inline-flex; align-items: center; gap: 6px; color: #FFD29E; font-weight: 600; text-decoration: none; white-space: nowrap; padding-left: 12px; border-left: 1px solid rgba(255,255,255,.25); }
+.u-link:hover { color: #FFFFFF; text-decoration: underline; }
+.u-link svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+@media (max-width: 860px) { .u-text { display: none; } .u-link { border-left: 0; padding-left: 0; } }
+@media (max-width: 560px) { .u-link { font-size: .78rem; } .utility .sizer span { display: none; } }
+/* Názvy triků větším písmem */
+.trick summary { font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; line-height: 1.25; color: var(--ink); }
+.trick .plus { width: 34px; height: 34px; font-size: 1.2rem; }
+
+/* ---------- 1.12.0 · Mapa podvodů ---------- */
+.map-wrap { display: grid; gap: 18px; margin-bottom: 48px; text-align: left; scroll-margin-top: 90px; }
+.map-head h2 { margin: 0 0 6px; }
+.map-head p { margin: 0; color: var(--muted); max-width: 46em; }
+.map-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr); gap: 22px; align-items: stretch; }
+.map-box { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 18px; box-shadow: var(--shadow); }
+.cz-map { width: 100%; height: auto; display: block; overflow: visible; }
+.cz-map .kraj { fill: #E3EBF6; stroke: #FFFFFF; stroke-width: 2.5; stroke-linejoin: round; transition: fill .2s ease; }
+.cz-map .kraj.ma { fill: #C9DAF1; }
+.cz-map .kraj.ma2 { fill: #A9C4EA; }
+.cz-map .kraj:hover { fill: #8FB2E4; }
+:root[data-theme="dark"] .cz-map .kraj { fill: #1E2D44; stroke: var(--bg); }
+:root[data-theme="dark"] .cz-map .kraj.ma { fill: #27406A; }
+:root[data-theme="dark"] .cz-map .kraj.ma2 { fill: #31528A; }
+:root[data-theme="dark"] .cz-map .kraj:hover { fill: #3D65A8; }
+.pin { cursor: pointer; outline: none; }
+.pin .dot { fill: var(--c8); stroke: #FFFFFF; stroke-width: 3.5; transition: transform .2s ease; }
+.pin .halo { fill: var(--c8); opacity: .22; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+.pin:hover .dot, .pin:focus-visible .dot, .pin.on .dot { transform: scale(1.35); fill: var(--c2); }
+.pin:focus-visible .halo { opacity: .5; }
+@keyframes pulse { 0% { transform: scale(.5); opacity: .45; } 100% { transform: scale(1.5); opacity: 0; } }
+.map-panel { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--c8); border-radius: 24px; padding: 22px; box-shadow: var(--shadow); display: grid; gap: 10px; align-content: start; }
+.map-panel > * { margin: 0; }
+.map-panel h3 { font-size: 1.2rem; }
+.map-hint { color: var(--muted); align-self: center; }
+.map-place { font-weight: 600; color: var(--c8); }
+.map-src { margin: 0; font-size: .8rem; color: var(--muted); }
+.btn.small { padding: 10px 18px; font-size: .92rem; }
+@media (max-width: 900px) { .map-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .pin .halo { animation: none; } }
+
+/* ---------- 1.12.0 · Slovníček ---------- */
+#slovnicek { --accent: var(--c6); --tint: var(--t6); --tint-ink: var(--t6-ink); }
+.gl-wrap { display: grid; gap: 24px; }
+.gl-filter { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 2px solid var(--line); border-radius: 999px; padding: 6px 18px; max-width: 560px; width: 100%; margin-inline: auto; box-shadow: var(--shadow); }
+.gl-filter:focus-within { border-color: var(--c6); }
+.gl-filter .s-ico { margin-left: 0; color: var(--muted); }
+.gl-filter input { flex: 1; min-width: 0; border: 0; background: transparent; font: inherit; font-size: 1.05rem; padding: 10px 4px; color: var(--ink); outline: none; }
+.glossary { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 0; text-align: left; }
+.gl-item { background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--c6); border-radius: 18px; padding: 18px 20px; box-shadow: var(--shadow); }
+.gl-item:nth-child(4n+2) { border-left-color: var(--c4); } .gl-item:nth-child(4n+3) { border-left-color: var(--c2); } .gl-item:nth-child(4n+4) { border-left-color: var(--c3); }
+.gl-item dt { font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; margin-bottom: 6px; }
+.gl-item dd { margin: 0; line-height: 1.6; }
+.gl-empty { text-align: center; color: var(--muted); }
+.u-gl { border-left: 1px solid rgba(255,255,255,.25); }
+@media (max-width: 860px) { .u-gl { padding-left: 10px; } }
+@media (max-width: 560px) { .u-gl { display: none; } }
+.map-box { display: flex; align-items: center; }
+.map-panel { --c: var(--c8); }
+/* Nahrávka telefonátu */
+.audio-card { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 18px; align-items: center; padding: 22px 24px; margin: 0 auto 24px; max-width: 820px; text-align: left; border-left: 5px solid var(--c3); }
+.audio-ico { width: 64px; height: 64px; border-radius: 50%; background: var(--c3); display: grid; place-items: center; }
+.audio-ico svg { width: 30px; height: 30px; fill: none; stroke: #FFFFFF; stroke-width: 2; stroke-linejoin: round; }
+.audio-card b { font-family: var(--font-head); font-size: 1.15rem; }
+.audio-card p { margin: 4px 0 12px; color: var(--muted); }
+.audio-card audio { width: 100%; }
+@media (max-width: 560px) { .audio-card { grid-template-columns: minmax(0, 1fr); } }

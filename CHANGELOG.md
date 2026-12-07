@@ -8,6 +8,14 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.12.0 · 7. 12. 2026
+- **Mapa podvodů** (kapitola Novinky, odkaz i z úvodu): mapa krajů ČR s body, kde policie řešila podvody. Po klepnutí na bod se vedle mapy ukáže, kdy a co se stalo, rada policie a odkaz na původní zprávu. Kraje s případy jsou zvýrazněné. Body se berou z pole "mista" v novinky.json; týdenní plánovaná úloha je doplňuje sama. Hranice krajů: ČÚZK (INSPIRE), zjednodušeno.
+- **Slovníček pojmů** (nová kapitola, odkaz v horním pruhu a v patičce): 28 výrazů od „Ahoj mami“ přes CEO scam, deepfake, phishing a romance scam po vishing, s vyhledáváním.
+- Horní pruh: „Projekt E-Bezpečí – Pomáháme lidem s problémy na internetu“, odkaz na online poradnu napisnam.cz a na slovníček.
+- Názvy triků v kapitole Druhy podvodů jsou větším písmem.
+- V kapitole Telefonát je připravený přehrávač nahrávky; ukáže se, jakmile na serveru bude soubor zvuk/telefonat.mp3.
+- Návody: PROMPTY-UKAZKY-ZPRAV.md (realistické podvodné zprávy pro ChatGPT), ELEVENLABS-TELEFONAT.md (nahrávka telefonátu).
+
 ## 1.11.1 · 7. 12. 2026
 - Kapitola o pomoci říká konkrétně, o co jde: nadpis „Poslali jste podvodníkovi peníze nebo údaje? Jednejte co nejdřív a požádejte o pomoc“, štítek „Když podvodník uspěl“. Úvodní text pod nadpisem už stejnou větu neopakuje.
 - Konec kvízu: „Co dělat, když už jste podvodníkovi poslali peníze nebo údaje?“ (dříve „…když už se to stalo?“).

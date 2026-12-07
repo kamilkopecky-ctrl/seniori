@@ -91,6 +91,7 @@
     var id = (hash || '').replace('#', '');
     var target = null;
     if (id === 'temata') { id = 'uvod'; target = document.getElementById('temata'); }
+    if (id === 'mapa') { id = 'novinky'; target = document.getElementById('mapa'); }
     if (ids.indexOf(id) === -1) id = 'uvod';
     views.forEach(function (v) { v.classList.toggle('active', v.id === id); });
     document.querySelectorAll('[data-view]').forEach(function (a) {
@@ -312,12 +313,59 @@
       return isNaN(d) ? esc(iso) : d.getDate() + '. ' + (d.getMonth() + 1) + '. ' + d.getFullYear();
     };
     var bezpecnyOdkaz = function (u) { return /^https:\/\//.test(u || '') ? u : ''; };
+    // Mapa podvodů: body podle pole "mista" v novinkách
+    var kreslitMapu = function (items) {
+      var box = document.querySelector('.map-box'), panel = document.getElementById('mapPanel');
+      if (!box || !panel) return;
+      var svg = box.querySelector('svg'), g = svg.querySelector('.pins'), NS = 'http://www.w3.org/2000/svg';
+      var lon0 = +svg.dataset.lon0, lat0 = +svg.dataset.lat0, k = +svg.dataset.k, sc = +svg.dataset.sc;
+      var bod = function (lon, lat) { return [(lon - lon0) * k * sc, (lat0 - lat) * sc]; };
+      var list = box.closest('.map-wrap') && document.querySelector('#novinky .news-list');
+      var rada = list ? list.getAttribute('data-rada') : '', cela = list ? list.getAttribute('data-cela') : '';
+      var pocty = {};
+      items.forEach(function (it) { pocty[it.kraj] = (pocty[it.kraj] || 0) + 1; });
+      svg.querySelectorAll('.kraj').forEach(function (p) {
+        var n = pocty[p.getAttribute('data-kraj')] || 0;
+        p.classList.toggle('ma', n > 0);
+        if (n > 1) p.classList.add('ma2');
+      });
+      var ukaz = function (it, misto, pin) {
+        svg.querySelectorAll('.pin.on').forEach(function (x) { x.classList.remove('on'); });
+        if (pin) pin.classList.add('on');
+        var url = /^https:\/\//.test(it.odkaz || '') ? it.odkaz : '';
+        panel.innerHTML = '<p class="news-meta"><span class="news-tag">' + esc(it.stitek) + '</span><time>' + datum(it.datum) + '</time></p>' +
+          '<p class="map-place">' + esc(misto) + ' · ' + esc(it.kraj) + '</p>' +
+          '<h3>' + esc(it.nadpis) + '</h3><p>' + esc(it.text) + '</p>' +
+          (it.rada ? '<p class="news-tip"><b>' + esc(rada) + '</b> ' + esc(it.rada) + '</p>' : '') +
+          (url ? '<p><a class="btn small" href="' + esc(url) + '" rel="noopener" target="_blank">' + esc(cela) + '</a></p>' : '');
+        panel.classList.add('filled');
+      };
+      g.innerHTML = '';
+      items.slice().reverse().forEach(function (it, idx) {
+        (it.mista || []).forEach(function (m) {
+          if (typeof m.lat !== 'number' || typeof m.lon !== 'number') return;
+          var xy = bod(m.lon, m.lat);
+          var pin = document.createElementNS(NS, 'g');
+          pin.setAttribute('class', 'pin');
+          pin.setAttribute('tabindex', '0');
+          pin.setAttribute('role', 'button');
+          pin.setAttribute('aria-label', box.dataset.pripad + ' ' + it.nadpis + ', ' + m.nazev + ', ' + datum(it.datum));
+          pin.setAttribute('transform', 'translate(' + xy[0].toFixed(1) + ',' + xy[1].toFixed(1) + ')');
+          pin.innerHTML = '<circle class="halo" r="22"></circle><circle class="dot" r="11"></circle><title>' + esc(m.nazev + ': ' + it.nadpis) + '</title>';
+          var go = function () { ukaz(it, m.nazev, pin); };
+          pin.addEventListener('click', go);
+          pin.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+          g.appendChild(pin);
+        });
+      });
+    };
     fetch('novinky.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
       .then(function (data) {
         var items = (data && data.polozky) || [];
         items.sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); });
         document.querySelectorAll('.news-date').forEach(function (el) { el.textContent = datum(data.aktualizovano || (items[0] && items[0].datum) || ''); });
+        kreslitMapu(items);
         lists.forEach(function (list) {
           var limit = +list.getAttribute('data-limit') || items.length;
           list.innerHTML = items.slice(0, limit).map(function (it) {
@@ -414,6 +462,31 @@
     form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
     input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input.value); } });
     if (sugg) sugg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { send(b.textContent); }); });
+  })();
+
+  /* ---------- Slovníček: filtrování ---------- */
+  (function () {
+    var q = document.getElementById('glq'), dl = document.getElementById('glossary'), empty = document.getElementById('glEmpty');
+    if (!q || !dl) return;
+    var norm = function (x) { return (x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
+    var items = Array.prototype.slice.call(dl.querySelectorAll('.gl-item'));
+    q.addEventListener('input', function () {
+      var v = norm(q.value.trim()), n = 0;
+      items.forEach(function (it) {
+        var dt = norm(it.querySelector('dt').textContent), dd = norm(it.querySelector('dd').textContent);
+        var ok = !v || dt.indexOf(v) > -1 || dd.indexOf(v) > -1;
+        it.hidden = !ok; if (ok) n++;
+      });
+      empty.hidden = n > 0;
+    });
+  })();
+
+  /* ---------- Nahrávka telefonátu: ukáže se, jen když soubor existuje ---------- */
+  (function () {
+    var card = document.getElementById('callAudio');
+    if (!card) return;
+    var a = card.querySelector('audio');
+    a.addEventListener('loadedmetadata', function () { card.hidden = false; });
   })();
 
   /* ---------- Ukázky: záložky a nápověda ---------- */

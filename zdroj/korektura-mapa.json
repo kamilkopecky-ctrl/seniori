@@ -712,7 +712,8 @@
    "kviz.008-a",
    "pomoc.001-text",
    "pomoc.048-a",
-   "novinky.001-text"
+   "novinky.001-text",
+   "slovnicek.001-text"
   ]
  },
  {
@@ -1644,6 +1645,20 @@
   ]
  },
  {
+  "druh": "n2",
+  "text": "Poslechněte si, jak takový hovor může znít",
+  "klice": [
+   "telefon.026-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nahrávka je smyšlená a oba hlasy vytvořila umělá inteligence. I to ukazuje, jak přesvědčivě dnes může znít falešný hlas.",
+  "klice": [
+   "telefon.027-p"
+  ]
+ },
+ {
   "druh": "priklad",
   "text": "Volající",
   "klice": [
@@ -2298,6 +2313,7 @@
   "text": "Dezinformace",
   "klice": [
    "dezinformace.002-span",
+   "slovnicek.024-dt",
    "horni-lista.019-a",
    "paticka.013-a"
   ]
@@ -2845,6 +2861,461 @@
   ]
  },
  {
+  "druh": "n2",
+  "text": "Mapa podvodů",
+  "klice": [
+   "novinky.021-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Body na mapě ukazují, kde policie v posledních týdnech řešila podvody. Klepněte na bod a dozvíte se, co se stalo.",
+  "klice": [
+   "novinky.022-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vyberte bod na mapě. Zobrazí se tu, kdy a co se stalo.",
+  "klice": [
+   "novinky.023-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hranice krajů: © ČÚZK",
+  "klice": [
+   "novinky.024-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Mapa podvodů",
+  "klice": [
+   "novinky.025-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Slovníček",
+  "klice": [
+   "slovnicek.002-span"
+  ]
+ },
+ {
+  "druh": "n1",
+  "text": "Slovníček: co znamenají slova, která se kolem podvodů používají",
+  "klice": [
+   "slovnicek.003-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "V článcích a zprávách o podvodech často narazíte na cizí nebo odborná slova. Tady je najdete vysvětlená jednoduše a česky.",
+  "klice": [
+   "slovnicek.004-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Napište slovo, třeba „phishing“",
+  "klice": [
+   "slovnicek.007-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Takové slovo ve slovníčku zatím nemáme. Zkuste ho napsat jinak, nebo se zeptejte poradce.",
+  "klice": [
+   "slovnicek.008-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ahoj mami (podvod)",
+  "klice": [
+   "slovnicek.010-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zpráva z neznámého čísla, ve které se podvodník vydává za vaše dítě nebo vnouče. Píše, že má nový telefon a potřebuje rychle zaplatit fakturu. **Ověřte si to:** zavolejte svému blízkému na číslo, které znáte.",
+  "klice": [
+   "slovnicek.011-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Aplikace pro vzdálený přístup",
+  "klice": [
+   "slovnicek.012-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Program (například AnyDesk nebo TeamViewer), přes který může někdo ovládat váš počítač nebo telefon na dálku. **Pozor:** nikdy ji neinstalujte na pokyn cizího člověka.",
+  "klice": [
+   "slovnicek.013-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Autorizační (ověřovací) kód",
+  "klice": [
+   "slovnicek.014-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Jednorázový kód z SMS nebo z aplikace banky, kterým potvrzujete platbu nebo přihlášení. **Pozor:** kód nikomu nesdělujte, ani „bankéři“ nebo „policistovi“.",
+  "klice": [
+   "slovnicek.015-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Bezpečný (záchranný) účet",
+  "klice": [
+   "slovnicek.016-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Výmysl podvodníků. Banka ani policie po vás nikdy nebude chtít, abyste peníze převedli na jiný účet, aby byly „v bezpečí“.",
+  "klice": [
+   "slovnicek.017-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Bitcoinmat",
+  "klice": [
+   "slovnicek.018-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Automat na nákup kryptoměn. Když vás někdo po telefonu posílá, abyste do něj vložili hotovost, jde o podvod.",
+  "klice": [
+   "slovnicek.019-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "CEO scam (podvod „od šéfa“)",
+  "klice": [
+   "slovnicek.020-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvodník se vydává za ředitele nebo předsedu (například firmy, spolku či obce) a e-mailem nebo zprávou žádá o rychlou a tajnou platbu. Ověřte si to osobně nebo telefonicky.",
+  "klice": [
+   "slovnicek.021-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Deepfake (falešné video)",
+  "klice": [
+   "slovnicek.022-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Video, fotka nebo nahrávka vytvořená umělou inteligencí. Známý člověk v ní říká nebo dělá něco, co ve skutečnosti nikdy neudělal.",
+  "klice": [
+   "slovnicek.023-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nepravdivá nebo zkreslená zpráva, kterou někdo šíří záměrně, aby lidi vyděsil, rozhádal nebo z nich vylákal peníze.",
+  "klice": [
+   "slovnicek.025-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Dvoufázové ověření",
+  "klice": [
+   "slovnicek.026-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přihlášení ve dvou krocích: kromě hesla potvrdíte vstup ještě kódem nebo v aplikaci v telefonu. Účet je tak mnohem lépe chráněný.",
+  "klice": [
+   "slovnicek.027-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Falešný e-shop",
+  "klice": [
+   "slovnicek.028-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Internetový obchod, který vypadá důvěryhodně, ale zboží nepošle nebo pošle padělek. Často láká na velké slevy.",
+  "klice": [
+   "slovnicek.029-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax",
+  "klice": [
+   "slovnicek.030-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Poplašná nebo smyšlená zpráva, která se šíří hlavně přeposíláním. Často končí výzvou „pošlete to všem známým“.",
+  "klice": [
+   "slovnicek.031-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Investiční podvod",
+  "klice": [
+   "slovnicek.032-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nabídka rychlého a „jistého“ zisku, například z kryptoměn nebo akcií. Za ní stojí podvodníci, kteří peníze nikdy nevrátí.",
+  "klice": [
+   "slovnicek.033-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Klonovaný hlas",
+  "klice": [
+   "slovnicek.034-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Umělá inteligence napodobí hlas konkrétního člověka podle krátké nahrávky. Podvodník pak může volat hlasem vašeho blízkého.",
+  "klice": [
+   "slovnicek.035-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kryptoměny",
+  "klice": [
+   "slovnicek.036-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Digitální peníze, například bitcoin. Podvodníci je mají rádi, protože se platby těžko dohledávají a nedají se vrátit.",
+  "klice": [
+   "slovnicek.037-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kurýr (podvodný)",
+  "klice": [
+   "slovnicek.038-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Člověk, kterého podvodníci pošlou vyzvednout hotovost, platební kartu nebo zlato. Skutečná banka ani policie si pro peníze nikoho neposílá.",
+  "klice": [
+   "slovnicek.039-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Malware (škodlivý program)",
+  "klice": [
+   "slovnicek.040-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Program, který bez vašeho vědomí škodí: krade hesla, sleduje, co děláte, nebo zamkne vaše soubory.",
+  "klice": [
+   "slovnicek.041-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ověřovací slovo",
+  "klice": [
+   "slovnicek.042-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Slovo, které si domluvíte s rodinou. Když vám někdo volá jménem vašeho blízkého, zeptejte se na něj. Podvodník ho nezná.",
+  "klice": [
+   "slovnicek.043-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Phishing (podvodná zpráva)",
+  "klice": [
+   "slovnicek.044-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "E-mail nebo zpráva, která se tváří jako banka, pošta, úřad nebo obchod a láká vás na falešnou stránku, kde máte zadat údaje.",
+  "klice": [
+   "slovnicek.045-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "PIN",
+  "klice": [
+   "slovnicek.046-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tajný číselný kód k platební kartě nebo k telefonu. Nikdo jiný ho nepotřebuje znát.",
+  "klice": [
+   "slovnicek.047-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "QR kód",
+  "klice": [
+   "slovnicek.048-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Čtverečkový kód, který po načtení telefonem otevře stránku nebo platbu. Podvodníci umějí podstrčit falešný QR kód.",
+  "klice": [
+   "slovnicek.049-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Reverzní podvod na bazaru",
+  "klice": [
+   "slovnicek.050-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Falešný „kupující“ vám pošle odkaz, kde máte „přijmout platbu“. Ve skutečnosti tam zadáte údaje ke kartě a peníze odejdou vám.",
+  "klice": [
+   "slovnicek.051-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Romance scam (láska na dálku)",
+  "klice": [
+   "slovnicek.052-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvodník si přes internet získá vaši důvěru a náklonnost, často měsíce píše a posílá fotky. Pak přijde prosba o peníze.",
+  "klice": [
+   "slovnicek.053-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Smishing (podvodná SMS)",
+  "klice": [
+   "slovnicek.054-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvodná SMS, například o nedoplatku, zásilce nebo zablokovaném účtu, s odkazem na falešnou stránku.",
+  "klice": [
+   "slovnicek.055-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Sociální inženýrství",
+  "klice": [
+   "slovnicek.056-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Manipulace. Podvodník hraje na city, například strach, spěch, soucit nebo radost z výhry, abyste udělali, co chce.",
+  "klice": [
+   "slovnicek.057-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Spoofing (podvržené číslo)",
+  "klice": [
+   "slovnicek.058-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvodník napodobí telefonní číslo nebo jméno odesílatele. Na displeji tak může svítit číslo vaší banky nebo policie.",
+  "klice": [
+   "slovnicek.059-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Technická podpora (podvod)",
+  "klice": [
+   "slovnicek.060-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Falešný „technik“ volá nebo na obrazovce ukáže varování, že máte virus. Chce přístup do počítače nebo platbu za opravu.",
+  "klice": [
+   "slovnicek.061-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Umělá inteligence (AI)",
+  "klice": [
+   "slovnicek.062-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Počítačové programy, které umějí psát texty, vytvářet obrázky a videa nebo napodobit hlas. Pomáhají, ale zneužívají je i podvodníci.",
+  "klice": [
+   "slovnicek.063-dd"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vishing (podvodný telefonát)",
+  "klice": [
+   "slovnicek.064-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvod po telefonu. Volající se vydává za bankéře, policistu nebo úředníka a tlačí vás k rychlé akci.",
+  "klice": [
+   "slovnicek.065-dd"
+  ]
+ },
+ {
   "druh": "text",
   "text": "Zeptejte se poradce",
   "klice": [
@@ -3146,7 +3617,7 @@
  },
  {
   "druh": "text",
-  "text": "Podezřelý telefonát? Zavěste a zavolejte na policii 158.",
+  "text": "Pomáháme lidem s problémy na internetu",
   "klice": [
    "horni-lista.012-text"
   ]
@@ -3164,6 +3635,21 @@
   "text": "Novinky",
   "klice": [
    "horni-lista.024-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Online poradna napisnam.cz",
+  "klice": [
+   "horni-lista.025-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Slovníček pojmů",
+  "klice": [
+   "horni-lista.026-a",
+   "paticka.021-a"
   ]
  },
  {
@@ -3195,7 +3681,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.11.1 · 7. 12. 2026",
+  "text": "Verze 1.12.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -3735,6 +4221,27 @@
   "text": "Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo",
   "klice": [
    "novinky.005-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Případ podvodu:",
+  "klice": [
+   "novinky.026-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lektorka ukazuje seniorům v kurzu, jak se používá telefon",
+  "klice": [
+   "slovnicek.005-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hledat ve slovníčku",
+  "klice": [
+   "slovnicek.006-popis"
   ]
  },
  {

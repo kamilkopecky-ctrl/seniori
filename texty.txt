@@ -81,7 +81,7 @@ Použijte největší písmo
 Projekt E-Bezpečí
 
 [horni-lista.012-text] TEXT
-Podezřelý telefonát? Zavěste a zavolejte na policii 158.
+Pomáháme lidem s problémy na internetu
 
 [horni-lista.013-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Hlavní menu
@@ -109,6 +109,12 @@ Kvíz
 
 [horni-lista.024-a] ODKAZ
 Novinky
+
+[horni-lista.025-a] ODKAZ
+Online poradna napisnam.cz
+
+[horni-lista.026-a] ODKAZ
+Slovníček pojmů
 
 [horni-lista.021-a] TLAČÍTKO
 Potřebuji pomoc
@@ -1053,6 +1059,12 @@ Podvodník se může snažit působit jako někdo z rodiny a přimět vás k ryc
 [telefon.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší žena v kuchyni ustaraně telefonuje, na polici stojí fotka mladého muže
 
+[telefon.026-b] NADPIS KARTY
+Poslechněte si, jak takový hovor může znít
+
+[telefon.027-p] TEXT
+Nahrávka je smyšlená a oba hlasy vytvořila umělá inteligence. I to ukazuje, jak přesvědčivě dnes může znít falešný hlas.
+
 --- Rozhovor ---
 
 [telefon.006-span] PŘÍKLAD (kdo mluví)
@@ -1832,6 +1844,221 @@ Rada policie:
 [novinky.020-text] TEXT
 Celá zpráva na webu policie
 
+[novinky.021-h2] NADPIS
+Mapa podvodů
+
+[novinky.022-p] TEXT
+Body na mapě ukazují, kde policie v posledních týdnech řešila podvody. Klepněte na bod a dozvíte se, co se stalo.
+
+[novinky.023-text] TEXT
+Vyberte bod na mapě. Zobrazí se tu, kdy a co se stalo.
+
+[novinky.024-text] TEXT
+Hranice krajů: © ČÚZK
+
+[novinky.025-a] TLAČÍTKO
+Mapa podvodů
+
+[novinky.026-text] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Případ podvodu:
+
+
+======================================================================
+KAPITOLA 10: SLOVNÍČEK POJMŮ
+======================================================================
+
+[slovnicek.001-text] TLAČÍTKO
+Zpět na úvod
+
+[slovnicek.002-span] ŠTÍTEK
+Slovníček
+
+[slovnicek.003-h1] NADPIS KAPITOLY
+Slovníček: co znamenají slova, která se kolem podvodů používají
+
+[slovnicek.004-p] ÚVODNÍ TEXT (perex)
+V článcích a zprávách o podvodech často narazíte na cizí nebo odborná slova. Tady je najdete vysvětlená jednoduše a česky.
+
+[slovnicek.005-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Lektorka ukazuje seniorům v kurzu, jak se používá telefon
+
+[slovnicek.006-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Hledat ve slovníčku
+
+[slovnicek.007-text] TEXT V PRÁZDNÉM POLÍČKU
+Napište slovo, třeba „phishing“
+
+[slovnicek.008-text] TEXT
+Takové slovo ve slovníčku zatím nemáme. Zkuste ho napsat jinak, nebo se zeptejte poradce.
+
+[slovnicek.010-dt] POJEM
+Ahoj mami (podvod)
+
+[slovnicek.011-dd] VYSVĚTLENÍ
+Zpráva z neznámého čísla, ve které se podvodník vydává za vaše dítě nebo vnouče. Píše, že má nový telefon a potřebuje rychle zaplatit fakturu. **Ověřte si to:** zavolejte svému blízkému na číslo, které znáte.
+
+[slovnicek.012-dt] POJEM
+Aplikace pro vzdálený přístup
+
+[slovnicek.013-dd] VYSVĚTLENÍ
+Program (například AnyDesk nebo TeamViewer), přes který může někdo ovládat váš počítač nebo telefon na dálku. **Pozor:** nikdy ji neinstalujte na pokyn cizího člověka.
+
+[slovnicek.014-dt] POJEM
+Autorizační (ověřovací) kód
+
+[slovnicek.015-dd] VYSVĚTLENÍ
+Jednorázový kód z SMS nebo z aplikace banky, kterým potvrzujete platbu nebo přihlášení. **Pozor:** kód nikomu nesdělujte, ani „bankéři“ nebo „policistovi“.
+
+[slovnicek.016-dt] POJEM
+Bezpečný (záchranný) účet
+
+[slovnicek.017-dd] VYSVĚTLENÍ
+Výmysl podvodníků. Banka ani policie po vás nikdy nebude chtít, abyste peníze převedli na jiný účet, aby byly „v bezpečí“.
+
+[slovnicek.018-dt] POJEM
+Bitcoinmat
+
+[slovnicek.019-dd] VYSVĚTLENÍ
+Automat na nákup kryptoměn. Když vás někdo po telefonu posílá, abyste do něj vložili hotovost, jde o podvod.
+
+[slovnicek.020-dt] POJEM
+CEO scam (podvod „od šéfa“)
+
+[slovnicek.021-dd] VYSVĚTLENÍ
+Podvodník se vydává za ředitele nebo předsedu (například firmy, spolku či obce) a e-mailem nebo zprávou žádá o rychlou a tajnou platbu. Ověřte si to osobně nebo telefonicky.
+
+[slovnicek.022-dt] POJEM
+Deepfake (falešné video)
+
+[slovnicek.023-dd] VYSVĚTLENÍ
+Video, fotka nebo nahrávka vytvořená umělou inteligencí. Známý člověk v ní říká nebo dělá něco, co ve skutečnosti nikdy neudělal.
+
+[slovnicek.024-dt] POJEM
+Dezinformace
+
+[slovnicek.025-dd] VYSVĚTLENÍ
+Nepravdivá nebo zkreslená zpráva, kterou někdo šíří záměrně, aby lidi vyděsil, rozhádal nebo z nich vylákal peníze.
+
+[slovnicek.026-dt] POJEM
+Dvoufázové ověření
+
+[slovnicek.027-dd] VYSVĚTLENÍ
+Přihlášení ve dvou krocích: kromě hesla potvrdíte vstup ještě kódem nebo v aplikaci v telefonu. Účet je tak mnohem lépe chráněný.
+
+[slovnicek.028-dt] POJEM
+Falešný e-shop
+
+[slovnicek.029-dd] VYSVĚTLENÍ
+Internetový obchod, který vypadá důvěryhodně, ale zboží nepošle nebo pošle padělek. Často láká na velké slevy.
+
+[slovnicek.030-dt] POJEM
+Hoax
+
+[slovnicek.031-dd] VYSVĚTLENÍ
+Poplašná nebo smyšlená zpráva, která se šíří hlavně přeposíláním. Často končí výzvou „pošlete to všem známým“.
+
+[slovnicek.032-dt] POJEM
+Investiční podvod
+
+[slovnicek.033-dd] VYSVĚTLENÍ
+Nabídka rychlého a „jistého“ zisku, například z kryptoměn nebo akcií. Za ní stojí podvodníci, kteří peníze nikdy nevrátí.
+
+[slovnicek.034-dt] POJEM
+Klonovaný hlas
+
+[slovnicek.035-dd] VYSVĚTLENÍ
+Umělá inteligence napodobí hlas konkrétního člověka podle krátké nahrávky. Podvodník pak může volat hlasem vašeho blízkého.
+
+[slovnicek.036-dt] POJEM
+Kryptoměny
+
+[slovnicek.037-dd] VYSVĚTLENÍ
+Digitální peníze, například bitcoin. Podvodníci je mají rádi, protože se platby těžko dohledávají a nedají se vrátit.
+
+[slovnicek.038-dt] POJEM
+Kurýr (podvodný)
+
+[slovnicek.039-dd] VYSVĚTLENÍ
+Člověk, kterého podvodníci pošlou vyzvednout hotovost, platební kartu nebo zlato. Skutečná banka ani policie si pro peníze nikoho neposílá.
+
+[slovnicek.040-dt] POJEM
+Malware (škodlivý program)
+
+[slovnicek.041-dd] VYSVĚTLENÍ
+Program, který bez vašeho vědomí škodí: krade hesla, sleduje, co děláte, nebo zamkne vaše soubory.
+
+[slovnicek.042-dt] POJEM
+Ověřovací slovo
+
+[slovnicek.043-dd] VYSVĚTLENÍ
+Slovo, které si domluvíte s rodinou. Když vám někdo volá jménem vašeho blízkého, zeptejte se na něj. Podvodník ho nezná.
+
+[slovnicek.044-dt] POJEM
+Phishing (podvodná zpráva)
+
+[slovnicek.045-dd] VYSVĚTLENÍ
+E-mail nebo zpráva, která se tváří jako banka, pošta, úřad nebo obchod a láká vás na falešnou stránku, kde máte zadat údaje.
+
+[slovnicek.046-dt] POJEM
+PIN
+
+[slovnicek.047-dd] VYSVĚTLENÍ
+Tajný číselný kód k platební kartě nebo k telefonu. Nikdo jiný ho nepotřebuje znát.
+
+[slovnicek.048-dt] POJEM
+QR kód
+
+[slovnicek.049-dd] VYSVĚTLENÍ
+Čtverečkový kód, který po načtení telefonem otevře stránku nebo platbu. Podvodníci umějí podstrčit falešný QR kód.
+
+[slovnicek.050-dt] POJEM
+Reverzní podvod na bazaru
+
+[slovnicek.051-dd] VYSVĚTLENÍ
+Falešný „kupující“ vám pošle odkaz, kde máte „přijmout platbu“. Ve skutečnosti tam zadáte údaje ke kartě a peníze odejdou vám.
+
+[slovnicek.052-dt] POJEM
+Romance scam (láska na dálku)
+
+[slovnicek.053-dd] VYSVĚTLENÍ
+Podvodník si přes internet získá vaši důvěru a náklonnost, často měsíce píše a posílá fotky. Pak přijde prosba o peníze.
+
+[slovnicek.054-dt] POJEM
+Smishing (podvodná SMS)
+
+[slovnicek.055-dd] VYSVĚTLENÍ
+Podvodná SMS, například o nedoplatku, zásilce nebo zablokovaném účtu, s odkazem na falešnou stránku.
+
+[slovnicek.056-dt] POJEM
+Sociální inženýrství
+
+[slovnicek.057-dd] VYSVĚTLENÍ
+Manipulace. Podvodník hraje na city, například strach, spěch, soucit nebo radost z výhry, abyste udělali, co chce.
+
+[slovnicek.058-dt] POJEM
+Spoofing (podvržené číslo)
+
+[slovnicek.059-dd] VYSVĚTLENÍ
+Podvodník napodobí telefonní číslo nebo jméno odesílatele. Na displeji tak může svítit číslo vaší banky nebo policie.
+
+[slovnicek.060-dt] POJEM
+Technická podpora (podvod)
+
+[slovnicek.061-dd] VYSVĚTLENÍ
+Falešný „technik“ volá nebo na obrazovce ukáže varování, že máte virus. Chce přístup do počítače nebo platbu za opravu.
+
+[slovnicek.062-dt] POJEM
+Umělá inteligence (AI)
+
+[slovnicek.063-dd] VYSVĚTLENÍ
+Počítačové programy, které umějí psát texty, vytvářet obrázky a videa nebo napodobit hlas. Pomáhají, ale zneužívají je i podvodníci.
+
+[slovnicek.064-dt] POJEM
+Vishing (podvodný telefonát)
+
+[slovnicek.065-dd] VYSVĚTLENÍ
+Podvod po telefonu. Volající se vydává za bankéře, policistu nebo úředníka a tlačí vás k rychlé akci.
+
 
 ======================================================================
 PORADCE E-BEZPEČÍ (CHATBOT)
@@ -1891,7 +2118,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.11.1 · 7. 12. 2026
+Verze 1.12.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -1925,6 +2152,9 @@ Kvíz
 
 [paticka.020-a] ODKAZ
 Novinky od policie
+
+[paticka.021-a] ODKAZ
+Slovníček pojmů
 
 [paticka.015-b] NADPIS
 Rychlá pomoc

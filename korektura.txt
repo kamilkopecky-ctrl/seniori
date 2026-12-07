@@ -515,6 +515,11 @@ Jak může znít podvodný telefonát od „vnuka“
 
 Podvodník se může snažit působit jako někdo z rodiny a přimět vás k rychlé pomoci. Přečtěte si rozhovor. Poznámky ukazují, co by vás mohlo upozornit.
 
+Poslechněte si, jak takový hovor může znít
+------------------------------------------
+
+Nahrávka je smyšlená a oba hlasy vytvořila umělá inteligence. I to ukazuje, jak přesvědčivě dnes může znít falešný hlas.
+
 > Volající
 
 > Ahoj babi, to jsem já. Hádej kdo.
@@ -903,6 +908,139 @@ Rada policie:
 
 Celá zpráva na webu policie
 
+Mapa podvodů
+------------
+
+Body na mapě ukazují, kde policie v posledních týdnech řešila podvody. Klepněte na bod a dozvíte se, co se stalo.
+
+Vyberte bod na mapě. Zobrazí se tu, kdy a co se stalo.
+
+Hranice krajů: © ČÚZK
+
+Mapa podvodů
+
+Slovníček
+
+
+Slovníček: co znamenají slova, která se kolem podvodů používají
+===============================================================
+
+V článcích a zprávách o podvodech často narazíte na cizí nebo odborná slova. Tady je najdete vysvětlená jednoduše a česky.
+
+Napište slovo, třeba „phishing“
+
+Takové slovo ve slovníčku zatím nemáme. Zkuste ho napsat jinak, nebo se zeptejte poradce.
+
+Ahoj mami (podvod)
+
+Zpráva z neznámého čísla, ve které se podvodník vydává za vaše dítě nebo vnouče. Píše, že má nový telefon a potřebuje rychle zaplatit fakturu. **Ověřte si to:** zavolejte svému blízkému na číslo, které znáte.
+
+Aplikace pro vzdálený přístup
+
+Program (například AnyDesk nebo TeamViewer), přes který může někdo ovládat váš počítač nebo telefon na dálku. **Pozor:** nikdy ji neinstalujte na pokyn cizího člověka.
+
+Autorizační (ověřovací) kód
+
+Jednorázový kód z SMS nebo z aplikace banky, kterým potvrzujete platbu nebo přihlášení. **Pozor:** kód nikomu nesdělujte, ani „bankéři“ nebo „policistovi“.
+
+Bezpečný (záchranný) účet
+
+Výmysl podvodníků. Banka ani policie po vás nikdy nebude chtít, abyste peníze převedli na jiný účet, aby byly „v bezpečí“.
+
+Bitcoinmat
+
+Automat na nákup kryptoměn. Když vás někdo po telefonu posílá, abyste do něj vložili hotovost, jde o podvod.
+
+CEO scam (podvod „od šéfa“)
+
+Podvodník se vydává za ředitele nebo předsedu (například firmy, spolku či obce) a e-mailem nebo zprávou žádá o rychlou a tajnou platbu. Ověřte si to osobně nebo telefonicky.
+
+Deepfake (falešné video)
+
+Video, fotka nebo nahrávka vytvořená umělou inteligencí. Známý člověk v ní říká nebo dělá něco, co ve skutečnosti nikdy neudělal.
+
+Nepravdivá nebo zkreslená zpráva, kterou někdo šíří záměrně, aby lidi vyděsil, rozhádal nebo z nich vylákal peníze.
+
+Dvoufázové ověření
+
+Přihlášení ve dvou krocích: kromě hesla potvrdíte vstup ještě kódem nebo v aplikaci v telefonu. Účet je tak mnohem lépe chráněný.
+
+Falešný e-shop
+
+Internetový obchod, který vypadá důvěryhodně, ale zboží nepošle nebo pošle padělek. Často láká na velké slevy.
+
+Hoax
+
+Poplašná nebo smyšlená zpráva, která se šíří hlavně přeposíláním. Často končí výzvou „pošlete to všem známým“.
+
+Investiční podvod
+
+Nabídka rychlého a „jistého“ zisku, například z kryptoměn nebo akcií. Za ní stojí podvodníci, kteří peníze nikdy nevrátí.
+
+Klonovaný hlas
+
+Umělá inteligence napodobí hlas konkrétního člověka podle krátké nahrávky. Podvodník pak může volat hlasem vašeho blízkého.
+
+Kryptoměny
+
+Digitální peníze, například bitcoin. Podvodníci je mají rádi, protože se platby těžko dohledávají a nedají se vrátit.
+
+Kurýr (podvodný)
+
+Člověk, kterého podvodníci pošlou vyzvednout hotovost, platební kartu nebo zlato. Skutečná banka ani policie si pro peníze nikoho neposílá.
+
+Malware (škodlivý program)
+
+Program, který bez vašeho vědomí škodí: krade hesla, sleduje, co děláte, nebo zamkne vaše soubory.
+
+Ověřovací slovo
+
+Slovo, které si domluvíte s rodinou. Když vám někdo volá jménem vašeho blízkého, zeptejte se na něj. Podvodník ho nezná.
+
+Phishing (podvodná zpráva)
+
+E-mail nebo zpráva, která se tváří jako banka, pošta, úřad nebo obchod a láká vás na falešnou stránku, kde máte zadat údaje.
+
+PIN
+
+Tajný číselný kód k platební kartě nebo k telefonu. Nikdo jiný ho nepotřebuje znát.
+
+QR kód
+
+Čtverečkový kód, který po načtení telefonem otevře stránku nebo platbu. Podvodníci umějí podstrčit falešný QR kód.
+
+Reverzní podvod na bazaru
+
+Falešný „kupující“ vám pošle odkaz, kde máte „přijmout platbu“. Ve skutečnosti tam zadáte údaje ke kartě a peníze odejdou vám.
+
+Romance scam (láska na dálku)
+
+Podvodník si přes internet získá vaši důvěru a náklonnost, často měsíce píše a posílá fotky. Pak přijde prosba o peníze.
+
+Smishing (podvodná SMS)
+
+Podvodná SMS, například o nedoplatku, zásilce nebo zablokovaném účtu, s odkazem na falešnou stránku.
+
+Sociální inženýrství
+
+Manipulace. Podvodník hraje na city, například strach, spěch, soucit nebo radost z výhry, abyste udělali, co chce.
+
+Spoofing (podvržené číslo)
+
+Podvodník napodobí telefonní číslo nebo jméno odesílatele. Na displeji tak může svítit číslo vaší banky nebo policie.
+
+Technická podpora (podvod)
+
+Falešný „technik“ volá nebo na obrazovce ukáže varování, že máte virus. Chce přístup do počítače nebo platbu za opravu.
+
+Umělá inteligence (AI)
+
+Počítačové programy, které umějí psát texty, vytvářet obrázky a videa nebo napodobit hlas. Pomáhají, ale zneužívají je i podvodníci.
+
+Vishing (podvodný telefonát)
+
+Podvod po telefonu. Volající se vydává za bankéře, policistu nebo úředníka a tlačí vás k rychlé akci.
+
 Zeptejte se poradce
 
 Poradce E-Bezpečí
@@ -1001,11 +1139,15 @@ Velikost písma
 
 Projekt E-Bezpečí
 
-Podezřelý telefonát? Zavěste a zavolejte na policii 158.
+Pomáháme lidem s problémy na internetu
 
 Případy
 
 Novinky
+
+Online poradna napisnam.cz
+
+Slovníček pojmů
 
 
 PATIČKA WEBU
@@ -1017,7 +1159,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.11.1 · 7. 12. 2026
+Verze 1.12.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1179,6 +1321,12 @@ Starší žena v kuchyni klidně telefonuje a drží v ruce platební kartu
 Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo, policista si dělá poznámky
 
 Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stalo
+
+Případ podvodu:
+
+Lektorka ukazuje seniorům v kurzu, jak se používá telefon
+
+Hledat ve slovníčku
 
 Zavřít poradce
 
