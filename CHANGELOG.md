@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.27.1 · 7. 12. 2026
+- Obrázek ukazujícího dědy přejmenován (ukazuje-vpravo.png), aby prohlížeče nenačítaly starou verzi otočenou doleva.
+
 ## 1.27.0 · 7. 12. 2026
 - **Reproduktor u dědy přečte přesně text jeho bubliny** (všechny kapitoly, nápověda v ukázkách, kvíz – začátek, reakce na odpovědi i výsledek). Hlasy vygenerované v ElevenLabs v4, hlas Jon Peters, tón „cheerful, relaxed“ (u pomoci a chyb v kvízu „calm, warm“).
 - Děda, který ukazuje prstem, je otočený doprava k bublině.
