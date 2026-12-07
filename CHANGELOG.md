@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.25.5 · 7. 12. 2026
+- Nová občasná hláška „PIN je jako klíče od bytu. Ty taky nikomu nedáváte.“
+
 ## 1.25.4 · 7. 12. 2026
 - Při prvním vstupu do kapitoly Ukázky děda Láďa řekne „Tyhle zprávy vypadají skoro jako pravé. Zkuste nejdřív sami najít, co na nich nesedí, a pak si zapněte nápovědu.“
 

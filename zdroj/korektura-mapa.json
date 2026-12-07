@@ -3818,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.25.4 · 7. 12. 2026",
+  "text": "Verze 1.25.5 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4015,6 +4015,13 @@
   "text": "Zeptat se dědy Ládi",
   "klice": [
    "skript.hlaska-chat-btn"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "PIN je jako klíče od bytu. Ty taky nikomu nedáváte.",
+  "klice": [
+   "skript.hlaska-pin"
   ]
  },
  {

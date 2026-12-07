@@ -2202,7 +2202,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.25.4 · 7. 12. 2026
+Verze 1.25.5 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2460,6 +2460,9 @@ Zeptejte se mě v četu, rád poradím. Teda… pokud budu vědět odpověď, ž
 
 [skript.hlaska-chat-btn] TLAČÍTKO v bublině (otevře chat)
 Zeptat se dědy Ládi
+
+[skript.hlaska-pin] DĚDA LÁĎA – občasná hláška (zvuk pin-klice)
+PIN je jako klíče od bytu. Ty taky nikomu nedáváte.
 
 [skript.hlaska-zavrit] POPIS PRO NEVIDOMÉ (zavření bubliny dědy)
 Zavřít bublinu
