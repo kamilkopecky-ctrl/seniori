@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.21.0 · 7. 12. 2026
+- Nové hlášky dědy Ládi: tlačítko „Poslechněte si mě“ na úvodu přehraje „Ahoj, já jsem děda Láďa…“ a pak „Se mnou se nudit nebudete“; po dohrání podvodného telefonátu děda řekne „Nenechte se nachytat!“.
+
 ## 1.20.0 · 7. 12. 2026
 - E-mail od „banky“ je na **tabletu v rukou** (fotka z ChatGPT, displej nahrazen snímkem).
 - Zvýraznění řádku po klepnutí na číslo je přesně ve výšce čísla (u telefonu i tabletu).

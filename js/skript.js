@@ -57,9 +57,15 @@
     if (!hlasZap && !vzdy) return;
     try {
       if (hlasAudio) { hlasAudio.pause(); }
-      hlasAudio = new Audio('zvuk/deda/' + jmeno + '.mp3');
+      var fronta = String(jmeno).split(',');
+      hlasAudio = new Audio('zvuk/deda/' + fronta[0] + '.mp3');
       var img = el && (el.querySelector ? el.querySelector('img') : null);
-      if (img) { img.classList.add('mluvi'); hlasAudio.onended = hlasAudio.onpause = function () { img.classList.remove('mluvi'); }; }
+      if (img) img.classList.add('mluvi');
+      hlasAudio.onpause = function () { if (img) img.classList.remove('mluvi'); };
+      hlasAudio.onended = function () {
+        if (fronta.length > 1) { window.dedaHlas(fronta.slice(1).join(','), el, true); return; }
+        if (img) img.classList.remove('mluvi');
+      };
       var pr = hlasAudio.play(); if (pr && pr.catch) pr.catch(function () {});
     } catch (e) {}
   };
@@ -556,7 +562,7 @@
       btn.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
       au.addEventListener('play', function () { setBtn(); if (!raf) loop(); });
       au.addEventListener('pause', function () { setBtn(); draw(); });
-      au.addEventListener('ended', function () { setBtn(); draw(); });
+      au.addEventListener('ended', function () { setBtn(); draw(); if (window.dedaHlas) window.dedaHlas('nenechte-se-nachytat', document.querySelector('#telefon .guide')); });
       au.addEventListener('seeked', draw);
       cv.addEventListener('click', function (e) { var r = cv.getBoundingClientRect(); au.currentTime = (e.clientX - r.left) / r.width * data.delka; if (au.paused) au.play(); });
       lines.forEach(function (l) {
