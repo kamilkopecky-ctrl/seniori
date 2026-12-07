@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.17.0 · 7. 12. 2026
+- Ukázky zpráv vypadají jako skutečný telefon (výřez s kamerou, kovový rámeček, boční tlačítka, spodní lišta) a e-mail jako tablet (tenký rámeček s kamerou) místo obyčejného rámečku.
+
 ## 1.16.2 · 7. 12. 2026
 - Ukázky: děda Láďa po zapnutí nápovědy říká „Červená čísla vedle zprávy ukazují místa, která by vás měla zarazit“ (dřív mluvil o podtržení, které u snímků není).
 - Děda Láďa s pytlem peněz má místo dolarů zlaté mince.

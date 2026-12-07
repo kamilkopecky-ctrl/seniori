@@ -1398,3 +1398,29 @@ mark.flag.hot { width: 28px; height: 28px; margin: -14px 0 0 -14px; line-height:
 /* zvýraznění řádku po výběru */
 .shot2-in .hl-band { position: absolute; left: 0; right: 0; height: 7%; margin-top: -3.5%; background: rgba(245,154,60,.22); border-top: 2px solid rgba(245,154,60,.9); border-bottom: 2px solid rgba(245,154,60,.9); pointer-events: none; z-index: 1; transition: top .25s ease; }
 .shot2.is-desk .shot2-in .hl-band { height: 9%; margin-top: -4.5%; }
+
+/* 1.17 – realističtější telefon a tablet kolem snímků */
+.shot2.is-phone .shot2-frame { position: relative; border: 11px solid #0E1218; border-radius: 48px; background: #0E1218;
+  box-shadow: 0 0 0 2px #59616E, 0 0 0 4px #1F252F, 0 30px 60px -26px rgba(13,43,82,.6); }
+.shot2.is-phone .shot2-frame img { border-radius: 37px; }
+/* výřez s kamerou */
+.shot2.is-phone .shot2-frame::before { content: ""; position: absolute; z-index: 2; top: 9px; left: 50%; width: 27%; max-width: 110px; height: 26px; transform: translateX(-50%); border-radius: 20px; background: #05070A;
+  box-shadow: inset -22px 0 0 -14px #05070A; }
+.shot2.is-phone .shot2-frame::after { content: ""; position: absolute; z-index: 2; bottom: 7px; left: 50%; width: 34%; height: 5px; transform: translateX(-50%); border-radius: 3px; background: rgba(20,24,32,.55); }
+/* boční tlačítka */
+.shot2.is-phone .shot2-in::before, .shot2.is-phone .shot2-in::after { content: ""; position: absolute; width: 4px; border-radius: 2px; background: linear-gradient(#5D6573, #2B313B); pointer-events: none; }
+.shot2.is-phone .shot2-in::before { left: -5px; top: 17%; height: 12%; }
+.shot2.is-phone .shot2-in::after { right: -5px; top: 22%; height: 16%; }
+
+/* tablet místo okna prohlížeče */
+.shot2.is-desk .shot2-frame { border: 14px solid #12161D; border-radius: 30px; background: #12161D;
+  box-shadow: 0 0 0 2px #59616E, 0 0 0 3px #1F252F, 0 30px 60px -26px rgba(13,43,82,.55); }
+.shot2.is-desk .shot2-frame img { border-radius: 10px; }
+.shot2.is-desk .shot2-frame::before { top: -9px; left: 50%; width: 7px; height: 7px; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(circle at 40% 40%, #3A4A66 0 1.5px, #05070A 2.5px); }
+.shot2.is-desk mark.flag.hot { margin-top: 0; }
+@media (max-width: 600px) {
+  .shot2.is-phone .shot2-frame { border-width: 7px; border-radius: 34px; }
+  .shot2.is-phone .shot2-frame img { border-radius: 28px; }
+  .shot2.is-phone .shot2-frame::before { height: 18px; top: 6px; }
+  .shot2.is-desk .shot2-frame { border-width: 9px; border-radius: 20px; }
+}
