@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.25.0 · 7. 12. 2026
+- Tři nové občasné hlášky dědy Ládi: „Heslo nikomu neříkejte, ani vnukovi. Jasný?“, „Když na vás na internetu moc spěchají, je to podezřelé.“ a „Banka vám nikdy nevolá kvůli převodu peněz. To je přece jasný.“ Hlášky se během návštěvy neopakují, dokud nezazní všechny.
+
 ## 1.24.0 · 7. 12. 2026
 - Hlášky dědy Ládi podle místa: v Ukázkách při první nápovědě u bazaru „Kupující z bazaru chce kurýra? Tak na to nás nenachytají“, u e-mailu „Falešný e-mail z banky, to já poznám“, u SMS „Prevítů je plný internet“, u ostatních „Tak tohle je typický podvod“ (každá jednou za návštěvu). Při prvním vstupu do kapitoly Umělá inteligence „No jasně, umělá inteligence. Ale my jsme inteligentnější.“
 

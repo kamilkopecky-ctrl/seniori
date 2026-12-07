@@ -127,7 +127,8 @@
 
 
   /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
-  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit']];
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka']];
+  var hlaskyZbyva = [];
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
   document.addEventListener('keydown', function () { interakce = true; }, { once: true });
@@ -138,7 +139,8 @@
       if (document.body.classList.contains('chat-open')) return;
     }
     hlaskaPosledni = ted; hlaskaPocet++;
-    var h = HLASKY[Math.floor(Math.random() * HLASKY.length)];
+    if (!hlaskyZbyva.length) hlaskyZbyva = HLASKY.slice().sort(function () { return Math.random() - 0.5; });
+    var h = hlaskyZbyva.pop();
     var old = document.getElementById('dedaToast'); if (old) old.remove();
     var el = document.createElement('div'); el.id = 'dedaToast'; el.className = 'deda-toast'; el.setAttribute('role', 'status');
     el.innerHTML = '<img alt="" src="obrazky/dedecek/pratelsky.png"><p><b>' + t('hlaska-kdo') + '</b> ' + t(h[1]) + '<button type="button" aria-label="' + t('hlaska-zavrit') + '">×</button></p>';

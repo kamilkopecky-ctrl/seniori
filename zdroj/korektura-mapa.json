@@ -3818,7 +3818,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.24.0 · 7. 12. 2026",
+  "text": "Verze 1.25.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -3966,6 +3966,27 @@
   "text": "Děda Láďa",
   "klice": [
    "skript.hlaska-kdo"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Heslo nikomu neříkejte, ani vnukovi. Jasný?",
+  "klice": [
+   "skript.hlaska-heslo"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Když na vás na internetu moc spěchají, je to podezřelé.",
+  "klice": [
+   "skript.hlaska-spechaji"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Banka vám nikdy nevolá kvůli převodu peněz. To je přece jasný.",
+  "klice": [
+   "skript.hlaska-banka"
   ]
  },
  {
