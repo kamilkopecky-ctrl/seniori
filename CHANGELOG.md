@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.34.1 · 7. 12. 2026
+- Hlavička stránky: delší název pro vyhledávače, sdílecí obrázek 1200×630 (obrazky/og-obrazek.jpg), Open Graph a Twitter karty, ikony (favicon, Apple, Android), manifest, barva lišty prohlížeče a strukturovaná data pro Google.
+
 ## 1.34.0 · 7. 12. 2026
 - Telefonát: děda Láďa je připevněný vlevo dole jako v Ukázkách. Po skončení nahrávky změní bublinu na „Nenechte se nachytat! Nejdřív prostě zavěste a pak zavolejte zpátky.“ a řekne to. Při novém přehrání se vrátí původní bublina.
 - Mapa podvodů: doplněn případ z každého kraje (Praha, Jihočeský, Plzeňský, Ústecký, Liberecký, Pardubický, Jihomoravský, Moravskoslezský).

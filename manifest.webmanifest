@@ -1,0 +1,16 @@
+{
+ "name": "E-Bezpečí pro seniory",
+ "short_name": "E-Bezpečí",
+ "description": "Jak poznat podvody na telefonu a internetu, falešná videa a dezinformace.",
+ "lang": "cs",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F4F7FB",
+ "theme_color": "#1E5AA8",
+ "icons": [
+  {"src": "ikona-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "ikona-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}
+ ]
+}

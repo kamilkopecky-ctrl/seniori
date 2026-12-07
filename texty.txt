@@ -31,7 +31,7 @@ NÁZEV A POPIS STRÁNKY
 ======================================================================
 
 [hlavicka-stranky.001-titulek] NÁZEV V ZÁLOŽCE PROHLÍŽEČE
-E-Bezpečí pro seniory
+E-Bezpečí pro seniory – jak poznat podvody na telefonu a internetu
 
 [hlavicka-stranky.002-meta] POPIS PRO VYHLEDÁVAČE A SDÍLENÍ
 E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně. Web vás naučí poznat telefonní a internetové podvody, falešná videa a dezinformace.
@@ -40,7 +40,7 @@ E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně
 E-Bezpečí pro seniory
 
 [hlavicka-stranky.004-meta] POPIS PRO VYHLEDÁVAČE A SDÍLENÍ
-Pomáháme vám pohybovat se na internetu a telefonu bezpečněji.
+Nenechte se nachytat podvodníky. Telefonní a internetové podvody, falešná videa a dezinformace – srozumitelně a s praktickými ukázkami.
 
 
 ======================================================================
@@ -2281,7 +2281,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.34.0 · 7. 12. 2026
+Verze 1.34.1 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
