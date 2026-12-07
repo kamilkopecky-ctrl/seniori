@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.27.2 · 7. 12. 2026
+- Tlačítko nápovědy u ukázek nejdřív nabízí **„Zobrazit nápovědu“** (dřív omylem „Skryjte nápovědu“), po zapnutí „Skrýt nápovědu“. Je výrazné – oranžové se žárovkou a jemně pulzuje, dokud se nápověda nezapne.
+
 ## 1.27.1 · 7. 12. 2026
 - Obrázek ukazujícího dědy přejmenován (ukazuje-vpravo.png), aby prohlížeče nenačítaly starou verzi otočenou doleva.
 

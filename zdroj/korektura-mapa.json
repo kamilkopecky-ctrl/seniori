@@ -1198,14 +1198,16 @@
  },
  {
   "druh": "text",
-  "text": "Skryjte nápovědu",
+  "text": "Zobrazit nápovědu",
   "klice": [
    "ukazky.025-button",
    "ukazky.042-button",
    "ukazky.058-button",
    "ukazky.071-button",
+   "ukazky.102-button",
+   "ukazky.113-button",
    "ai.020-button",
-   "skript.napoveda-skryt"
+   "skript.napoveda-ukazat"
   ]
  },
  {
@@ -1528,15 +1530,6 @@
   "text": "**Co můžete udělat:** Nic neplaťte. Zavolejte svému dítěti nebo vnoučeti na staré číslo, které znáte. Pokud to opravdu byl on, nic se nestane, když počká pár minut.",
   "klice": [
    "ukazky.101-div"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Ukažte mi varovné znaky",
-  "klice": [
-   "ukazky.102-button",
-   "ukazky.113-button",
-   "skript.napoveda-ukazat"
   ]
  },
  {
@@ -3818,7 +3811,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.27.1 · 7. 12. 2026",
+  "text": "Verze 1.27.2 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4064,6 +4057,13 @@
   "text": "Na internetu se nikam nespěchá. Spěchají jen podvodníci.",
   "klice": [
    "skript.hlaska-nespecha"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Skrýt nápovědu",
+  "klice": [
+   "skript.napoveda-skryt"
   ]
  },
  {

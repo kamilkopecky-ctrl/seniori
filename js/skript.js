@@ -696,9 +696,12 @@
     });
   });
   document.querySelectorAll('[data-toggle]').forEach(function (btn) {
+    var ex0 = document.getElementById(btn.dataset.toggle);
+    if (ex0) { var on0 = ex0.classList.contains('show-flags'); btn.textContent = on0 ? t('napoveda-skryt') : t('napoveda-ukazat'); btn.setAttribute('aria-pressed', on0 ? 'true' : 'false'); }
     btn.addEventListener('click', function () {
       var on = document.getElementById(btn.dataset.toggle).classList.toggle('show-flags');
       btn.textContent = on ? t('napoveda-skryt') : t('napoveda-ukazat');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
       var ex = document.getElementById(btn.dataset.toggle), host = btn.closest('.explain') || ex;
       var old = host.querySelector('.deda-say'); if (old) old.remove();
       ex.querySelectorAll('.hl-band').forEach(function (b) { b.remove(); });

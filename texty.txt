@@ -822,7 +822,7 @@ Zkuste si všimnout, co je na zprávě podezřelé. Až budete chtít, otevřete
 **Co můžete udělat:** Na odkaz neklikejte a zprávu smažte. Pokud balík opravdu čekáte, ověřte si jeho stav v aplikaci přepravce nebo na jeho oficiálním webu.
 
 [ukazky.025-button] TLAČÍTKO
-Skryjte nápovědu
+Zobrazit nápovědu
 
 --- Ukázka 2 ---
 
@@ -854,7 +854,7 @@ Zkuste si všimnout, co je na e-mailu podezřelé. Až budete chtít, otevřete 
 **Co můžete udělat:** Na tlačítko v e-mailu neklikejte. Pokud si nejste jistí, zavolejte do banky na číslo ze zadní strany platební karty nebo se podívejte do její oficiální aplikace.
 
 [ukazky.042-button] TLAČÍTKO
-Skryjte nápovědu
+Zobrazit nápovědu
 
 --- Ukázka 3 ---
 
@@ -883,7 +883,7 @@ Zkuste si všimnout, co je na rozhovoru podezřelé. Až budete chtít, otevřet
 **Co můžete udělat:** Odkaz neotvírejte a s kupujícím se domluvte na bezpečném způsobu předání a platby, například osobně nebo na dobírku, kterou si zařídíte sami.
 
 [ukazky.058-button] TLAČÍTKO
-Skryjte nápovědu
+Zobrazit nápovědu
 
 --- Ukázka 4 ---
 
@@ -912,7 +912,7 @@ Zkuste si všimnout, co je na příspěvku podezřelé. Až budete chtít, otev�
 **Co můžete udělat:** Příspěvek zatím nesdílejte. O léčbě se poraďte se svým lékařem.
 
 [ukazky.071-button] TLAČÍTKO
-Skryjte nápovědu
+Zobrazit nápovědu
 
 --- Ukázka 5 ---
 
@@ -1005,7 +1005,7 @@ Najdete, podle čeho poznáte, že nepíše vaše dítě?
 **Co můžete udělat:** Nic neplaťte. Zavolejte svému dítěti nebo vnoučeti na staré číslo, které znáte. Pokud to opravdu byl on, nic se nestane, když počká pár minut.
 
 [ukazky.102-button] TLAČÍTKO
-Ukažte mi varovné znaky
+Zobrazit nápovědu
 
 [ukazky.103-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Sponzorovaný příspěvek na sociální síti: známý moderátor prý vydělává 80 000 Kč měsíčně z domova, stačí vložit 6 000 Kč. Fotka usměvavého muže ve studiu s rostoucím grafem a zelené tlačítko Chci začít vydělávat.
@@ -1038,7 +1038,7 @@ Najdete šest míst, která by vás měla zarazit?
 **Co můžete udělat:** Na reklamu neklikejte a nikam nezadávejte své údaje. O investicích se raďte jen se svou bankou nebo poradcem, kterého znáte osobně. Reklamu můžete sociální síti nahlásit.
 
 [ukazky.113-button] TLAČÍTKO
-Ukažte mi varovné znaky
+Zobrazit nápovědu
 
 
 ======================================================================
@@ -1231,7 +1231,7 @@ Zkuste si všimnout, co je na reklamě podezřelé. Nápovědu otevřete, až bu
 **Co můžete udělat:** Nedělejte investiční rozhodnutí podle videa nebo reklamy na sociální síti, ani když v ní vystupuje známá osobnost.
 
 [ai.020-button] TLAČÍTKO
-Skryjte nápovědu
+Zobrazit nápovědu
 
 ---
 
@@ -2202,7 +2202,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.27.1 · 7. 12. 2026
+Verze 1.27.2 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2501,10 +2501,10 @@ Zapněte tmavý režim
 Zapněte světlý režim
 
 [skript.napoveda-skryt] TLAČÍTKO
-Skryjte nápovědu
+Skrýt nápovědu
 
 [skript.napoveda-ukazat] TLAČÍTKO
-Ukažte mi varovné znaky
+Zobrazit nápovědu
 
 [skript.videa-ukazat] TLAČÍTKO
 Ukažte mi dalších šest videí

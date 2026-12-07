@@ -1503,3 +1503,15 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
 .deda-say .deda-repro, .deda-toast .deda-repro { width: 34px; height: 34px; right: -12px; top: -4px; }
 .deda-say .deda-repro svg, .deda-toast .deda-repro svg { width: 18px; height: 18px; }
 @media (prefers-reduced-motion: reduce) { .deda-repro { animation: none; } }
+
+/* 1.27.2 – výrazné tlačítko nápovědy v ukázkách */
+.btn[data-toggle] { display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px 14px 22px; font-size: 1.12rem; font-weight: 700; color: #fff; background: #E0700F; border: 2px solid #E0700F; border-radius: 999px; box-shadow: 0 10px 22px -10px rgba(224,112,15,.75); }
+.btn[data-toggle]::before { content: ""; width: 24px; height: 24px; flex: none; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z'/%3E%3C/svg%3E") center / contain no-repeat; }
+.btn[data-toggle][aria-pressed="false"] { animation: napovedaPuls 2.2s ease-in-out infinite; }
+.btn[data-toggle]:hover, .btn[data-toggle]:focus-visible { background: #C95F06; border-color: #C95F06; color: #fff; transform: translateY(-1px); }
+.btn[data-toggle][aria-pressed="true"] { background: var(--surface, #fff); color: #B4560A; border-color: #E0700F; box-shadow: none; }
+.btn[data-toggle][aria-pressed="true"]:hover { background: #FFF1E3; color: #8F4307; }
+@keyframes napovedaPuls { 0%, 100% { box-shadow: 0 10px 22px -10px rgba(224,112,15,.75), 0 0 0 0 rgba(224,112,15,.45); } 50% { box-shadow: 0 10px 22px -10px rgba(224,112,15,.75), 0 0 0 10px rgba(224,112,15,0); } }
+@media (prefers-reduced-motion: reduce) { .btn[data-toggle] { animation: none !important; } }
