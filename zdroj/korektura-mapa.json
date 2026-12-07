@@ -39,7 +39,113 @@
   "druh": "text",
   "text": "Potřebuji pomoc",
   "klice": [
-   "uvod.006-a"
+   "uvod.006-a",
+   "horni-lista.021-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "15",
+  "klice": [
+   "uvod.098-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "triků podvodníků",
+  "klice": [
+   "uvod.099-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "6",
+  "klice": [
+   "uvod.100-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "ukázek podvodných zpráv",
+  "klice": [
+   "uvod.101-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "9",
+  "klice": [
+   "uvod.102-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "otázek v kvízu",
+  "klice": [
+   "uvod.103-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Co hledáte? Třeba „SMS“ nebo „bankéř“",
+  "klice": [
+   "uvod.109-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hledat",
+  "klice": [
+   "uvod.110-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lidé často hledají:",
+  "klice": [
+   "uvod.111-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "falešný bankéř",
+  "klice": [
+   "uvod.112-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "SMS o balíku",
+  "klice": [
+   "uvod.113-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "falešný vnuk",
+  "klice": [
+   "uvod.114-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "falešné video",
+  "klice": [
+   "uvod.115-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "podvodný e-shop",
+  "klice": [
+   "uvod.116-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vyberte si téma",
+  "klice": [
+   "uvod.117-text"
   ]
  },
  {
@@ -619,7 +725,9 @@
   "druh": "text",
   "text": "Druhy podvodů",
   "klice": [
-   "podvody.002-span"
+   "podvody.002-span",
+   "horni-lista.014-a",
+   "paticka.008-a"
   ]
  },
  {
@@ -969,7 +1077,9 @@
   "druh": "text",
   "text": "Ukázky",
   "klice": [
-   "ukazky.002-span"
+   "ukazky.002-span",
+   "horni-lista.015-a",
+   "paticka.009-a"
   ]
  },
  {
@@ -1520,7 +1630,9 @@
   "druh": "text",
   "text": "Telefonát",
   "klice": [
-   "telefon.002-span"
+   "telefon.002-span",
+   "horni-lista.016-a",
+   "paticka.010-a"
   ]
  },
  {
@@ -1649,7 +1761,9 @@
   "druh": "text",
   "text": "Umělá inteligence",
   "klice": [
-   "ai.002-span"
+   "ai.002-span",
+   "horni-lista.017-a",
+   "paticka.011-a"
   ]
  },
  {
@@ -2189,7 +2303,9 @@
   "druh": "text",
   "text": "Dezinformace",
   "klice": [
-   "dezinformace.002-span"
+   "dezinformace.002-span",
+   "horni-lista.019-a",
+   "paticka.013-a"
   ]
  },
  {
@@ -2315,7 +2431,9 @@
   "druh": "text",
   "text": "Kvíz",
   "klice": [
-   "kviz.002-span"
+   "kviz.002-span",
+   "horni-lista.020-a",
+   "paticka.014-a"
   ]
  },
  {
@@ -2815,9 +2933,32 @@
  },
  {
   "druh": "text",
-  "text": "Zvětšete si písmo:",
+  "text": "Velikost písma",
   "klice": [
-   "horni-lista.007-span"
+   "horni-lista.007-span",
+   "horni-lista.006-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Projekt E-Bezpečí",
+  "klice": [
+   "horni-lista.011-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podezřelý telefonát? Zavěste a zavolejte na policii 158.",
+  "klice": [
+   "horni-lista.012-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Případy",
+  "klice": [
+   "horni-lista.018-a",
+   "paticka.012-a"
   ]
  },
  {
@@ -2849,7 +2990,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.7.0 · 4. 12. 2026",
+  "text": "Verze 1.8.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -2862,9 +3003,79 @@
   ]
  },
  {
+  "druh": "n2",
+  "text": "O projektu",
+  "klice": [
+   "paticka.006-b"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Kapitoly",
+  "klice": [
+   "paticka.007-b"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Rychlá pomoc",
+  "klice": [
+   "paticka.015-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Policie",
+  "klice": [
+   "paticka.016-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tísňová linka",
+  "klice": [
+   "paticka.017-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Linka seniorů",
+  "klice": [
+   "paticka.018-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Online poradna",
+  "klice": [
+   "paticka.019-text"
+  ]
+ },
+ {
   "druh": "pevny",
   "text": "Texty tlačítek a hlášek v kvízu",
   "klice": []
+ },
+ {
+  "druh": "text",
+  "text": "Nic jsme nenašli. Zkuste jiné slovo, třeba „telefon“, „banka“ nebo „heslo“.",
+  "klice": [
+   "skript.hledat-nic"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Počet nalezených míst: {n}",
+  "klice": [
+   "skript.hledat-pocet"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Napište aspoň dvě písmena.",
+  "klice": [
+   "skript.hledat-kratke"
+  ]
  },
  {
   "druh": "text",
@@ -3017,6 +3228,13 @@
   "text": "E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně. Web vás naučí poznat telefonní a internetové podvody, falešná videa a dezinformace.",
   "klice": [
    "hlavicka-stranky.002-meta"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vyhledávání na webu",
+  "klice": [
+   "uvod.108-popis"
   ]
  },
  {
@@ -3291,13 +3509,6 @@
  },
  {
   "druh": "text",
-  "text": "Velikost písma",
-  "klice": [
-   "horni-lista.006-popis"
-  ]
- },
- {
-  "druh": "text",
   "text": "Použijte normální písmo",
   "klice": [
    "horni-lista.008-popis"
@@ -3315,6 +3526,35 @@
   "text": "Použijte největší písmo",
   "klice": [
    "horni-lista.010-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hlavní menu",
+  "klice": [
+   "horni-lista.013-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Otevřít menu",
+  "klice": [
+   "horni-lista.022-span",
+   "skript.menu-otevrit"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hledat na webu",
+  "klice": [
+   "horni-lista.023-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zavřít menu",
+  "klice": [
+   "skript.menu-zavrit"
   ]
  },
  {

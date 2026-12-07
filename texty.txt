@@ -66,7 +66,7 @@ Zapněte tmavý režim
 Velikost písma
 
 [horni-lista.007-span] POPISEK
-Zvětšete si písmo:
+Velikost písma
 
 [horni-lista.008-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Použijte normální písmo
@@ -76,6 +76,45 @@ Použijte větší písmo
 
 [horni-lista.010-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Použijte největší písmo
+
+[horni-lista.011-text] ŠTÍTEK
+Projekt E-Bezpečí
+
+[horni-lista.012-text] TEXT
+Podezřelý telefonát? Zavěste a zavolejte na policii 158.
+
+[horni-lista.013-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Hlavní menu
+
+[horni-lista.014-a] ODKAZ
+Druhy podvodů
+
+[horni-lista.015-a] ODKAZ
+Ukázky
+
+[horni-lista.016-a] ODKAZ
+Telefonát
+
+[horni-lista.017-a] ODKAZ
+Umělá inteligence
+
+[horni-lista.018-a] ODKAZ
+Případy
+
+[horni-lista.019-a] ODKAZ
+Dezinformace
+
+[horni-lista.020-a] ODKAZ
+Kvíz
+
+[horni-lista.021-a] TLAČÍTKO
+Potřebuji pomoc
+
+[horni-lista.022-span] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Otevřít menu
+
+[horni-lista.023-span] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Hledat na webu
 
 
 ======================================================================
@@ -101,6 +140,54 @@ Vybrat téma
 
 [uvod.006-a] TLAČÍTKO
 Potřebuji pomoc
+
+[uvod.098-text] ČÍSLO
+15
+
+[uvod.099-text] TEXT
+triků podvodníků
+
+[uvod.100-text] ČÍSLO
+6
+
+[uvod.101-text] TEXT
+ukázek podvodných zpráv
+
+[uvod.102-text] ČÍSLO
+9
+
+[uvod.103-text] TEXT
+otázek v kvízu
+
+[uvod.108-popis] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Vyhledávání na webu
+
+[uvod.109-text] TEXT V PRÁZDNÉM POLÍČKU
+Co hledáte? Třeba „SMS“ nebo „bankéř“
+
+[uvod.110-span] TLAČÍTKO
+Hledat
+
+[uvod.111-text] TEXT
+Lidé často hledají:
+
+[uvod.112-a] ODKAZ
+falešný bankéř
+
+[uvod.113-a] ODKAZ
+SMS o balíku
+
+[uvod.114-a] ODKAZ
+falešný vnuk
+
+[uvod.115-a] ODKAZ
+falešné video
+
+[uvod.116-a] ODKAZ
+podvodný e-shop
+
+[uvod.117-text] TEXT
+Vyberte si téma
 
 [uvod.007-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Usměvavý starší pár sedí doma na pohovce
@@ -1694,10 +1781,52 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.7.0 · 4. 12. 2026
+Verze 1.8.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
+
+[paticka.006-b] NADPIS
+O projektu
+
+[paticka.007-b] NADPIS
+Kapitoly
+
+[paticka.008-a] ODKAZ
+Druhy podvodů
+
+[paticka.009-a] ODKAZ
+Ukázky
+
+[paticka.010-a] ODKAZ
+Telefonát
+
+[paticka.011-a] ODKAZ
+Umělá inteligence
+
+[paticka.012-a] ODKAZ
+Případy
+
+[paticka.013-a] ODKAZ
+Dezinformace
+
+[paticka.014-a] ODKAZ
+Kvíz
+
+[paticka.015-b] NADPIS
+Rychlá pomoc
+
+[paticka.016-text] TEXT
+Policie
+
+[paticka.017-text] TEXT
+Tísňová linka
+
+[paticka.018-text] TEXT
+Linka seniorů
+
+[paticka.019-text] TEXT
+Online poradna
 
 
 ======================================================================
@@ -1835,6 +1964,21 @@ Kódem si podvodník přebírá váš účet. Kamarádčin účet už nejspíš 
 ======================================================================
 HLÁŠKY, KTERÉ SE MĚNÍ PŘI KLIKÁNÍ
 ======================================================================
+
+[skript.menu-otevrit] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Otevřít menu
+
+[skript.menu-zavrit] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Zavřít menu
+
+[skript.hledat-nic] HLÁŠKA
+Nic jsme nenašli. Zkuste jiné slovo, třeba „telefon“, „banka“ nebo „heslo“.
+
+[skript.hledat-pocet] HLÁŠKA (místo {n} se doplní počet)
+Počet nalezených míst: {n}
+
+[skript.hledat-kratke] HLÁŠKA
+Napište aspoň dvě písmena.
 
 [skript.rezim-tmavy] POPIS PRO NEVIDOMÉ (na stránce není vidět)
 Zapněte tmavý režim

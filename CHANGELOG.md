@@ -8,6 +8,18 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.8.0 · 7. 12. 2026
+Modernizace vzhledu.
+- Základní písmo má běžnou webovou velikost 16 px. Tlačítky A / A / A ho lze zvětšit na 18 a 20 px.
+- Nové záhlaví: tmavý horní pruh s radou „Zavěste a zavolejte 158“, velikostí písma a přepínačem režimu; pod ním lepící hlavní menu se všemi kapitolami, tlačítkem „Potřebuji pomoc“ a lupou pro hledání. Aktuální kapitola je v menu zvýrazněná.
+- Když se menu nevejde (mobil, tablet nebo zvětšené písmo), složí se pod tlačítko se třemi čárkami.
+- Úvod přes celou šířku: velká ztmavená fotka v pozadí, přes ni nadpis, vyhledávání, často hledané výrazy a dlaždice všech témat.
+- Vyhledávání v celém webu: hledá bez ohledu na diakritiku a tvary slov, ukáže kapitolu a úryvek a po kliknutí přeskočí přímo na dané místo.
+- Pod úvodem nový pás s úvodním slovem a čísly (15 triků, 6 ukázek, 9 otázek).
+- Záhlaví kapitol mají fotku přes celou šířku s nadpisem přes ni.
+- Nová patička ve třech sloupcích: o projektu, kapitoly, rychlá pomoc s čísly.
+- Přidán prompt pro sadu realistických fotek (PROMPT-REALISTICKE-FOTKY.md).
+
 ## 1.7.0 · 4. 12. 2026
 
 **Nové znění textů**

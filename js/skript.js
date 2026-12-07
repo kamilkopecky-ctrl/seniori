@@ -17,6 +17,7 @@
     root.setAttribute('data-size', n);
     sizeBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.size === String(n) ? 'true' : 'false'); });
     try { localStorage.setItem('pismo', String(n)); } catch (e) {}
+    if (typeof fitMenu === 'function') setTimeout(fitMenu, 0);
   }
   setSize(root.getAttribute('data-size') || '1');
   sizeBtns.forEach(function (b) { b.addEventListener('click', function () { setSize(b.dataset.size); }); });
@@ -41,6 +42,48 @@
   });
   syncTheme();
 
+  /* ---------- Horní menu ---------- */
+  var topbar = document.getElementById('topbar');
+  var menuBtn = document.getElementById('menuBtn');
+  var menuLabel = document.getElementById('menuLabel');
+  var nav = document.getElementById('mainnav');
+  function closeMenu() {
+    if (!topbar) return;
+    topbar.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuLabel.textContent = t('menu-otevrit');
+  }
+  function fitMenu() {
+    if (!topbar) return;
+    topbar.classList.remove('compact');
+    var wrap = topbar.querySelector('.wrap');
+    var cs = getComputedStyle(wrap);
+    var available = wrap.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    var brand = topbar.querySelector('.brand'), ul = nav.querySelector('ul'), help = nav.querySelector('.help-btn');
+    // potřebná šířka: logo + položky menu + tlačítko pomoci + mezery
+    var sb = document.getElementById('searchBtn');
+    var need = brand.getBoundingClientRect().width + ul.scrollWidth + 12 + help.getBoundingClientRect().width + 24 + (sb ? sb.offsetWidth + 24 : 0) + 4;
+    var tooWide = need > available || window.innerWidth < 760;
+    topbar.classList.toggle('compact', tooWide);
+    if (!tooWide) closeMenu();
+  }
+  if (topbar) {
+    menuBtn.addEventListener('click', function () {
+      var open = !topbar.classList.contains('open');
+      topbar.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuLabel.textContent = open ? t('menu-zavrit') : t('menu-otevrit');
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+    window.addEventListener('resize', fitMenu);
+    if (window.ResizeObserver) new ResizeObserver(fitMenu).observe(document.documentElement);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitMenu);
+    fitMenu();
+    var onScroll = function () { topbar.classList.toggle('scrolled', window.scrollY > 8); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
   /* ---------- Přepínání témat ---------- */
   var views = Array.prototype.slice.call(document.querySelectorAll('.view'));
   var ids = views.map(function (v) { return v.id; });
@@ -50,6 +93,11 @@
     if (id === 'temata') { id = 'uvod'; target = document.getElementById('temata'); }
     if (ids.indexOf(id) === -1) id = 'uvod';
     views.forEach(function (v) { v.classList.toggle('active', v.id === id); });
+    document.querySelectorAll('[data-view]').forEach(function (a) {
+      if (a.getAttribute('data-view') === id) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    closeMenu();
     if (target) {
       setTimeout(function () { target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 30);
     } else {
@@ -70,6 +118,166 @@
   });
   window.addEventListener('hashchange', function () { show(location.hash, true); });
   show(location.hash, false);
+
+  /* ---------- Vyhledávání ---------- */
+  (function () {
+  var form = document.getElementById('hledat');
+  if (!form) return;
+  {
+    var q = document.getElementById('q'), box = document.getElementById('vysledky'),
+        list = document.getElementById('seznam'), count = document.getElementById('pocet');
+    var index = null, hits = [];
+    var norm = function (x) { return (x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
+    var esc = function (x) { return x.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var BLOCK = /^(P|LI|H1|H2|H3|H4|SUMMARY|FIGCAPTION|BLOCKQUOTE|DD|DT|TD|TH|LABEL|BUTTON|DIV|SPAN)$/;
+    var clean = function (x) { return (x || '').replace(/\s+/g, ' ').replace(/\s*[+−]\s*$/, '').trim(); };
+    var buildIndex = function () {
+      index = [];
+      views.forEach(function (v) {
+        if (v.id === 'uvod') return;
+        var navA = document.querySelector('.mainnav [data-view="' + v.id + '"]');
+        var h1 = v.querySelector('h1');
+        var chapter = clean(navA ? navA.textContent : (h1 ? h1.textContent : v.id));
+        var lastHead = h1 ? clean(h1.textContent) : chapter;
+        var done = new Set();
+        var walker = document.createTreeWalker(v, NodeFilter.SHOW_TEXT);
+        var node;
+        while ((node = walker.nextNode())) {
+          if (node.nodeValue.replace(/\s/g, '').length < 2) continue;
+          var el = node.parentElement;
+          if (!el || el.closest('.sr, script, style, .back, [aria-hidden="true"], button.tab, .quiz')) continue;
+          // najít nejbližší „blok“ textu (odstavec, položku seznamu, nadpis…)
+          while (el && el !== v && !BLOCK.test(el.tagName)) el = el.parentElement;
+          if (!el || el === v) continue;
+          if (el.tagName === 'SPAN' || el.tagName === 'DIV') {
+            var up = el.parentElement && el.parentElement.closest('p, li, h1, h2, h3, h4, summary, blockquote, figcaption');
+            if (up && v.contains(up)) el = up;
+          }
+          if (done.has(el)) continue;
+          done.add(el);
+          var txt = clean(el.textContent);
+          if (txt.length < 3) continue;
+          var isHead = /^(H[1-4]|SUMMARY)$/.test(el.tagName);
+          if (/^H[1-3]$/.test(el.tagName)) lastHead = txt;
+          var title = lastHead;
+          var det = el.closest('details');
+          if (det && det.querySelector('summary')) title = clean(det.querySelector('summary').textContent);
+          else {
+            var card = el.closest('article, .card, .case, figure');
+            if (card && card !== v) {
+              var ch = card.querySelector('h2, h3, h4, strong, b, .tag');
+              if (ch) title = clean(ch.textContent);
+            }
+          }
+          if (isHead) title = txt;
+          index.push({ el: el, view: v.id, chapter: chapter, heading: title, text: txt, n: norm(txt), nh: norm(title), head: isHead });
+        }
+      });
+    };
+    var snippet = function (text, words) {
+      var n = norm(text), pos = n.indexOf(words[0]);
+      var start = Math.max(0, pos - 50), end = Math.min(text.length, Math.max(pos, 0) + 110);
+      var part = (start > 0 ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+      var out = esc(part), nOut = norm(out);
+      // zvýraznit první výskyt každého slova (bez ohledu na diakritiku)
+      words.forEach(function (w) {
+        var i = norm(out).indexOf(w);
+        if (i >= 0 && w.length > 1) out = out.slice(0, i) + '<mark>' + out.slice(i, i + w.length) + '</mark>' + out.slice(i + w.length);
+      });
+      return out;
+    };
+    var run = function () {
+      var raw = q.value.trim();
+      if (!raw) { box.hidden = true; return; }
+      if (!index) buildIndex();
+      // jednoduché české skloňování: u delších slov stačí shoda začátku (bankéř → bankéře, bankéřem)
+      var words = norm(raw).replace(/deep ?fake/g, 'falesne video').split(/\s+/).filter(Boolean).map(function (w) { return w.length > 6 ? w.slice(0, -2) : w.length > 4 ? w.slice(0, -1) : w; });
+      list.innerHTML = '';
+      if (raw.length < 2) { count.textContent = t('hledat-kratke'); box.hidden = false; return; }
+      var sig = words.filter(function (w) { return w.length > 2; });
+      if (!sig.length) sig = words;
+      var need = Math.max(1, Math.ceil(sig.length * 0.6));
+      var best = {};
+      index.forEach(function (it) {
+        var matched = 0, sc = 0;
+        sig.forEach(function (w) {
+          var inT = it.n.indexOf(w) > -1, inH = it.nh.indexOf(w) > -1;
+          if (inT || inH) matched++;
+          if (inT) sc += it.head ? 5 : 2;
+          if (inH) sc += 3;
+        });
+        if (matched < need || (sc === 0)) return;
+        sc += matched * 10;
+        var key = it.view + '|' + it.heading;
+        if (!best[key] || best[key].sc < sc) best[key] = { it: it, sc: sc };
+      });
+      hits = Object.keys(best).map(function (k) { return best[k]; })
+        .sort(function (a, b) { return b.sc - a.sc; }).slice(0, 8);
+      words = sig;
+      count.textContent = hits.length ? t('hledat-pocet', { n: hits.length }) : t('hledat-nic');
+      hits.forEach(function (h, i) {
+        var li = document.createElement('li');
+        li.innerHTML = '<a href="#' + h.it.view + '" data-hit="' + i + '"><span class="s-ch">' + esc(h.it.chapter) + '</span>' +
+          '<span class="s-h">' + esc(h.it.heading.length > 90 ? h.it.heading.slice(0, 88) + '…' : h.it.heading) + '</span>' +
+          (h.it.text !== h.it.heading ? '<span class="s-snip">' + snippet(h.it.text, words) + '</span>' : '') + '</a>';
+        list.appendChild(li);
+      });
+      box.hidden = false;
+    };
+    var reveal = function (el) {
+      var panel = el.closest('[role="tabpanel"][hidden], [hidden]');
+      if (panel && panel.id) {
+        var tab = document.querySelector('[aria-controls="' + panel.id + '"]');
+        if (tab) tab.click();
+      }
+      var target = el;
+      while (target && target.offsetParent === null && target !== document.body) target = target.parentElement;
+      return target || el;
+    };
+    var timer;
+    q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 150); });
+    q.addEventListener('focus', function () { if (q.value.trim()) run(); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault(); run();
+      var first = list.querySelector('a'); if (first) first.focus();
+    });
+    list.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-hit]'); if (!a) return;
+      e.preventDefault(); e.stopPropagation();
+      var h = hits[+a.getAttribute('data-hit')]; if (!h) return;
+      box.hidden = true;
+      try { history.pushState(null, '', '#' + h.it.view); } catch (err) {}
+      show('#' + h.it.view, false);
+      setTimeout(function () {
+        var el = reveal(h.it.el);
+        el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+        el.classList.remove('search-hit'); void el.offsetWidth; el.classList.add('search-hit');
+        setTimeout(function () { el.classList.remove('search-hit'); }, 2400);
+      }, 120);
+    });
+    document.addEventListener('click', function (e) { if (!form.contains(e.target)) box.hidden = true; });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !box.hidden) { box.hidden = true; q.focus(); }
+      if (!box.hidden && (e.key === 'ArrowDown' || e.key === 'ArrowUp') && form.contains(document.activeElement)) {
+        var links = Array.prototype.slice.call(list.querySelectorAll('a'));
+        if (!links.length) return;
+        e.preventDefault();
+        var i = links.indexOf(document.activeElement);
+        i = e.key === 'ArrowDown' ? Math.min(links.length - 1, i + 1) : i - 1;
+        if (i < 0) q.focus(); else links[i].focus();
+      }
+    });
+    document.querySelectorAll('.chip').forEach(function (c) {
+      c.addEventListener('click', function () { q.value = c.textContent.trim(); run(); q.focus(); });
+    });
+    var sb = document.getElementById('searchBtn');
+    if (sb) sb.addEventListener('click', function () {
+      if (location.hash && location.hash !== '#uvod') { try { history.pushState(null, '', '#uvod'); } catch (err) {} }
+      show('#uvod', false);
+      setTimeout(function () { q.focus({ preventScroll: true }); form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); }, 60);
+    });
+  }
+  })();
 
   /* ---------- Ukázky: záložky a nápověda ---------- */
   var tabs = document.querySelectorAll('.tab');

@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>E-Bezpečí pro seniory</title>
-<meta content="1.7.0" name="version"/>
+<meta content="1.8.0" name="version"/>
 <meta content="E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně. Web vás naučí poznat telefonní a internetové podvody, falešná videa a dezinformace." name="description"/>
 <meta content="E-Bezpečí pro seniory" property="og:title"/>
 <meta content="Pomáháme vám pohybovat se na internetu a telefonu bezpečněji." property="og:description"/>
@@ -18,52 +18,102 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="css/styl.css" rel="stylesheet"/>
 <script>document.documentElement.classList.add('js');try{var m=localStorage.getItem('rezim');if(m)document.documentElement.setAttribute('data-theme',m);var z=localStorage.getItem('pismo');if(z)document.documentElement.setAttribute('data-size',z)}catch(e){}</script>
-<script>window.TEXTY = {"skript": {"rezim-tmavy": "Zapněte tmavý režim", "rezim-svetly": "Zapněte světlý režim", "napoveda-skryt": "Skryjte nápovědu", "napoveda-ukazat": "Ukažte mi varovné znaky", "videa-ukazat": "Ukažte mi dalších šest videí", "videa-skryt": "Skryjte další videa", "kviz-otazka": "Otázka {cislo} z {celkem}", "kviz-podezrele": "Je to podezřelé", "kviz-v-poradku": "Je to v pořádku", "kviz-spravne": "Máte pravdu.", "kviz-spatne": "Tentokrát jste se spletli.", "kviz-situace-podezrela": "Situace je podezřelá.", "kviz-situace-v-poradku": "Situace je v pořádku.", "kviz-dalsi": "Pokračujte další otázkou", "kviz-zobrazit-vysledek": "Zobrazte si výsledek", "kviz-hotovo": "Kvíz jste dokončili.", "kviz-skore": "{spravne} z {celkem}", "kviz-vysledek-vse": "Výborně! Podvodníci u vás nemají šanci.", "kviz-vysledek-dobre": "Vedli jste si velmi dobře. Projděte si ještě ukázky.", "kviz-vysledek-slabsi": "Nevadí, právě proto se to učíme. Projděte si ukázky a zkuste kvíz znovu.", "kviz-znovu": "Zkuste kvíz znovu", "pocitadlo-1": "člověk si už web prohlédl.", "pocitadlo-2-4": "lidé si už web prohlédli.", "pocitadlo-5": "lidí si už web prohlédlo."}, "kviz": [{"situace": "Přišla vám SMS z neznámého čísla", "zprava": "„Ahoj mami, rozbil se mi telefon, tohle je moje nové číslo. Napiš mi prosím hned, potřebuju zaplatit jednu fakturu.“", "je-podvod": true, "vysvetleni": "Nové číslo a hned peníze, to je klasický podvod. Zavolejte dítěti na staré číslo, které znáte."}, {"situace": "Někdo vám volá", "zprava": "Muž se představí jako pracovník bezpečnostního oddělení vaší banky. Na displeji se dokonce ukazuje číslo banky. Prý vám někdo vybírá peníze a musíte je přesunout na bezpečný účet.", "je-podvod": true, "vysvetleni": "Číslo na displeji se dá podvrhnout a bezpečný účet neexistuje. Zavěste a zavolejte do banky sami."}, {"situace": "Přišel vám dopis od lékaře", "zprava": "Ordinace vás zve na preventivní prohlídku. Dopis obsahuje stejné telefonní číslo, které máte uložené už roky.", "je-podvod": false, "vysvetleni": "Nikdo po vás nechce peníze ani údaje a kontakt znáte. Pokud si nejste jistí, zavolejte do ordinace."}, {"situace": "Na sociální síti vidíte video", "zprava": "Prezident ve videu doporučuje novou aplikaci na kryptoměny. Stačí prý vložit 6 000 Kč a za měsíc budete mít desetkrát víc.", "je-podvod": true, "vysvetleni": "Video vytvořila umělá inteligence. Prezident ani politici neradí, kam investovat, a zaručený zisk neexistuje."}, {"situace": "Volá vám vnuk", "zprava": "Vnuk vám volá ze svého obvyklého čísla a ptá se, jestli v neděli přijdete na oběd.", "je-podvod": false, "vysvetleni": "Číslo znáte, nikdo nechce peníze a nikdo nespěchá. Užijte si oběd."}, {"situace": "Známá vám přeposlala zprávu", "zprava": "„Pozor! Od pondělí vláda zabaví všem důchodcům úspory. Pošlete to všem, ať to vědí, v televizi o tom mlčí!“", "je-podvod": true, "vysvetleni": "Zpráva straší, vyzývá k rozeslání a tvrdí, že „televize mlčí“. Jde o typickou dezinformaci."}, {"situace": "Prodáváte věc na bazaru", "zprava": "Kupující píše, že už zaplatil přes přepravce. Posílá odkaz, kde máte zadat číslo karty, abyste dostali peníze.", "je-podvod": true, "vysvetleni": "Když prodáváte, kartu nikdy nezadáváte. Odkaz vede na podvodnou stránku."}, {"situace": "Volá vám někdo hlasem dcery", "zprava": "Dcera pláče do telefonu, že měla nehodu a potřebuje hned poslat peníze. Hlas je úplně její, ale volá z neznámého čísla.", "je-podvod": true, "vysvetleni": "Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na domluvené ověřovací slovo."}, {"situace": "Kamarádka vám píše na WhatsApp", "zprava": "„Ahoj, omylem jsem ti poslala kód přes SMS, můžeš mi ho prosím přeposlat?“", "je-podvod": true, "vysvetleni": "Kódem si podvodník přebírá váš účet. Kamarádčin účet už nejspíš ovládá někdo cizí. Zavolejte jí."}]};</script>
+<script>window.TEXTY = {"skript": {"menu-otevrit": "Otevřít menu", "menu-zavrit": "Zavřít menu", "hledat-nic": "Nic jsme nenašli. Zkuste jiné slovo, třeba „telefon“, „banka“ nebo „heslo“.", "hledat-pocet": "Počet nalezených míst: {n}", "hledat-kratke": "Napište aspoň dvě písmena.", "rezim-tmavy": "Zapněte tmavý režim", "rezim-svetly": "Zapněte světlý režim", "napoveda-skryt": "Skryjte nápovědu", "napoveda-ukazat": "Ukažte mi varovné znaky", "videa-ukazat": "Ukažte mi dalších šest videí", "videa-skryt": "Skryjte další videa", "kviz-otazka": "Otázka {cislo} z {celkem}", "kviz-podezrele": "Je to podezřelé", "kviz-v-poradku": "Je to v pořádku", "kviz-spravne": "Máte pravdu.", "kviz-spatne": "Tentokrát jste se spletli.", "kviz-situace-podezrela": "Situace je podezřelá.", "kviz-situace-v-poradku": "Situace je v pořádku.", "kviz-dalsi": "Pokračujte další otázkou", "kviz-zobrazit-vysledek": "Zobrazte si výsledek", "kviz-hotovo": "Kvíz jste dokončili.", "kviz-skore": "{spravne} z {celkem}", "kviz-vysledek-vse": "Výborně! Podvodníci u vás nemají šanci.", "kviz-vysledek-dobre": "Vedli jste si velmi dobře. Projděte si ještě ukázky.", "kviz-vysledek-slabsi": "Nevadí, právě proto se to učíme. Projděte si ukázky a zkuste kvíz znovu.", "kviz-znovu": "Zkuste kvíz znovu", "pocitadlo-1": "člověk si už web prohlédl.", "pocitadlo-2-4": "lidé si už web prohlédli.", "pocitadlo-5": "lidí si už web prohlédlo."}, "kviz": [{"situace": "Přišla vám SMS z neznámého čísla", "zprava": "„Ahoj mami, rozbil se mi telefon, tohle je moje nové číslo. Napiš mi prosím hned, potřebuju zaplatit jednu fakturu.“", "je-podvod": true, "vysvetleni": "Nové číslo a hned peníze, to je klasický podvod. Zavolejte dítěti na staré číslo, které znáte."}, {"situace": "Někdo vám volá", "zprava": "Muž se představí jako pracovník bezpečnostního oddělení vaší banky. Na displeji se dokonce ukazuje číslo banky. Prý vám někdo vybírá peníze a musíte je přesunout na bezpečný účet.", "je-podvod": true, "vysvetleni": "Číslo na displeji se dá podvrhnout a bezpečný účet neexistuje. Zavěste a zavolejte do banky sami."}, {"situace": "Přišel vám dopis od lékaře", "zprava": "Ordinace vás zve na preventivní prohlídku. Dopis obsahuje stejné telefonní číslo, které máte uložené už roky.", "je-podvod": false, "vysvetleni": "Nikdo po vás nechce peníze ani údaje a kontakt znáte. Pokud si nejste jistí, zavolejte do ordinace."}, {"situace": "Na sociální síti vidíte video", "zprava": "Prezident ve videu doporučuje novou aplikaci na kryptoměny. Stačí prý vložit 6 000 Kč a za měsíc budete mít desetkrát víc.", "je-podvod": true, "vysvetleni": "Video vytvořila umělá inteligence. Prezident ani politici neradí, kam investovat, a zaručený zisk neexistuje."}, {"situace": "Volá vám vnuk", "zprava": "Vnuk vám volá ze svého obvyklého čísla a ptá se, jestli v neděli přijdete na oběd.", "je-podvod": false, "vysvetleni": "Číslo znáte, nikdo nechce peníze a nikdo nespěchá. Užijte si oběd."}, {"situace": "Známá vám přeposlala zprávu", "zprava": "„Pozor! Od pondělí vláda zabaví všem důchodcům úspory. Pošlete to všem, ať to vědí, v televizi o tom mlčí!“", "je-podvod": true, "vysvetleni": "Zpráva straší, vyzývá k rozeslání a tvrdí, že „televize mlčí“. Jde o typickou dezinformaci."}, {"situace": "Prodáváte věc na bazaru", "zprava": "Kupující píše, že už zaplatil přes přepravce. Posílá odkaz, kde máte zadat číslo karty, abyste dostali peníze.", "je-podvod": true, "vysvetleni": "Když prodáváte, kartu nikdy nezadáváte. Odkaz vede na podvodnou stránku."}, {"situace": "Volá vám někdo hlasem dcery", "zprava": "Dcera pláče do telefonu, že měla nehodu a potřebuje hned poslat peníze. Hlas je úplně její, ale volá z neznámého čísla.", "je-podvod": true, "vysvetleni": "Hlas se dá napodobit umělou inteligencí. Zavěste a zavolejte dceři na její číslo, nebo se zeptejte na domluvené ověřovací slovo."}, {"situace": "Kamarádka vám píše na WhatsApp", "zprava": "„Ahoj, omylem jsem ti poslala kód přes SMS, můžeš mi ho prosím přeposlat?“", "je-podvod": true, "vysvetleni": "Kódem si podvodník přebírá váš účet. Kamarádčin účet už nejspíš ovládá někdo cizí. Zavolejte jí."}]};</script>
 <script defer="" src="js/skript.js"></script>
 </head>
 <body>
 <canvas aria-hidden="true" id="particles"></canvas>
 <div class="page">
-<header class="topbar">
+<div class="utility">
 <div class="wrap">
-<a class="brand" href="#uvod">
-<span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
-<span><b>E-Bezpečí <span>pro seniory</span></b><small>Pomáháme vám pohybovat se na internetu a telefonu bezpečněji</small></span>
-</a>
-<div class="tools">
+<p class="u-msg"><span class="u-badge">Projekt E-Bezpečí</span><span class="u-text">Podezřelý telefonát? Zavěste a zavolejte na policii 158.</span></p>
+<div class="u-tools">
+<div aria-label="Velikost písma" class="sizer" role="group">
+<span>Velikost písma</span>
+<button aria-label="Použijte normální písmo" aria-pressed="true" class="tbtn" data-size="1" id="size1" type="button">A</button>
+<button aria-label="Použijte větší písmo" aria-pressed="false" class="tbtn" data-size="2" id="size2" type="button">A</button>
+<button aria-label="Použijte největší písmo" aria-pressed="false" class="tbtn" data-size="3" id="size3" type="button">A</button>
+</div>
 <button aria-label="Zapněte tmavý režim" aria-pressed="false" class="tbtn theme-btn" id="themeBtn" title="Zapněte tmavý režim" type="button">
 <svg aria-hidden="true" class="i-moon" viewbox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
 <svg aria-hidden="true" class="i-sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg>
 <span class="sr" id="themeLabel">Zapněte tmavý režim</span>
 </button>
-<div aria-label="Velikost písma" class="sizer" role="group">
-<span>Zvětšete si písmo:</span>
-<button aria-label="Použijte normální písmo" aria-pressed="true" class="tbtn" data-size="1" id="size1" type="button">A</button>
-<button aria-label="Použijte větší písmo" aria-pressed="false" class="tbtn" data-size="2" id="size2" type="button">A</button>
-<button aria-label="Použijte největší písmo" aria-pressed="false" class="tbtn" data-size="3" id="size3" type="button">A</button>
 </div>
 </div>
+</div>
+<header class="topbar" id="topbar">
+<div class="wrap">
+<a class="brand" href="#uvod">
+<span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
+<span><b>E-Bezpečí <span>pro seniory</span></b><small>Pomáháme vám pohybovat se na internetu a telefonu bezpečněji</small></span>
+</a>
+<nav aria-label="Hlavní menu" class="mainnav" id="mainnav">
+<ul><li><a data-view="podvody" href="#podvody">Druhy podvodů</a></li><li><a data-view="ukazky" href="#ukazky">Ukázky</a></li><li><a data-view="telefon" href="#telefon">Telefonát</a></li><li><a data-view="ai" href="#ai">Umělá inteligence</a></li><li><a data-view="pripady" href="#pripady">Případy</a></li><li><a data-view="dezinformace" href="#dezinformace">Dezinformace</a></li><li><a data-view="kviz" href="#kviz">Kvíz</a></li></ul>
+<a class="help-btn" data-view="pomoc" href="#pomoc"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>Potřebuji pomoc</a>
+</nav>
+<button class="search-btn" id="searchBtn" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span class="sr">Hledat na webu</span></button>
+<button aria-controls="mainnav" aria-expanded="false" class="menu-btn" id="menuBtn" type="button"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr" id="menuLabel">Otevřít menu</span></button>
 </div>
 </header>
 <main>
 <!-- ===================== ÚVOD ===================== -->
 <section aria-labelledby="h-uvod" class="view active" id="uvod">
-<div class="welcome">
-<div class="wrap">
-<div class="welcome-text">
+<div class="hero">
+<img alt="Usměvavý starší pár sedí doma na pohovce" class="hero-bg" height="788" src="obrazky/vitejte.jpg" width="1400"/>
+<div aria-hidden="true" class="hero-shade"></div>
+<div class="wrap hero-in">
+<div class="hero-text">
+<span class="hello"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 5 14.5L4 12a1.5 1.5 0 0 1 2.6-1.5L7 11"></path></svg>Vítejte na našem webu</span>
 <h1 id="h-uvod">E-Bezpečí <span>pro seniory</span></h1>
 <p class="subtitle">Pomáháme vám pohybovat se na internetu a telefonu bezpečněji.</p>
-<div class="intro card">
-<span class="hello"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 5 14.5L4 12a1.5 1.5 0 0 1 2.6-1.5L7 11"></path></svg>Vítejte na našem webu</span>
-<p>Internet a telefon nám každý den usnadňují život. Občas se ale někdo pokusí jejich prostřednictvím získat naše peníze nebo osobní údaje. Na tomto webu si můžete v klidu projít, jak takové triky vypadají, jak je rozpoznat a co dělat, když se s nimi setkáte. Vyberte si téma, které vás zajímá. Můžete postupovat vlastním tempem a kdykoli se vrátit na začátek.</p>
+<form action="#" class="search" id="hledat" role="search">
+<label class="sr" for="q">Vyhledávání na webu</label>
+<svg aria-hidden="true" class="s-ico" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+<input autocomplete="off" id="q" name="q" placeholder="Co hledáte? Třeba „SMS“ nebo „bankéř“" type="search"/>
+<button class="s-btn" type="submit">Hledat</button>
+<div class="s-results" hidden id="vysledky"><p aria-live="polite" class="s-count" id="pocet"></p><ul id="seznam"></ul></div>
+</form>
+<p class="chips"><span>Lidé často hledají:</span>
+<button class="chip" type="button">falešný bankéř</button>
+<button class="chip" type="button">SMS o balíku</button>
+<button class="chip" type="button">falešný vnuk</button>
+<button class="chip" type="button">falešné video</button>
+<button class="chip" type="button">podvodný e-shop</button>
+</p>
 </div>
+<div class="hero-topics" id="temata">
+<h2 class="ht-title">Vyberte si téma</h2>
+<div class="hcards">
+<a class="hcard" href="#podvody"><img alt="" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/><span class="hc-body"><b>Druhy podvodů</b><span class="desc">Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.</span></span><span class="hc-go"><span class="sr">15 příkladů</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#ukazky"><img alt="" height="788" loading="lazy" src="obrazky/babicka-falesna-banka.jpg" width="1400"/><span class="hc-body"><b>Ukázky zpráv</b><span class="desc">Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.</span></span><span class="hc-go"><span class="sr">6 ukázek</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#telefon"><img alt="" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/><span class="hc-body"><b>Podvodný telefonát</b><span class="desc">Přečtěte si rozhovor a všimněte si, jak podvodník vytváří tlak.</span></span><span class="hc-go"><span class="sr">Celý rozhovor</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#ai"><img alt="" height="788" loading="lazy" src="obrazky/falesne-video-krypto.jpg" width="1400"/><span class="hc-body"><b>Umělá inteligence</b><span class="desc">Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.</span></span><span class="hc-go"><span class="sr">Falešná videa a hlasy</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#pripady"><img alt="" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/><span class="hc-body"><b>Skutečné případy</b><span class="desc">Přečtěte si příběhy lidí, kteří se s podvodem setkali.</span></span><span class="hc-go"><span class="sr">6 případů</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#dezinformace"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace.jpg" width="1400"/><span class="hc-body"><b>Dezinformace</b><span class="desc">Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.</span></span><span class="hc-go"><span class="sr">5 otázek</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#kviz"><img alt="" height="788" loading="lazy" src="obrazky/kurz-pro-seniory.jpg" width="1400"/><span class="hc-body"><b>Kvíz</b><span class="desc">Vyzkoušejte si, jak byste reagovali v různých situacích.</span></span><span class="hc-go"><span class="sr">9 otázek</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard help" href="#pomoc"><img alt="" height="788" loading="lazy" src="obrazky/volani-do-banky.jpg" width="1400"/><span class="hc-body"><b>Potřebuji pomoc</b><span class="desc">Podívejte se, co můžete udělat, pokud už k podvodu došlo.</span></span><span class="hc-go"><span class="sr">Postup a důležitá čísla</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+</div>
+</div>
+</div>
+<div class="intro-band">
+<div class="wrap">
+<div class="intro-grid">
+<div>
+<h2 class="sr">Vyberte si, co vás zajímá</h2>
+<p class="intro-p">Internet a telefon nám každý den usnadňují život. Občas se ale někdo pokusí jejich prostřednictvím získat naše peníze nebo osobní údaje. Na tomto webu si můžete v klidu projít, jak takové triky vypadají, jak je rozpoznat a co dělat, když se s nimi setkáte. Vyberte si téma, které vás zajímá. Můžete postupovat vlastním tempem a kdykoli se vrátit na začátek.</p>
+<p class="intro-sub">Každé téma se otevře samostatně. Můžete si projít jen to, co vás zajímá, a kdykoli se vrátit na úvod.</p>
 <div class="cta">
-<a class="btn primary" href="#temata">Vybrat téma</a>
+<a class="btn primary" href="#temata">Vybrat téma<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <a class="btn orange" href="#pomoc">Potřebuji pomoc</a>
 </div>
 </div>
-<div class="welcome-img">
-<img alt="Usměvavý starší pár sedí doma na pohovce" height="788" src="obrazky/vitejte.jpg" width="1400"/>
+<dl class="stats">
+<div><dt>15</dt><dd>triků podvodníků</dd></div>
+<div><dt>6</dt><dd>ukázek podvodných zpráv</dd></div>
+<div><dt>9</dt><dd>otázek v kvízu</dd></div>
+</dl>
 </div>
 </div>
 </div>
@@ -76,48 +126,6 @@
 <li class="card lift"><div><strong>Zavěste.</strong><span>Nepokračujte v hovoru, neklikejte na odkaz a nic neposílejte.</span></div></li>
 <li class="card lift"><div><strong>Ověřte si to.</strong><span>Zavolejte dotyčnému nebo instituci na číslo, které sami znáte.</span></div></li>
 </ol>
-</div>
-</div>
-<div class="tiles-band" id="temata">
-<div class="wrap">
-<div class="tiles-head">
-<h2>Vyberte si, co vás zajímá</h2>
-<p>Každé téma se otevře samostatně. Můžete si projít jen to, co vás zajímá, a kdykoli se vrátit na úvod.</p>
-</div>
-<div class="tiles">
-<a class="tile" href="#podvody" style="--tc: var(--t1); --tc-ink: var(--t1-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/></span>
-<span class="body"><b>Druhy podvodů</b><span class="desc">Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.</span><span class="go">15 příkladů<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#ukazky" style="--tc: var(--t2); --tc-ink: var(--t2-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/babicka-falesna-banka.jpg" width="1400"/></span>
-<span class="body"><b>Ukázky zpráv</b><span class="desc">Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.</span><span class="go">6 ukázek<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#telefon" style="--tc: var(--t3); --tc-ink: var(--t3-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/></span>
-<span class="body"><b>Podvodný telefonát</b><span class="desc">Přečtěte si rozhovor a všimněte si, jak podvodník vytváří tlak.</span><span class="go">Celý rozhovor<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#ai" style="--tc: var(--t4); --tc-ink: var(--t4-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesne-video-krypto.jpg" width="1400"/></span>
-<span class="body"><b>Umělá inteligence</b><span class="desc">Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.</span><span class="go">Falešná videa a hlasy<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#pripady" style="--tc: var(--t5); --tc-ink: var(--t5-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/></span>
-<span class="body"><b>Skutečné případy</b><span class="desc">Přečtěte si příběhy lidí, kteří se s podvodem setkali.</span><span class="go">6 případů<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#dezinformace" style="--tc: var(--t6); --tc-ink: var(--t6-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace.jpg" width="1400"/></span>
-<span class="body"><b>Dezinformace</b><span class="desc">Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.</span><span class="go">5 otázek<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#kviz" style="--tc: var(--t7); --tc-ink: var(--t7-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/kurz-pro-seniory.jpg" width="1400"/></span>
-<span class="body"><b>Kvíz</b><span class="desc">Vyzkoušejte si, jak byste reagovali v různých situacích.</span><span class="go">9 otázek<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile help" href="#pomoc" style="--tc: #FFFFFF; --tc-ink: #B4560A">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/volani-do-banky.jpg" width="1400"/></span>
-<span class="body"><b>Potřebuji pomoc</b><span class="desc">Podívejte se, co můžete udělat, pokud už k podvodu došlo.</span><span class="go">Postup a důležitá čísla<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-</div>
 </div>
 </div>
 <!-- Spodní část úvodu -->
@@ -672,14 +680,31 @@
 </section>
 </main>
 <footer>
-<div class="wrap">
-<div>
+<div class="wrap foot-grid">
+<div class="foot-about">
+<a class="brand foot-brand" href="#uvod"><span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span><span><b>E-Bezpečí <span>pro seniory</span></b></span></a>
+<h2 class="sr">O projektu</h2>
 <p><b>E-Bezpečí pro seniory</b> je součástí národního projektu <a href="https://www.e-bezpeci.cz" rel="noopener" target="_blank">E-Bezpečí</a>.</p>
 <p>Web připravil Institut výzkumu a vzdělávání v oblasti digitálních technologií a kyberbezpečnosti, Pedagogická fakulta Univerzity Palackého v Olomouci, Žižkovo náměstí 5, 779 00 Olomouc. <a href="https://institut.upol.cz/" rel="noopener" target="_blank">institut.upol.cz</a></p>
 </div>
+<div>
+<h2>Kapitoly</h2>
+<ul class="foot-links"><li><a href="#podvody">Druhy podvodů</a></li><li><a href="#ukazky">Ukázky</a></li><li><a href="#telefon">Telefonát</a></li><li><a href="#ai">Umělá inteligence</a></li><li><a href="#pripady">Případy</a></li><li><a href="#dezinformace">Dezinformace</a></li><li><a href="#kviz">Kvíz</a></li></ul>
+</div>
+<div>
+<h2>Rychlá pomoc</h2>
+<ul class="foot-help">
+<li><span class="n">158</span><span>Policie</span></li>
+<li><span class="n">112</span><span>Tísňová linka</span></li>
+<li><span class="n">800 200 007</span><span>Linka seniorů</span></li>
+<li><a class="n" href="https://www.napisnam.cz" rel="noopener" target="_blank">napisnam.cz</a><span>Online poradna</span></li>
+</ul>
+</div>
+</div>
+<div class="wrap foot-bottom">
 <p class="visits" hidden="" id="visits"><span class="vnum" id="visitNum">0</span> <span id="visitText">lidí si už web prohlédlo.</span></p>
-<p class="ver">Verze 1.7.0 · 4. 12. 2026</p>
 <p>Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.</p>
+<p class="ver">Verze 1.8.0 · 7. 12. 2026</p>
 </div>
 </footer>
 </div>

@@ -16,6 +16,36 @@ Vybrat téma
 
 Potřebuji pomoc
 
+15
+
+triků podvodníků
+
+6
+
+ukázek podvodných zpráv
+
+9
+
+otázek v kvízu
+
+Co hledáte? Třeba „SMS“ nebo „bankéř“
+
+Hledat
+
+Lidé často hledají:
+
+falešný bankéř
+
+SMS o balíku
+
+falešný vnuk
+
+falešné video
+
+podvodný e-shop
+
+Vyberte si téma
+
 Podvodníci často vytvářejí pocit, že musíte jednat hned
 -------------------------------------------------------
 
@@ -904,7 +934,13 @@ E-Bezpečí _pro seniory_
 
 Pomáháme vám pohybovat se na internetu a telefonu bezpečněji
 
-Zvětšete si písmo:
+Velikost písma
+
+Projekt E-Bezpečí
+
+Podezřelý telefonát? Zavěste a zavolejte na policii 158.
+
+Případy
 
 
 PATIČKA WEBU
@@ -916,13 +952,36 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.7.0 · 4. 12. 2026
+Verze 1.8.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
+
+O projektu
+----------
+
+Kapitoly
+--------
+
+Rychlá pomoc
+------------
+
+Policie
+
+Tísňová linka
+
+Linka seniorů
+
+Online poradna
 
 
 TEXTY TLAČÍTEK A HLÁŠEK V KVÍZU
 ===============================
+
+Nic jsme nenašli. Zkuste jiné slovo, třeba „telefon“, „banka“ nebo „heslo“.
+
+Počet nalezených míst: {n}
+
+Napište aspoň dvě písmena.
 
 Ukažte mi varovné znaky
 
@@ -969,6 +1028,8 @@ POPISY OBRÁZKŮ A TEXTY PRO NEVIDOMÉ (NA STRÁNCE NEJSOU VIDĚT)
 E-Bezpečí pro seniory
 
 E-Bezpečí pro seniory pomáhá seniorům chovat se v online světě bezpečně. Web vás naučí poznat telefonní a internetové podvody, falešná videa a dezinformace.
+
+Vyhledávání na webu
 
 Usměvavý starší pár sedí doma na pohovce
 
@@ -1046,12 +1107,18 @@ Starší muž s telefonem v ruce vypráví policistovi na služebně, co se stal
 
 Zapněte tmavý režim
 
-Velikost písma
-
 Použijte normální písmo
 
 Použijte větší písmo
 
 Použijte největší písmo
+
+Hlavní menu
+
+Otevřít menu
+
+Hledat na webu
+
+Zavřít menu
 
 Zapněte světlý režim

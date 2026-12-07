@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>{{hlavicka-stranky.001-titulek}}</title>
-<meta content="1.7.0" name="version"/>
+<meta content="1.8.0" name="version"/>
 <meta content="{{hlavicka-stranky.002-meta}}" name="description"/>
 <meta content="{{hlavicka-stranky.003-meta}}" property="og:title"/>
 <meta content="{{hlavicka-stranky.004-meta}}" property="og:description"/>
@@ -24,46 +24,96 @@
 <body>
 <canvas aria-hidden="true" id="particles"></canvas>
 <div class="page">
-<header class="topbar">
+<div class="utility">
 <div class="wrap">
-<a class="brand" href="#uvod">
-<span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
-<span><b>{{horni-lista.001-b}}</b><small>{{horni-lista.002-small}}</small></span>
-</a>
-<div class="tools">
-<button aria-label="{{horni-lista.004-popis}}" aria-pressed="false" class="tbtn theme-btn" id="themeBtn" title="{{horni-lista.003-popis}}" type="button">
-<svg aria-hidden="true" class="i-moon" viewbox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
-<svg aria-hidden="true" class="i-sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg>
-<span class="sr" id="themeLabel">{{horni-lista.005-span}}</span>
-</button>
+<p class="u-msg"><span class="u-badge">{{horni-lista.011-text}}</span><span class="u-text">{{horni-lista.012-text}}</span></p>
+<div class="u-tools">
 <div aria-label="{{horni-lista.006-popis}}" class="sizer" role="group">
 <span>{{horni-lista.007-span}}</span>
 <button aria-label="{{horni-lista.008-popis}}" aria-pressed="true" class="tbtn" data-size="1" id="size1" type="button">A</button>
 <button aria-label="{{horni-lista.009-popis}}" aria-pressed="false" class="tbtn" data-size="2" id="size2" type="button">A</button>
 <button aria-label="{{horni-lista.010-popis}}" aria-pressed="false" class="tbtn" data-size="3" id="size3" type="button">A</button>
 </div>
+<button aria-label="{{horni-lista.004-popis}}" aria-pressed="false" class="tbtn theme-btn" id="themeBtn" title="{{horni-lista.003-popis}}" type="button">
+<svg aria-hidden="true" class="i-moon" viewbox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+<svg aria-hidden="true" class="i-sun" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg>
+<span class="sr" id="themeLabel">{{horni-lista.005-span}}</span>
+</button>
 </div>
+</div>
+</div>
+<header class="topbar" id="topbar">
+<div class="wrap">
+<a class="brand" href="#uvod">
+<span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
+<span><b>{{horni-lista.001-b}}</b><small>{{horni-lista.002-small}}</small></span>
+</a>
+<nav aria-label="{{horni-lista.013-popis}}" class="mainnav" id="mainnav">
+<ul><li><a data-view="podvody" href="#podvody">{{horni-lista.014-a}}</a></li><li><a data-view="ukazky" href="#ukazky">{{horni-lista.015-a}}</a></li><li><a data-view="telefon" href="#telefon">{{horni-lista.016-a}}</a></li><li><a data-view="ai" href="#ai">{{horni-lista.017-a}}</a></li><li><a data-view="pripady" href="#pripady">{{horni-lista.018-a}}</a></li><li><a data-view="dezinformace" href="#dezinformace">{{horni-lista.019-a}}</a></li><li><a data-view="kviz" href="#kviz">{{horni-lista.020-a}}</a></li></ul>
+<a class="help-btn" data-view="pomoc" href="#pomoc"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>{{horni-lista.021-a}}</a>
+</nav>
+<button class="search-btn" id="searchBtn" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span class="sr">{{horni-lista.023-span}}</span></button>
+<button aria-controls="mainnav" aria-expanded="false" class="menu-btn" id="menuBtn" type="button"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr" id="menuLabel">{{horni-lista.022-span}}</span></button>
 </div>
 </header>
 <main>
 <!-- ===================== ÚVOD ===================== -->
 <section aria-labelledby="h-uvod" class="view active" id="uvod">
-<div class="welcome">
-<div class="wrap">
-<div class="welcome-text">
+<div class="hero">
+<img alt="{{uvod.007-obrazek}}" class="hero-bg" height="788" src="obrazky/vitejte.jpg" width="1400"/>
+<div aria-hidden="true" class="hero-shade"></div>
+<div class="wrap hero-in">
+<div class="hero-text">
+<span class="hello"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 5 14.5L4 12a1.5 1.5 0 0 1 2.6-1.5L7 11"></path></svg>{{uvod.003-text}}</span>
 <h1 id="h-uvod">{{uvod.001-h1}}</h1>
 <p class="subtitle">{{uvod.002-p}}</p>
-<div class="intro card">
-<span class="hello"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 5 14.5L4 12a1.5 1.5 0 0 1 2.6-1.5L7 11"></path></svg>{{uvod.003-text}}</span>
-<p>{{uvod.004-p}}</p>
+<form action="#" class="search" id="hledat" role="search">
+<label class="sr" for="q">{{uvod.108-popis}}</label>
+<svg aria-hidden="true" class="s-ico" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+<input autocomplete="off" id="q" name="q" placeholder="{{uvod.109-text}}" type="search"/>
+<button class="s-btn" type="submit">{{uvod.110-span}}</button>
+<div class="s-results" hidden id="vysledky"><p aria-live="polite" class="s-count" id="pocet"></p><ul id="seznam"></ul></div>
+</form>
+<p class="chips"><span>{{uvod.111-text}}</span>
+<button class="chip" type="button">{{uvod.112-a}}</button>
+<button class="chip" type="button">{{uvod.113-a}}</button>
+<button class="chip" type="button">{{uvod.114-a}}</button>
+<button class="chip" type="button">{{uvod.115-a}}</button>
+<button class="chip" type="button">{{uvod.116-a}}</button>
+</p>
 </div>
+<div class="hero-topics" id="temata">
+<h2 class="ht-title">{{uvod.117-text}}</h2>
+<div class="hcards">
+<a class="hcard" href="#podvody"><img alt="" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/><span class="hc-body"><b>{{uvod.018-b}}</b><span class="desc">{{uvod.090-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.019-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#ukazky"><img alt="" height="788" loading="lazy" src="obrazky/babicka-falesna-banka.jpg" width="1400"/><span class="hc-body"><b>{{uvod.021-b}}</b><span class="desc">{{uvod.091-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.022-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#telefon"><img alt="" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/><span class="hc-body"><b>{{uvod.024-b}}</b><span class="desc">{{uvod.092-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.025-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#ai"><img alt="" height="788" loading="lazy" src="obrazky/falesne-video-krypto.jpg" width="1400"/><span class="hc-body"><b>{{uvod.027-b}}</b><span class="desc">{{uvod.093-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.028-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#pripady"><img alt="" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/><span class="hc-body"><b>{{uvod.030-b}}</b><span class="desc">{{uvod.094-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.031-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#dezinformace"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace.jpg" width="1400"/><span class="hc-body"><b>{{uvod.033-b}}</b><span class="desc">{{uvod.095-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#kviz"><img alt="" height="788" loading="lazy" src="obrazky/kurz-pro-seniory.jpg" width="1400"/><span class="hc-body"><b>{{uvod.036-b}}</b><span class="desc">{{uvod.096-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.037-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard help" href="#pomoc"><img alt="" height="788" loading="lazy" src="obrazky/volani-do-banky.jpg" width="1400"/><span class="hc-body"><b>{{uvod.039-b}}</b><span class="desc">{{uvod.097-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.040-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+</div>
+</div>
+</div>
+<div class="intro-band">
+<div class="wrap">
+<div class="intro-grid">
+<div>
+<h2 class="sr">{{uvod.015-h2}}</h2>
+<p class="intro-p">{{uvod.004-p}}</p>
+<p class="intro-sub">{{uvod.016-p}}</p>
 <div class="cta">
-<a class="btn primary" href="#temata">{{uvod.005-a}}</a>
+<a class="btn primary" href="#temata">{{uvod.005-a}}<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <a class="btn orange" href="#pomoc">{{uvod.006-a}}</a>
 </div>
 </div>
-<div class="welcome-img">
-<img alt="{{uvod.007-obrazek}}" height="788" src="obrazky/vitejte.jpg" width="1400"/>
+<dl class="stats">
+<div><dt>{{uvod.098-text}}</dt><dd>{{uvod.099-text}}</dd></div>
+<div><dt>{{uvod.100-text}}</dt><dd>{{uvod.101-text}}</dd></div>
+<div><dt>{{uvod.102-text}}</dt><dd>{{uvod.103-text}}</dd></div>
+</dl>
 </div>
 </div>
 </div>
@@ -76,48 +126,6 @@
 <li class="card lift"><div><strong>{{uvod.011-strong}}</strong><span>{{uvod.012-span}}</span></div></li>
 <li class="card lift"><div><strong>{{uvod.013-strong}}</strong><span>{{uvod.014-span}}</span></div></li>
 </ol>
-</div>
-</div>
-<div class="tiles-band" id="temata">
-<div class="wrap">
-<div class="tiles-head">
-<h2>{{uvod.015-h2}}</h2>
-<p>{{uvod.016-p}}</p>
-</div>
-<div class="tiles">
-<a class="tile" href="#podvody" style="--tc: var(--t1); --tc-ink: var(--t1-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesny-policista.jpg" width="1400"/></span>
-<span class="body"><b>{{uvod.018-b}}</b><span class="desc">{{uvod.090-text}}</span><span class="go">{{uvod.019-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#ukazky" style="--tc: var(--t2); --tc-ink: var(--t2-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/babicka-falesna-banka.jpg" width="1400"/></span>
-<span class="body"><b>{{uvod.021-b}}</b><span class="desc">{{uvod.091-text}}</span><span class="go">{{uvod.022-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#telefon" style="--tc: var(--t3); --tc-ink: var(--t3-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/></span>
-<span class="body"><b>{{uvod.024-b}}</b><span class="desc">{{uvod.092-text}}</span><span class="go">{{uvod.025-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#ai" style="--tc: var(--t4); --tc-ink: var(--t4-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesne-video-krypto.jpg" width="1400"/></span>
-<span class="body"><b>{{uvod.027-b}}</b><span class="desc">{{uvod.093-text}}</span><span class="go">{{uvod.028-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#pripady" style="--tc: var(--t5); --tc-ink: var(--t5-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/></span>
-<span class="body"><b>{{uvod.030-b}}</b><span class="desc">{{uvod.094-text}}</span><span class="go">{{uvod.031-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#dezinformace" style="--tc: var(--t6); --tc-ink: var(--t6-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace.jpg" width="1400"/></span>
-<span class="body"><b>{{uvod.033-b}}</b><span class="desc">{{uvod.095-text}}</span><span class="go">{{uvod.034-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile" href="#kviz" style="--tc: var(--t7); --tc-ink: var(--t7-ink)">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/kurz-pro-seniory.jpg" width="1400"/></span>
-<span class="body"><b>{{uvod.036-b}}</b><span class="desc">{{uvod.096-text}}</span><span class="go">{{uvod.037-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-<a class="tile help" href="#pomoc" style="--tc: #FFFFFF; --tc-ink: #B4560A">
-<span class="pic"><img alt="" height="788" loading="lazy" src="obrazky/volani-do-banky.jpg" width="1400"/></span>
-<span class="body"><b>{{uvod.039-b}}</b><span class="desc">{{uvod.097-text}}</span><span class="go">{{uvod.040-text}}<span class="arrow"><svg viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></span>
-</a>
-</div>
 </div>
 </div>
 <!-- Spodní část úvodu -->
@@ -672,14 +680,31 @@
 </section>
 </main>
 <footer>
-<div class="wrap">
-<div>
+<div class="wrap foot-grid">
+<div class="foot-about">
+<a class="brand foot-brand" href="#uvod"><span aria-hidden="true" class="brand-mark"><svg viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span><span><b>{{horni-lista.001-b}}</b></span></a>
+<h2 class="sr">{{paticka.006-b}}</h2>
 <p>{{paticka.001-p}}</p>
 <p>{{paticka.002-p}}</p>
 </div>
+<div>
+<h2>{{paticka.007-b}}</h2>
+<ul class="foot-links"><li><a href="#podvody">{{paticka.008-a}}</a></li><li><a href="#ukazky">{{paticka.009-a}}</a></li><li><a href="#telefon">{{paticka.010-a}}</a></li><li><a href="#ai">{{paticka.011-a}}</a></li><li><a href="#pripady">{{paticka.012-a}}</a></li><li><a href="#dezinformace">{{paticka.013-a}}</a></li><li><a href="#kviz">{{paticka.014-a}}</a></li></ul>
+</div>
+<div>
+<h2>{{paticka.015-b}}</h2>
+<ul class="foot-help">
+<li><span class="n">158</span><span>{{paticka.016-text}}</span></li>
+<li><span class="n">112</span><span>{{paticka.017-text}}</span></li>
+<li><span class="n">800 200 007</span><span>{{paticka.018-text}}</span></li>
+<li><a class="n" href="https://www.napisnam.cz" rel="noopener" target="_blank">napisnam.cz</a><span>{{paticka.019-text}}</span></li>
+</ul>
+</div>
+</div>
+<div class="wrap foot-bottom">
 <p class="visits" hidden="" id="visits"><span class="vnum" id="visitNum">0</span> <span id="visitText">{{paticka.003-span}}</span></p>
-<p class="ver">{{paticka.004-p}}</p>
 <p>{{paticka.005-p}}</p>
+<p class="ver">{{paticka.004-p}}</p>
 </div>
 </footer>
 </div>
