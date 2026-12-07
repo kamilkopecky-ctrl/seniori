@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.31.1 · 7. 12. 2026
+- Odběr novinek zatím bez potvrzovacího e-mailu (volba odber_potvrzovat v config.php, výchozí vypnuto); po přihlášení se ukáže „Děkujeme, adresu jsme si zapsali.“
+
 ## 1.31.0 · 7. 12. 2026
 - **Prověření e-shopu** na úvodní stránce: po zadání adresy web zjistí, zda je obchod na seznamu rizikových e-shopů České obchodní inspekce (otevřená data ČOI, stahují se automaticky jednou denně – eshopy.php). Když na seznamu není, upozorní, že to ještě neznamená bezpečí, a poradí, co si ověřit.
 - **Administrace je ve složce /admin/** s novým vzhledem a vycentrovaným přihlášením. Při nedostupné databázi ukáže hlášku serveru.

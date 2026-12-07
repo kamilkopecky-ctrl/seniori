@@ -206,7 +206,7 @@
       fetch('odber.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, web: f.web.value }) })
         .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
         .then(function (x) {
-          if (x.ok && x.d.ok) { msg.textContent = x.d.uz ? t('odber-uz') : t('odber-ok'); msg.classList.add('ok'); inp.value = ''; }
+          if (x.ok && x.d.ok) { msg.textContent = x.d.uz ? t('odber-uz') : (x.d.odeslano ? t('odber-ok') : t('odber-zapsano')); msg.classList.add('ok'); inp.value = ''; }
           else { msg.textContent = x.d && x.d.chyba === 'email' ? t('odber-email') : t('odber-chyba'); msg.classList.add('chyba'); }
         })
         .catch(function () { msg.textContent = t('odber-chyba'); msg.classList.add('chyba'); })

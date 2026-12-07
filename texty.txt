@@ -2269,7 +2269,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.31.0 · 7. 12. 2026
+Verze 1.31.1 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -2569,6 +2569,9 @@ Otázky a odpovědi ukládáme bez jména a IP adresy, abychom poradce mohli zle
 
 [skript.odber-ok] ODBĚR – po přihlášení
 Hotovo! Poslali jsme vám e-mail. Odběr potvrďte kliknutím na odkaz v něm. Když ho nenajdete, podívejte se i do složky Hromadné nebo Spam.
+
+[skript.odber-zapsano] ODBĚR – adresa uložena (zatím bez potvrzovacího e-mailu)
+Děkujeme, adresu jsme si zapsali. Novinky vám začneme posílat e-mailem.
 
 [skript.odber-uz] ODBĚR – adresa už je přihlášená
 Tuto adresu už máme. Novinky vám chodí.

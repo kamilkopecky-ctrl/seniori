@@ -61,6 +61,7 @@ if ($byl && $byl['stav'] === 'potvrzeno') json_konec(200, ['ok' => true, 'uz' =>
 $token = $byl ? $byl['token'] : bin2hex(random_bytes(16));
 if (!$byl) { $q = $db->prepare("INSERT INTO `$o` (email, token, prihlaseno) VALUES (?, ?, NOW())"); $q->execute([$email, $token]); }
 
+if (empty($n['odber_potvrzovat'])) json_konec(200, ['ok' => true, 'odeslano' => false, 'bez_potvrzeni' => true]);
 $base = rtrim((string) $n['web_adresa'], '/') . '/odber.php';
 $predmet = '=?UTF-8?B?' . base64_encode('Potvrďte odběr novinek – E-Bezpečí pro seniory') . '?=';
 $telo = "Dobrý den,\n\nněkdo (nejspíš vy) přihlásil tuto e-mailovou adresu k odběru novinek o podvodech z webu E-Bezpečí pro seniory.\n\n"

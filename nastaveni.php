@@ -31,6 +31,7 @@ function ebs_nastaveni() {
         'admin_heslo' => '',
         // Odběr novinek e-mailem (potřebuje databázi výše)
         'odber_zapnuto' => true,
+        'odber_potvrzovat' => false,   // true = posílat potvrzovací e-mail (až bude nastavené odesílání pošty)
         'odber_odesilatel' => 'seniori@e-bezpeci.cz',
         'web_adresa' => 'https://www.e-bezpeci.cz/seniori/',
     ];

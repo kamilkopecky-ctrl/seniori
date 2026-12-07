@@ -1238,7 +1238,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.31.0 · 7. 12. 2026
+Verze 1.31.1 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1324,6 +1324,8 @@ Než to pošlete dál, chvilku počkejte. Pravda neuteče.
 Otázky a odpovědi ukládáme bez jména a IP adresy, abychom poradce mohli zlepšovat. Čísla karet, rodná čísla, telefony a e-maily se před uložením mažou. Přesto sem žádné osobní údaje nepište.
 
 Hotovo! Poslali jsme vám e-mail. Odběr potvrďte kliknutím na odkaz v něm. Když ho nenajdete, podívejte se i do složky Hromadné nebo Spam.
+
+Děkujeme, adresu jsme si zapsali. Novinky vám začneme posílat e-mailem.
 
 Tuto adresu už máme. Novinky vám chodí.
 

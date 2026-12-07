@@ -3951,7 +3951,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.31.0 · 7. 12. 2026",
+  "text": "Verze 1.31.1 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4235,6 +4235,13 @@
   "text": "Hotovo! Poslali jsme vám e-mail. Odběr potvrďte kliknutím na odkaz v něm. Když ho nenajdete, podívejte se i do složky Hromadné nebo Spam.",
   "klice": [
    "skript.odber-ok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Děkujeme, adresu jsme si zapsali. Novinky vám začneme posílat e-mailem.",
+  "klice": [
+   "skript.odber-zapsano"
   ]
  },
  {
