@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.13.0 · 7. 12. 2026
+- **Průvodce děda Prokop:** kreslený dědeček (z Google Disku, složka „avatar dědeček“) provází webem. Na úvodu mává a vítá, u tří kroků varuje, v každé kapitole má bublinu s radou v pózu, která k ní sedí (ukazuje, lekne se, telefonuje, čte knihu, sedí u počítače…). Texty bublin jsou v texty.txt v části „PRŮVODCE DĚDA PROKOP“.
+- Děda je také tváří chatbota (tlačítko „Zeptejte se poradce“ i hlavička okna).
+- Web je na GitHubu (kamilkopecky-ctrl/seniori) a po každé změně se automaticky nahraje přes FTP na server.
+
 ## 1.12.0 · 7. 12. 2026
 - **Mapa podvodů** (kapitola Novinky, odkaz i z úvodu): mapa krajů ČR s body, kde policie řešila podvody. Po klepnutí na bod se vedle mapy ukáže, kdy a co se stalo, rada policie a odkaz na původní zprávu. Kraje s případy jsou zvýrazněné. Body se berou z pole "mista" v novinky.json; týdenní plánovaná úloha je doplňuje sama. Hranice krajů: ČÚZK (INSPIRE), zjednodušeno.
 - **Slovníček pojmů** (nová kapitola, odkaz v horním pruhu a v patičce): 28 výrazů od „Ahoj mami“ přes CEO scam, deepfake, phishing a romance scam po vishing, s vyhledáváním.

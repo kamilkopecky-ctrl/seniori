@@ -2061,6 +2061,51 @@ Podvod po telefonu. Volající se vydává za bankéře, policistu nebo úředn�
 
 
 ======================================================================
+PRŮVODCE DĚDA PROKOP (bubliny s radou)
+# Jméno průvodce lze změnit, stačí ho přepsat ve všech bublinách.
+======================================================================
+
+[pruvodce.001-text] POPIS PRO NEVIDOMÉ (na stránce není vidět)
+Děda Prokop radí:
+
+[pruvodce.002-p] BUBLINA – uvod
+Dobrý den, já jsem děda Prokop. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.
+
+[pruvodce.003-p] BUBLINA – kroky
+Tyhle tři kroky si zapamatujte. Fungují skoro na každý podvod, ať přijde po telefonu, v SMS nebo e-mailem.
+
+[pruvodce.004-p] BUBLINA – podvody
+Podívejte se, jaké triky podvodníci používají. Klepněte na kartu a ukáže se vám, na co si dát pozor.
+
+[pruvodce.005-p] BUBLINA – ukazky
+Tyhle zprávy vypadají skoro jako pravé! Zkuste nejdřív sami najít, co na nich nesedí, a pak si zapněte nápovědu.
+
+[pruvodce.006-p] BUBLINA – telefon
+Když vám někdo volá a chce peníze, nespěchejte. Klidně zavěste a zavolejte zpátky na číslo, které znáte.
+
+[pruvodce.007-p] BUBLINA – ai
+Umělá inteligence dnes umí napodobit hlas i obličej. Proto si všechno raději ověřte jinou cestou.
+
+[pruvodce.008-p] BUBLINA – pripady
+Tohle se opravdu stalo lidem jako my. Není to ostuda, podvodníci umějí být velmi přesvědčiví.
+
+[pruvodce.009-p] BUBLINA – dezinformace
+Než něco přepošlete dál, zkuste si to ověřit. Pravdivá zpráva počká, poplašná vás chce hlavně vyděsit.
+
+[pruvodce.010-p] BUBLINA – kviz
+Zkusíte si to? Kvíz je jen pro vás, nikdo vás nehodnotí. Já jsem napoprvé taky pár otázek spletl.
+
+[pruvodce.011-p] BUBLINA – novinky
+Podvodníci své triky pořád mění. Sem se proto vyplatí jednou za čas zajít a podívat se, co je nového.
+
+[pruvodce.012-p] BUBLINA – slovnicek
+Nerozumíte nějakému slovu? Napište ho do políčka a já vám ho vysvětlím po lidsku.
+
+[pruvodce.013-p] BUBLINA – pomoc
+Hlavně se neobviňujte, stát se to může každému. Teď je důležité jednat rychle. Postupujte krok za krokem.
+
+
+======================================================================
 PORADCE E-BEZPEČÍ (CHATBOT)
 ======================================================================
 
@@ -2118,7 +2163,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.12.0 · 7. 12. 2026
+Verze 1.13.0 · 7. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.

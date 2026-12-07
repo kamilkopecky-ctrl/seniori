@@ -3317,6 +3317,90 @@
  },
  {
   "druh": "text",
+  "text": "Dobrý den, já jsem děda Prokop. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.",
+  "klice": [
+   "pruvodce.002-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tyhle tři kroky si zapamatujte. Fungují skoro na každý podvod, ať přijde po telefonu, v SMS nebo e-mailem.",
+  "klice": [
+   "pruvodce.003-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podívejte se, jaké triky podvodníci používají. Klepněte na kartu a ukáže se vám, na co si dát pozor.",
+  "klice": [
+   "pruvodce.004-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tyhle zprávy vypadají skoro jako pravé! Zkuste nejdřív sami najít, co na nich nesedí, a pak si zapněte nápovědu.",
+  "klice": [
+   "pruvodce.005-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Když vám někdo volá a chce peníze, nespěchejte. Klidně zavěste a zavolejte zpátky na číslo, které znáte.",
+  "klice": [
+   "pruvodce.006-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Umělá inteligence dnes umí napodobit hlas i obličej. Proto si všechno raději ověřte jinou cestou.",
+  "klice": [
+   "pruvodce.007-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tohle se opravdu stalo lidem jako my. Není to ostuda, podvodníci umějí být velmi přesvědčiví.",
+  "klice": [
+   "pruvodce.008-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Než něco přepošlete dál, zkuste si to ověřit. Pravdivá zpráva počká, poplašná vás chce hlavně vyděsit.",
+  "klice": [
+   "pruvodce.009-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zkusíte si to? Kvíz je jen pro vás, nikdo vás nehodnotí. Já jsem napoprvé taky pár otázek spletl.",
+  "klice": [
+   "pruvodce.010-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvodníci své triky pořád mění. Sem se proto vyplatí jednou za čas zajít a podívat se, co je nového.",
+  "klice": [
+   "pruvodce.011-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nerozumíte nějakému slovu? Napište ho do políčka a já vám ho vysvětlím po lidsku.",
+  "klice": [
+   "pruvodce.012-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hlavně se neobviňujte, stát se to může každému. Teď je důležité jednat rychle. Postupujte krok za krokem.",
+  "klice": [
+   "pruvodce.013-p"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Zeptejte se poradce",
   "klice": [
    "chat.001-span"
@@ -3681,7 +3765,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.12.0 · 7. 12. 2026",
+  "text": "Verze 1.13.0 · 7. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -4242,6 +4326,13 @@
   "text": "Hledat ve slovníčku",
   "klice": [
    "slovnicek.006-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Děda Prokop radí:",
+  "klice": [
+   "pruvodce.001-text"
   ]
  },
  {

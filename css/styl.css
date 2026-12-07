@@ -1300,3 +1300,26 @@ a.u-badge:hover { background: rgba(255,255,255,.25); }
 .audio-card p { margin: 4px 0 12px; color: var(--muted); }
 .audio-card audio { width: 100%; }
 @media (max-width: 560px) { .audio-card { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- 1.13.0 · Průvodce děda Prokop ---------- */
+.guide { display: flex; align-items: flex-end; gap: 6px; max-width: 760px; margin: 0 auto 28px; text-align: left; }
+.guide-img { width: 132px; height: auto; flex: none; filter: drop-shadow(0 10px 14px rgba(13,43,82,.18)); }
+.guide-bubble { position: relative; margin: 0 0 40px 18px; background: var(--surface); border: 2px solid var(--c2); border-radius: 24px; padding: 18px 22px; font-size: 1.08rem; line-height: 1.55; font-weight: 500; box-shadow: var(--shadow); }
+.guide-bubble::before { content: ""; position: absolute; left: -14px; bottom: 26px; width: 24px; height: 24px; background: var(--surface); border-left: 2px solid var(--c2); border-bottom: 2px solid var(--c2); transform: rotate(45deg); border-radius: 0 0 0 6px; }
+.guide-img { animation: guideIn .6s ease-out both; }
+@keyframes guideIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.guide-home { max-width: 1100px; margin-bottom: 36px; }
+.guide-home .guide-img { width: 150px; }
+.guide-sm { margin-bottom: 8px; }
+.guide-sm .guide-img { width: 110px; }
+@media (max-width: 600px) {
+  .guide-img { width: 96px; }
+  .guide-home .guide-img { width: 110px; }
+  .guide-bubble { font-size: 1rem; padding: 14px 16px; margin-bottom: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .guide-img { animation: none; } }
+/* Avatar chatbota */
+.chat-ava { background: #FFFFFF; overflow: hidden; }
+.chat-ava img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 6%; transform: scale(1.9); transform-origin: 50% 10%; }
+.chat-fab .fab-ava { width: 38px; height: 38px; border-radius: 50%; background: #FFFFFF; overflow: hidden; margin: -6px 0 -6px -8px; flex: none; }
+.chat-fab .fab-ava img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 6%; transform: scale(1.9); transform-origin: 50% 10%; }

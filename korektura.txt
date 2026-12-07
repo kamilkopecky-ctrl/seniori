@@ -1041,6 +1041,30 @@ Vishing (podvodný telefonát)
 
 Podvod po telefonu. Volající se vydává za bankéře, policistu nebo úředníka a tlačí vás k rychlé akci.
 
+Dobrý den, já jsem děda Prokop. Provedu vás webem. Nebojte se nic rozkliknout, nic tu nemůžete pokazit.
+
+Tyhle tři kroky si zapamatujte. Fungují skoro na každý podvod, ať přijde po telefonu, v SMS nebo e-mailem.
+
+Podívejte se, jaké triky podvodníci používají. Klepněte na kartu a ukáže se vám, na co si dát pozor.
+
+Tyhle zprávy vypadají skoro jako pravé! Zkuste nejdřív sami najít, co na nich nesedí, a pak si zapněte nápovědu.
+
+Když vám někdo volá a chce peníze, nespěchejte. Klidně zavěste a zavolejte zpátky na číslo, které znáte.
+
+Umělá inteligence dnes umí napodobit hlas i obličej. Proto si všechno raději ověřte jinou cestou.
+
+Tohle se opravdu stalo lidem jako my. Není to ostuda, podvodníci umějí být velmi přesvědčiví.
+
+Než něco přepošlete dál, zkuste si to ověřit. Pravdivá zpráva počká, poplašná vás chce hlavně vyděsit.
+
+Zkusíte si to? Kvíz je jen pro vás, nikdo vás nehodnotí. Já jsem napoprvé taky pár otázek spletl.
+
+Podvodníci své triky pořád mění. Sem se proto vyplatí jednou za čas zajít a podívat se, co je nového.
+
+Nerozumíte nějakému slovu? Napište ho do políčka a já vám ho vysvětlím po lidsku.
+
+Hlavně se neobviňujte, stát se to může každému. Teď je důležité jednat rychle. Postupujte krok za krokem.
+
 Zeptejte se poradce
 
 Poradce E-Bezpečí
@@ -1159,7 +1183,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.12.0 · 7. 12. 2026
+Verze 1.13.0 · 7. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -1327,6 +1351,8 @@ Případ podvodu:
 Lektorka ukazuje seniorům v kurzu, jak se používá telefon
 
 Hledat ve slovníčku
+
+Děda Prokop radí:
 
 Zavřít poradce
 
