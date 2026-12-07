@@ -18,7 +18,7 @@ function stranka($nadpis, $text, $web) {
     exit;
 }
 
-if (isset($_GET['stav'])) json_konec(200, ['zapnuto' => (bool) ($zapnuto && ebs_db())]);
+if (isset($_GET['stav'])) { $ok = $zapnuto && ebs_db(); json_konec(200, ['zapnuto' => (bool) $ok, 'db' => $ok ? 'ok' : (empty($n['odber_zapnuto']) ? 'odber-vypnuty' : ($GLOBALS['ebs_db_chyba'][0] ?? 'nenastaveno'))]); }
 
 // Potvrzení a odhlášení přes odkaz z e-mailu
 if (isset($_GET['potvrdit']) || isset($_GET['odhlasit'])) {

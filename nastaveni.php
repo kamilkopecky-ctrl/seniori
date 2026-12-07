@@ -47,7 +47,8 @@ function ebs_db() {
     static $db = false;
     if ($db !== false) return $db;
     $n = ebs_nastaveni(); $db = null;
-    if (!$n['db_jmeno'] || !class_exists('PDO')) return $db;
+    if (!$n['db_jmeno']) { $GLOBALS['ebs_db_chyba'] = ['nenastaveno', 'V config.php chybí db_jmeno.']; return $db; }
+    if (!class_exists('PDO') || !in_array('mysql', PDO::getAvailableDrivers(), true)) { $GLOBALS['ebs_db_chyba'] = ['pdo', 'Na serveru chybí PHP rozšíření pdo_mysql.']; return $db; }
     try {
         $db = new PDO('mysql:host=' . $n['db_host'] . ';dbname=' . $n['db_jmeno'] . ';charset=utf8mb4', $n['db_uzivatel'], $n['db_heslo'],
             [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_TIMEOUT => 3]);
@@ -69,7 +70,11 @@ function ebs_db() {
             prihlaseno DATETIME NOT NULL,
             potvrzeno DATETIME NULL
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
-    } catch (Throwable $e) { error_log('E-Bezpečí: databáze nejde: ' . $e->getMessage()); $db = null; }
+    } catch (Throwable $e) {
+        error_log('E-Bezpečí: databáze nejde: ' . $e->getMessage()); $db = null;
+        $kod = ($e instanceof PDOException && isset($e->errorInfo[1])) ? $e->errorInfo[1] : (preg_match('/\[(\d{4})\]/', $e->getMessage(), $m) ? $m[1] : $e->getCode());
+        $GLOBALS['ebs_db_chyba'] = ['chyba-' . $kod, $e->getMessage()];
+    }
     return $db;
 }
 function ebs_tabulka($co = 'chat') { $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']); return $p . ($co === 'odber' ? 'odber' : 'chat_zpravy'); }

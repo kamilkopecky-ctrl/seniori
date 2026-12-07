@@ -30,7 +30,7 @@ h1{font-size:1.4rem}.box{background:#fff;border:1px solid #dde5f0;border-radius:
 <?php exit('</body></html>'); endif; ?>
 <?php
 $db = ebs_db();
-if (!$db) { echo '<div class="box">Databáze není dostupná. Zkontrolujte v config.php volby db_host, db_jmeno, db_uzivatel a db_heslo.</div></body></html>'; exit; }
+if (!$db) { echo '<div class="box">Databáze není dostupná. Zkontrolujte v config.php volby db_host, db_jmeno, db_uzivatel a db_heslo.<br><small>Hláška serveru: ' . $h($GLOBALS['ebs_db_chyba'][1] ?? '') . '</small></div></body></html>'; exit; }
 $co = ($_GET['co'] ?? '') === 'odber' ? 'odber' : 'chat';
 $o = ebs_tabulka('odber');
 if ($co === 'odber' && isset($_GET['export'])) {
