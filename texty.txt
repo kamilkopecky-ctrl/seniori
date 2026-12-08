@@ -96,7 +96,7 @@ Ukázky podvodů
 Podvodný telefonát
 
 [horni-lista.017-a] ODKAZ
-Falešná videa a hlasy
+Podvody s umělou inteligencí
 
 [horni-lista.018-a] ODKAZ
 Skutečné případy
@@ -337,7 +337,7 @@ Celý rozhovor
 --- Dlaždice 4 ---
 
 [uvod.027-b] NÁZEV DLAŽDICE
-Umělá inteligence
+Podvody s umělou inteligencí
 
 [uvod.093-text] TEXT
 Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.
@@ -1287,7 +1287,7 @@ KAPITOLA 4: UMĚLÁ INTELIGENCE
 Zpět na úvod
 
 [ai.002-span] ŠTÍTEK
-Falešná videa a hlasy (umělá inteligence)
+Podvody s umělou inteligencí
 
 [ai.003-h1] NADPIS KAPITOLY
 Umělá inteligence může napodobit tvář i hlas

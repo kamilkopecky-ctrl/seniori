@@ -104,8 +104,8 @@ Přečtěte si rozhovor a všimněte si, jak podvodník vytváří tlak.
 
 Celý rozhovor
 
-Umělá inteligence
------------------
+Podvody s umělou inteligencí
+----------------------------
 
 Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.
 
@@ -606,7 +606,7 @@ Víte, že umělá inteligence umí napodobit i obraz?
 
 Pokračujte umělou inteligencí
 
-Falešná videa a hlasy (umělá inteligence)
+Podvody s umělou inteligencí
 
 
 Umělá inteligence může napodobit tvář i hlas

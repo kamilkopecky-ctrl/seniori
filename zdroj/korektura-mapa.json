@@ -332,7 +332,7 @@
  },
  {
   "druh": "n2",
-  "text": "Umělá inteligence",
+  "text": "Podvody s umělou inteligencí",
   "klice": [
    "uvod.027-b"
   ]
@@ -348,8 +348,7 @@
   "druh": "text",
   "text": "Falešná videa a hlasy",
   "klice": [
-   "uvod.028-text",
-   "horni-lista.017-a"
+   "uvod.028-text"
   ]
  },
  {
@@ -1959,9 +1958,10 @@
  },
  {
   "druh": "text",
-  "text": "Falešná videa a hlasy (umělá inteligence)",
+  "text": "Podvody s umělou inteligencí",
   "klice": [
-   "ai.002-span"
+   "ai.002-span",
+   "horni-lista.017-a"
   ]
  },
  {
