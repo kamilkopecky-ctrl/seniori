@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.35.3 · 8. 12. 2026
+- Ikona webu (v záložce prohlížeče, na ploše telefonu a v aplikaci) je hlava dědy Ládi na modrém podkladu.
+
 ## 1.35.2 · 8. 12. 2026
 - Část „Kritické čtení informací“ se jmenuje konkrétněji **Dezinformace a hoaxy** (menu, úvodní stránka, štítky stránek).
 
