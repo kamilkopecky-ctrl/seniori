@@ -1876,3 +1876,20 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .vzkaz textarea:focus, .vzkaz input[type=email]:focus { outline: 3px solid #2F6FDB55; border-color: #2F6FDB; }
 .vzkaz .vzkaz-pozn { font-size: .9rem; color: var(--muted); margin: 4px 0; }
 .vzkaz button { justify-self: start; }
+/* Chat: vzkaz redakci */
+.chat-vz { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.08); color: #FFFFFF; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; flex: none; }
+.chat-vz:hover, .chat-vz[aria-pressed="true"] { background: rgba(255,255,255,.2); }
+.chat-vz svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 420px) { .chat-vz span { display: none; } .chat-vz { width: 40px; padding: 0; justify-content: center; } }
+.chat-vzform { display: grid; gap: 6px; padding: 12px 14px 4px; border-top: 1px solid var(--line); background: var(--surface); }
+.chat-vzform[hidden], .chat-form[hidden] { display: none; }
+.chat-vzform label { font-weight: 700; font-size: .9rem; }
+.chat-vzform textarea, .chat-vzform input[type=email] { font: inherit; font-size: 1rem; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--ink); width: 100%; box-sizing: border-box; resize: vertical; }
+.chat-vzform textarea:focus, .chat-vzform input[type=email]:focus { outline: 3px solid #2F6FDB55; border-color: #2F6FDB; }
+.chat-vz-pozn { margin: 2px 0; font-size: .8rem; color: var(--muted); }
+.chat-vz-akce { display: flex; gap: 8px; flex-wrap: wrap; }
+.chat-vz-akce .btn { padding: 10px 16px; font-size: .95rem; }
+.msg.bot.vz { border-color: #9BC2F2; background: #EEF5FF; }
+:root[data-theme="dark"] .msg.bot.vz { background: #16294A; border-color: #2E4F85; }
+.chat.vz-on .chat-note { display: none; }
+.chat-vzform { padding-bottom: 12px; }

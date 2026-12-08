@@ -4756,6 +4756,55 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Napsat nám",
+  "klice": [
+   "chat.015-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Rád to vyřídím. Napište dotaz nebo připomínku k webu a já ji předám **lidem z redakce E-Bezpečí**. Když připíšete e-mail, ozvou se vám. Tady už nepíšete s umělou inteligencí – zprávu si přečte člověk.",
+  "klice": [
+   "chat.016-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Váš dotaz nebo připomínka",
+  "klice": [
+   "chat.017-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Váš e-mail (nepovinné, pokud chcete odpověď)",
+  "klice": [
+   "chat.018-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Odeslat redakci",
+  "klice": [
+   "chat.019-tlacitko"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zpět k rozhovoru",
+  "klice": [
+   "chat.020-tlacitko"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nepište sem hesla, čísla karet ani rodná čísla. Když vás někdo právě podvádí, volejte policii 158.",
+  "klice": [
+   "chat.021-text"
+  ]
+ },
+ {
   "druh": "n2",
   "text": "Proč lidé šíří dezinformace?",
   "klice": [
@@ -6147,7 +6196,7 @@
  },
  {
   "druh": "text",
-  "text": "Hilsneriáda: pověra o „rituální vraždě“",
+  "text": "Vražda Anežky Hrůzové a pověra o „rituální vraždě“ (hilsneriáda)",
   "klice": [
    "historie.086-text"
   ]
@@ -7883,6 +7932,13 @@
   "text": "Poslali jste už hodně zpráv. Zkuste to prosím za hodinu.",
   "klice": [
    "skript.vzkaz-limit"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Děkuji, vzkaz jsem předal redakci. Jestli jste připsali e-mail, odpoví vám tam. Můžeme si zatím dál povídat.",
+  "klice": [
+   "skript.vzkaz-chat-ok"
   ]
  },
  {

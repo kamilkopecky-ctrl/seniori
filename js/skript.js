@@ -847,6 +847,36 @@
     form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
     input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input.value); } });
     if (sugg) sugg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { send(b.textContent); }); });
+
+    // Vzkaz redakci přímo z chatu (posílá se do vzkaz.php, čte ho člověk)
+    var vzBtn = document.getElementById('chatVzBtn'), vz = document.getElementById('chatVz'), uvod = document.getElementById('chatVzUvod');
+    if (vzBtn && vz) {
+      var vzMsg = null;
+      var rezim = function (on) {
+        vz.hidden = !on; form.hidden = on; panel.classList.toggle('vz-on', on); vzBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (on) { if (sugg) { sugg.remove(); sugg = null; } if (uvod) add('bot vz', uvod.innerHTML); setTimeout(function () { vz.zprava.focus(); }, 50); }
+        else input.focus();
+      };
+      vzBtn.addEventListener('click', function () { rezim(vz.hidden); });
+      vz.querySelector('.chat-vz-zpet').addEventListener('click', function () { rezim(false); });
+      vz.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var txt = vz.zprava.value.trim(), email = vz.email.value.trim(), b = vz.querySelector('button[type=submit]');
+        var chyba = function (k) { if (vzMsg) vzMsg.remove(); vzMsg = add('bot err', '<p>' + esc(t(k)) + '</p>'); };
+        if (txt.length < 5) { chyba('vzkaz-kratky'); vz.zprava.focus(); return; }
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { chyba('odber-email'); vz.email.focus(); return; }
+        if (location.protocol === 'file:') { chyba('vzkaz-chyba'); return; }
+        b.disabled = true;
+        fetch('vzkaz.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ zprava: txt, email: email, web: vz.web.value, stranka: 'chat' + (location.hash ? '-' + location.hash.slice(1) : '') }) })
+          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+          .then(function (x) {
+            if (x.ok && x.d.ok) { if (vzMsg) vzMsg.remove(); vzMsg = null; add('me', '<p>' + esc(txt) + '</p>'); add('bot', '<p>' + esc(t('vzkaz-chat-ok')) + '</p>'); vz.reset(); rezim(false); }
+            else chyba(x.d && x.d.chyba === 'limit' ? 'vzkaz-limit' : x.d && x.d.chyba === 'email' ? 'odber-email' : 'vzkaz-chyba');
+          })
+          .catch(function () { chyba('vzkaz-chyba'); })
+          .then(function () { b.disabled = false; });
+      });
+    }
   })();
 
   /* ---------- Slovníček: filtrování ---------- */

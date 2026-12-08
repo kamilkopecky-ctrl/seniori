@@ -1448,6 +1448,20 @@ Nepište sem čísla karet, PIN, hesla, kódy z SMS ani rodné číslo. Poradce 
 
 **Píšete si s umělou inteligencí, ne se živým člověkem.** Děda Láďa (AI) je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).
 
+Napsat nám
+
+Rád to vyřídím. Napište dotaz nebo připomínku k webu a já ji předám **lidem z redakce E-Bezpečí**. Když připíšete e-mail, ozvou se vám. Tady už nepíšete s umělou inteligencí – zprávu si přečte člověk.
+
+Váš dotaz nebo připomínka
+
+Váš e-mail (nepovinné, pokud chcete odpověď)
+
+Odeslat redakci
+
+Zpět k rozhovoru
+
+Nepište sem hesla, čísla karet ani rodná čísla. Když vás někdo právě podvádí, volejte policii 158.
+
 Proč lidé šíří dezinformace?
 ----------------------------
 
@@ -1849,7 +1863,7 @@ Mandelinka se do Evropy dostala už v 19. století a postupně se šířila z Fr
 
 1899
 
-Hilsneriáda: pověra o „rituální vraždě“
+Vražda Anežky Hrůzové a pověra o „rituální vraždě“ (hilsneriáda)
 
 U Polné na Vysočině byla v březnu 1899 zavražděna švadlena Anežka Hrůzová. Brzy se rozšířila pověra, že ji zabili Židé, protože prý potřebují křesťanskou krev do velikonočních macesů. Noviny tu fámu horlivě šířily a z vraždy obvinily mladého židovského tuláka Leopolda Hilsnera.
 
@@ -2371,6 +2385,8 @@ Napište prosím aspoň pár slov.
 Zprávu se nepodařilo odeslat. Zkuste to prosím později.
 
 Poslali jste už hodně zpráv. Zkuste to prosím za hodinu.
+
+Děkuji, vzkaz jsem předal redakci. Jestli jste připsali e-mail, odpoví vám tam. Můžeme si zatím dál povídat.
 
 
 POPISY OBRÁZKŮ A TEXTY PRO NEVIDOMÉ (NA STRÁNCE NEJSOU VIDĚT)

@@ -1206,11 +1206,13 @@
 <div class="chat-top">
 <span aria-hidden="true" class="chat-ava"><img alt="" src="obrazky/dedecek/pratelsky.png"/></span>
 <span class="chat-ttl"><b id="chatTitle">{{chat.002-b}}</b><small>{{chat.003-small}}</small></span>
+<button class="chat-vz" id="chatVzBtn" type="button" aria-pressed="false" title="{{chat.015-span}}"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 7l9 6 9-6"></path></svg><span>{{chat.015-span}}</span></button>
 <button class="chat-x" id="chatClose" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg><span class="sr">{{chat.004-span}}</span></button>
 </div>
 <div aria-live="polite" class="chat-log" id="chatLog">
 <p class="chat-ai" role="note"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="3" width="16" x="4" y="8"></rect><path d="M12 8V4M9 13h.01M15 13h.01M9 17h6"></path></svg><span>{{chat.014-text}}</span></p>
 <div class="msg bot"><p>{{chat.005-text}}</p></div>
+<template id="chatVzUvod"><p>{{chat.016-text}}</p></template>
 <div class="chat-sugg" id="chatSugg"><span>{{chat.006-text}}</span>
 <button type="button">{{chat.007-a}}</button>
 <button type="button">{{chat.008-a}}</button>
@@ -1222,6 +1224,7 @@
 <textarea id="chatInput" maxlength="1500" placeholder="{{chat.011-text}}" rows="2"></textarea>
 <button class="chat-send" type="submit"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12l16-8-6 16-2-7z"></path></svg><span class="sr">{{chat.012-span}}</span></button>
 </form>
+<form class="chat-vzform" hidden id="chatVz" novalidate><label for="chatVzText">{{chat.017-popis}}</label><textarea id="chatVzText" maxlength="3000" name="zprava" rows="2"></textarea><label for="chatVzEmail">{{chat.018-popis}}</label><input autocomplete="email" id="chatVzEmail" inputmode="email" maxlength="190" name="email" type="email"/><input aria-hidden="true" autocomplete="off" class="odber-past" name="web" tabindex="-1" type="text"/><p class="chat-vz-pozn">{{chat.021-text}}</p><div class="chat-vz-akce"><button class="btn primary" type="submit">{{chat.019-tlacitko}}</button><button class="btn chat-vz-zpet" type="button">{{chat.020-tlacitko}}</button></div></form>
 <p class="chat-note">{{chat.013-text}}</p>
 </div>
 </div>
