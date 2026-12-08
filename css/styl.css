@@ -1896,3 +1896,13 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .hist-foto { margin: 0 0 14px; max-width: 560px; }
 .hist-foto img { width: 100%; height: auto; border-radius: 14px; display: block; filter: grayscale(.15); }
 .hist-foto figcaption { font-size: .88rem; color: var(--muted); margin-top: 6px; }
+
+/* Děda připevněný vlevo dole na všech stránkách kromě úvodu (každá stránka má svého) */
+body:not([data-view="podvody"]) #deda-podvody { display: none; }
+body:not([data-view="ai"]) #deda-ai { display: none; }
+body:not([data-view="pripady"]) #deda-pripady { display: none; }
+body:not([data-view="kviz"]) #deda-kviz { display: none; }
+body:not([data-view="novinky"]) #deda-novinky { display: none; }
+body:not([data-view="slovnicek"]) #deda-slovnicek { display: none; }
+body:not([data-view="pomoc"]) #deda-pomoc { display: none; }
+.hist-foto-uzka { max-width: 340px; }

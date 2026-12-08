@@ -3453,6 +3453,12 @@ Napoleon měřil zhruba 168 centimetrů. Průměrný Francouz té doby měřil k
 [historie.024-div] HISTORIE – POUČENÍ
 **Poučení:** opakovaný obrázek se nám vryje do paměti, i když je nepravdivý. Propaganda nemusí lhát slovy – stačí karikatura.
 
+[historie.092-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Dobová karikatura: obrovitý britský král si dalekohledem prohlíží drobného Napoleona na své dlani
+
+[historie.093-popisek] POPISEK POD OBRÁZKEM
+Britská karikatura Jamese Gillraye „Král Brobdingnagu a Gulliver“ z roku 1803. Britský král si tu prohlíží maličkého Napoleona jako hmyz – takové obrázky pomohly vytvořit mýtus o „malém Bonapartovi“.
+
 [historie.025-rok] HISTORIE – ROK
 asi 1903
 

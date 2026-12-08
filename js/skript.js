@@ -969,6 +969,7 @@
   var dedaU = document.getElementById('dedaUkazky');
   var dedaFix = function (html, hlas, mluv) { dedaNastav(dedaU, html, hlas, mluv); };
   dedaPripevni(dedaU);
+  document.querySelectorAll('.guide-fix[data-pohled]').forEach(dedaPripevni);
   window.dedaTelefon = document.getElementById('dedaTelefon');
   dedaPripevni(window.dedaTelefon);
   window.dedaNastav = dedaNastav;
