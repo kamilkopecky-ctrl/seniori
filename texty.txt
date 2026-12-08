@@ -4865,6 +4865,9 @@ To se povedlo! Pár zpráv vás potrápilo, ale máte dobrý čich na nesmysly.
 [skript.hoax-deda-konec-slabsi] DĚDA LÁĎA (kvíz hoaxů, víc chyb)
 Nic si z toho nedělejte. Hoaxy jsou mazané. Přečtěte si, jak je poznat, a zkuste to znovu.
 
+[skript.deda-krit-emoce] DĚDA LÁĎA (stránka Jak ověřit zprávu)
+Pozor na zprávy, které ve vás vyvolají silné emoce, třeba strach, vztek nebo lítost. Právě ty lidé sdílejí nejrychleji a často jednají bez rozmyslu. Když vás zpráva rozruší, nadechněte se a nejdřív si ji ověřte. Pravdivá zpráva bude platit i za pět minut.
+
 [skript.deda-krit-hoaxy] DĚDA LÁĎA (stránka Hoaxy)
 Spousta zpráv na internetu jsou jen fámy. Někdo si je vymyslí a lidi je šíří dál, aniž by si je ověřili. To je jak „jedna paní povídala“.
 

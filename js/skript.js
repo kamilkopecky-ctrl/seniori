@@ -947,6 +947,28 @@
     }).catch(function () {});
   })();
 
+  /* ---------- Děda Láďa občas mrkne (jen u obrázků, které mají verzi se zavřenýma očima) ---------- */
+  (function () {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var MRK = ['dezinformace', 'hoaxy', 'mava', 'penize2', 'rozcileny', 'sedi-varuje', 'telefon', 'ukazuje-vpravo', 'vydeseny', 'stoji'];
+    var nacteno = {};
+    var mrkni = function () {
+      var imgs = document.querySelectorAll('img[src*="obrazky/dedecek/"]');
+      imgs.forEach(function (im) {
+        if (!im.offsetParent || im.dataset.mrka) return;
+        var m = /obrazky\/dedecek\/([a-z0-9-]+)\.png/.exec(im.getAttribute('src') || '');
+        if (!m || MRK.indexOf(m[1]) < 0) return;
+        var orig = im.getAttribute('src'), zav = 'obrazky/dedecek/' + m[1] + '-mrk.png';
+        if (!nacteno[zav]) { var p = new Image(); p.src = zav; nacteno[zav] = p; return; }
+        if (!nacteno[zav].complete) return;
+        im.dataset.mrka = '1'; im.setAttribute('src', zav);
+        setTimeout(function () { if (im.getAttribute('src') === zav) im.setAttribute('src', orig); delete im.dataset.mrka; }, 150);
+      });
+      setTimeout(mrkni, 3500 + Math.random() * 4000);
+    };
+    setTimeout(mrkni, 2500);
+  })();
+
   /* ---------- Simulace podvodných telefonátů (vishing): záložky a přehrávače s křivkou ---------- */
   (function () {
     var sec = document.getElementById('vishing'); if (!sec || !window.fetch) return;
@@ -1036,7 +1058,7 @@
   window.dedaKrit = document.getElementById('dedaKrit');
   dedaPripevni(window.dedaKrit);
   var dkPuvodni = window.dedaKrit ? window.dedaKrit.querySelector('.guide-bubble').innerHTML.replace(/<span class="sr">.*?<\/span>/, '') : '';
-  var DK = { dezinformace: [null, 'bublina-009', 'dezinformace'], hoaxy: ['krit-hoaxy', 'krit-hoaxy', 'hoaxy'], konspirace: ['krit-konspirace', 'krit-konspirace', 'nastvany-pocitac'], valka: ['krit-valka', 'krit-valka', 'rozcileny'], 'ze-siti': ['krit-ze-siti', 'krit-ze-siti', 'dezinformace'], historie: ['krit-historie', 'krit-historie', 'kniha'], politici: ['krit-politici', 'krit-politici', 'dezinformace'] };
+  var DK = { dezinformace: ['krit-emoce', 'krit-emoce', 'dezinformace'], hoaxy: ['krit-hoaxy', 'krit-hoaxy', 'hoaxy'], konspirace: ['krit-konspirace', 'krit-konspirace', 'nastvany-pocitac'], valka: ['krit-valka', 'krit-valka', 'rozcileny'], 'ze-siti': ['krit-ze-siti', 'krit-ze-siti', 'dezinformace'], historie: ['krit-historie', 'krit-historie', 'kniha'], politici: ['krit-politici', 'krit-politici', 'dezinformace'] };
   var dkSlysel = {};
   window.dedaKritView = function (id) {
     var d = DK[id], el = window.dedaKrit;
