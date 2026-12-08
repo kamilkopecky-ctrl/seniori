@@ -475,14 +475,14 @@
  },
  {
   "druh": "text",
-  "text": "„Na displeji svítilo číslo banky, tak to byla banka.“",
+  "text": "„Na displeji telefonu svítilo číslo mé banky, tak to byla banka.“",
   "klice": [
    "uvod.047-p"
   ]
  },
  {
   "druh": "text",
-  "text": "Číslo na displeji se dá podvrhnout. Do banky vždy zavolejte sami.",
+  "text": "Podvodníci umí nastavit, aby se vám v telefonu ukázalo skutečné číslo banky. Proto hovor ukončete a do banky zavolejte sami.",
   "klice": [
    "uvod.048-p"
   ]
@@ -503,7 +503,7 @@
  },
  {
   "druh": "text",
-  "text": "„Ve videu to doporučoval sám prezident.“",
+  "text": "„Ve videu to doporučoval sám pan prezident.“",
   "klice": [
    "uvod.053-p"
   ]

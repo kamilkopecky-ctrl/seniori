@@ -414,10 +414,10 @@ Podvodníci napálí i mladé a vzdělané lidi. Pomáhá jen opatrnost, ne věk
 Omyl
 
 [uvod.047-p] CITACE OMYLU
-„Na displeji svítilo číslo banky, tak to byla banka.“
+„Na displeji telefonu svítilo číslo mé banky, tak to byla banka.“
 
 [uvod.048-p] TEXT
-Číslo na displeji se dá podvrhnout. Do banky vždy zavolejte sami.
+Podvodníci umí nastavit, aby se vám v telefonu ukázalo skutečné číslo banky. Proto hovor ukončete a do banky zavolejte sami.
 
 --- Omyl 3 ---
 
@@ -436,7 +436,7 @@ Umělá inteligence umí napodobit hlas z několika vteřin nahrávky.
 Omyl
 
 [uvod.053-p] CITACE OMYLU
-„Ve videu to doporučoval sám prezident.“
+„Ve videu to doporučoval sám pan prezident.“
 
 [uvod.054-p] TEXT
 Video mohla vytvořit umělá inteligence. Politici neradí, kam investovat.
