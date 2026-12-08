@@ -171,6 +171,7 @@
   "klice": [
    "uvod.133-b",
    "kriticke.104-text",
+   "zdroje.051-h2",
    "horni-lista.042-a"
   ]
  },
@@ -246,6 +247,7 @@
   "text": "Historie dezinformací",
   "klice": [
    "uvod.143-b",
+   "zdroje.075-h2",
    "historie.064-menu",
    "historie.065-roz"
   ]
@@ -5557,9 +5559,366 @@
  },
  {
   "druh": "text",
-  "text": "Texty o konspiračních teoriích a historii dezinformací připravila redakce E-Bezpečí z obecně dostupných encyklopedických a odborných zdrojů. Zdroje k jednotlivým tématům průběžně doplňujeme. Fotografie a ilustrace na webu jsou vytvořené pomocí umělé inteligence a nezobrazují skutečné lidi. Hlas dědy Ládi je také vytvořený umělou inteligencí.",
+  "text": "Texty o konspiračních teoriích a historii dezinformací připravila redakce E-Bezpečí z obecně dostupných encyklopedických a odborných zdrojů. Zdroje k jednotlivým tématům průběžně doplňujeme. Fotografie a ilustrace na webu jsou vytvořené pomocí umělé inteligence a nezobrazují skutečné lidi. Výjimkou jsou dobové obrázky v historii dezinformací – ty jsou skutečné a u každého uvádíme autora a licenci. Hlas dědy Ládi je také vytvořený umělou inteligencí.",
   "klice": [
    "zdroje.034-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "ČT24 – Contrails mají zřejmě silný vliv na klima",
+  "klice": [
+   "zdroje.052-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Deník – Bílé čáry za letadly: contrails, nebo chemtrails?",
+  "klice": [
+   "zdroje.053-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seznam Zprávy – Vyvolávání deště skutečně funguje",
+  "klice": [
+   "zdroje.054-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lupa.cz – Lukáš Jelínek (SZÚ): Mobilní sítě neškodí zdraví",
+  "klice": [
+   "zdroje.055-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Echo24 – Sítě 5G prý můžou za koronavirus. Je to fake news, varují ministerstva",
+  "klice": [
+   "zdroje.056-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Science News – Časopis Lancet stáhl studii o očkování a autismu",
+  "klice": [
+   "zdroje.057-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "The Conversation – Mýtus: očkování MMR způsobuje autismus",
+  "klice": [
+   "zdroje.058-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ministerstvo zdravotnictví – Varování před konzumací doplňku stravy MMS",
+  "klice": [
+   "zdroje.059-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "TN.cz – Experti varují: „léčba“ bazénovou chemií vás může zabít",
+  "klice": [
+   "zdroje.060-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Novinky.cz – Konspirace kolem přistání na Měsíci bují",
+  "klice": [
+   "zdroje.061-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Royal Museums Greenwich – Moon landing conspiracy theories debunked",
+  "klice": [
+   "zdroje.062-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Rozhledy matematicko-fyzikální – Věda vs. konspirace: teorie ploché Země",
+  "klice": [
+   "zdroje.063-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Astronomy.com – Why Earth is not flat",
+  "klice": [
+   "zdroje.064-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Britannica – Is the Illuminati real?",
+  "klice": [
+   "zdroje.065-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "The Week – Who are the Illuminati and what do they control?",
+  "klice": [
+   "zdroje.066-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "ČT24 – Twitter smazal přes 70 tisíc účtů šířících konspiraci QAnon",
+  "klice": [
+   "zdroje.067-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seznam Zprávy – Fámy za časů QAnon",
+  "klice": [
+   "zdroje.068-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zastoupení Evropské komise – Mýtus: kvůli tajnému nařízení EU budeme jíst cvrčky",
+  "klice": [
+   "zdroje.069-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Echo24 – Co už vám smí v EU na talíř: hmyz musí být označen",
+  "klice": [
+   "zdroje.070-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zákon č. 254/2004 Sb., o omezení plateb v hotovosti",
+  "klice": [
+   "zdroje.071-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Finance.cz – Nový limit pro hotovostní platby od roku 2027",
+  "klice": [
+   "zdroje.072-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikipedie – Reptilian conspiracy theory",
+  "klice": [
+   "zdroje.073-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "IBTimes – The Crazy World of David Icke",
+  "klice": [
+   "zdroje.074-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Londonist – Napoleonská propaganda v Britském muzeu (výstava Bonaparte and the British)",
+  "klice": [
+   "zdroje.076-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "National Portrait Gallery – The King of Brobdingnag, and Gulliver",
+  "klice": [
+   "zdroje.077-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hlídací pes – Adam Drda: Leopold Hilsner nebyl obětí justičního omylu, ale justiční zvůle",
+  "klice": [
+   "zdroje.078-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seznam Zprávy – Smrt Anežky Hrůzové nebyla rituální vražda",
+  "klice": [
+   "zdroje.079-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "ČT24 – Byl Hilsner vrahem, nebo obětí?",
+  "klice": [
+   "zdroje.080-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Dobové obrázky (volná díla a díla pod licencí Creative Commons):",
+  "klice": [
+   "zdroje.081-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – freska Konstantinova donace (foto LeZibou, CC BY-SA 4.0)",
+  "klice": [
+   "zdroje.082-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – Rukopis královédvorský ve Zlaté Praze (1886)",
+  "klice": [
+   "zdroje.083-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Library of Congress – litografie Lunar animals and other objects (1835)",
+  "klice": [
+   "zdroje.084-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – titulní strana knihy S. Niluse (1905)",
+  "klice": [
+   "zdroje.085-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – fotografie s Nikolajem Ježovem (originál)",
+  "klice": [
+   "zdroje.086-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – fotografie bez Nikolaje Ježova (upravená verze)",
+  "klice": [
+   "zdroje.087-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – Orson Welles v rozhlasovém studiu (1938)",
+  "klice": [
+   "zdroje.088-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – památník Katyň ve Varšavě (foto Lowdown, CC BY-SA 3.0)",
+  "klice": [
+   "zdroje.089-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – Černobyl 1986 (IAEA Imagebank, CC BY-SA 2.0)",
+  "klice": [
+   "zdroje.090-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Wikimedia Commons – Colin Powell v Radě bezpečnosti OSN (2003)",
+  "klice": [
+   "zdroje.091-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seznam Zprávy – Satelitní snímky jako důkaz, že Kreml o násilí lže",
+  "klice": [
+   "zdroje.092-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "CNN Prima News – Satelitní snímky z Buči",
+  "klice": [
+   "zdroje.093-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "České noviny (ČTK) – Jednání Rady bezpečnosti OSN o ruských obviněních",
+  "klice": [
+   "zdroje.094-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "CBS News – Rada bezpečnosti OSN odmítla ruský návrh na vyšetřování",
+  "klice": [
+   "zdroje.095-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Novinky.cz – „Ukrajinci, vzdejte se!“ říká Zelenskyj na deepfake videu",
+  "klice": [
+   "zdroje.096-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "NPR – Deepfake video of Zelenskyy",
+  "klice": [
+   "zdroje.097-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Echo24 – Česká vojenská simulace je zneužívána ke tvorbě fake news",
+  "klice": [
+   "zdroje.098-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Euronews/AFP – Trolls are using this life-like video game",
+  "klice": [
+   "zdroje.099-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Novinky.cz – Uprchlíci nedostávají desetitisícové částky, reaguje ministerstvo",
+  "klice": [
+   "zdroje.100-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "MPSV – Na pravou míru: humanitární dávka",
+  "klice": [
+   "zdroje.101-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Policie ČR – Podvodné sbírky",
+  "klice": [
+   "zdroje.102-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "České noviny (ČTK) – Falešná sbírka na pomoc Ukrajině vybrala přes milion",
+  "klice": [
+   "zdroje.103-a"
   ]
  },
  {
@@ -5627,7 +5986,7 @@
  },
  {
   "druh": "text",
-  "text": "**Zdroje:** [PBS – Lancet stáhl studii o MMR a autismu, autor přišel o licenci](https://www.pbs.org/newshour/nation/jou), [The Conversation – Mýtus: očkování MMR způsobuje autismus](https://theconversation.com/mondays-medical-myth-the-mmr-vaccine-causes-autism-3739)",
+  "text": "**Zdroje:** [Science News – Časopis Lancet stáhl studii o očkování a autismu](https://www.sciencenews.org/?p=41492), [The Conversation – Mýtus: očkování MMR způsobuje autismus](https://theconversation.com/mondays-medical-myth-the-mmr-vaccine-causes-autism-3739)",
   "klice": [
    "zdroje-karet.303-p"
   ]

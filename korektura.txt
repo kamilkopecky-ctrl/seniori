@@ -1676,7 +1676,109 @@ Seznam se načítá ze souboru s novinkami a každý týden se doplňuje.
 Jak jsme texty připravili
 -------------------------
 
-Texty o konspiračních teoriích a historii dezinformací připravila redakce E-Bezpečí z obecně dostupných encyklopedických a odborných zdrojů. Zdroje k jednotlivým tématům průběžně doplňujeme. Fotografie a ilustrace na webu jsou vytvořené pomocí umělé inteligence a nezobrazují skutečné lidi. Hlas dědy Ládi je také vytvořený umělou inteligencí.
+Texty o konspiračních teoriích a historii dezinformací připravila redakce E-Bezpečí z obecně dostupných encyklopedických a odborných zdrojů. Zdroje k jednotlivým tématům průběžně doplňujeme. Fotografie a ilustrace na webu jsou vytvořené pomocí umělé inteligence a nezobrazují skutečné lidi. Výjimkou jsou dobové obrázky v historii dezinformací – ty jsou skutečné a u každého uvádíme autora a licenci. Hlas dědy Ládi je také vytvořený umělou inteligencí.
+
+ČT24 – Contrails mají zřejmě silný vliv na klima
+
+Deník – Bílé čáry za letadly: contrails, nebo chemtrails?
+
+Seznam Zprávy – Vyvolávání deště skutečně funguje
+
+Lupa.cz – Lukáš Jelínek (SZÚ): Mobilní sítě neškodí zdraví
+
+Echo24 – Sítě 5G prý můžou za koronavirus. Je to fake news, varují ministerstva
+
+Science News – Časopis Lancet stáhl studii o očkování a autismu
+
+The Conversation – Mýtus: očkování MMR způsobuje autismus
+
+Ministerstvo zdravotnictví – Varování před konzumací doplňku stravy MMS
+
+TN.cz – Experti varují: „léčba“ bazénovou chemií vás může zabít
+
+Novinky.cz – Konspirace kolem přistání na Měsíci bují
+
+Royal Museums Greenwich – Moon landing conspiracy theories debunked
+
+Rozhledy matematicko-fyzikální – Věda vs. konspirace: teorie ploché Země
+
+Astronomy.com – Why Earth is not flat
+
+Britannica – Is the Illuminati real?
+
+The Week – Who are the Illuminati and what do they control?
+
+ČT24 – Twitter smazal přes 70 tisíc účtů šířících konspiraci QAnon
+
+Seznam Zprávy – Fámy za časů QAnon
+
+Zastoupení Evropské komise – Mýtus: kvůli tajnému nařízení EU budeme jíst cvrčky
+
+Echo24 – Co už vám smí v EU na talíř: hmyz musí být označen
+
+Zákon č. 254/2004 Sb., o omezení plateb v hotovosti
+
+Finance.cz – Nový limit pro hotovostní platby od roku 2027
+
+Wikipedie – Reptilian conspiracy theory
+
+IBTimes – The Crazy World of David Icke
+
+Londonist – Napoleonská propaganda v Britském muzeu (výstava Bonaparte and the British)
+
+National Portrait Gallery – The King of Brobdingnag, and Gulliver
+
+Hlídací pes – Adam Drda: Leopold Hilsner nebyl obětí justičního omylu, ale justiční zvůle
+
+Seznam Zprávy – Smrt Anežky Hrůzové nebyla rituální vražda
+
+ČT24 – Byl Hilsner vrahem, nebo obětí?
+
+Dobové obrázky (volná díla a díla pod licencí Creative Commons):
+
+Wikimedia Commons – freska Konstantinova donace (foto LeZibou, CC BY-SA 4.0)
+
+Wikimedia Commons – Rukopis královédvorský ve Zlaté Praze (1886)
+
+Library of Congress – litografie Lunar animals and other objects (1835)
+
+Wikimedia Commons – titulní strana knihy S. Niluse (1905)
+
+Wikimedia Commons – fotografie s Nikolajem Ježovem (originál)
+
+Wikimedia Commons – fotografie bez Nikolaje Ježova (upravená verze)
+
+Wikimedia Commons – Orson Welles v rozhlasovém studiu (1938)
+
+Wikimedia Commons – památník Katyň ve Varšavě (foto Lowdown, CC BY-SA 3.0)
+
+Wikimedia Commons – Černobyl 1986 (IAEA Imagebank, CC BY-SA 2.0)
+
+Wikimedia Commons – Colin Powell v Radě bezpečnosti OSN (2003)
+
+Seznam Zprávy – Satelitní snímky jako důkaz, že Kreml o násilí lže
+
+CNN Prima News – Satelitní snímky z Buči
+
+České noviny (ČTK) – Jednání Rady bezpečnosti OSN o ruských obviněních
+
+CBS News – Rada bezpečnosti OSN odmítla ruský návrh na vyšetřování
+
+Novinky.cz – „Ukrajinci, vzdejte se!“ říká Zelenskyj na deepfake videu
+
+NPR – Deepfake video of Zelenskyy
+
+Echo24 – Česká vojenská simulace je zneužívána ke tvorbě fake news
+
+Euronews/AFP – Trolls are using this life-like video game
+
+Novinky.cz – Uprchlíci nedostávají desetitisícové částky, reaguje ministerstvo
+
+MPSV – Na pravou míru: humanitární dávka
+
+Policie ČR – Podvodné sbírky
+
+České noviny (ČTK) – Falešná sbírka na pomoc Ukrajině vybrala přes milion
 
 Zdroje a použité materiály
 --------------------------
@@ -1697,7 +1799,7 @@ Do zprávy nepište hesla, čísla karet ani rodná čísla. Pokud vás někdo p
 
 **Zdroje:** [Lupa.cz – Lukáš Jelínek (SZÚ): Mobilní sítě neškodí zdraví](https://www.lupa.cz/clanky/lukas-jelinek-szu-mobilni-site-neskodi-zdravi-drzime-je-na-uzde-expozicnimi-limity/), [Echo24 – Sítě 5G prý můžou za koronavirus. Je to fake news, varují ministerstva](https://www.echo24.cz/a/Sgzqe/site-5g-pry-muzou-za-koronavirus-je-to-fake-news-varuji-ceska-ministerstva)
 
-**Zdroje:** [PBS – Lancet stáhl studii o MMR a autismu, autor přišel o licenci](https://www.pbs.org/newshour/nation/jou), [The Conversation – Mýtus: očkování MMR způsobuje autismus](https://theconversation.com/mondays-medical-myth-the-mmr-vaccine-causes-autism-3739)
+**Zdroje:** [Science News – Časopis Lancet stáhl studii o očkování a autismu](https://www.sciencenews.org/?p=41492), [The Conversation – Mýtus: očkování MMR způsobuje autismus](https://theconversation.com/mondays-medical-myth-the-mmr-vaccine-causes-autism-3739)
 
 **Zdroje:** [Ministerstvo zdravotnictví – Varování před konzumací doplňku stravy MMS](https://mzd.gov.cz/varovani-pred-konzumaci-doplnku-stravy-miracle-mineral-supplement/), [TN.cz – Experti varují: „léčba“ bazénovou chemií vás může zabít](https://tn.nova.cz/zpravodajstvi/clanek/317908-experti-varuji-lecba-bazenovou-chemii-vas-muze-zabit)
 
