@@ -1909,3 +1909,7 @@ body:not([data-view="pomoc"]) #deda-pomoc { display: none; }
 
 /* Úvod: 3 karty vedle sebe; osamělá poslední karta (Potřebuji pomoc) doprostřed */
 @media (min-width: 1101px) { .hcards > .hcard:last-child:nth-child(3n+1) { grid-column: 2; } }
+.hist-foto-mini { max-width: 260px; }
+/* Výraznější nadpisy nad dlaždicemi na úvodu */
+.ht-title { font-family: var(--font-head); font-size: 1.6rem; font-weight: 800; letter-spacing: 0; margin: 0 0 4px; }
+@media (max-width: 700px) { .ht-title { font-size: 1.3rem; } }

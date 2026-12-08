@@ -3486,6 +3486,60 @@ Dobová karikatura: obrovitý britský král Jiří III. si dalekohledem prohlí
 [historie.093-popisek] POPISEK POD OBRÁZKEM
 Britská karikatura Jamese Gillraye „Král Brobdingnagu a Gulliver“ z roku 1803. Britský král Jiří III. jako obr z Gulliverových cest si dalekohledem prohlíží maličkého Napoleona na své dlani. Takové obrázky pomohly vytvořit mýtus o „malém Bonapartovi“.
 
+[historie.094-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Freska s císařem Konstantinem a papežem Silvestrem
+
+[historie.095-popisek] POPISEK POD OBRÁZKEM
+Freska z roku 1247 v Římě (kostel Santi Quattro Coronati): císař Konstantin předává papeži Silvestrovi korunu a moc nad Západem – přesně podle padělané listiny. Foto: LeZibou, CC BY-SA 4.0, Wikimedia Commons.
+
+[historie.096-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Fotografie stránek Rukopisu královédvorského
+
+[historie.097-popisek] POPISEK POD OBRÁZKEM
+Stránky Rukopisu královédvorského, jak je v roce 1886 otiskl časopis Zlatá Praha – v době, kdy se o jejich pravosti vedl velký spor. Volné dílo, Wikimedia Commons.
+
+[historie.098-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Dobová litografie s okřídlenými lidmi a zvířaty na Měsíci
+
+[historie.099-popisek] POPISEK POD OBRÁZKEM
+Litografie „Měsíční zvířata“ z roku 1835, kterou se prodával smyšlený seriál novin The Sun o životě na Měsíci. Volné dílo, Library of Congress.
+
+[historie.100-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Titulní strana ruské knihy z roku 1905
+
+[historie.101-popisek] POPISEK POD OBRÁZKEM
+Titulní strana knihy Sergeje Niluse (1905), ve které vyšly podvržené „Protokoly sionských mudrců“. Volné dílo, Wikimedia Commons.
+
+[historie.102-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Dvě verze téže fotografie se Stalinem, na druhé chybí jeden muž
+
+[historie.103-popisek] POPISEK POD OBRÁZKEM
+Vlevo původní snímek z roku 1937, vpravo upravená verze: šéf tajné policie Nikolaj Ježov po své popravě z fotografie „zmizel“. Volné dílo, Wikimedia Commons.
+
+[historie.104-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Orson Welles u rozhlasového mikrofonu CBS
+
+[historie.105-popisek] POPISEK POD OBRÁZKEM
+Orson Welles v rozhlasovém studiu CBS, snímek otištěný v novinách den po vysílání Války světů (1938). Volné dílo, Wikimedia Commons.
+
+[historie.106-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Památník Katyň 1940 na varšavském vojenském hřbitově
+
+[historie.107-popisek] POPISEK POD OBRÁZKEM
+Památník obětem Katyně na Vojenském hřbitově Powązki ve Varšavě. Foto: Lowdown, CC BY-SA 3.0, Wikimedia Commons.
+
+[historie.108-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Letecký snímek zničeného reaktoru v Černobylu
+
+[historie.109-popisek] POPISEK POD OBRÁZKEM
+Zničený 4. blok elektrárny Černobyl v roce 1986. Foto: IAEA Imagebank, CC BY-SA 2.0.
+
+[historie.110-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Colin Powell mluví v Radě bezpečnosti OSN
+
+[historie.111-popisek] POPISEK POD OBRÁZKEM
+Ministr zahraničí USA Colin Powell v Radě bezpečnosti OSN 5. 2. 2003. Volné dílo (vláda USA), Wikimedia Commons.
+
 [historie.025-rok] HISTORIE – ROK
 asi 1903
 
