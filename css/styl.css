@@ -1830,3 +1830,4 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .pani-ico { font-size: 2.2rem; line-height: 1; }
 .pani-box b { font-family: var(--font-head); font-size: 1.3rem; display: block; margin-bottom: 6px; }
 .pani-box p { margin: 0; font-size: 1.05rem; }
+.proc-p p b { color: var(--ink); }
