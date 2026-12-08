@@ -318,9 +318,31 @@
     g.innerHTML = '<p class="mnav-h">' + (l ? l.textContent.replace(/:\s*$/, '') : '') + '</p>';
     g.appendChild(u.cloneNode(true));
   });
+  // Na počítači: dvě rozbalovací tlačítka v hlavním menu (obsah se bere z řad #podnav a #subnav)
+  if (nav) (function () {
+    var help = nav.querySelector('.help-btn'), box = document.createElement('div'); box.className = 'ddnav';
+    var otevrene = null;
+    var zavri = function () { if (!otevrene) return; otevrene.classList.remove('open'); otevrene.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); otevrene = null; };
+    ['podnav', 'subnav'].forEach(function (zid) {
+      var src = document.getElementById(zid); if (!src) return;
+      var l = src.querySelector('.subnav-l'), u = src.querySelector('ul');
+      var dd = document.createElement('div'); dd.className = 'dd dd-' + zid;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'dd-btn'; b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', 'dd-' + zid);
+      b.innerHTML = '<span>' + (l ? l.textContent.replace(/:\s*$/, '') : '') + '</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>';
+      var p = document.createElement('div'); p.className = 'dd-panel'; p.id = 'dd-' + zid;
+      var uu = u.cloneNode(true); p.appendChild(uu);
+      dd.appendChild(b); dd.appendChild(p); box.appendChild(dd);
+      b.addEventListener('click', function (e) { e.stopPropagation(); var byl = otevrene === dd; zavri(); if (!byl) { dd.classList.add('open'); b.setAttribute('aria-expanded', 'true'); otevrene = dd; } });
+      uu.addEventListener('click', function (e) { if (e.target.closest('a')) zavri(); });
+    });
+    nav.insertBefore(box, help);
+    document.addEventListener('click', function (e) { if (!e.target.closest('.ddnav')) zavri(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zavri(); });
+    window.addEventListener('hashchange', zavri);
+  })();
   function fitMenu() {
     if (!topbar) return;
-    var tooWide = window.innerWidth < 1260;
+    var tooWide = window.innerWidth < 1060;
     topbar.classList.toggle('compact', tooWide);
     if (!tooWide) closeMenu();
   }

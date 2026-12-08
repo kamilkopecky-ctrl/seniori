@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.35.1 · 8. 12. 2026
+- Nové hlavní menu: místo dvou řad odkazů jsou v záhlaví dvě rozbalovací tlačítka „Podvody“ a „Kritické čtení informací“. Aktuální stránka je zvýrazněná, menu se zavře klepnutím mimo nebo klávesou Esc. Na menších obrazovkách zůstává menu pod tlačítkem se třemi čárkami.
+
 ## 1.35.0 · 8. 12. 2026
 - **Nová část Kritické čtení informací** (druhá řada menu): Jak ověřit zprávu (pět otázek, proč lidé šíří dezinformace, lež může ublížit), Hoaxy, Konspirační teorie (chemtrails, 5G, očkování, zázračné léky, Měsíc, placatá Země, Nový světový řád, reptiliáni, QAnon, EU a jídlo, hotovost), Hoaxy o válce na Ukrajině, Rozbory příspěvků ze sociálních sítí, Lži v politice, Historie dezinformací (časová osa od Konstantinovy donace po Irák, včetně Napoleona a vraždy Anežky Hrůzové) a Kvíz Pravda, nebo hoax? (16 zpráv z testu E-Bezpečí).
 - Karty konspirací a hoaxů: oddělené „Co se tvrdí“ a „Jak je to ve skutečnosti“, ke každé kartě zdroje, nové fotky; v historii dobové obrázky s uvedením autora a licence.

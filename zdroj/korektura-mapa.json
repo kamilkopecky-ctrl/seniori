@@ -146,7 +146,8 @@
   "klice": [
    "uvod.130-text",
    "kriticke.001-span",
-   "horni-lista.040-popis"
+   "horni-lista.040-popis",
+   "horni-lista.046-span"
   ]
  },
  {
@@ -7884,21 +7885,8 @@
   "druh": "text",
   "text": "Podvody",
   "klice": [
-   "horni-lista.047-popis"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Podvody:",
-  "klice": [
+   "horni-lista.047-popis",
    "horni-lista.048-span"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Kritické čtení informací:",
-  "klice": [
-   "horni-lista.046-span"
   ]
  },
  {
@@ -7959,7 +7947,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.35.0 · 8. 12. 2026",
+  "text": "Verze 1.35.1 · 8. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]

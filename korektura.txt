@@ -2355,10 +2355,6 @@ Kvíz o hoaxech
 
 Podvody
 
-Podvody:
-
-Kritické čtení informací:
-
 Slovníček pojmů
 
 Nastavení
@@ -2377,7 +2373,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.35.0 · 8. 12. 2026
+Verze 1.35.1 · 8. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
