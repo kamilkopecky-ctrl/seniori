@@ -90,25 +90,52 @@ Hlavní menu
 Druhy podvodů
 
 [horni-lista.015-a] ODKAZ
-Ukázky
+Ukázky podvodů
 
 [horni-lista.016-a] ODKAZ
-Telefonát
+Podvodný telefonát
 
 [horni-lista.017-a] ODKAZ
-Umělá inteligence
+Podvody s umělou inteligencí
 
 [horni-lista.018-a] ODKAZ
-Případy
+Skutečné případy
 
 [horni-lista.019-a] ODKAZ
-Dezinformace
+Jak ověřit zprávu
+
+[horni-lista.041-a] ODKAZ (druhá řada)
+Hoaxy
+
+[horni-lista.042-a] ODKAZ (druhá řada)
+Konspirační teorie
+
+[horni-lista.043-a] ODKAZ (druhá řada)
+Hoaxy o válce
+
+[horni-lista.044-a] ODKAZ (druhá řada)
+Rozbory příspěvků
+
+[horni-lista.045-a] ODKAZ (druhá řada)
+Kvíz o hoaxech
+
+[horni-lista.047-popis] POPIS PRVNÍ ŘADY MENU (pro nevidomé)
+Podvody
+
+[horni-lista.048-span] NÁZEV PRVNÍ ŘADY MENU
+Podvody:
+
+[horni-lista.040-popis] POPIS DRUHÉ ŘADY MENU (pro nevidomé)
+Kritické čtení informací
+
+[horni-lista.046-span] NÁZEV DRUHÉ ŘADY MENU
+Kritické čtení informací:
 
 [horni-lista.020-a] ODKAZ
-Kvíz
+Kvíz o podvodech
 
 [horni-lista.024-a] ODKAZ
-Novinky
+Novinky od policie
 
 [horni-lista.025-a] ODKAZ
 Online poradna napisnam.cz
@@ -208,7 +235,52 @@ falešné video
 podvodný e-shop
 
 [uvod.117-text] TEXT
-Vyberte si téma
+Podvody: vyberte si téma
+
+[uvod.130-text] ÚVOD – NADPIS DRUHÉ SKUPINY TÉMAT
+Kritické čtení informací
+
+[uvod.131-b] ÚVOD – KARTA
+Hoaxy
+
+[uvod.132-text] ÚVOD – KARTA POPIS
+Poplašné zprávy, které se šíří samy
+
+[uvod.133-b] ÚVOD – KARTA
+Konspirační teorie
+
+[uvod.134-text] ÚVOD – KARTA POPIS
+Chemtrails, 5G a další – jak to je doopravdy
+
+[uvod.135-b] ÚVOD – KARTA
+Kvíz: pravda, nebo hoax?
+
+[uvod.136-text] ÚVOD – KARTA POPIS
+Kvíz: poznáte smyšlenou zprávu?
+
+[uvod.137-b] ÚVOD – KARTA
+Hoaxy o válce
+
+[uvod.138-text] ÚVOD – KARTA POPIS
+Lži o válce na Ukrajině a jak je poznat
+
+[uvod.139-b] ÚVOD – KARTA
+Rozbory příspěvků
+
+[uvod.140-text] ÚVOD – KARTA POPIS
+Co koluje na sítích a jak je to doopravdy
+
+[uvod.141-b] ÚVOD – KARTA
+Lži v politice
+
+[uvod.142-text] ÚVOD – KARTA POPIS
+Proč někteří politici lžou a jak je ověřit
+
+[uvod.143-b] ÚVOD – KARTA
+Historie dezinformací
+
+[uvod.144-text] ÚVOD – KARTA POPIS
+Od Napoleona po Irák – lži, které změnily dějiny
 
 [uvod.007-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší pár sedí večer doma na pohovce a společně si prohlíží telefon
@@ -267,7 +339,7 @@ Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.
 --- Dlaždice 2 ---
 
 [uvod.021-b] NÁZEV DLAŽDICE
-Ukázky zpráv
+Ukázky podvodných zpráv
 
 [uvod.091-text] TEXT
 Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.
@@ -289,7 +361,7 @@ Celý rozhovor
 --- Dlaždice 4 ---
 
 [uvod.027-b] NÁZEV DLAŽDICE
-Umělá inteligence
+Podvody s umělou inteligencí
 
 [uvod.093-text] TEXT
 Zjistěte, jak mohou podvodníci napodobit známý hlas nebo tvář.
@@ -311,7 +383,7 @@ Přečtěte si příběhy lidí, kteří se s podvodem setkali.
 --- Dlaždice 6 ---
 
 [uvod.033-b] NÁZEV DLAŽDICE
-Dezinformace
+Jak ověřit zprávu
 
 [uvod.095-text] TEXT
 Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.
@@ -322,7 +394,7 @@ Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.
 --- Dlaždice 7 ---
 
 [uvod.036-b] NÁZEV DLAŽDICE
-Kvíz
+Kvíz o podvodech
 
 [uvod.096-text] TEXT
 Vyzkoušejte si, jak byste reagovali v různých situacích.
@@ -366,10 +438,10 @@ Podvodníci napálí i mladé a vzdělané lidi. Pomáhá jen opatrnost, ne věk
 Omyl
 
 [uvod.047-p] CITACE OMYLU
-„Na displeji svítilo číslo banky, tak to byla banka.“
+„Na displeji telefonu svítilo číslo mé banky, tak to byla banka.“
 
 [uvod.048-p] TEXT
-Číslo na displeji se dá podvrhnout. Do banky vždy zavolejte sami.
+Podvodníci umí nastavit, aby se vám v telefonu ukázalo skutečné číslo banky. Proto hovor ukončete a do banky zavolejte sami.
 
 --- Omyl 3 ---
 
@@ -388,7 +460,7 @@ Umělá inteligence umí napodobit hlas z několika vteřin nahrávky.
 Omyl
 
 [uvod.053-p] CITACE OMYLU
-„Ve videu to doporučoval sám prezident.“
+„Ve videu to doporučoval sám pan prezident.“
 
 [uvod.054-p] TEXT
 Video mohla vytvořit umělá inteligence. Politici neradí, kam investovat.
@@ -789,7 +861,7 @@ KAPITOLA 2: UKÁZKY
 Zpět na úvod
 
 [ukazky.002-span] ŠTÍTEK
-Ukázky
+Ukázky podvodných zpráv
 
 [ukazky.003-h1] NADPIS KAPITOLY
 Podvodná zpráva se často snaží vyvolat strach nebo spěch
@@ -1103,7 +1175,7 @@ KAPITOLA 3: TELEFONÁT
 Zpět na úvod
 
 [telefon.002-span] ŠTÍTEK
-Telefonát
+Podvodný telefonát
 
 [telefon.003-h1] NADPIS KAPITOLY
 Jak může znít podvodný telefonát od „vnuka“
@@ -1239,7 +1311,7 @@ KAPITOLA 4: UMĚLÁ INTELIGENCE
 Zpět na úvod
 
 [ai.002-span] ŠTÍTEK
-Umělá inteligence
+Podvody s umělou inteligencí
 
 [ai.003-h1] NADPIS KAPITOLY
 Umělá inteligence může napodobit tvář i hlas
@@ -1566,11 +1638,124 @@ KAPITOLA 6: DEZINFORMACE
 
 --- Záhlaví kapitoly ---
 
+# ===================== LIŠTA NOVINEK DOLE (jen na počítači) =====================
+
+[lista-novinek.001-popis] POPIS LIŠTY (pro nevidomé)
+Nejnovější zprávy o podvodech
+
+[lista-novinek.002-text] NÁZEV VLEVO NA LIŠTĚ
+Aktuálně
+
+[lista-novinek.003-popis] TLAČÍTKO ZASTAVIT/SPUSTIT (pro nevidomé)
+Zastavit posouvání zpráv
+
+[lista-novinek.004-popis] TLAČÍTKO ZAVŘÍT (pro nevidomé)
+Skrýt lištu se zprávami
+
+# ===================== KRITICKÉ ČTENÍ INFORMACÍ (stránky Hoaxy, Konspirace, Válka, Ze sítí, Kvíz) =====================
+
+[kriticke.001-span] ŠTÍTEK NAD NADPISEM (všechny stránky kritického čtení)
+Kritické čtení informací
+
+[kriticke.002-text] TLAČÍTKO ZPĚT (stránky kritického čtení)
+Zpět na rozcestník
+
+[kriticke.101-text] ROZCESTNÍK – NADPIS
+Další témata kritického čtení
+
+[kriticke.102-text] ROZCESTNÍK – NÁZEV
+Hoaxy
+
+[kriticke.103-text] ROZCESTNÍK – POPIS
+Poplašné zprávy, které se šíří samy. Jak je poznat a co s nimi.
+
+[kriticke.104-text] ROZCESTNÍK – NÁZEV
+Konspirační teorie
+
+[kriticke.105-text] ROZCESTNÍK – POPIS
+Chemtrails, 5G, placatá Země a další. Srozumitelně, jak to je doopravdy.
+
+[kriticke.106-text] ROZCESTNÍK – NÁZEV
+Hoaxy o válce na Ukrajině
+
+[kriticke.107-text] ROZCESTNÍK – POPIS
+Podvržené fotky, videa a smyšlené příběhy kolem války.
+
+[kriticke.108-text] ROZCESTNÍK – NÁZEV
+Rozbory příspěvků ze sociálních sítí
+
+[kriticke.109-text] ROZCESTNÍK – POPIS
+Rozbory konkrétních příspěvků, které kolují po internetu.
+
+[kriticke.110-text] ROZCESTNÍK – NÁZEV
+Kvíz: pravda, nebo hoax?
+
+[kriticke.111-text] ROZCESTNÍK – POPIS
+Vyzkoušejte si, jestli poznáte smyšlenou zprávu.
+
+[kriticke.120-b] HOAXY – BOX „JEDNA PANÍ POVÍDALA“ – NADPIS
+Jedna paní povídala…
+
+[kriticke.121-p] HOAXY – BOX „JEDNA PANÍ POVÍDALA“ – TEXT
+Spousta zpráv, které kolují po internetu, jsou obyčejné fámy. Někdo si je vymyslí nebo něco špatně pochopí, a další lidé je posílají dál, aniž by si je ověřili. Každý přidá kousek a za pár dní „to ví každý“. Ale nikdo neví, odkud to vlastně je. Na internetu to funguje stejně jako „jedna paní povídala“ – jen se to šíří k tisícům lidí během pár hodin.
+
+[kriticke.010-p] TEXT NA KONCI STRÁNKY
+Chcete si vyzkoušet, jestli poznáte hoax?
+
+[kriticke.011-a] TLAČÍTKO
+Spusťte kvíz
+
+[kriticke.020-h1] HOAXY – NADPIS
+Hoaxy: poplašné zprávy, které se šíří samy
+
+[kriticke.021-obrazek] HOAXY – POPIS OBRÁZKU
+Senior s tabletem čte poplašnou zprávu
+
+[kriticke.030-h1] KONSPIRACE – NADPIS
+Konspirační teorie srozumitelně
+
+[kriticke.031-obrazek] KONSPIRACE – POPIS OBRÁZKU
+Ilustrace k dezinformacím
+
+[kriticke.040-h1] VÁLKA – NADPIS
+Hoaxy a konspirace kolem války na Ukrajině
+
+[kriticke.041-obrazek] VÁLKA – POPIS OBRÁZKU
+Starší žena u notebooku čte znepokojivé zprávy
+
+[kriticke.050-h1] ZE SÍTÍ – NADPIS
+Ze sociálních sítí: rozbory příspěvků
+
+[kriticke.051-obrazek] ZE SÍTÍ – POPIS OBRÁZKU
+Senior s tabletem prochází sociální síť
+
+[kriticke.062-p] KVÍZ – TEXT, NEŽ SE NAČTE
+Kvíz se načítá…
+
+[kriticke.063-p] KVÍZ – ZDROJ OTÁZEK
+Zprávy pocházejí z testu **Pravda, nebo lež?** na webu E-Bezpečí.
+
+[kriticke.060-h1] KVÍZ – NADPIS
+Pravda, nebo hoax?
+
+[kriticke.061-p] KVÍZ – PEREX
+U každé zprávy rozhodněte, jestli je pravdivá, nebo jde o hoax. Některé neuvěřitelné příběhy se opravdu staly – a některé docela obyčejně znějící zprávy jsou smyšlené.
+
+[kriticke.064-obrazek] KVÍZ – POPIS OBRÁZKU
+Senioři na kurzu bezpečnosti na internetu
+
+[kriticke.065-p] KVÍZ – TEXT NA KONCI
+Chcete vědět víc?
+
+[kriticke.066-a] TLAČÍTKO
+Přečíst si o hoaxech
+
+[kriticke.067-a] TLAČÍTKO
+Kvíz o podvodech
+
 [dezinformace.001-text] TLAČÍTKO
 Zpět na úvod
 
-[dezinformace.002-span] ŠTÍTEK
-Dezinformace
 
 [dezinformace.003-h1] NADPIS KAPITOLY
 Než zprávu pošlete dál, zkuste si ověřit, odkud pochází
@@ -1587,15 +1772,15 @@ Starší žena u notebooku vyděšeně čte zprávu o katastrofě s výzvami ke 
 Starší muž v křesle s nedůvěrou čte na tabletu zprávu o bouři a padajícím grafu
 
 [dezinformace.007-h2] NADPIS
-Strašidelná zpráva ještě nemusí být pravdivá
+Když vás zpráva vyděsí, zpomalte
 
 [dezinformace.008-p] TEXT
-Fotografie bouře může být stará a graf může vynechávat důležité souvislosti. Pokud ve vás zpráva vyvolá silné emoce, dopřejte si chvíli a ověřte si její původ.
+Dezinformace často používají staré fotky z úplně jiných událostí nebo čísla vytržená z kontextu. Spoléhají na to, že se leknete a zprávu hned pošlete dál. Když ve vás něco vyvolá strach nebo vztek, dejte si chvilku a nejdřív zjistěte, odkud zpráva pochází.
 
 ---
 
 [dezinformace.009-h2] NADPIS
-Položte si těchto pět otázek
+Než zprávě uvěříte, položte si těchto pět otázek
 
 --- Otázka k ověření zprávy 1 ---
 
@@ -1649,6 +1834,412 @@ Zpět na úvod
 Spusťte kvíz
 
 
+[dezinformace.102-p] ÚVODNÍ TEXT (hoaxy)
+Hoax je smyšlená nebo poplašná zpráva. Lidé ji většinou posílají dál v dobré víře – chtějí varovat rodinu a známé. Právě tím se hoax šíří rychleji než pravda. Někdy jen obtěžuje, jindy straší, radí nebezpečné věci nebo chystá půdu pro podvodníky.
+
+[dezinformace.103-strong] ZNAK HOAXU – NADPIS
+„Pošlete to všem známým!“
+
+[dezinformace.104-span] ZNAK HOAXU – TEXT
+Výzva k rozeslání je nejčastější znak hoaxu. Pravdivé varování žádný řetěz nepotřebuje.
+
+[dezinformace.105-strong] ZNAK HOAXU – NADPIS
+„Potvrdil to odborník“
+
+[dezinformace.106-span] ZNAK HOAXU – TEXT
+Ale bez jména, data a odkazu. Zkuste ho dohledat – často neexistuje.
+
+[dezinformace.107-strong] ZNAK HOAXU – NADPIS
+„Než to smažou!“
+
+[dezinformace.108-span] ZNAK HOAXU – TEXT
+Strašení cenzurou má zabránit tomu, abyste si zprávu ověřili.
+
+[dezinformace.109-strong] ZNAK HOAXU – NADPIS
+„Ihned! Dnes! Pozor!“
+
+[dezinformace.110-span] ZNAK HOAXU – TEXT
+Spěch a strach. Hoax chce, abyste jednali dřív, než se zamyslíte.
+
+[dezinformace.111-span] ŠTÍTEK
+Hoax
+
+[dezinformace.112-p] HOAX – CO SE TVRDÍ
+V nouzi zadejte do bankomatu PIN pozpátku a přivoláte policii.
+
+[dezinformace.113-p] HOAX – JAK TO JE
+Nepravda. Žádný bankomat takovou funkci nemá. Zpráva koluje internetem už od roku 2007. V nouzi volejte 158 nebo 112.
+
+[dezinformace.114-span] ŠTÍTEK
+Hoax
+
+[dezinformace.115-p] HOAX – CO SE TVRDÍ
+Logo se žábou na potravinách prozrazuje, že je v nich hmyz.
+
+[dezinformace.116-p] HOAX – JAK TO JE
+Nepravda. Žabka je logo organizace Rainforest Alliance, která označuje kávu, čaj nebo kakao pěstované šetrně k přírodě. Když potravina hmyz obsahuje, musí to být napsané ve složení.
+
+[dezinformace.117-span] ŠTÍTEK
+Hoax
+
+[dezinformace.118-p] HOAX – CO SE TVRDÍ
+EU chce zakázat Krtečka, protože je černý a kope díry.
+
+[dezinformace.119-p] HOAX – JAK TO JE
+Výmysl, který vznikl jako vtip. Lidé ho ale sdíleli vážně. Satirické zprávy se často šíří bez upozornění, že jde o žert.
+
+[dezinformace.120-span] ŠTÍTEK
+Hoax
+
+[dezinformace.121-p] HOAX – CO SE TVRDÍ
+Kdo sbírá houby bez houbařského lístku, půjde do vězení.
+
+[dezinformace.122-p] HOAX – JAK TO JE
+Nepravda. Žádný houbařský lístek neexistuje. Houby v lese pro svou potřebu sbírat smíte.
+
+[dezinformace.123-span] ŠTÍTEK
+Hoax
+
+[dezinformace.124-p] HOAX – CO SE TVRDÍ
+Zkopírujte na svou zeď, že Facebooku nedáváte souhlas s vašimi fotkami.
+
+[dezinformace.125-p] HOAX – JAK TO JE
+Nesmysl. Takový příspěvek nemá žádný účinek a vrací se každých pár let. Co Facebook smí, určují podmínky, se kterými jste souhlasili při registraci.
+
+[dezinformace.126-span] ŠTÍTEK
+Hoax
+
+[dezinformace.127-p] HOAX – CO SE TVRDÍ
+Vajíčko se dá uvařit mezi dvěma zapnutými mobily.
+
+[dezinformace.128-p] HOAX – JAK TO JE
+Nepravda. Mobil vyzařuje příliš málo energie, vajíčko se ani neohřeje. Původně šlo o recesi.
+
+[dezinformace.129-div] RADA (hoaxy)
+**Než zprávu přepošlete:** zadejte její začátek do vyhledávače spolu se slovem „hoax“. Známé hoaxy vyvrací například web hoax.cz. A pokud si chcete vyzkoušet, jestli hoax poznáte, zkuste **test hoaxů na webu E-Bezpečí**.
+
+
+[dezinformace.131-p] ÚVODNÍ TEXT (konspirační teorie)
+Konspirační teorie tvrdí, že za důležitými událostmi stojí tajné spiknutí mocných, které před námi někdo skrývá. Lákají, protože nabízejí jednoduché vysvětlení složitých věcí a dávají pocit, že znáte pravdu, kterou ostatní nevidí. Důkazy pro ně ale chybí. A když se objeví důkaz proti, prohlásí se i ten za součást spiknutí. Klepněte na téma a dozvíte se, jak to je doopravdy.
+
+[dezinformace.132-text] KONSPIRACE – NÁZEV KARTY
+Chemtrails: „Stopy za letadly jsou jed, kterým nás postřikují“
+
+[dezinformace.133-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.134-p] KONSPIRACE – CO SE TVRDÍ
+Bílé čáry za letadly prý obsahují chemikálie, kterými nás někdo tajně oslabuje nebo ovládá počasí.
+
+[dezinformace.135-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.136-p] KONSPIRACE – JAK TO JE
+Jsou to kondenzační stopy. Motory vypouštějí horké plyny plné vodní páry. Ve výšce kolem 10 kilometrů je mráz kolem −40 °C, a tak pára okamžitě zmrzne na drobné ledové krystalky – podobně jako se vám v zimě kouří od úst. Jestli stopa hned zmizí, nebo vydrží a rozšíří se, záleží na vlhkosti vzduchu. Proto je obloha jednou plná čar a jindy čistá. S počasím se přitom opravdu experimentuje: při takzvaném osévání mraků se do oblaků z letadel nebo ze země rozptyluje třeba jodid stříbrný, aby z nich víc pršelo nebo sněžilo ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/313706)). V indickém Dillí to zkoušeli i proto, aby déšť pročistil vzduch od smogu ([ČT24](https://ct24.ceskatelevize.cz/clanek/veda/v-dilli-se-snazi-o-umely-dest-ktery-by-ulevil-od-smogu-366594)). Nejde ale o tajný postřik lidí a s bílými čarami za dopravními letadly to nemá nic společného.
+
+[dezinformace.137-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** stopy vypadají každý den jinak a dřív jich bylo méně – protože se méně létalo. Žádný rozbor vzduchu, vody ani půdy ale tajný postřik neprokázal. A utajit by ho musely desetitisíce pilotů, mechaniků a vědců po celém světě.
+
+[dezinformace.138-text] KONSPIRACE – NÁZEV KARTY
+5G: „Nové sítě škodí zdraví a šíří nemoci“
+
+[dezinformace.139-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.140-p] KONSPIRACE – CO SE TVRDÍ
+Vysílače 5G prý způsobují rakovinu a bolesti hlavy, nebo dokonce šířily covid.
+
+[dezinformace.141-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.142-p] KONSPIRACE – JAK TO JE
+Sítě 5G vysílají rádiové vlny, podobně jako rádio, televize nebo starší sítě 3G a 4G. Tyto vlny nemají dost energie, aby poškodily buňky v těle. Vysílače musí dodržovat přísné limity, které kontrolují úřady. Virus se rádiovými vlnami přenášet nemůže – covid se šířil i v zemích, kde žádné 5G nebylo.
+
+[dezinformace.143-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** nové technologii, kterou nevidíme, lidé přirozeně nedůvěřují. A 5G se začalo zavádět ve stejné době, kdy přišla pandemie. To, že se dvě věci staly současně, ale neznamená, že jedna způsobila druhou.
+
+[dezinformace.144-text] KONSPIRACE – NÁZEV KARTY
+Očkování: „Ve vakcínách jsou čipy“ a „očkování způsobuje autismus“
+
+[dezinformace.145-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.146-p] KONSPIRACE – CO SE TVRDÍ
+Očkovací látky prý obsahují čipy, kterými nás sledují, nebo způsobují u dětí autismus.
+
+[dezinformace.147-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.148-p] KONSPIRACE – JAK TO JE
+Čip, který by mohl cokoli vysílat, potřebuje baterii a anténu. Takový se tenkou jehlou protlačit nedá. A sledovat nás není potřeba – většina lidí nosí v kapse mobil s GPS. Strach z autismu vznikl kvůli studii z roku 1998, která se ukázala jako zfalšovaná. Její autor přišel o lékařskou licenci a velké výzkumy na milionech dětí souvislost nenašly.
+
+[dezinformace.149-div] KONSPIRACE – RADA
+**Na co si dát pozor:** o očkování se poraďte se svým lékařem, ne s videem na sociální síti. Lékař zná vaše zdraví a může vám vysvětlit přínosy i rizika.
+
+[dezinformace.150-text] KONSPIRACE – NÁZEV KARTY
+Zázračné léky: „Lékaři tají lék na rakovinu“
+
+[dezinformace.151-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.152-p] KONSPIRACE – CO SE TVRDÍ
+Existuje prý levný přírodní lék na rakovinu (třeba jedlá soda nebo „zázračný“ roztok MMS), který farmaceutické firmy tají, aby nepřišly o zisk.
+
+[dezinformace.153-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.154-p] KONSPIRACE – JAK TO JE
+Kdo by objevil lék, který opravdu léčí rakovinu, stal by se nejslavnějším vědcem světa a vydělal by miliardy – nikdo by ho netajil. Jedlá soda rakovinu neléčí. Roztok MMS je ve skutečnosti oxid chloričitý, tedy bělicí prostředek, a jeho pití vážně poškozuje zdraví. Největší nebezpečí je, když člověk kvůli „zázračnému léku“ odmítne skutečnou léčbu.
+
+[dezinformace.155-div] KONSPIRACE – RADA
+**Jak to poznáte:** lék „na všechno“, příběhy uzdravených místo výsledků výzkumu a obvykle možnost si ho rovnou objednat. Kdo tvrdí, že „lékaři to tají“, často sám něco prodává.
+
+[dezinformace.156-text] KONSPIRACE – NÁZEV KARTY
+Měsíc: „Američané na Měsíci nikdy nebyli, natočili to ve studiu“
+
+[dezinformace.157-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.158-p] KONSPIRACE – CO SE TVRDÍ
+Přistání na Měsíci prý bylo natočené ve filmovém studiu a celý svět byl podveden.
+
+[dezinformace.159-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.160-p] KONSPIRACE – JAK TO JE
+V letech 1969 až 1972 přistálo na Měsíci šest výprav a chodilo po něm dvanáct astronautů. Lety bedlivě sledoval i Sovětský svaz, tehdejší soupeř USA, který by podvod rád odhalil. Astronauti přivezli přes 380 kilogramů měsíčních hornin, které zkoumali vědci z celého světa. Na Měsíci nechali zrcadla, na která vědci dodnes míří laserem. A moderní sondy místa přistání vyfotografovaly i se stopami po astronautech.
+
+[dezinformace.161-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** „vlajka vlaje, i když na Měsíci nefouká vítr“ – vlajka měla vodorovnou tyčku, aby nevisela. „Na fotkách chybějí hvězdy“ – fotoaparát nastavený na jasně osvětlený povrch slabé hvězdy nezachytí. Stejně jako vy je nevyfotíte mobilem pod pouliční lampou.
+
+[dezinformace.162-text] KONSPIRACE – NÁZEV KARTY
+Placatá Země: „Země je placka a vlády to tají“
+
+[dezinformace.163-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.164-p] KONSPIRACE – CO SE TVRDÍ
+Země prý není koule, ale placka, a všechny fotky z vesmíru jsou podvrh.
+
+[dezinformace.165-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.166-p] KONSPIRACE – JAK TO JE
+Že je Země kulatá, věděli už staří Řekové před více než 2 000 lety. Viděli to podle kulatého stínu Země na Měsíci při zatmění. Lodě mizí za obzorem odspodu, letadla pravidelně obletí svět a Zemi z vesmíru fotí tisíce družic a astronautů z mnoha zemí, i z těch znepřátelených.
+
+[dezinformace.167-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** krajina kolem nás vypadá rovně, protože Země je obrovská. Zakřivení na krátkou vzdálenost okem nepoznáte.
+
+[dezinformace.168-text] KONSPIRACE – NÁZEV KARTY
+Nový světový řád (NWO): „Svět tajně řídí hrstka mocných“
+
+[dezinformace.169-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.170-p] KONSPIRACE – CO SE TVRDÍ
+Takzvaný „nový světový řád“ (anglicky New World Order, zkráceně NWO) má být tajný plán malé skupiny mocných – „iluminátů“, „globalistů“ nebo jiných „tajných vládců“. Prý chtějí zrušit státy, zavést jednu světovou vládu a lidi úplně ovládat. Za tímto plánem mají stát všechny války, krize, pandemie i volby.
+
+[dezinformace.171-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.172-p] KONSPIRACE – JAK TO JE
+Bohatí a mocní lidé opravdu mají vliv, píše se o tom ale otevřeně a dá se to kontrolovat. Spolek iluminátů skutečně existoval – v Bavorsku od roku 1776 a už za pár let byl zakázán a rozpuštěn. Slova „nový světový řád“ zase politici používali úplně veřejně, když mluvili o spolupráci států po válkách. Aby jedna skupina tajně řídila celý svět, muselo by tisíce lidí desítky let dokonale mlčet. Tak velké tajemství se ještě nikdy udržet nepodařilo.
+
+[dezinformace.173-div] KONSPIRACE – RADA
+**Na co si dát pozor:** svět je složitý a náhody nás děsí, proto zní „někdo za tím stojí“ jednodušeji. Tyto teorie ale často vedou k nenávisti k určitým skupinám lidí – v minulosti nejčastěji k Židům.
+
+[dezinformace.174-text] KONSPIRACE – NÁZEV KARTY
+EU a jídlo: „Nařídí nám jíst hmyz a zakáže řízky“
+
+[dezinformace.175-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.176-p] KONSPIRACE – CO SE TVRDÍ
+Brusel prý tajně přimíchává hmyz do potravin a chystá zákaz masa.
+
+[dezinformace.177-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.178-p] KONSPIRACE – JAK TO JE
+EU povolila prodej několika druhů hmyzu jako potraviny, třeba mouky z cvrčků. Nikdo je ale jíst nemusí a nikdo je nepřimíchá tajně – hmyz musí být vždy uvedený ve složení na obalu, i česky. Žádný zákaz masa ani řízků EU nenavrhla.
+
+[dezinformace.179-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** zprávy o „bruselských zákazech“ vyvolávají vztek, a proto se dobře sdílejí. Často vycházejí ze skutečné drobnosti, kterou někdo přifoukne.
+
+[dezinformace.180-text] KONSPIRACE – NÁZEV KARTY
+Hotovost: „Vezmou nám peníze v hotovosti, aby nás mohli sledovat“
+
+[dezinformace.181-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.182-p] KONSPIRACE – CO SE TVRDÍ
+Stát nebo EU prý brzy zakáže hotovost a všechny platby bude sledovat.
+
+[dezinformace.183-b] KONSPIRACE – POPISEK
+Jak je to ve skutečnosti:
+
+[dezinformace.184-p] KONSPIRACE – JAK TO JE
+Hotovost v Česku nikdo nezakazuje a koruna platí dál. Existuje jen limit pro velké platby: v hotovosti smíte za den zaplatit nejvýš 270 000 korun. Limit má ztížit praní špinavých peněz. Placení kartou přibývá, protože je pro mnoho lidí pohodlné, ne kvůli tajnému plánu.
+
+[dezinformace.185-div] KONSPIRACE – RADA
+**Dobrá rada:** mít doma trochu hotovosti je rozumné – třeba pro případ výpadku proudu. Ale nikdy ji nedávejte nikomu, kdo vám volá, že jsou vaše peníze „v ohrožení“. To je podvod.
+
+[dezinformace.186-h2] NADPIS
+Jak poznat konspirační teorii
+
+[dezinformace.187-strong] ZNAK KONSPIRACE – NADPIS
+Vysvětluje všechno
+
+[dezinformace.188-span] ZNAK KONSPIRACE – TEXT
+Jedno spiknutí prý stojí za vším – za nemocemi, válkami i počasím.
+
+[dezinformace.189-strong] ZNAK KONSPIRACE – NADPIS
+Nedá se vyvrátit
+
+[dezinformace.190-span] ZNAK KONSPIRACE – TEXT
+Každý důkaz proti prohlásí za další důkaz, že spiknutí existuje.
+
+[dezinformace.191-strong] ZNAK KONSPIRACE – NADPIS
+Opírá se o videa a příběhy
+
+[dezinformace.192-span] ZNAK KONSPIRACE – TEXT
+Místo ověřitelných dat a výzkumů nabízí „nezávislé odborníky“ a svědectví.
+
+[dezinformace.193-strong] ZNAK KONSPIRACE – NADPIS
+Často něco prodává
+
+[dezinformace.194-span] ZNAK KONSPIRACE – TEXT
+Zázračné léky, knihy, kurzy nebo předplatné „necenzurovaných“ zpráv.
+
+[dezinformace.195-div] RADA (když blízký věří konspiracím)
+**Když blízký člověk konspiracím věří:** nezesměšňujte ho a nehádejte se o všem naráz. Zeptejte se, odkud to ví, a nabídněte, že si to spolu ověříte. Mluvte o jedné konkrétní věci a buďte trpěliví – názory se mění pomalu. Nejvíc pomáhá, když cítí, že ho berete vážně.
+
+[dezinformace.196-a] TLAČÍTKO
+Web hoax.cz
+
+[dezinformace.197-a] TLAČÍTKO
+Test hoaxů na E-Bezpečí
+
+
+[dezinformace.199-p] ÚVODNÍ TEXT (válka na Ukrajině)
+Válka je pro šiřitele dezinformací ideální příležitost. Lidé mají strach, sledují zprávy a chtějí pomáhat. Objevují se podvržené fotky a videa, smyšlené příběhy i výzvy k darům, které končí v kapsách podvodníků. Tady jsou příklady, které se v Česku šířily nejčastěji.
+
+[dezinformace.200-text] VÁLKA – NÁZEV KARTY
+Buča: „Mrtví v ulicích byli herci, všechno bylo nahrané“
+
+[dezinformace.201-p] VÁLKA – CO SE TVRDÍ
+Záběry zabitých civilistů z ukrajinského města Buča prý byly zinscenované. „Mrtví“ se na videu údajně hýbali.
+
+[dezinformace.202-p] VÁLKA – JAK TO JE
+Satelitní snímky pořízené v době, kdy město ještě obsazovala ruská armáda, ukazují těla na ulicích na stejných místech, kde je později natočili novináři. Případ vyšetřovali mezinárodní vyšetřovatelé a novináři z mnoha zemí, hovořili se svědky a ohledali těla. Údajný „pohyb mrtvého“ na videu vysvětlili ověřovatelé jako zkreslení obrazu přes čelní sklo auta, ze kterého se natáčelo.
+
+[dezinformace.203-div] VÁLKA – RADA
+**Proč to zní věrohodně:** tak strašné věci si nechceme připustit, a proto je lákavé uvěřit, že se nestaly. Zpomalené a zvětšené video navíc snadno vytvoří dojem, že „něco nesedí“.
+
+[dezinformace.204-text] VÁLKA – NÁZEV KARTY
+Biolaboratoře: „Na Ukrajině Američané vyráběli biologické zbraně“
+
+[dezinformace.205-p] VÁLKA – CO SE TVRDÍ
+Na Ukrajině prý byly tajné americké laboratoře, které vyvíjely nebezpečné viry jako zbraň.
+
+[dezinformace.206-p] VÁLKA – JAK TO JE
+Na Ukrajině jsou laboratoře, které patří ukrajinskému ministerstvu zdravotnictví a dalším úřadům. Spojené státy pomáhaly s jejich vybavením – kvůli sledování nemocí, třeba vztekliny nebo tuberkulózy, a bezpečnému uložení vzorků, které tam zůstaly ještě ze Sovětského svazu. O laboratořích se psalo veřejně. Rusko obvinění přednášelo i v Radě bezpečnosti OSN, žádný důkaz o výrobě zbraní ale nepředložilo.
+
+[dezinformace.207-div] VÁLKA – RADA
+**Proč to zní věrohodně:** slovo „laboratoř“ spolu s „Amerika“ a „virus“ zní po covidu hrozivě. Skutečná a veřejná věc se tu jen zabalí do strašidelného příběhu.
+
+[dezinformace.208-text] VÁLKA – NÁZEV KARTY
+Zelenskyj: „Ukrajinský prezident je nacista, nosí hákový kříž“
+
+[dezinformace.209-p] VÁLKA – CO SE TVRDÍ
+Na sociálních sítích koluje fotka, na které ukrajinský prezident drží tričko s hákovým křížem.
+
+[dezinformace.210-p] VÁLKA – JAK TO JE
+Fotka je upravená. Na původním snímku drží tričko s číslem 95 – podle jeho bývalé herecké skupiny. Volodymyr Zelenskyj je navíc židovského původu a část jeho rodiny zahynula za druhé světové války.
+
+[dezinformace.211-div] VÁLKA – RADA
+**Jak to poznáte:** zkuste fotku vyhledat podle obrázku, třeba v Googlu přes ikonu fotoaparátu. Často najdete původní snímek a hned vidíte, co bylo změněno.
+
+[dezinformace.212-text] VÁLKA – NÁZEV KARTY
+Falešné video: „Zelenskyj vyzval vojáky, ať se vzdají“
+
+[dezinformace.213-p] VÁLKA – CO SE TVRDÍ
+Na začátku války se objevilo video, ve kterém ukrajinský prezident údajně vyzývá vojáky, aby složili zbraně.
+
+[dezinformace.214-p] VÁLKA – JAK TO JE
+Šlo o deepfake – video vytvořené umělou inteligencí. Hackeři ho dostali i na web ukrajinské televize. Prezident ho obratem vyvrátil vlastním videem. Tehdy byl podvrh ještě dost neohrabaný, dnes už jsou falešná videa mnohem přesvědčivější.
+
+[dezinformace.215-div] VÁLKA – RADA
+**Na co si dát pozor:** když známý člověk ve videu říká něco nečekaného, ověřte si to ve zprávách. Víc o falešných videích najdete v části Umělá inteligence.
+
+[dezinformace.216-text] VÁLKA – NÁZEV KARTY
+Záběry z bojiště, které jsou ve skutečnosti počítačová hra
+
+[dezinformace.217-p] VÁLKA – CO SE TVRDÍ
+Na sítích kolují „dramatická videa z fronty“ – sestřelená letadla, útoky tanků nebo protivzdušná obrana v noci.
+
+[dezinformace.218-p] VÁLKA – JAK TO JE
+Řada takových videí pochází z počítačových her, které vypadají velmi realisticky. Jiná jsou sice skutečná, ale stará – pocházejí z jiných válek nebo z vojenských cvičení. Kdo je sdílí, často ani netuší, že šíří podvrh.
+
+[dezinformace.219-div] VÁLKA – RADA
+**Jak to poznáte:** podezřelá je chybějící informace, kde a kdy video vzniklo. Pomůže také zeptat se vnoučat – hráči hru často poznají na první pohled.
+
+[dezinformace.220-text] VÁLKA – NÁZEV KARTY
+Uprchlíci: „Ukrajinci dostávají víc než čeští důchodci“
+
+[dezinformace.221-p] VÁLKA – CO SE TVRDÍ
+Ukrajinští uprchlíci prý dostávají od státu vysoké dávky, nemusí pracovat a jezdí v drahých autech.
+
+[dezinformace.222-p] VÁLKA – JAK TO JE
+Humanitární dávku dostává jen menší část uprchlíků, asi čtvrtina, a z velké části jde o děti. Podle ministerstva práce dělala průměrná měsíční částka na osobu zhruba 7 300 korun i s příspěvkem na bydlení – tedy mnohem méně, než je běžný důchod. Na běžné české dávky uprchlíci nárok nemají. Ti, kteří tu pracují, platí daně a odvody. Drahá auta na ukrajinských značkách často patří lidem, kteří jsou v Česku jen na cestě, nebo si je přivezli z domova.
+
+[dezinformace.223-div] VÁLKA – RADA
+**Proč to zní věrohodně:** jeden případ, který někdo vyfotí, se sdílí jako pravidlo. Takové zprávy často vyvolávají vztek a závist – a to je pro dezinformace typické.
+
+[dezinformace.224-text] VÁLKA – NÁZEV KARTY
+Falešné sbírky: „Pomozte ukrajinským dětem“
+
+[dezinformace.225-p] VÁLKA – CO SE TVRDÍ
+Na sociálních sítích, v e-mailech i u dveří se objevují výzvy k darům pro oběti války.
+
+[dezinformace.226-p] VÁLKA – JAK TO JE
+Část sbírek je skutečná, ale podvodníci rychle napodobí jejich vzhled i texty. Peníze z falešné sbírky nikdy nedojdou tam, kam jste chtěli.
+
+[dezinformace.227-div] VÁLKA – RADA
+**Jak pomáhat bezpečně:** posílejte peníze jen známým organizacím, a to přes jejich vlastní webové stránky. Sbírku si můžete ověřit v Registru veřejných sbírek, který vede Ministerstvo vnitra. Nikdy neposílejte peníze přes odkaz v neznámé zprávě.
+
+
+[dezinformace.229-p] ÚVODNÍ TEXT (ze sociálních sítí)
+Vybíráme příspěvky, které se v Česku šíří po Facebooku, WhatsAppu a dalších sítích, a vysvětlujeme, jak je to doopravdy. Klepněte na příspěvek a přečtete si rozbor. Jména a fotky soukromých lidí na obrázcích zakrýváme.
+
+[dezinformace.230-p] TEXT, KDYŽ JEŠTĚ NENÍ ŽÁDNÝ ROZBOR
+První rozbory tu brzy přibudou.
+
+[dezinformace.231-text] KONSPIRACE – NÁZEV KARTY
+QAnon: „Tajný Q odhaluje spiknutí elit“
+
+[dezinformace.232-p] KONSPIRACE – CO SE TVRDÍ
+Anonymní „Q“, který prý pracuje vysoko ve vládě USA, od roku 2017 posílá na internetu tajné zprávy. Podle nich svět ovládá skupina zkažených elit, které unášejí děti, a brzy přijde velký den zúčtování.
+
+[dezinformace.233-p] KONSPIRACE – JAK TO JE
+Za „Q“ se skrýval anonymní uživatel internetových diskusních fór a nikdy nedoložil nic z toho, co tvrdil. Jeho předpovědi se opakovaně nesplnily – ohlášené zatýkání ani „den zúčtování“ nepřišly. Hnutí přesto rostlo, za pandemie se rozšířilo i do Evropy včetně Česka a část jeho stoupenců se zapojila do násilí. Americká FBI ho v roce 2019 označila za možnou hrozbu domácího terorismu.
+
+[dezinformace.234-div] KONSPIRACE – RADA
+**Jak to poznáte:** tajemný „zasvěcenec“, hádanky místo důkazů a předpovědi, které se nikdy nesplní – a když se nesplní, prý je to „součást plánu“. Konspirace, která nikdy nemůže prohrát, nikdy nic nedokazuje.
+
+[dezinformace.235-text] KONSPIRACE – NÁZEV KARTY
+Reptiliáni: „Svět ovládají převlečení ještěři“
+
+[dezinformace.236-p] KONSPIRACE – CO SE TVRDÍ
+Mezi námi prý žijí ještěří bytosti z vesmíru, které umí měnit podobu a vypadají jako lidé. Mají sedět na nejvyšších místech – mezi politiky, bankéři a královskými rodinami – a tajně vládnout světu. Na videích se jim prý občas „blýskne ještěří oko“.
+
+[dezinformace.237-p] KONSPIRACE – JAK TO JE
+Tuto teorii proslavil britský bývalý sportovní komentátor David Icke, který o ní od roku 1999 píše knihy a vydělává na nich i na přednáškách. Žádný důkaz neexistuje. „Ještěří oči“ na videích jsou jen chyby v obraze, které vznikají při zpomalení nebo zmenšení záznamu. Odborníci upozorňují, že pod „ještěry“ se v těchto příbězích často skrývají staré pomluvy o Židech.
+
+[dezinformace.238-div] KONSPIRACE – RADA
+**Proč to zmiňujeme:** zní to jako vtip, ale podle průzkumu z USA tomu věří asi 4 lidé ze sta. Ukazuje to, že i úplně nesmyslný příběh si najde posluchače, když se dobře prodává.
+
+
 ======================================================================
 KAPITOLA 7: KVÍZ
 ======================================================================
@@ -1659,7 +2250,7 @@ KAPITOLA 7: KVÍZ
 Zpět na úvod
 
 [kviz.002-span] ŠTÍTEK
-Kvíz
+Kvíz o podvodech
 
 [kviz.003-h1] NADPIS KAPITOLY
 Co byste v těchto situacích udělali vy?
@@ -1916,6 +2507,12 @@ Pan Prokoukl je postava preventivní kampaně, která srozumitelně ukazuje, jak
 
 [novinky.012-a] ODKAZ
 Otevřít web Pana Prokoukla
+
+[novinky.030-b] NADPIS BOXU S ČLÁNKY Z E-BEZPEČÍ (načítají se samy z e-bezpeci.cz)
+Novinky z E-Bezpečí
+
+[novinky.031-a] ODKAZ
+Všechny články na e-bezpeci.cz
 
 [novinky.013-b] NADPIS KARTY
 Co z toho plyne
@@ -2205,7 +2802,7 @@ Umělá inteligence dnes umí napodobit hlas i obličej. Proto si všechno radě
 Tohle se opravdu stalo lidem jako my. Přišli o úspory, které si šetřili celý život. Svoje peníze nikomu nepředávejte, ani „bankéři“, ani „policistovi“.
 
 [pruvodce.009-p] BUBLINA – dezinformace
-Než něco přepošlete dál, zkuste si to ověřit. Pravdivá zpráva počká, poplašná vás chce hlavně vyděsit.
+Než něco přepošlete dál, zkuste si to ověřit. Pravdivá zpráva bude platit i za pět minut.
 
 [pruvodce.010-p] BUBLINA – kviz
 Zkusíte si to? Kvíz je jen pro vás, nikdo vás nehodnotí. Já jsem napoprvé taky pár otázek spletl.
@@ -2265,6 +2862,27 @@ Nepište sem čísla karet, PIN, hesla, kódy z SMS ani rodné číslo. Poradce 
 
 [chat.014-text] UPOZORNĚNÍ (AI Act)
 **Píšete si s umělou inteligencí, ne se živým člověkem.** Děda Láďa (AI) je počítačový program (chatbot). Odpovědi vytváří automaticky a mohou obsahovat chyby. Informujeme vás o tom podle čl. 50 nařízení EU o umělé inteligenci (AI Act).
+
+[chat.015-span] TLAČÍTKO V HLAVIČCE – VZKAZ REDAKCI
+Napsat nám
+
+[chat.016-text] VZKAZ – ÚVODNÍ ZPRÁVA DĚDY
+Rád to vyřídím. Napište dotaz nebo připomínku k webu a já ji předám **lidem z redakce E-Bezpečí**. Když připíšete e-mail, ozvou se vám. Tady už nepíšete s umělou inteligencí – zprávu si přečte člověk.
+
+[chat.017-popis] VZKAZ – POPISEK ZPRÁVY
+Váš dotaz nebo připomínka
+
+[chat.018-popis] VZKAZ – POPISEK E-MAILU
+Váš e-mail (nepovinné, pokud chcete odpověď)
+
+[chat.019-tlacitko] VZKAZ – TLAČÍTKO ODESLAT
+Odeslat redakci
+
+[chat.020-tlacitko] VZKAZ – TLAČÍTKO ZPĚT
+Zpět k rozhovoru
+
+[chat.021-text] VZKAZ – UPOZORNĚNÍ
+Nepište sem hesla, čísla karet ani rodná čísla. Když vás někdo právě podvádí, volejte policii 158.
 
 
 ======================================================================
@@ -2339,6 +2957,1497 @@ Online poradna
 KAPITOLA 7: OTÁZKY KVÍZU
 ======================================================================
 # U řádku ODPOVĚĎ pište jen slovo „podvod“, nebo „v pořádku“.
+
+# ===================== PROČ LIDÉ ŠÍŘÍ DEZINFORMACE (stránka Jak ověřit zprávu) =====================
+
+[proc.001-h2] NADPIS
+Proč lidé šíří dezinformace?
+
+[proc.002-p] ÚVOD
+Za nepravdivou zprávou nemusí stát jen omyl. Často za ní stojí peníze, moc nebo snaha vyvolat strach. Když víte proč, snáz poznáte, komu nevěřit.
+
+[proc.003-b] DŮVOD – NÁZEV
+Peníze
+
+[proc.004-p] DŮVOD – TEXT
+Každé kliknutí na článek nese peníze z reklamy. Další peníze posílají příznivci jako „dary“ nebo si u šiřitelů kupují zázračné doplňky stravy a knihy. Čím strašidelnější zpráva, tím víc kliknutí.
+
+[proc.005-b] DŮVOD – NÁZEV
+Pozornost a sledovanost
+
+[proc.006-p] DŮVOD – TEXT
+Šokující tvrzení se sdílí mnohem rychleji než nudná pravda. Kdo chce mít hodně sledujících, často sáhne po přehánění nebo lži.
+
+[proc.007-b] DŮVOD – NÁZEV
+Politika a cizí státy
+
+[proc.008-p] DŮVOD – TEXT
+Některé dezinformace šíří organizované skupiny nebo cizí státy. Chtějí lidi rozhádat, oslabit důvěru ve volby, úřady a média a prosadit své zájmy.
+
+[proc.009-b] DŮVOD – NÁZEV
+Strach a dobrý úmysl
+
+[proc.010-p] DŮVOD – TEXT
+Většina lidí, kteří zprávu přepošlou, to myslí dobře. Chtějí varovat rodinu a známé. Právě díky nim se ale lež dostane nejdál.
+
+[proc.011-b] DŮVOD – NÁZEV
+Pocit, že vím víc
+
+[proc.012-p] DŮVOD – TEXT
+Konspirace dávají pocit, že patříte k těm, kdo „znají pravdu“. Kolem šiřitelů vznikají skupiny, kde se lidé navzájem utvrzují.
+
+[proc.013-b] DŮVOD – NÁZEV
+Vztek a zábava
+
+[proc.014-p] DŮVOD – TEXT
+Někdo chce jen provokovat, vyvolat hádku nebo se pobavit, jak lidé naletí. Říká se tomu trolling.
+
+[proc.015-h3] NADPIS
+Přiznali to sami: lež jim vydělávala
+
+[proc.016-b] PŘÍPAD – KDO
+Muž z Kladenska, 2022
+
+[proc.017-p] PŘÍPAD – TEXT
+**„Nevěřím tomu, dělám to pro peníze.“** Dva muži natočili a živě vysílali video se lživými a nenávistnými výroky o Ukrajincích. Jeden z nich u soudu řekl, že **tomu, co ve videu tvrdil, sám nevěřil – šlo mu o sledovanost.** Připustil, že **mu na účet přišly desítky stokorunových darů.** Soud oba muže za nenávistné výroky potrestal.
+
+[proc.018-a] PŘÍPAD – ODKAZ NA ZDROJ
+Aktuálně.cz: Nevěřím tomu, dělám to pro peníze, hájil se dezinformátor
+
+[proc.019-b] PŘÍPAD – KDO
+Alex Jones, USA
+
+[proc.020-p] PŘÍPAD – TEXT
+Americký moderátor roky tvrdil svým milionům posluchačů, že střelba na základní škole Sandy Hook, při které zemřelo 20 dětí a 6 dospělých, byla zinscenovaná a rodiče jsou herci. **Na svém pořadu přitom prodával doplňky stravy a další zboží.** **U soudu v roce 2022 přiznal, že střelba byla skutečná.** Poroty mu nařídily zaplatit rodinám obětí odškodné v celkové výši přes miliardu dolarů. Část odškodného soud později snížil.
+
+[proc.021-a] PŘÍPAD – ODKAZ NA ZDROJ
+Echo24: Konspirátor musí zaplatit 49 milionů dolarů
+
+[proc.022-b] PŘÍPAD – KDO
+Teenageři z Velesu, Severní Makedonie
+
+[proc.023-p] PŘÍPAD – TEXT
+Během amerických prezidentských voleb v roce 2016 provozovali mladí lidé z malého města Veles přes sto webů s vymyšlenými zprávami o americké politice. **Nešlo jim o politiku, ale o peníze z reklamy.** Jeden z nich novinářům agentury AP vysvětloval, proč je lež výnosnější než pravda.
+
+[proc.024-a] PŘÍPAD – ODKAZ NA ZDROJ
+CBS News / AP: In Macedonia's fake news hub, this teen shows how it's done
+
+[proc.025-p] ODKAZ
+Další čtení: [Seznam Zprávy – Přehled těch, kteří v Česku vydělávají na strachu lidí](https://www.seznamzpravy.cz/clanek/domaci-kauzy-kdo-v-cesku-vydelava-na-strachu-lidi-232386)
+
+[proc.026-div] RADA
+**Zeptejte se: kdo na téhle zprávě vydělá?** Když autor žádá o dary, prodává „zázračné“ výrobky nebo vás nabádá ke sdílení, je to důvod k opatrnosti.
+
+[proc.040-h3] NADPIS – LEŽ UBLIŽUJE
+Lež může někomu skutečně ublížit
+
+[proc.041-p] TEXT – LEŽ UBLIŽUJE
+Sdílení nepravdy není nevinná legrace. Když přepošleme lež, šíříme spolu s ní strach, vztek a často i nenávist ke konkrétním lidem. A ta se může obrátit proti skutečným lidem.
+
+[proc.042-p] PŘÍKLAD 1
+**Rodiče zabitých dětí** ze školy Sandy Hook roky dostávali výhrůžky od lidí, kteří uvěřili, že jsou „herci“.
+
+[proc.043-p] PŘÍKLAD 2
+**V roce 2016 přišel do pizzerie ve Washingtonu muž se zbraní**, protože uvěřil vymyšlené zprávě, že se tam skrývá tajná zločinecká síť. Naštěstí nikoho nezranil.
+
+[proc.044-p] PŘÍKLAD 3
+**Hoaxy o uprchlících, menšinách nebo sousedech** vedou k nadávkám, šikaně a někdy i k napadení lidí, kteří nic neudělali.
+
+[proc.045-p] ZÁVĚR
+Proto platí: když si nejste jistí, raději nesdílejte. Mlčení je lepší než šíření lži.
+
+# ===================== LŽI A POLOPRAVDY V POLITICE =====================
+
+[politici.001-h1] NADPIS
+Lži a polopravdy v politice
+
+[politici.002-p] PEREX
+Politici potřebují vaše hlasy. Proto se snaží zaujmout, vyvolat emoce a slibovat. Někteří při tom přehánějí, vytrhávají čísla z kontextu nebo vědomě lžou. Platí to napříč politickým spektrem – nejde o jednu stranu, ale o to, abyste si tvrzení ověřovali u každého.
+
+[politici.003-obrazek] POPIS OBRÁZKU
+Senior s tabletem čte předvolební zprávy
+
+[politici.004-b] DŮVOD – NÁZEV
+Potřebují vaše hlasy
+
+[politici.005-p] DŮVOD – TEXT
+Ve volbách vyhrává ten, kdo zaujme. Jednoduchý a silný slogan se pamatuje lépe než složitá pravda.
+
+[politici.006-b] DŮVOD – NÁZEV
+Emoce prodávají
+
+[politici.007-p] DŮVOD – TEXT
+Strach, vztek a pocit křivdy přivedou lidi k volbám spíš než klidná fakta. Proto politici často straší nebo hledají viníka.
+
+[politici.008-b] DŮVOD – NÁZEV
+Čísla bez souvislostí
+
+[politici.009-p] DŮVOD – TEXT
+Číslo může být pravdivé, a přesto zavádějící – když chybí, odkud je, za jaké období nebo co do něj nebylo započítáno.
+
+[politici.010-b] DŮVOD – NÁZEV
+Sliby nic nestojí
+
+[politici.011-p] DŮVOD – TEXT
+Slíbit se dá cokoli. Ověřit, jestli to jde splnit a kdo to zaplatí, už dá práci.
+
+[politici.012-h2] NADPIS
+Příklady ze světa i od nás
+
+[politici.013-p] TEXT
+Vybrali jsme případy, které podrobně ověřili nezávislí kontroloři faktů nebo úřady. Kliknutím na odkaz si můžete přečíst víc.
+
+[politici.014-b] PŘÍKLAD – NÁZEV
+Velká Británie, 2016: autobus s 350 miliony liber
+
+[politici.015-p] PŘÍKLAD – TEXT
+Při hlasování o odchodu z EU jezdil autobus s nápisem, že Británie posílá do EU 350 milionů liber týdně a ty peníze by mohly jít na zdravotnictví. **Britský statistický úřad to opakovaně označil za zavádějící** – šlo o hrubou částku bez slev a peněz, které se do Británie vracely. Když tvrzení později zopakoval tehdejší ministr zahraničí, šéf úřadu to nazval jasným zneužitím oficiálních statistik.
+
+[politici.016-a] PŘÍKLAD – ODKAZ NA ZDROJ
+Full Fact: £350 million EU claim „a clear misuse of official statistics“
+
+[politici.017-b] PŘÍKLAD – NÁZEV
+USA: prezidenti pod drobnohledem
+
+[politici.018-p] PŘÍKLAD – TEXT
+Kontroloři faktů deníku The Washington Post zaznamenali u prezidenta Donalda Trumpa za jeho první čtyřleté období **30 573 nepravdivých nebo zavádějících tvrzení**, v průměru asi 21 denně. Kontrolovali i jeho nástupce Joea Bidena: za prvních 100 dní mu napočítali 67 nepravdivých nebo zavádějících tvrzení a několikrát mu udělili nejhorší hodnocení „čtyři Pinocchia“.
+
+[politici.019-a] PŘÍKLAD – ODKAZ NA ZDROJ
+The Week: Trump made 30,573 false claims as president
+
+[politici.020-b] PŘÍKLAD – NÁZEV
+Česko: Demagog.cz
+
+[politici.021-p] PŘÍKLAD – TEXT
+Nezávislý projekt Demagog.cz dlouhodobě ověřuje výroky českých politiků ze všech stran. Podle jeho vedoucího je **asi pětina výroků, které politik v průměru řekne, nepravdivá nebo zavádějící**. Ne vždy jde o vědomou lež – někdy se politik splete nebo přehání. Na webu Demagog.cz si můžete vyhledat kteréhokoli politika a podívat se, jak si vede.
+
+[politici.022-a] PŘÍKLAD – ODKAZ NA ZDROJ
+ČT24: Politici říkají nepravdu asi v pětině případů
+
+[politici.023-p] ODKAZ
+Další příklad najdete v Historii dezinformací: válka v Iráku a zbraně hromadného ničení, které se nenašly.
+
+[politici.024-h2] NADPIS
+Jak si ověřit, co politik říká
+
+[politici.025-strong] TIP – NADPIS
+Podívejte se na Demagog.cz
+
+[politici.026-span] TIP – TEXT
+Najdete tam ověřené výroky politiků všech stran.
+
+[politici.027-strong] TIP – NADPIS
+Ptejte se: odkud je to číslo?
+
+[politici.028-span] TIP – TEXT
+Seriózní politik umí říct zdroj. Když ho neví, buďte opatrní.
+
+[politici.029-strong] TIP – NADPIS
+Nevěřte jen svým
+
+[politici.030-span] TIP – TEXT
+Ověřujte i politiky, které máte rádi. Lžou a přehánějí napříč stranami.
+
+[politici.031-strong] TIP – NADPIS
+Hlídejte emoce
+
+[politici.032-span] TIP – TEXT
+Když vás projev hlavně rozzlobí nebo vyděsí, je to důvod zpomalit.
+
+[politici.033-menu] ODKAZ (druhá řada menu)
+Lži v politice
+
+[politici.034-roz] ROZCESTNÍK – NÁZEV
+Lži a polopravdy v politice
+
+[politici.035-roz] ROZCESTNÍK – POPIS
+Proč politici přehánějí a lžou a jak si jejich tvrzení ověřit.
+
+# ===================== STRÁNKA ZDROJE (odkaz v patičce) =====================
+
+[zdroje.001-h2] NADPIS SKUPINY
+Data, která se na web načítají automaticky
+
+[zdroje.002-a] NÁZEV ODKAZU
+Policie ČR – zprávy krajských ředitelství (novinky a mapa podvodů)
+
+[zdroje.003-a] NÁZEV ODKAZU
+Česká obchodní inspekce – seznam rizikových e-shopů (otevřená data)
+
+[zdroje.004-a] NÁZEV ODKAZU
+E-Bezpečí – nejnovější články (lišta dole a stránka Novinky)
+
+[zdroje.005-h2] NADPIS SKUPINY
+Hoaxy a kvíz Pravda, nebo hoax?
+
+[zdroje.006-a] NÁZEV ODKAZU
+E-Bezpečí – test Pravda, nebo lež? (zprávy a obrázky v kvízu)
+
+[zdroje.007-a] NÁZEV ODKAZU
+E-Bezpečí – Logo žáby neoznačuje hmyz v potravinách, jde o hoax
+
+[zdroje.008-a] NÁZEV ODKAZU
+Hoax.cz – databáze hoaxů a řetězových zpráv
+
+[zdroje.009-h2] NADPIS SKUPINY
+Proč lidé šíří dezinformace
+
+[zdroje.010-a] NÁZEV ODKAZU
+Aktuálně.cz – Nevěřím tomu, dělám to pro peníze, hájil se dezinformátor
+
+[zdroje.011-a] NÁZEV ODKAZU
+Echo24 – Konspirátor musí zaplatit 49 milionů dolarů (Alex Jones)
+
+[zdroje.012-a] NÁZEV ODKAZU
+Seznam Zprávy – Soud snížil Jonesovi trest za šíření dezinformací
+
+[zdroje.013-a] NÁZEV ODKAZU
+CBS News / AP – In Macedonia's fake news hub, this teen shows how it's done
+
+[zdroje.014-a] NÁZEV ODKAZU
+Seznam Zprávy – Přehled těch, kteří v Česku vydělávají na strachu lidí
+
+[zdroje.015-h2] NADPIS SKUPINY
+Lži a polopravdy v politice
+
+[zdroje.016-a] NÁZEV ODKAZU
+Full Fact – £350 million EU claim „a clear misuse of official statistics“
+
+[zdroje.017-a] NÁZEV ODKAZU
+UK Statistics Authority – dopis ministru zahraničí k částce 350 milionů liber
+
+[zdroje.018-a] NÁZEV ODKAZU
+The Week – Trump made 30,573 false claims as president (podle The Washington Post)
+
+[zdroje.019-a] NÁZEV ODKAZU
+Mediaite – Washington Post Fact Checker: 67 nepravdivých tvrzení Bidena za 100 dní
+
+[zdroje.020-a] NÁZEV ODKAZU
+ČT24 – Politici říkají nepravdu asi v pětině případů (Demagog.cz)
+
+[zdroje.021-a] NÁZEV ODKAZU
+Demagog.cz – ověřování výroků politiků
+
+[zdroje.022-h2] NADPIS SKUPINY
+Hoaxy o válce na Ukrajině
+
+[zdroje.023-a] NÁZEV ODKAZU
+E-Bezpečí – test Pravda, nebo lež? (fotomontáž s tričkem)
+
+[zdroje.024-a] NÁZEV ODKAZU
+Ministerstvo vnitra – Seznam veřejných sbírek
+
+[zdroje.025-h2] NADPIS SKUPINY
+Pomoc, poradenství a partneři
+
+[zdroje.026-a] NÁZEV ODKAZU
+Online poradna napisnam.cz
+
+[zdroje.027-a] NÁZEV ODKAZU
+Pan Prokoukl – preventivní kampaň
+
+[zdroje.028-a] NÁZEV ODKAZU
+E-Bezpečí – umělá inteligence a její rizika
+
+[zdroje.029-a] NÁZEV ODKAZU
+Institut, Pedagogická fakulta Univerzity Palackého v Olomouci
+
+[zdroje.030-a] NÁZEV ODKAZU
+Česká obchodní inspekce
+
+[zdroje.031-h2] NADPIS SKUPINY
+Zprávy policie použité na webu
+
+[zdroje.032-p] TEXT
+Seznam se načítá ze souboru s novinkami a každý týden se doplňuje.
+
+[zdroje.033-h2] NADPIS
+Jak jsme texty připravili
+
+[zdroje.034-p] TEXT
+Texty o konspiračních teoriích a historii dezinformací připravila redakce E-Bezpečí z obecně dostupných encyklopedických a odborných zdrojů. Zdroje k jednotlivým tématům průběžně doplňujeme. Fotografie a ilustrace na webu jsou vytvořené pomocí umělé inteligence a nezobrazují skutečné lidi. Výjimkou jsou dobové obrázky v historii dezinformací – ty jsou skutečné a u každého uvádíme autora a licenci. Hlas dědy Ládi je také vytvořený umělou inteligencí.
+
+[zdroje.051-h2] NADPIS SKUPINY
+Konspirační teorie
+
+[zdroje.052-a] NÁZEV ODKAZU
+ČT24 – Contrails mají zřejmě silný vliv na klima
+
+[zdroje.053-a] NÁZEV ODKAZU
+Deník – Bílé čáry za letadly: contrails, nebo chemtrails?
+
+[zdroje.054-a] NÁZEV ODKAZU
+Seznam Zprávy – Vyvolávání deště skutečně funguje
+
+[zdroje.055-a] NÁZEV ODKAZU
+Lupa.cz – Lukáš Jelínek (SZÚ): Mobilní sítě neškodí zdraví
+
+[zdroje.056-a] NÁZEV ODKAZU
+Echo24 – Sítě 5G prý můžou za koronavirus. Je to fake news, varují ministerstva
+
+[zdroje.057-a] NÁZEV ODKAZU
+Science News – Časopis Lancet stáhl studii o očkování a autismu
+
+[zdroje.058-a] NÁZEV ODKAZU
+The Conversation – Mýtus: očkování MMR způsobuje autismus
+
+[zdroje.059-a] NÁZEV ODKAZU
+Ministerstvo zdravotnictví – Varování před konzumací doplňku stravy MMS
+
+[zdroje.060-a] NÁZEV ODKAZU
+TN.cz – Experti varují: „léčba“ bazénovou chemií vás může zabít
+
+[zdroje.061-a] NÁZEV ODKAZU
+Novinky.cz – Konspirace kolem přistání na Měsíci bují
+
+[zdroje.062-a] NÁZEV ODKAZU
+Royal Museums Greenwich – Moon landing conspiracy theories debunked
+
+[zdroje.063-a] NÁZEV ODKAZU
+Rozhledy matematicko-fyzikální – Věda vs. konspirace: teorie ploché Země
+
+[zdroje.064-a] NÁZEV ODKAZU
+Astronomy.com – Why Earth is not flat
+
+[zdroje.065-a] NÁZEV ODKAZU
+Britannica – Is the Illuminati real?
+
+[zdroje.066-a] NÁZEV ODKAZU
+The Week – Who are the Illuminati and what do they control?
+
+[zdroje.067-a] NÁZEV ODKAZU
+ČT24 – Twitter smazal přes 70 tisíc účtů šířících konspiraci QAnon
+
+[zdroje.068-a] NÁZEV ODKAZU
+Seznam Zprávy – Fámy za časů QAnon
+
+[zdroje.069-a] NÁZEV ODKAZU
+Zastoupení Evropské komise – Mýtus: kvůli tajnému nařízení EU budeme jíst cvrčky
+
+[zdroje.070-a] NÁZEV ODKAZU
+Echo24 – Co už vám smí v EU na talíř: hmyz musí být označen
+
+[zdroje.071-a] NÁZEV ODKAZU
+Zákon č. 254/2004 Sb., o omezení plateb v hotovosti
+
+[zdroje.072-a] NÁZEV ODKAZU
+Finance.cz – Nový limit pro hotovostní platby od roku 2027
+
+[zdroje.073-a] NÁZEV ODKAZU
+Wikipedie – Reptilian conspiracy theory
+
+[zdroje.074-a] NÁZEV ODKAZU
+IBTimes – The Crazy World of David Icke
+
+[zdroje.075-h2] NADPIS SKUPINY
+Historie dezinformací
+
+[zdroje.076-a] NÁZEV ODKAZU
+Londonist – Napoleonská propaganda v Britském muzeu (výstava Bonaparte and the British)
+
+[zdroje.077-a] NÁZEV ODKAZU
+National Portrait Gallery – The King of Brobdingnag, and Gulliver
+
+[zdroje.078-a] NÁZEV ODKAZU
+Hlídací pes – Adam Drda: Leopold Hilsner nebyl obětí justičního omylu, ale justiční zvůle
+
+[zdroje.079-a] NÁZEV ODKAZU
+Seznam Zprávy – Smrt Anežky Hrůzové nebyla rituální vražda
+
+[zdroje.080-a] NÁZEV ODKAZU
+ČT24 – Byl Hilsner vrahem, nebo obětí?
+
+[zdroje.081-p] TEXT
+Dobové obrázky (volná díla a díla pod licencí Creative Commons):
+
+[zdroje.082-a] NÁZEV ODKAZU
+Wikimedia Commons – freska Konstantinova donace (foto LeZibou, CC BY-SA 4.0)
+
+[zdroje.083-a] NÁZEV ODKAZU
+Wikimedia Commons – Rukopis královédvorský ve Zlaté Praze (1886)
+
+[zdroje.084-a] NÁZEV ODKAZU
+Library of Congress – litografie Lunar animals and other objects (1835)
+
+[zdroje.085-a] NÁZEV ODKAZU
+Wikimedia Commons – titulní strana knihy S. Niluse (1905)
+
+[zdroje.086-a] NÁZEV ODKAZU
+Wikimedia Commons – fotografie s Nikolajem Ježovem (originál)
+
+[zdroje.087-a] NÁZEV ODKAZU
+Wikimedia Commons – fotografie bez Nikolaje Ježova (upravená verze)
+
+[zdroje.088-a] NÁZEV ODKAZU
+Wikimedia Commons – Orson Welles v rozhlasovém studiu (1938)
+
+[zdroje.089-a] NÁZEV ODKAZU
+Wikimedia Commons – památník Katyň ve Varšavě (foto Lowdown, CC BY-SA 3.0)
+
+[zdroje.090-a] NÁZEV ODKAZU
+Wikimedia Commons – Černobyl 1986 (IAEA Imagebank, CC BY-SA 2.0)
+
+[zdroje.091-a] NÁZEV ODKAZU
+Wikimedia Commons – Colin Powell v Radě bezpečnosti OSN (2003)
+
+[zdroje.092-a] NÁZEV ODKAZU
+Seznam Zprávy – Satelitní snímky jako důkaz, že Kreml o násilí lže
+
+[zdroje.093-a] NÁZEV ODKAZU
+CNN Prima News – Satelitní snímky z Buči
+
+[zdroje.094-a] NÁZEV ODKAZU
+České noviny (ČTK) – Jednání Rady bezpečnosti OSN o ruských obviněních
+
+[zdroje.095-a] NÁZEV ODKAZU
+CBS News – Rada bezpečnosti OSN odmítla ruský návrh na vyšetřování
+
+[zdroje.096-a] NÁZEV ODKAZU
+Novinky.cz – „Ukrajinci, vzdejte se!“ říká Zelenskyj na deepfake videu
+
+[zdroje.097-a] NÁZEV ODKAZU
+NPR – Deepfake video of Zelenskyy
+
+[zdroje.098-a] NÁZEV ODKAZU
+Echo24 – Česká vojenská simulace je zneužívána ke tvorbě fake news
+
+[zdroje.099-a] NÁZEV ODKAZU
+Euronews/AFP – Trolls are using this life-like video game
+
+[zdroje.100-a] NÁZEV ODKAZU
+Novinky.cz – Uprchlíci nedostávají desetitisícové částky, reaguje ministerstvo
+
+[zdroje.101-a] NÁZEV ODKAZU
+MPSV – Na pravou míru: humanitární dávka
+
+[zdroje.102-a] NÁZEV ODKAZU
+Policie ČR – Podvodné sbírky
+
+[zdroje.103-a] NÁZEV ODKAZU
+České noviny (ČTK) – Falešná sbírka na pomoc Ukrajině vybrala přes milion
+
+[zdroje.036-h1] NADPIS
+Zdroje a použité materiály
+
+[zdroje.037-p] PEREX
+Na tomto webu vycházíme z ověřených zdrojů. Tady najdete na jednom místě odkazy na všechno, z čeho jsme čerpali.
+
+[zdroje.038-paticka] ODKAZ V PATIČCE
+Zdroje a použité materiály
+
+[zdroje.039-p] TEXT – FORMULÁŘ
+Našli jste chybu nebo znáte lepší zdroj? Napište nám. Pokud chcete odpověď, připište svůj e-mail.
+
+[zdroje.040-popis] FORMULÁŘ – POPISEK ZPRÁVY
+Vaše zpráva
+
+[zdroje.041-popis] FORMULÁŘ – POPISEK E-MAILU
+Váš e-mail (nepovinné)
+
+[zdroje.042-tlacitko] FORMULÁŘ – TLAČÍTKO
+Odeslat
+
+[zdroje.043-text] FORMULÁŘ – UPOZORNĚNÍ
+Do zprávy nepište hesla, čísla karet ani rodná čísla. Pokud vás někdo podvedl a potřebujete poradit, napište raději do online poradny [napisnam.cz](https://www.napisnam.cz).
+
+# ===================== POPISY OBRÁZKŮ KE KARTÁM KONSPIRACÍ A VÁLKY =====================
+
+[dezinformace.132-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Senior s vnučkou se dívají na bílé čáry za letadly na obloze
+
+[dezinformace.138-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší žena s telefonem na lavičce v parku, v dálce stožár mobilní sítě
+
+[dezinformace.144-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Lékařka vysvětluje staršímu pánovi očkování
+
+[dezinformace.150-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší žena nedůvěřivě hledí na reklamu na zázračný lék v notebooku
+
+[dezinformace.156-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starý pán se dívá dalekohledem na Měsíc, na parapetu fotka z přistání na Měsíci
+
+[dezinformace.162-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší žena se dívá na moře k obzoru, kde mizí plachetnice
+
+[dezinformace.168-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Dva senioři v kavárně, pán drží obrázek oka v pyramidě
+
+[dezinformace.231-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starý pán čte příspěvky na notebooku, dcera se na něj ustaraně dívá
+
+[dezinformace.174-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší pár v obchodě čte složení na obalu potraviny
+
+[dezinformace.180-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starý pán platí v obchodě hotovostí, za ním žena platí telefonem
+
+[dezinformace.200-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší žena porovnává dva satelitní snímky na notebooku
+
+[dezinformace.204-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Vědkyně v laboratoři vysvětluje staršímu pánovi, co vidí na tabletu
+
+[dezinformace.208-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší pán porovnává na monitoru původní a upravenou fotografii
+
+[dezinformace.212-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší žena sleduje video v televizi a ověřuje ho v telefonu
+
+[dezinformace.216-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Vnuk hraje počítačovou hru s letadlem, děda vidí stejný záběr v telefonu
+
+[dezinformace.220-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší paní nakupuje zeleninu, prodavačka se na ni usmívá
+
+[dezinformace.224-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Starší žena v telefonu vidí výzvu ke sbírce s plyšovým medvídkem
+
+# ===================== ZDROJE KE KARTÁM KONSPIRACÍ A VÁLKY =====================
+
+[zdroje-karet.301-p] ZDROJE KE KARTĚ: Chemtrails: „Stopy za letadly jsou jed, 
+**Zdroje:** [ČT24 – Contrails mají zřejmě silný vliv na klima](https://ct24.ceskatelevize.cz/clanek/veda/contrails-maji-zrejme-silny-vliv-na-klimaticke-zmeny-360605), [Deník – Bílé čáry za letadly: contrails, nebo chemtrails?](https://www.denik.cz/veda-a-technika/bile-cary-letadla-stihacky.html), [Seznam Zprávy – Vyvolávání deště skutečně funguje](https://www.seznamzpravy.cz/clanek/313706)
+
+[zdroje-karet.302-p] ZDROJE KE KARTĚ: 5G: „Nové sítě škodí zdraví a šíří nemoc
+**Zdroje:** [Lupa.cz – Lukáš Jelínek (SZÚ): Mobilní sítě neškodí zdraví](https://www.lupa.cz/clanky/lukas-jelinek-szu-mobilni-site-neskodi-zdravi-drzime-je-na-uzde-expozicnimi-limity/), [Echo24 – Sítě 5G prý můžou za koronavirus. Je to fake news, varují ministerstva](https://www.echo24.cz/a/Sgzqe/site-5g-pry-muzou-za-koronavirus-je-to-fake-news-varuji-ceska-ministerstva)
+
+[zdroje-karet.303-p] ZDROJE KE KARTĚ: Očkování: „Ve vakcínách jsou čipy“ a „oč
+**Zdroje:** [Science News – Časopis Lancet stáhl studii o očkování a autismu](https://www.sciencenews.org/?p=41492), [The Conversation – Mýtus: očkování MMR způsobuje autismus](https://theconversation.com/mondays-medical-myth-the-mmr-vaccine-causes-autism-3739)
+
+[zdroje-karet.304-p] ZDROJE KE KARTĚ: Zázračné léky: „Lékaři tají lék na rakov
+**Zdroje:** [Ministerstvo zdravotnictví – Varování před konzumací doplňku stravy MMS](https://mzd.gov.cz/varovani-pred-konzumaci-doplnku-stravy-miracle-mineral-supplement/), [TN.cz – Experti varují: „léčba“ bazénovou chemií vás může zabít](https://tn.nova.cz/zpravodajstvi/clanek/317908-experti-varuji-lecba-bazenovou-chemii-vas-muze-zabit)
+
+[zdroje-karet.305-p] ZDROJE KE KARTĚ: Měsíc: „Američané na Měsíci nikdy nebyli
+**Zdroje:** [Novinky.cz – Konspirace kolem přistání na Měsíci bují](https://www.novinky.cz/zahranicni/clanek/konspirace-kolem-pristani-na-mesici-buji-jednu-ztrestal-astronautuv-direkt-40290521), [Royal Museums Greenwich – Moon landing conspiracy theories debunked](https://www.rmg.co.uk/stories/topics/moon-landing-conspiracy-theories-debunked)
+
+[zdroje-karet.306-p] ZDROJE KE KARTĚ: Placatá Země: „Země je placka a vlády to
+**Zdroje:** [Rozhledy matematicko-fyzikální – Věda vs. konspirace: teorie ploché Země](https://dml.cz/handle/10338.dmlcz/153140), [Astronomy.com – Why Earth is not flat](https://www.astronomy.com/astronomy-for-beginners/why-earth-is-not-flat-the-conspiracy-debunked/)
+
+[zdroje-karet.307-p] ZDROJE KE KARTĚ: Tajná vláda: „Svět ovládá malá skupina m
+**Zdroje:** [Britannica – Is the Illuminati real?](https://www.britannica.com/video/230845/did-you-know-The-Illuminati), [The Week – Who are the Illuminati and what do they control?](https://theweek.com/62399/what-is-the-illuminati-and-what-does-it-control)
+
+[zdroje-karet.308-p] ZDROJE KE KARTĚ: QAnon: „Tajný Q odhaluje spiknutí elit“
+**Zdroje:** [ČT24 – Twitter smazal přes 70 tisíc účtů šířících konspiraci QAnon](https://ct24.ceskatelevize.cz/svet/3253768-twitter-smazal-pres-70-tisic-uctu-siricich-konspirace-qanon-jeji-vyznavaci-protestovali), [Seznam Zprávy – Fámy za časů QAnon](https://www.seznamzpravy.cz/clanek/famy-za-casu-qanon-konspiracni-teorie-a-vrazedna-praxe-172677)
+
+[zdroje-karet.309-p] ZDROJE KE KARTĚ: EU a jídlo: „Nařídí nám jíst hmyz a zaká
+**Zdroje:** [Zastoupení Evropské komise – Mýtus: kvůli tajnému nařízení EU budeme jíst cvrčky](https://slovakia.representation.ec.europa.eu/news/mytus-kvoli-tajnemu-nariadeniu-eu-budeme-jest-cvrcky-v-rozkoch-2023-02-01_sk), [Echo24 – Co už vám smí v EU na talíř: hmyz musí být označen](https://www.echo24.cz/a/HYwv9/zpravy-domaci-nove-potraviny-eu-cervi-larvy-sarance-hmyz-povoleni)
+
+[zdroje-karet.310-p] ZDROJE KE KARTĚ: Hotovost: „Vezmou nám peníze v hotovosti
+**Zdroje:** [Zákon č. 254/2004 Sb., o omezení plateb v hotovosti](https://www.epravo.cz/top/zakony/sbirka-zakonu/sb/2004/254), [Finance.cz – Nový limit pro hotovostní platby od roku 2027](https://www.finance.cz/clanky/novy-limit-pro-hotovostni-platby-se-blizi-jak-vysoky-bude-v-cesku/)
+
+[zdroje-karet.311-p] ZDROJE KE KARTĚ: Buča: „Mrtví v ulicích byli herci, všech
+**Zdroje:** [Seznam Zprávy – Satelitní snímky jako důkaz, že Kreml o násilí lže](https://www.seznamzpravy.cz/clanek/zahranicni-satelitni-snimky-jako-dukaz-ze-kreml-o-nasili-lze-197174), [CNN Prima News – Satelitní snímky z Buči](https://cnn.iprima.cz/zkaza-v-ukrajinske-buci-satelitni-snimky-ukazuji-na-miste-masoveho-hrobu-dlouhy-prikop-89150)
+
+[zdroje-karet.312-p] ZDROJE KE KARTĚ: Biolaboratoře: „Na Ukrajině Američané vy
+**Zdroje:** [České noviny (ČTK) – Jednání Rady bezpečnosti OSN o ruských obviněních](https://www.ceskenoviny.cz/zpravy/2176133), [CBS News – Rada bezpečnosti OSN odmítla ruský návrh na vyšetřování](https://www.cbsnews.com/news/russia-us-ukraine-biological-weapons-lab-claims-un-security-council-vote/)
+
+[zdroje-karet.313-p] ZDROJE KE KARTĚ: Zelenskyj: „Ukrajinský prezident je naci
+**Zdroje:** [E-Bezpečí – test Pravda, nebo lež?](https://www.e-bezpeci.cz/hoaxy/)
+
+[zdroje-karet.314-p] ZDROJE KE KARTĚ: Falešné video: „Zelenskyj vyzval vojáky,
+**Zdroje:** [Novinky.cz – „Ukrajinci, vzdejte se!“ říká Zelenskyj na deepfake videu](https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ukrajinci-vzdejte-se-hackeri-siri-na-webech-deepfake-video-se-zelenskym-40390683), [NPR – Deepfake video of Zelenskyy](https://www.npr.org/2022/03/16/1087062648/deepfake-video-zelenskyy-experts-warn-tip-of-iceberg-in-info-war)
+
+[zdroje-karet.315-p] ZDROJE KE KARTĚ: Záběry z bojiště, které jsou ve skutečno
+**Zdroje:** [Echo24 – Česká vojenská simulace je zneužívána ke tvorbě fake news](https://echo24.cz/a/HR8qb), [Euronews/AFP – Trolls are using this life-like video game](https://www.euronews.com/2023/01/03/trolls-are-using-this-life-like-video-game-to-spread-misinformation-about-the-ukraine-war)
+
+[zdroje-karet.316-p] ZDROJE KE KARTĚ: Uprchlíci: „Ukrajinci dostávají víc než 
+**Zdroje:** [Novinky.cz – Uprchlíci nedostávají desetitisícové částky, reaguje ministerstvo](https://www.novinky.cz/clanek/ekonomika-uprchlici-nedostavaji-desetitisicove-castky-reaguje-ministerstvo-na-fotku-sirici-se-po-internetu-40487064), [MPSV – Na pravou míru: humanitární dávka](https://mpsv.gov.cz/web/cz/-/na-pravou-miru-humanitarni-davka-se-cerpa-na-celou-domacnost-ukrajinsti-uprchlici-prinasi-do-rozpoctu-miliardy)
+
+[zdroje-karet.317-p] ZDROJE KE KARTĚ: Falešné sbírky: „Pomozte ukrajinským dět
+**Zdroje:** [Policie ČR – Podvodné sbírky](https://policie.gov.cz/podvodne-sbirky), [České noviny (ČTK) – Falešná sbírka na pomoc Ukrajině vybrala přes milion](https://www.ceskenoviny.cz/zpravy/2571513), [Ministerstvo vnitra – Seznam veřejných sbírek](https://mv.gov.cz/seznam-verejnych-sbirek)
+
+[zdroje-karet.318-p] ZDROJE KE KARTĚ: Reptiliáni
+**Zdroje:** [Wikipedie – Reptilian conspiracy theory](https://en.wikipedia.org/wiki/Reptilian_conspiracy_theory), [IBTimes – The Crazy World of David Icke](https://www.ibtimes.co.uk/crazy-world-david-icke-shape-shifting-reptiles-256068)
+
+[zdroje-karet.319-p] ZDROJE KE KARTĚ: Hilsneriáda
+**Zdroje:** [Hlídací pes – Adam Drda: Leopold Hilsner nebyl obětí justičního omylu, ale justiční zvůle](https://hlidacipes.org/adam-drda-leopold-hilsner-nebyl-obeti-justicniho-omylu-ale-justicni-zvule/), [Seznam Zprávy – Smrt Anežky Hrůzové nebyla rituální vražda](https://www.seznamzpravy.cz/clanek/309952), [ČT24 – Byl Hilsner vrahem, nebo obětí?](https://ct24.ceskatelevize.cz/clanek/kultura/byl-hilsner-vrahem-nebo-obeti-ct-vysetruje-sto-let-stary-zlocin-v-polne-121065)
+
+[zdroje-karet.320-p] ZDROJE KE KARTĚ: Napoleon
+**Zdroje:** [Londonist – Napoleonská propaganda v Britském muzeu (výstava Bonaparte and the British)](https://londonist.com/2015/02/napoleonic-propaganda-at-the-british-museum), [National Portrait Gallery – The King of Brobdingnag, and Gulliver](https://www.npg.org.uk/collections/search/portrait/mw62683)
+
+# ===================== SIMULACE PODVODNÝCH TELEFONÁTŮ (VISHING) =====================
+
+[vishing.001-h2] NADPIS SEKCE
+Poslechněte si další podvodné telefonáty
+
+[vishing.002-p] PEREX
+Podvodníci se nejčastěji vydávají za bankéře, policisty nebo investiční poradce. Pusťte si tři smyšlené hovory a všimněte si, jak tlačí na city a spěchají. Paní Marie se ve všech nakonec zachová správně.
+
+[vishing.010-tab] ZÁLOŽKA
+Falešná bankéřka
+
+[vishing.011-tab] ZÁLOŽKA
+Falešný policista
+
+[vishing.012-tab] ZÁLOŽKA
+Falešný investiční poradce
+
+[vishing.100-b] NÁZEV NAHRÁVKY
+Falešná bankéřka
+
+[vishing.101-p] POPIS NAHRÁVKY
+Volá „bezpečnostní oddělení banky“ a chce, abyste peníze převedli na „bezpečný účet“. Nahrávka je smyšlená a hlasy vytvořila umělá inteligence.
+
+[vishing.102-span] KDO MLUVÍ
+„Bankéřka“
+
+[vishing.103-span] REPLIKA
+Dobrý den, tady Veronika Malá z bezpečnostního oddělení vaší banky. Mluvím s paní Marií Novákovou?
+
+[vishing.104-span] POZNÁMKA
+Číslo na displeji i jméno se dají snadno podvrhnout.
+
+[vishing.105-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.106-span] REPLIKA
+Ano, to jsem já. Co se děje?
+
+[vishing.107-span] KDO MLUVÍ
+„Bankéřka“
+
+[vishing.108-span] REPLIKA
+Zaznamenali jsme podezřelou platbu z vašeho účtu. Někdo se právě snaží poslat osmdesát tisíc korun do zahraničí. Zadávala jste tu platbu vy?
+
+[vishing.109-span] POZNÁMKA
+Strašení: peníze vám prý mizí právě teď.
+
+[vishing.110-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.111-span] REPLIKA
+Cože? Ne, já nic neposílala!
+
+[vishing.112-span] KDO MLUVÍ
+„Bankéřka“
+
+[vishing.113-span] REPLIKA
+Hlavně klid, proto vám voláme. Vaše peníze jsou ale v ohrožení. Musíme je hned přesunout na bezpečný účet, než se k nim podvodníci dostanou.
+
+[vishing.114-span] POZNÁMKA
+„Bezpečný účet“ neexistuje. Banka po vás nikdy nechce, abyste převáděli peníze.
+
+[vishing.115-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.116-span] REPLIKA
+Na bezpečný účet? A jak to mám udělat?
+
+[vishing.117-span] KDO MLUVÍ
+„Bankéřka“
+
+[vishing.118-span] REPLIKA
+Pošlu vám teď esemesku s kódem. Ten mi prosím přečtěte, abych mohla ověřit, že jste to opravdu vy.
+
+[vishing.119-span] POZNÁMKA
+Kód z esemesky neříkejte nikomu, ani pracovníkovi banky.
+
+[vishing.120-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.121-span] REPLIKA
+Kód z esemesky? Ale tam se přece píše, že ho nemám nikomu říkat.
+
+[vishing.122-span] KDO MLUVÍ
+„Bankéřka“
+
+[vishing.123-span] REPLIKA
+To platí pro cizí lidi, paní Nováková. Já jsem z vaší banky. Každá minuta je drahá, peníze vám mezitím mizí.
+
+[vishing.124-span] POZNÁMKA
+Nátlak a spěch – typický znak podvodu.
+
+[vishing.125-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.126-span] REPLIKA
+Víte co? Já to položím a zavolám do banky sama. Na číslo, které mám na kartě.
+
+[vishing.127-span] POZNÁMKA
+Správně: zavěsit a zavolat do banky na číslo z platební karty.
+
+[vishing.128-span] KDO MLUVÍ
+„Bankéřka“
+
+[vishing.129-span] REPLIKA
+To nedělejte! Linky jsou přetížené, a než se dovoláte, bude pozdě!
+
+[vishing.130-span] POZNÁMKA
+Brání vám zavolat do banky. Skutečná banka by to nikdy nedělala.
+
+[vishing.131-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.132-span] REPLIKA
+Na shledanou.
+
+[vishing.140-b] NÁZEV NAHRÁVKY
+Falešný policista
+
+[vishing.141-p] POPIS NAHRÁVKY
+Vydává se za kriminalistu a chce, abyste vybrali úspory a předali je „kolegovi do úschovy“. Nahrávka je smyšlená a hlasy vytvořila umělá inteligence.
+
+[vishing.142-span] KDO MLUVÍ
+„Policista“
+
+[vishing.143-span] REPLIKA
+Dobrý den, tady nadporučík Svoboda, Policie České republiky, oddělení hospodářské kriminality. Mluvím s paní Marií Novákovou?
+
+[vishing.144-span] POZNÁMKA
+Hodnost a oddělení znějí důvěryhodně, ale ověřit se to nedá.
+
+[vishing.145-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.146-span] REPLIKA
+Ano... Stalo se něco?
+
+[vishing.147-span] KDO MLUVÍ
+„Policista“
+
+[vishing.148-span] REPLIKA
+Vyšetřujeme podvod ve vaší bance. Máme podezření, že s podvodníky spolupracuje jeden z bankovních úředníků. Vaše úspory jsou v ohrožení.
+
+[vishing.149-span] POZNÁMKA
+Vymyšlený příběh o zrádném úředníkovi v bance.
+
+[vishing.150-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.151-span] REPLIKA
+Proboha. A co mám dělat?
+
+[vishing.152-span] KDO MLUVÍ
+„Policista“
+
+[vishing.153-span] REPLIKA
+Potřebujeme vaši pomoc. Zítra ráno vyberete všechny peníze z účtu a předáte je našemu kolegovi. Uložíme je do úschovy, dokud případ nevyřešíme.
+
+[vishing.154-span] POZNÁMKA
+Policie nikdy nechce vaše peníze ani je nevybírá „do úschovy“.
+
+[vishing.155-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.156-span] REPLIKA
+A můžu to říct aspoň synovi?
+
+[vishing.157-span] KDO MLUVÍ
+„Policista“
+
+[vishing.158-span] REPLIKA
+Ne. Je to tajné vyšetřování. Když o tom někomu řeknete, můžete ho zmařit a sama se dostanete do problémů.
+
+[vishing.159-span] POZNÁMKA
+Zákaz říct to rodině je jasný znak podvodu.
+
+[vishing.160-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.161-span] REPLIKA
+Dobře... A co mám říct v bance, když se budou ptát?
+
+[vishing.162-span] KDO MLUVÍ
+„Policista“
+
+[vishing.163-span] REPLIKA
+Řekněte, že peníze potřebujete na rekonstrukci koupelny. Nic víc.
+
+[vishing.164-span] POZNÁMKA
+Radí vám lhát v bance, aby vás pracovníci nevarovali.
+
+[vishing.165-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.166-span] REPLIKA
+Počkejte. Skutečná policie by po mně peníze nikdy nechtěla. Zavolám si na sto padesát osm.
+
+[vishing.167-span] POZNÁMKA
+Správně: zavěsit a zavolat na linku 158.
+
+[vishing.168-span] KDO MLUVÍ
+„Policista“
+
+[vishing.169-span] REPLIKA
+Jestli teď zavěsíte, budete obviněna z maření vyšetřování!
+
+[vishing.170-span] POZNÁMKA
+Výhrůžky mají vyděsit. Skutečná policie takhle nejedná.
+
+[vishing.171-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.172-span] REPLIKA
+Na shledanou.
+
+[vishing.180-b] NÁZEV NAHRÁVKY
+Falešný investiční poradce
+
+[vishing.181-p] POPIS NAHRÁVKY
+Láká na zisk z investice, kterou jste nikdy neudělali, a chce se dostat do vašeho počítače. Nahrávka je smyšlená a hlasy vytvořila umělá inteligence.
+
+[vishing.182-span] KDO MLUVÍ
+„Poradce“
+
+[vishing.183-span] REPLIKA
+Dobrý den, paní Nováková! Volám z investiční platformy. Mám pro vás skvělou zprávu: na vašem účtu u nás je dvě stě čtyřicet tisíc korun zisku!
+
+[vishing.184-span] POZNÁMKA
+Zisk z investice, o které nic nevíte – lákadlo.
+
+[vishing.185-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.186-span] REPLIKA
+Já? Já si žádnou investici nepamatuju.
+
+[vishing.187-span] KDO MLUVÍ
+„Poradce“
+
+[vishing.188-span] REPLIKA
+To nevadí, to se stává. Abyste peníze dostala, stačí si do počítače nainstalovat jednu aplikaci. Já vám pomůžu, uvidím vaši obrazovku a všechno nastavím za vás.
+
+[vishing.189-span] POZNÁMKA
+Chce vzdálený přístup do počítače. Pak uvidí vše, co děláte.
+
+[vishing.190-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.191-span] REPLIKA
+Vy uvidíte do mého počítače?
+
+[vishing.192-span] KDO MLUVÍ
+„Poradce“
+
+[vishing.193-span] REPLIKA
+Jen na chvilku. Pak se přihlásíte do internetového bankovnictví a já vám peníze pošlu. Je to úplně bezpečné.
+
+[vishing.194-span] POZNÁMKA
+Kvůli přijetí peněz se do bankovnictví přihlašovat nemusíte.
+
+[vishing.195-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.196-span] REPLIKA
+A proč bych kvůli tomu, že mi posíláte peníze, měla otevírat bankovnictví?
+
+[vishing.197-span] KDO MLUVÍ
+„Poradce“
+
+[vishing.198-span] REPLIKA
+Kvůli ověření, banka to tak vyžaduje. Ale musíme to stihnout dnes, jinak zisk propadne.
+
+[vishing.199-span] POZNÁMKA
+Spěch: „jinak zisk propadne“.
+
+[vishing.200-span] KDO MLUVÍ
+Paní Marie
+
+[vishing.201-span] REPLIKA
+Tak to ne. Do počítače nikoho cizího nepustím. Na shledanou.
+
+[vishing.202-span] POZNÁMKA
+Správně: cizího člověka do počítače nikdy nepouštět.
+
+# ===================== HISTORIE DEZINFORMACÍ =====================
+
+[historie.001-rok] HISTORIE – ROK
+8. století
+
+[historie.002-text] HISTORIE – NÁZEV
+Konstantinova donace: listina, která „dala“ papeži vládu nad Západem
+
+[historie.003-p] HISTORIE – CO SE TVRDILO
+Římský císař Konstantin prý ve 4. století daroval papeži vládu nad Římem a celou západní částí říše. Listina se po staletí používala jako důkaz.
+
+[historie.004-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.005-p] HISTORIE – JAK TO BYLO
+Listina byla padělek vyrobený asi o 400 let později. V roce 1440 to dokázal učenec Lorenzo Valla: text obsahoval slova a obraty, které se ve 4. století vůbec nepoužívaly.
+
+[historie.006-div] HISTORIE – POUČENÍ
+**Poučení:** i „úřední“ dokument může být podvrh. Prozradí ho detaily, které do své doby nepatří.
+
+[historie.007-rok] HISTORIE – ROK
+1817
+
+[historie.008-text] HISTORIE – NÁZEV
+Rukopisy královédvorský a zelenohorský
+
+[historie.009-p] HISTORIE – CO SE TVRDILO
+V zapomenutých sklepích se našly staročeské básně ze 13. století a ještě starší. Měly dokázat, že Češi měli bohatou literaturu dřív než Němci.
+
+[historie.010-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.011-p] HISTORIE – JAK TO BYLO
+Šlo o padělky z 19. století. Vědci včetně pozdějšího prezidenta T. G. Masaryka a jazykovědce Jana Gebauera to v 80. letech 19. století doložili rozborem jazyka. Mnoho lidí je za to tehdy označilo za zrádce národa.
+
+[historie.012-div] HISTORIE – POUČENÍ
+**Poučení:** nejsnáz uvěříme tomu, co lichotí nám nebo „našim“. A kdo upozorní na nepříjemnou pravdu, bývá terčem útoků.
+
+[historie.013-rok] HISTORIE – ROK
+1835
+
+[historie.014-text] HISTORIE – NÁZEV
+Velký měsíční podvod
+
+[historie.015-p] HISTORIE – CO SE TVRDILO
+Americké noviny The Sun otiskly sérii článků: slavný astronom prý novým dalekohledem objevil na Měsíci lesy, zvířata a okřídlené lidi.
+
+[historie.016-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.017-p] HISTORIE – JAK TO BYLO
+Všechno si vymysleli novináři. Noviny tím ale zvedly prodej a lidé o „objevu“ nadšeně debatovali celé týdny.
+
+[historie.018-div] HISTORIE – POUČENÍ
+**Poučení:** senzace se prodává. Kdo vydělává na pozornosti, nemusí se moc starat o pravdu.
+
+[historie.019-rok] HISTORIE – ROK
+1800–1815
+
+[historie.020-text] HISTORIE – NÁZEV
+Napoleon byl prý mrňous
+
+[historie.021-p] HISTORIE – CO SE TVRDILO
+Francouzský císař Napoleon Bonaparte byl malý, a proto prý tolik toužil po moci.
+
+[historie.022-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.023-p] HISTORIE – JAK TO BYLO
+Napoleon měřil zhruba 168 centimetrů. Průměrný Francouz té doby měřil kolem 165 centimetrů, takže byl ve skutečnosti mírně nadprůměrně vysoký. Mýtus vznikl hlavně díky britské propagandě: karikaturisté ho kreslili jako vzteklého trpaslíka a posměšně mu přezdívali „Little Boney“ (malý Bony). Přispěla i záměna francouzských a anglických palců a přezdívka „malý kaprál“, kterou mu ale vojáci dali z obliby, ne kvůli výšce.
+
+[historie.024-div] HISTORIE – POUČENÍ
+**Poučení:** opakovaný obrázek se nám vryje do paměti, i když je nepravdivý. Propaganda nemusí lhát slovy – stačí karikatura.
+
+[historie.092-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Dobová karikatura: obrovitý britský král Jiří III. si dalekohledem prohlíží drobného Napoleona na své dlani
+
+[historie.093-popisek] POPISEK POD OBRÁZKEM
+Britská karikatura Jamese Gillraye „Král Brobdingnagu a Gulliver“ z roku 1803. Britský král Jiří III. jako obr z Gulliverových cest si dalekohledem prohlíží maličkého Napoleona na své dlani. Takové obrázky pomohly vytvořit mýtus o „malém Bonapartovi“.
+
+[historie.094-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Freska s císařem Konstantinem a papežem Silvestrem
+
+[historie.095-popisek] POPISEK POD OBRÁZKEM
+Freska z roku 1247 v Římě (kostel Santi Quattro Coronati): císař Konstantin předává papeži Silvestrovi korunu a moc nad Západem – přesně podle padělané listiny. Foto: LeZibou, CC BY-SA 4.0, Wikimedia Commons.
+
+[historie.096-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Fotografie stránek Rukopisu královédvorského
+
+[historie.097-popisek] POPISEK POD OBRÁZKEM
+Stránky Rukopisu královédvorského, jak je v roce 1886 otiskl časopis Zlatá Praha – v době, kdy se o jejich pravosti vedl velký spor. Volné dílo, Wikimedia Commons.
+
+[historie.098-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Dobová litografie s okřídlenými lidmi a zvířaty na Měsíci
+
+[historie.099-popisek] POPISEK POD OBRÁZKEM
+Litografie „Měsíční zvířata“ z roku 1835, kterou se prodával smyšlený seriál novin The Sun o životě na Měsíci. Volné dílo, Library of Congress.
+
+[historie.100-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Titulní strana ruské knihy z roku 1905
+
+[historie.101-popisek] POPISEK POD OBRÁZKEM
+Titulní strana knihy Sergeje Niluse (1905), ve které vyšly podvržené „Protokoly sionských mudrců“. Volné dílo, Wikimedia Commons.
+
+[historie.102-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Dvě verze téže fotografie se Stalinem, na druhé chybí jeden muž
+
+[historie.103-popisek] POPISEK POD OBRÁZKEM
+Vlevo původní snímek z roku 1937, vpravo upravená verze: šéf tajné policie Nikolaj Ježov po své popravě z fotografie „zmizel“. Volné dílo, Wikimedia Commons.
+
+[historie.104-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Orson Welles u rozhlasového mikrofonu CBS
+
+[historie.105-popisek] POPISEK POD OBRÁZKEM
+Orson Welles v rozhlasovém studiu CBS, snímek otištěný v novinách den po vysílání Války světů (1938). Volné dílo, Wikimedia Commons.
+
+[historie.106-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Památník Katyň 1940 na varšavském vojenském hřbitově
+
+[historie.107-popisek] POPISEK POD OBRÁZKEM
+Památník obětem Katyně na Vojenském hřbitově Powązki ve Varšavě. Foto: Lowdown, CC BY-SA 3.0, Wikimedia Commons.
+
+[historie.108-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Letecký snímek zničeného reaktoru v Černobylu
+
+[historie.109-popisek] POPISEK POD OBRÁZKEM
+Zničený 4. blok elektrárny Černobyl v roce 1986. Foto: IAEA Imagebank, CC BY-SA 2.0.
+
+[historie.110-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Colin Powell mluví v Radě bezpečnosti OSN
+
+[historie.111-popisek] POPISEK POD OBRÁZKEM
+Ministr zahraničí USA Colin Powell v Radě bezpečnosti OSN 5. 2. 2003. Volné dílo (vláda USA), Wikimedia Commons.
+
+[historie.025-rok] HISTORIE – ROK
+asi 1903
+
+[historie.026-text] HISTORIE – NÁZEV
+Protokoly sionských mudrců
+
+[historie.027-p] HISTORIE – CO SE TVRDILO
+Tajný dokument prý odhaluje plán Židů ovládnout svět.
+
+[historie.028-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.029-p] HISTORIE – JAK TO BYLO
+Šlo o padělek, který vznikl pravděpodobně v okruhu ruské carské tajné policie. Velké části textu byly opsané ze staršího francouzského satirického spisu, který se se Židy vůbec nezabýval. Přesto se Protokoly šířily dál a nacisté je využívali ke štvaní proti Židům.
+
+[historie.030-div] HISTORIE – POUČENÍ
+**Poučení:** lež, která hledá viníka, může mít strašné následky. Konspirace o „tajných vládcích“ dodnes vycházejí z podobného vzorce.
+
+[historie.031-rok] HISTORIE – ROK
+1930. léta
+
+[historie.032-text] HISTORIE – NÁZEV
+Lidé, kteří zmizeli z fotografií
+
+[historie.033-p] HISTORIE – CO SE TVRDILO
+Na oficiálních fotkách sovětského vůdce Stalina chyběli lidé, kteří s ním dřív stáli.
+
+[historie.034-b] HISTORIE – POPISEK
+Jak to bylo ve skutečnosti:
+
+[historie.035-p] HISTORIE – JAK TO BYLO
+Když někdo upadl v nemilost, byl často popraven a jeho obraz retušéři vymazali z fotografií. Například šéf tajné policie Nikolaj Ježov zmizel ze snímku, kde se procházel se Stalinem u kanálu. Upravovat fotky tedy uměli dávno před počítači.
+
+[historie.036-div] HISTORIE – POUČENÍ
+**Poučení:** fotka nemusí ukazovat, jak to opravdu bylo. Dnes to s pomocí umělé inteligence zvládne kdokoli.
+
+[historie.037-rok] HISTORIE – ROK
+1938
+
+[historie.038-text] HISTORIE – NÁZEV
+Válka světů v rozhlase
+
+[historie.039-p] HISTORIE – CO SE TVRDILO
+Rozhlasová hra o útoku Marťanů prý v Americe vyvolala masovou paniku, lidé utíkali z domovů.
+
+[historie.040-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.041-p] HISTORIE – JAK TO BYLO
+Hra Orsona Wellese opravdu vyděsila část posluchačů. Velkou paniku ale z velké části „vyrobily“ noviny, které chtěly ukázat, že rozhlas je nebezpečný a nespolehlivý. Pověst o masové hysterii je tak sama napůl mýtem.
+
+[historie.042-div] HISTORIE – POUČENÍ
+**Poučení:** i zpráva o dezinformaci může být přehnaná. Vyplatí se ptát, kdo z příběhu těží.
+
+[historie.043-rok] HISTORIE – ROK
+1940–1990
+
+[historie.044-text] HISTORIE – NÁZEV
+Katyň: vina svalená na jiné
+
+[historie.045-p] HISTORIE – CO SE TVRDILO
+Masový hrob tisíců polských důstojníků v lese u Katyně měli podle Sovětského svazu na svědomí Němci.
+
+[historie.046-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.047-p] HISTORIE – JAK TO BYLO
+Polské zajatce v roce 1940 zavraždila sovětská tajná policie NKVD. Sovětský svaz to přiznal až v roce 1990. Za komunismu se o pravdě nesmělo mluvit ani v Polsku a Československu.
+
+[historie.048-div] HISTORIE – POUČENÍ
+**Poučení:** státní propaganda dokáže lež udržet celá desetiletí. Proto je důležité mít svobodná média a otevřené archivy.
+
+[historie.049-rok] HISTORIE – ROK
+1983
+
+[historie.050-text] HISTORIE – NÁZEV
+Operace INFEKCE: „AIDS vyrobili Američané“
+
+[historie.051-p] HISTORIE – CO SE TVRDILO
+Virus HIV, který způsobuje AIDS, prý vyrobila americká armáda v laboratoři jako biologickou zbraň.
+
+[historie.052-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.053-p] HISTORIE – JAK TO BYLO
+Tuto lež cíleně šířila sovětská tajná služba KGB. Začala článkem v málo známých indických novinách a přes další země se dostala do médií po celém světě. Pomáhaly jí i další tajné služby východního bloku včetně československé StB.
+
+[historie.054-div] HISTORIE – POUČENÍ
+**Poučení:** dezinformace se často „vyperou“ přes vzdálený a neznámý zdroj, aby vypadaly důvěryhodně. Stejně to funguje i dnes.
+
+[historie.055-rok] HISTORIE – ROK
+17. 11. 1989
+
+[historie.056-text] HISTORIE – NÁZEV
+Mrtvý student Martin Šmíd
+
+[historie.057-p] HISTORIE – CO SE TVRDILO
+Při zásahu proti studentské demonstraci v Praze byl prý ubit student Martin Šmíd.
+
+[historie.058-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.059-p] HISTORIE – JAK TO BYLO
+Žádný student nezemřel. Zprávu rozšířili lidé, kteří uvěřili inscenaci – „mrtvého“ hrál příslušník StB. Fáma přesto pomohla vyburcovat veřejnost. Proč tajná policie něco takového nastražila, se dodnes vyšetřuje a vykládá různě.
+
+[historie.060-div] HISTORIE – POUČENÍ
+**Poučení:** i v dobrém úmyslu se šíří nepravdy. A nepravda nakonec vždycky vyjde najevo.
+
+[historie.061-h1] HISTORIE – NADPIS
+Historie dezinformací: lhalo se odjakživa
+
+[historie.062-p] HISTORIE – PEREX
+Padělané listiny, vymyšlené senzace, upravené fotky i lži šířené tajnými službami. Dezinformace nejsou vynálezem internetu – internet je jen dokáže rozšířit rychleji. Na příkladech z historie uvidíte, že triky se opakují.
+
+[historie.063-obrazek] HISTORIE – POPIS OBRÁZKU
+Starší člověk čte noviny
+
+[historie.064-menu] ODKAZ (druhá řada menu)
+Historie dezinformací
+
+[historie.065-roz] ROZCESTNÍK – NÁZEV
+Historie dezinformací
+
+[historie.066-roz] ROZCESTNÍK – POPIS
+Napoleon, americký brouk, Černobyl, válka v Iráku a další příklady z minulosti.
+
+[historie.070-rok] HISTORIE – ROK
+1986
+
+[historie.071-text] HISTORIE – NÁZEV
+Černobyl: „Situace je pod kontrolou“
+
+[historie.072-p] HISTORIE – CO SE TVRDILO
+Po výbuchu jaderné elektrárny v Černobylu tvrdily sovětské úřady, že jde o menší nehodu, situace je pod kontrolou a lidem nic nehrozí.
+
+[historie.073-p] HISTORIE – JAK TO BYLO
+Elektrárna vybuchla 26. dubna 1986. Sovětská média o tom poprvé krátce informovala až po dvou dnech, když zvýšenou radiaci naměřili ve Švédsku. V Kyjevě se 1. máje konal prvomájový průvod, jako by se nic nestalo. Také československá média riziko zlehčovala a lidé se nedozvěděli, jak se chránit.
+
+[historie.074-div] HISTORIE – POUČENÍ
+**Poučení:** mlčení a zlehčování je také dezinformace. Když úřady zatajují nepříjemné zprávy, lidé nemohou dělat rozumná rozhodnutí.
+
+[historie.075-rok] HISTORIE – ROK
+2003
+
+[historie.076-text] HISTORIE – NÁZEV
+Irák: zbraně hromadného ničení, které se nenašly
+
+[historie.077-p] HISTORIE – CO SE TVRDILO
+Vlády USA a Velké Británie tvrdily, že irácký diktátor Saddám Husajn má zbraně hromadného ničení (chemické a biologické) a že představuje bezprostřední hrozbu. Bylo to jedno z hlavních zdůvodnění války.
+
+[historie.078-p] HISTORIE – JAK TO BYLO
+Po invazi žádné takové zbraně nalezeny nebyly. Důležitý informátor s krycím jménem „Curveball“ později přiznal, že si informace vymyslel. Americký ministr zahraničí Colin Powell, který důkazy předložil v OSN, svůj projev později označil za skvrnu ve své kariéře. Vyšetřování v USA i Británii ukázalo, že zpravodajské informace byly nespolehlivé a vlády je podaly jako jistější, než byly.
+
+[historie.079-div] HISTORIE – POUČENÍ
+**Poučení:** i vážné instituce se mohou mýlit nebo přehánět. Proto je dobré chtít důkazy – a vědět, odkud pocházejí.
+
+[historie.080-rok] HISTORIE – ROK
+1950
+
+[historie.081-text] HISTORIE – NÁZEV
+Americký brouk: mandelinky shozené z letadel
+
+[historie.082-p] HISTORIE – CO SE TVRDILO
+Komunistická propaganda tvrdila, že mandelinku bramborovou – „amerického brouka“ – shazují nad Československem americká letadla, aby zničila úrodu brambor a poškodila socialismus.
+
+[historie.083-p] HISTORIE – JAK TO BYLO
+Mandelinka se do Evropy dostala už v 19. století a postupně se šířila z Francie a Německa na východ. Do Československa přirozeně dolétla a rozšířila se po polích. Režim z ní přesto udělal symbol nepřítele: vznikaly plakáty, básničky i povinné brigády, při kterých děti brouky sbíraly.
+
+[historie.084-div] HISTORIE – POUČENÍ
+**Poučení:** propaganda ráda najde vnějšího nepřítele, na kterého lze svést problémy. Pomůže zeptat se: dává to vysvětlení opravdu smysl, nebo jen hledá viníka?
+
+[historie.085-rok] HISTORIE – ROK
+1899
+
+[historie.086-text] HISTORIE – NÁZEV
+Vražda Anežky Hrůzové a pověra o „rituální vraždě“ (hilsneriáda)
+
+[historie.087-p] HISTORIE – CO SE TVRDILO
+U Polné na Vysočině byla v březnu 1899 zavražděna švadlena Anežka Hrůzová. Brzy se rozšířila pověra, že ji zabili Židé, protože prý potřebují křesťanskou krev do velikonočních macesů. Noviny tu fámu horlivě šířily a z vraždy obvinily mladého židovského tuláka Leopolda Hilsnera.
+
+[historie.088-p] HISTORIE – JAK TO BYLO
+Žádná „rituální vražda“ neexistuje – je to stará pověra, kterou šířili nepřátelé Židů. Vyšetřování bylo zfušované a soud se nechal strhnout předsudky. Hilsnera v roce 1899 v Kutné Hoře odsoudili k smrti. Rozsudek byl zrušen, ale při novém procesu v Písku dostal trest smrti znovu. Císař mu ho v roce 1901 změnil na doživotí a v roce 1918 ho omilostnil – ve vězení strávil přes 18 let. Proti pověře se veřejně postavil profesor Tomáš Garrigue Masaryk, pozdější první prezident, a lidé ho za to uráželi. Kdo dívku skutečně zabil, se nikdy nezjistilo. Hilsner nebyl dodnes úředně rehabilitován.
+
+[historie.089-div] HISTORIE – POUČENÍ
+**Poučení:** když se fáma spojí se strachem a nenávistí k určité skupině lidí, může zničit život nevinnému člověku. Masaryk ukázal, že je potřeba se ozvat, i když většina kolem křičí opak.
+
+[historie.090-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
+Dobová fotografie Anežky Hrůzové a kresba Leopolda Hilsnera
+
+[historie.091-popisek] POPISEK POD OBRÁZKEM
+Anežka Hrůzová (vlevo) a Leopold Hilsner na dobové fotografii a kresbě z roku 1899.
+
+# ===================== KVÍZ PRAVDA, NEBO HOAX? (zprávy z testu E-Bezpečí) =====================
+
+--- Otázka kvízu hoaxů 1 ---
+
+[kviz-hoaxy.1-situace] NADPIS OTÁZKY
+Řetězový e-mail
+
+[kviz-hoaxy.1-zprava] ZPRÁVA
+Když vás násilník donutí vybrat peníze z bankomatu, zadejte PIN pozpátku. Automat peníze vydá a zároveň přivolá policii. Přepošlete co nejvíce lidem!
+
+[kviz-hoaxy.1-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-01.jpg
+
+[kviz-hoaxy.1-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.1-vysvetleni] VYSVĚTLENÍ
+Hoax, který internetem koluje už od roku 2007. Žádný bankomat takovou funkci nemá. V nouzi volejte 158 nebo 112.
+
+--- Otázka kvízu hoaxů 2 ---
+
+[kviz-hoaxy.2-situace] NADPIS OTÁZKY
+Zpráva ze světa
+
+[kviz-hoaxy.2-zprava] ZPRÁVA
+Želva v Thajsku postupně spolykala skoro tisíc mincí, které jí do nádrže házeli pověrčiví lidé. Veterináři jí při operaci vyndali pět kilogramů mincí.
+
+[kviz-hoaxy.2-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-02.jpg
+
+[kviz-hoaxy.2-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.2-vysvetleni] VYSVĚTLENÍ
+Je to pravda. O želvě s přezdívkou „spořicí prasátko“ psala světová média včetně agentury Reuters.
+
+--- Otázka kvízu hoaxů 3 ---
+
+[kviz-hoaxy.3-situace] NADPIS OTÁZKY
+Fotka na Facebooku
+
+[kviz-hoaxy.3-zprava] ZPRÁVA
+Posílej to dál!!! To je nádraží v Chebu. Migranti, které vyhostili z Německa. Televize o tom mlčí!
+
+[kviz-hoaxy.3-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-03.jpg
+
+[kviz-hoaxy.3-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.3-vysvetleni] VYSVĚTLENÍ
+Hoax. Fotka je koláž – prázdný vlak doplněný davem cestujících z Indonésie. Nic takového se v Chebu nestalo.
+
+--- Otázka kvízu hoaxů 4 ---
+
+[kviz-hoaxy.4-situace] NADPIS OTÁZKY
+Zpráva z Německa
+
+[kviz-hoaxy.4-zprava] ZPRÁVA
+91letá důchodkyně v norimberském muzeu vyplnila propiskou křížovku na vystaveném obraze, který byl pojištěný na 80 000 eur. Obraz totiž vyzýval: „Doplňte slova.“
+
+[kviz-hoaxy.4-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-04.jpg
+
+[kviz-hoaxy.4-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.4-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Událost se opravdu stala a psala o ní i česká média.
+
+--- Otázka kvízu hoaxů 5 ---
+
+[kviz-hoaxy.5-situace] NADPIS OTÁZKY
+Článek z novin
+
+[kviz-hoaxy.5-zprava] ZPRÁVA
+Novela zákona zavádí houbařský lístek. Bez něj nesmíte do lesa na houby. Stojí 2 000 Kč ročně a musíte složit zkoušku z poznávání hub.
+
+[kviz-hoaxy.5-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-05.jpg
+
+[kviz-hoaxy.5-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.5-vysvetleni] VYSVĚTLENÍ
+Hoax. Šlo o novinářskou recesi z rubriky „Víkendová kachna“. Houby pro svou potřebu sbírat smíte.
+
+--- Otázka kvízu hoaxů 6 ---
+
+[kviz-hoaxy.6-situace] NADPIS OTÁZKY
+Zajímavost
+
+[kviz-hoaxy.6-zprava] ZPRÁVA
+V roce 1945 přežil kohout v Coloradu bez hlavy celých 18 měsíců.
+
+[kviz-hoaxy.6-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-06.jpg
+
+[kviz-hoaxy.6-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.6-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Kohout Mike přežil, protože mu zůstala zachovaná část mozku. Psala o něm třeba BBC.
+
+--- Otázka kvízu hoaxů 7 ---
+
+[kviz-hoaxy.7-situace] NADPIS OTÁZKY
+Příspěvek na Facebooku
+
+[kviz-hoaxy.7-zprava] ZPRÁVA
+Kamarád byl na testu na covid. Za měsíc si vytáhl z nosu tohle – nanočip, který vám zdravotník při testu strčí do nosu!
+
+[kviz-hoaxy.7-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-07.jpg
+
+[kviz-hoaxy.7-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.7-vysvetleni] VYSVĚTLENÍ
+Hoax. Na fotce je ve skutečnosti „nejmenší Bible na světě“ – drobná destička, na kterou izraelští vědci vyryli text Starého zákona.
+
+--- Otázka kvízu hoaxů 8 ---
+
+[kviz-hoaxy.8-situace] NADPIS OTÁZKY
+Z historie
+
+[kviz-hoaxy.8-zprava] ZPRÁVA
+Za druhé světové války sloužil v polské armádě medvěd jménem Wojtek. Nosil bedny s municí a dostal hodnost desátníka.
+
+[kviz-hoaxy.8-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-08.jpg
+
+[kviz-hoaxy.8-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.8-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Medvěd Wojtek opravdu sloužil u polských vojáků a má dokonce své sochy.
+
+--- Otázka kvízu hoaxů 9 ---
+
+[kviz-hoaxy.9-situace] NADPIS OTÁZKY
+Zpráva z internetu
+
+[kviz-hoaxy.9-zprava] ZPRÁVA
+EU chce zakázat Krtečka. Je černý a kope díry v zemi, a to už se dnes nesluší.
+
+[kviz-hoaxy.9-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-09.jpg
+
+[kviz-hoaxy.9-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.9-vysvetleni] VYSVĚTLENÍ
+Hoax. Šlo o vtipnou vymyšlenou zprávu, kterou lidé začali sdílet vážně.
+
+--- Otázka kvízu hoaxů 10 ---
+
+[kviz-hoaxy.10-situace] NADPIS OTÁZKY
+Zpráva ze světa
+
+[kviz-hoaxy.10-zprava] ZPRÁVA
+Při povodních v Pákistánu v roce 2010 utekly miliony pavouků do korun stromů a pavučinami je obalily celé dokola.
+
+[kviz-hoaxy.10-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-10.jpg
+
+[kviz-hoaxy.10-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.10-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Fotky zahalených stromů obletěly svět.
+
+--- Otázka kvízu hoaxů 11 ---
+
+[kviz-hoaxy.11-situace] NADPIS OTÁZKY
+Obrázek na sociální síti
+
+[kviz-hoaxy.11-zprava] ZPRÁVA
+Vyměním svůj důchod za 45 let práce za kapesné migrantů v ČR – 21 000 Kč měsíčně.
+
+[kviz-hoaxy.11-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-11.jpg
+
+[kviz-hoaxy.11-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.11-vysvetleni] VYSVĚTLENÍ
+Hoax. Žádné takové „kapesné“ neexistuje. Stejný obrázek se šířil i v jiných zemích, jen s jinými částkami.
+
+--- Otázka kvízu hoaxů 12 ---
+
+[kviz-hoaxy.12-situace] NADPIS OTÁZKY
+Zajímavost
+
+[kviz-hoaxy.12-zprava] ZPRÁVA
+Existují drobní živočichové, kteří přežijí teploty od 150 °C až po −273 °C, obrovský tlak i radiaci tisíckrát silnější, než jakou snese člověk.
+
+[kviz-hoaxy.12-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-12.jpg
+
+[kviz-hoaxy.12-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.12-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Jsou to želvušky – mikroskopičtí živočichové, kteří patří k nejodolnějším na světě.
+
+--- Otázka kvízu hoaxů 13 ---
+
+[kviz-hoaxy.13-situace] NADPIS OTÁZKY
+Dobrá rada
+
+[kviz-hoaxy.13-zprava] ZPRÁVA
+Když najdete ptáče vypadlé z hnízda, nedotýkejte se ho! Zůstal by na něm váš pach a rodiče by ho odvrhli.
+
+[kviz-hoaxy.13-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-13.jpg
+
+[kviz-hoaxy.13-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.13-vysvetleni] VYSVĚTLENÍ
+Hoax, přesněji rozšířený mýtus. Ptáci mají slabý čich a pach člověka necítí. Nejlepší je ptáče opatrně vrátit do hnízda.
+
+--- Otázka kvízu hoaxů 14 ---
+
+[kviz-hoaxy.14-situace] NADPIS OTÁZKY
+Zajímavost
+
+[kviz-hoaxy.14-zprava] ZPRÁVA
+Toto strašidelně vypadající zvíře uloví a sní svou kořist za méně než desetinu sekundy. A umí čichat i pod vodou.
+
+[kviz-hoaxy.14-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-14.jpg
+
+[kviz-hoaxy.14-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.14-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Je to krtek hvězdonosý ze Severní Ameriky.
+
+--- Otázka kvízu hoaxů 15 ---
+
+[kviz-hoaxy.15-situace] NADPIS OTÁZKY
+Všeobecně známá věc
+
+[kviz-hoaxy.15-zprava] ZPRÁVA
+Býci nesnášejí červenou barvu, proto mají toreadoři červené plachty.
+
+[kviz-hoaxy.15-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-15.jpg
+
+[kviz-hoaxy.15-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.15-vysvetleni] VYSVĚTLENÍ
+Hoax. Býci červenou barvu nerozliší. Reagují na pohyb plachty, ne na její barvu.
+
+--- Otázka kvízu hoaxů 16 ---
+
+[kviz-hoaxy.16-situace] NADPIS OTÁZKY
+Slavná fotka
+
+[kviz-hoaxy.16-zprava] ZPRÁVA
+Albert Einstein odjíždí na kole od výbuchu atomové bomby, kterou pomáhal testovat.
+
+[kviz-hoaxy.16-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-16.jpg
+
+[kviz-hoaxy.16-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.16-vysvetleni] VYSVĚTLENÍ
+Hoax. Je to koláž. Fotka Einsteina na kole je z roku 1933, výbuch z roku 1962 – sedm let po jeho smrti.
 
 --- Otázka kvízu 1 ---
 
@@ -2723,6 +4832,81 @@ Nevadí, právě proto se to učíme. Projděte si ukázky a zkuste kvíz znovu.
 [skript.kviz-znovu] TLAČÍTKO
 Zkuste kvíz znovu
 
+[skript.hoax-kviz-podezrele] TLAČÍTKO (kvíz hoaxů)
+Je to hoax
+
+[skript.hoax-kviz-v-poradku] TLAČÍTKO (kvíz hoaxů)
+Je to pravda
+
+[skript.hoax-kviz-situace-podezrela] TEXT (kvíz hoaxů)
+Tahle zpráva je hoax.
+
+[skript.hoax-kviz-situace-v-poradku] TEXT (kvíz hoaxů)
+Tahle zpráva je pravdivá.
+
+[skript.hoax-kviz-vysledek-vse] TEXT (kvíz hoaxů)
+Výborně! Smyšlenou zprávu poznáte na první pohled.
+
+[skript.hoax-kviz-vysledek-dobre] TEXT (kvíz hoaxů)
+Vedli jste si velmi dobře. Projděte si ještě, jak hoax poznat.
+
+[skript.hoax-kviz-vysledek-slabsi] TEXT (kvíz hoaxů)
+Nevadí, některé zprávy jsou opravdu zrádné. Přečtěte si, jak hoax poznat, a zkuste kvíz znovu.
+
+[skript.hoax-deda-start] DĚDA LÁĎA (kvíz hoaxů, začátek)
+Přečtěte si zprávu a rozhodněte: je pravdivá, nebo je to hoax? Pozor, někdy je pravda neuvěřitelnější než výmysl.
+
+[skript.hoax-deda-konec-vse] DĚDA LÁĎA (kvíz hoaxů, všechno správně)
+Klobouk dolů! Na vás si žádný hoax nepřijde.
+
+[skript.hoax-deda-konec-dobre] DĚDA LÁĎA (kvíz hoaxů, skoro všechno)
+To se povedlo! Pár zpráv vás potrápilo, ale máte dobrý čich na nesmysly.
+
+[skript.hoax-deda-konec-slabsi] DĚDA LÁĎA (kvíz hoaxů, víc chyb)
+Nic si z toho nedělejte. Hoaxy jsou mazané. Přečtěte si, jak je poznat, a zkuste to znovu.
+
+[skript.deda-krit-emoce] DĚDA LÁĎA (stránka Jak ověřit zprávu)
+Pozor na zprávy, které ve vás vyvolají silné emoce, třeba strach, vztek nebo lítost. Právě ty lidé sdílejí nejrychleji a často jednají bez rozmyslu. Když vás zpráva rozruší, nadechněte se a nejdřív si ji ověřte.
+
+[skript.deda-krit-hoaxy] DĚDA LÁĎA (stránka Hoaxy)
+Spousta zpráv na internetu jsou jen fámy. Někdo si je vymyslí a lidi je šíří dál, aniž by si je ověřili. To je jak „jedna paní povídala“.
+
+[skript.deda-krit-konspirace] DĚDA LÁĎA (stránka Konspirace)
+Když někdo tvrdí, že za vším stojí tajné spiknutí, chtějte důkazy. Video z internetu důkaz není.
+
+[skript.deda-krit-valka] DĚDA LÁĎA (stránka Válka na Ukrajině)
+Ve válce se lže nejvíc. Fotkám a videím věřte, až když si je ověříte.
+
+[skript.deda-krit-ze-siti] DĚDA LÁĎA (stránka Ze sociálních sítí)
+Tady rozebíráme příspěvky, které kolujou po sítích. Podívejte se, jak to s nimi doopravdy je.
+
+[skript.deda-krit-politici] DĚDA LÁĎA (stránka Lži v politice)
+Politik potřebuje váš hlas. Proto si jeho sliby a čísla vždycky ověřte. Ať je z jakékoli strany.
+
+[skript.deda-krit-historie] DĚDA LÁĎA (stránka Historie dezinformací)
+Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.
+
+[skript.lista-policie] LIŠTA DOLE – ŠTÍTEK
+Policie
+
+[skript.lista-tip] LIŠTA DOLE – ŠTÍTEK
+Tip
+
+[skript.lista-vite] LIŠTA DOLE – ŠTÍTEK
+Víte, že…
+
+[skript.lista-nove] LIŠTA DOLE – ŠTÍTEK
+Nové
+
+[skript.lista-ebezpeci] LIŠTA DOLE – ŠTÍTEK (články z e-bezpeci.cz)
+E-Bezpečí
+
+[skript.hlaska-lez] DĚDA LÁĎA – NÁHODNÁ HLÁŠKA
+Lež není nevinná. Když šíříme nepravdy, šíříme i strach a nenávist. A to může někomu opravdu ublížit.
+
+[skript.hlaska-pet-minut] DĚDA LÁĎA – NÁHODNÁ HLÁŠKA
+Než něco přepošlete dál, zkuste si to ověřit. Pravdivá zpráva bude platit i za pět minut.
+
 [skript.deda-spravne-1] DĚDA LÁĎA (kvíz, správná odpověď)
 Výborně, na tohle jste nenaletěli!
 
@@ -2753,6 +4937,30 @@ To se povedlo! Pár chytáků vás potrápilo, ale jste dobře připravení.
 [skript.deda-konec-slabsi] DĚDA LÁĎA (kvíz, víc chyb)
 Nic si z toho nedělejte. Projděte si Druhy podvodů a zkuste kvíz znovu, uvidíte, že to půjde líp.
 
+[skript.rozbor-zdroje] ROZBORY – NADPIS ZDROJŮ
+Zdroje:
+
+[skript.rozbor-jak-poznat] ROZBORY – POPISEK RADY
+Jak to poznáte:
+
+[skript.rozbor-nepravda] ROZBORY – VERDIKT
+Nepravda
+
+[skript.rozbor-zavadejici] ROZBORY – VERDIKT
+Zavádějící
+
+[skript.rozbor-bez-kontextu] ROZBORY – VERDIKT
+Vytrženo z kontextu
+
+[skript.rozbor-pravda] ROZBORY – VERDIKT
+Pravda
+
+[skript.rozbor-podvod] ROZBORY – VERDIKT
+Podvod
+
+[skript.rozbor-satira] ROZBORY – VERDIKT
+Satira (vtip)
+
 [skript.deda-telefon-hovor] DĚDA LÁĎA (telefonát, při přehrávání – stejné jako bublina telefonu)
 Když vám někdo volá a chce peníze, nespěchejte. Klidně zavěste a zavolejte zpátky na číslo, které znáte.
 
@@ -2770,3 +4978,18 @@ lidé si už web prohlédli.
 
 [skript.pocitadlo-5] TEXT V PATIČCE (za počtem návštěvníků)
 lidí si už web prohlédlo.
+
+[skript.vzkaz-ok] SKRIPT – VZKAZ ODESLÁN
+Děkujeme, zprávu jsme dostali.
+
+[skript.vzkaz-kratky] SKRIPT – VZKAZ PRÁZDNÝ
+Napište prosím aspoň pár slov.
+
+[skript.vzkaz-chyba] SKRIPT – VZKAZ CHYBA
+Zprávu se nepodařilo odeslat. Zkuste to prosím později.
+
+[skript.vzkaz-limit] SKRIPT – VZKAZ LIMIT
+Poslali jste už hodně zpráv. Zkuste to prosím za hodinu.
+
+[skript.vzkaz-chat-ok] SKRIPT – VZKAZ Z CHATU ODESLÁN
+Děkuji, vzkaz jsem předal redakci. Jestli jste připsali e-mail, odpoví vám tam. Můžeme si zatím dál povídat.

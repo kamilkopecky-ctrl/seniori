@@ -134,7 +134,7 @@
 
 
   /* ---------- Občasné hlášky dědy Ládi (bublina vlevo dole + hlas, jen po první interakci) ---------- */
-  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat'], ['zeptejte-se-vnoucat', 'hlaska-vnoucata', 'chat'], ['policie-ucet', 'hlaska-policie'], ['kod-z-sms', 'hlaska-kod'], ['slecna-letenka', 'hlaska-slecna'], ['nespecha', 'hlaska-nespecha'], ['umela-inteligence', 'hlaska-ai'], ['pripady', 'hlaska-pripady'], ['dezinformace', 'hlaska-dezinfo']];
+  var HLASKY = [['previtu-je-plny-internet', 'hlaska-previtu'], ['nenechte-se-nachytat', 'hlaska-nachytat'], ['nudit-nebudete', 'hlaska-nudit'], ['heslo-ani-vnukovi', 'hlaska-heslo'], ['kdyz-spechaji', 'hlaska-spechaji'], ['banka-nevola', 'hlaska-banka'], ['zaveste-a-zavolejte', 'hlaska-zaveste'], ['neklikejte-v-sms', 'hlaska-sms'], ['pin-klice', 'hlaska-pin'], ['moc-vyhodne', 'hlaska-vyhodne'], ['zeptejte-se-v-chatu', 'hlaska-chat', 'chat'], ['zeptejte-se-vnoucat', 'hlaska-vnoucata', 'chat'], ['policie-ucet', 'hlaska-policie'], ['kod-z-sms', 'hlaska-kod'], ['slecna-letenka', 'hlaska-slecna'], ['nespecha', 'hlaska-nespecha'], ['umela-inteligence', 'hlaska-ai'], ['pripady', 'hlaska-pripady'], ['dezinformace', 'hlaska-dezinfo'], ['lez-ublizi', 'hlaska-lez'], ['bublina-009', 'hlaska-pet-minut']];
   var hlaskyZbyva = [];
   var hlaskaPosledni = 0, hlaskaPocet = 0, interakce = false;
   document.addEventListener('pointerdown', function () { interakce = true; }, { once: true });
@@ -222,6 +222,28 @@
     });
   })();
 
+  /* ---------- Vzkaz redakci (stránka Zdroje, vzkaz.php) ---------- */
+  (function () {
+    var f = document.getElementById('vzkaz'); if (!f) return;
+    var msg = f.querySelector('.odber-msg'), btn = f.querySelector('button');
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var txt = f.zprava.value.trim(), email = f.email.value.trim();
+      msg.className = 'odber-msg';
+      if (txt.length < 5) { msg.textContent = t('vzkaz-kratky'); msg.classList.add('chyba'); f.zprava.focus(); return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = t('odber-email'); msg.classList.add('chyba'); f.email.focus(); return; }
+      btn.disabled = true;
+      fetch('vzkaz.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ zprava: txt, email: email, web: f.web.value, stranka: location.hash }) })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+        .then(function (x) {
+          if (x.ok && x.d.ok) { msg.textContent = t('vzkaz-ok'); msg.classList.add('ok'); f.reset(); }
+          else { msg.textContent = t(x.d && x.d.chyba === 'limit' ? 'vzkaz-limit' : x.d && x.d.chyba === 'email' ? 'odber-email' : x.d && x.d.chyba === 'kratky' ? 'vzkaz-kratky' : 'vzkaz-chyba'); msg.classList.add('chyba'); }
+        })
+        .catch(function () { msg.textContent = t('vzkaz-chyba'); msg.classList.add('chyba'); })
+        .then(function () { btn.disabled = false; });
+    });
+  })();
+
   /* ---------- Odkazy na konkrétní ukázku (data-tab) ---------- */
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-tab]'); if (!a) return;
@@ -288,17 +310,17 @@
     menuBtn.setAttribute('aria-expanded', 'false');
     menuLabel.textContent = t('menu-otevrit');
   }
+  // v mobilním menu zobrazíme obě řady (podvody a kritické čtení) pod sebou
+  if (nav) nav.querySelectorAll('.mnav-grp').forEach(function (g) {
+    var src = document.getElementById(g.getAttribute('data-z'));
+    if (!src) return;
+    var l = src.querySelector('.subnav-l'), u = src.querySelector('ul');
+    g.innerHTML = '<p class="mnav-h">' + (l ? l.textContent.replace(/:\s*$/, '') : '') + '</p>';
+    g.appendChild(u.cloneNode(true));
+  });
   function fitMenu() {
     if (!topbar) return;
-    topbar.classList.remove('compact');
-    var wrap = topbar.querySelector('.wrap');
-    var cs = getComputedStyle(wrap);
-    var available = wrap.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    var brand = topbar.querySelector('.brand'), ul = nav.querySelector('ul'), help = nav.querySelector('.help-btn');
-    // potřebná šířka: logo + položky menu + tlačítko pomoci + mezery
-    var sb = document.getElementById('searchBtn');
-    var need = brand.getBoundingClientRect().width + ul.scrollWidth + 12 + help.getBoundingClientRect().width + 16 + (sb ? sb.offsetWidth + 16 : 0) + 4;
-    var tooWide = need > available || window.innerWidth < 760;
+    var tooWide = window.innerWidth < 1260;
     topbar.classList.toggle('compact', tooWide);
     if (!tooWide) closeMenu();
   }
@@ -337,8 +359,10 @@
     });
     closeMenu();
     // při prvním vstupu do kapitoly děda přečte text své bubliny (stejný zvuk jako reproduktor)
+    var kritDeda = window.dedaKritView && window.dedaKritView(id);
     var gUvod = document.querySelector('#' + id + ' .guide[data-hlas]');
-    if (id !== 'uvod' && gUvod && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou(gUvod.getAttribute('data-hlas'), gUvod, 'kapitola-' + id); }, 900);
+    if (kritDeda) {}
+    else if (id !== 'uvod' && gUvod && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou(gUvod.getAttribute('data-hlas'), gUvod, 'kapitola-' + id); }, 900);
     else if (id !== 'uvod' && id !== 'kviz' && window.dedaHlaska) setTimeout(function () { window.dedaHlaska(); }, 2500);
     if (target) {
       setTimeout(function () { target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 30);
@@ -360,6 +384,8 @@
   });
   window.addEventListener('hashchange', function () { show(location.hash, true); });
   show(location.hash, false);
+  // prohlížeč při načtení s #kotvou skočí na začátek kapitoly pod lištu – vrátíme stránku nahoru
+  window.addEventListener('load', function () { var h = (location.hash || '').slice(1); if (ids.indexOf(h) !== -1) setTimeout(function () { window.scrollTo(0, 0); }, 0); });
 
   /* ---------- Střídání fotek v pozadí úvodu ---------- */
   (function () {
@@ -544,6 +570,115 @@
   }
   })();
 
+  /* ---------- Články z hlavního webu E-Bezpečí (veřejné API, načítá se v prohlížeči) ---------- */
+  window.ebClanky = (function () {
+    var p = null;
+    return function () {
+      if (!p) p = (window.fetch ? fetch('https://www.e-bezpeci.cz/api/clanky?druh=article,news,kitchen&jazyk=cs&limit=8', { credentials: 'omit' })
+        .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) { return ((d && d.items) || []).filter(function (it) { return !/senior/i.test((it.url || '') + ' ' + (it.title || '')); }); }).catch(function () { return []; }) : Promise.resolve([]));
+      return p;
+    };
+  })();
+  (function () {
+    var ul = document.getElementById('ebNovinky');
+    if (!ul) return;
+    var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    window.ebClanky().then(function (items) {
+      items = items.filter(function (it) { return /^https:\/\/(www\.)?e-bezpeci\.cz\//.test(it.url || ''); }).slice(0, 5);
+      if (!items.length) return;
+      ul.innerHTML = items.map(function (it) {
+        var d = new Date(String(it.published_at || '').replace(' ', 'T') + 'Z');
+        return '<li><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a>' + (isNaN(d) ? '' : '<span>' + d.getDate() + '. ' + (d.getMonth() + 1) + '. ' + d.getFullYear() + '</span>') + '</li>';
+      }).join('');
+      ul.closest('.eb-novinky').hidden = false;
+    });
+  })();
+
+  /* ---------- Zpravodajská lišta dole (jen na počítači) ---------- */
+  (function () {
+    var bar = document.getElementById('ticker'), pas = document.getElementById('tickerPas');
+    if (!bar || !pas || !window.fetch || !window.matchMedia) return;
+    var mq = window.matchMedia('(min-width: 900px) and (pointer: fine)');
+    var zavreno = false;
+    try { zavreno = sessionStorage.getItem('ebs-ticker') === 'skryto'; } catch (e) {}
+    if (zavreno) return;
+    var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var datum = function (iso) { var d = new Date(iso + 'T12:00:00'); return isNaN(d) ? '' : d.getDate() + '. ' + (d.getMonth() + 1) + '.'; };
+    var nacti = function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+    Promise.all([nacti('novinky.json'), nacti('lista.json'), window.ebClanky ? window.ebClanky() : []])
+      .then(function (res) {
+        var pol = ((res[0] && res[0].polozky) || []).slice().sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); }).slice(0, 10).map(function (it) {
+          return '<a class="ticker-z" href="#novinky"><span class="ticker-st st-policie">' + esc(t('lista-policie')) + '</span><span class="ticker-d">' + esc(datum(it.datum)) + (it.kraj ? ' · ' + esc(it.kraj) : '') + '</span>' + esc(it.nadpis) + '</a>';
+        });
+        var zaj = ((res[1] && res[1].polozky) || []).map(function (it) {
+          var st = /^(tip|vite|nove)$/.test(it.stitek) ? it.stitek : 'tip';
+          var href = /^#[a-z0-9-]+$/.test(it.odkaz || '') || /^https:\/\//.test(it.odkaz || '') ? it.odkaz : '#uvod';
+          return '<a class="ticker-z" href="' + esc(href) + '"' + (href.charAt(0) === '#' ? '' : ' target="_blank" rel="noopener"') + '><span class="ticker-st st-' + st + '">' + esc(t('lista-' + st)) + '</span>' + esc(it.text) + '</a>';
+        });
+        var eb = (res[2] || []).filter(function (it) { return /^https:\/\/(www\.)?e-bezpeci\.cz\//.test(it.url || ''); }).slice(0, 6).map(function (it) {
+          return '<a class="ticker-z" href="' + esc(it.url) + '" target="_blank" rel="noopener"><span class="ticker-st st-ebezpeci">' + esc(t('lista-ebezpeci')) + '</span>' + esc(it.title) + '</a>';
+        });
+        var items = [];
+        for (var k = 0; k < Math.max(pol.length, zaj.length, eb.length); k++) { if (pol[k]) items.push(pol[k]); if (zaj[k]) items.push(zaj[k]); if (eb[k]) items.push(eb[k]); }
+        if (!items.length) return;
+        var html = items.join('<span class="ticker-sep" aria-hidden="true">●</span>');
+        pas.innerHTML = '<div class="ticker-in">' + html + '<span class="ticker-sep" aria-hidden="true">●</span></div><div class="ticker-in" aria-hidden="true">' + html.replace(/<a /g, '<a tabindex="-1" ') + '<span class="ticker-sep">●</span></div>';
+        var nastav = function () {
+          var on = mq.matches;
+          bar.hidden = !on;
+          document.body.classList.toggle('has-ticker', on);
+          if (on) { var w = pas.firstChild.offsetWidth; pas.style.setProperty('--ticker-dur', Math.max(40, Math.round(w / 45)) + 's'); }
+        };
+        nastav();
+        if (mq.addEventListener) mq.addEventListener('change', nastav);
+        var pauza = document.getElementById('tickerPauza');
+        pauza.addEventListener('click', function () {
+          var p = bar.classList.toggle('stop');
+          pauza.setAttribute('aria-pressed', p ? 'true' : 'false');
+        });
+        document.getElementById('tickerZavri').addEventListener('click', function () {
+          bar.hidden = true; document.body.classList.remove('has-ticker');
+          try { sessionStorage.setItem('ebs-ticker', 'skryto'); } catch (e) {}
+          if (mq.removeEventListener) mq.removeEventListener('change', nastav);
+        });
+      })
+      .catch(function () {});
+  })();
+
+  /* ---------- Ze sociálních sítí: rozbory příspěvků (soubor rozbory.json) ---------- */
+  (function () {
+    var box = document.querySelector('.rozbory');
+    if (!box || !window.fetch) return;
+    var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var tucne = function (x) { return esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); };
+    var odkaz = function (u) { return /^https:\/\//.test(u || '') ? u : ''; };
+    var obr = function (u) { return /^obrazky\/[a-z0-9\/._-]+$/i.test(u || '') ? u : ''; };
+    var datum = function (iso) { var d = new Date(iso + 'T12:00:00'); return isNaN(d) ? '' : d.getDate() + '. ' + (d.getMonth() + 1) + '. ' + d.getFullYear(); };
+    fetch('rozbory.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (data) {
+        var items = (data && data.polozky) || [];
+        if (!items.length) return;
+        items.sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); });
+        box.innerHTML = items.map(function (it) {
+          var v = /^(nepravda|zavadejici|bez-kontextu|pravda|podvod|satira)$/.test(it.verdikt) ? it.verdikt : 'nepravda';
+          var img = obr(it.obrazek);
+          var zdroje = (it.zdroje || []).filter(function (z) { return odkaz(z.odkaz); }).map(function (z) { return '<li><a href="' + esc(z.odkaz) + '" target="_blank" rel="noopener">' + esc(z.nazev || z.odkaz) + '</a></li>'; }).join('');
+          return '<details class="rozbor card lift" id="rozbor-' + esc(it.id || '') + '"><summary>' +
+            (img ? '<span class="rozbor-img"><img src="' + esc(img) + '" alt="' + esc(it.obrazek_popis || '') + '" loading="lazy"></span>' : '') +
+            '<span class="rozbor-hlava"><span class="rozbor-meta"><span class="verdikt-stitek v-' + v + '">' + esc(t('rozbor-' + v)) + '</span>' + esc(it.sit || '') + (it.datum ? ' · ' + datum(it.datum) : '') + '</span>' +
+            '<span class="rozbor-tvrzeni">„' + esc(it.tvrzeni) + '“</span></span><span aria-hidden="true" class="plus">+</span></summary>' +
+            '<div class="more">' + (img ? '<a class="rozbor-velky" href="' + esc(img) + '" target="_blank" rel="noopener"><img src="' + esc(img) + '" alt="' + esc(it.obrazek_popis || '') + '" loading="lazy"></a>' : '') + (it.shrnuti ? '<p class="rozbor-shrnuti">' + tucne(it.shrnuti) + '</p>' : '') +
+            (it.rozbor || []).map(function (p) { return '<p>' + tucne(p) + '</p>'; }).join('') +
+            (it.jak_poznat ? '<div class="tell"><b>' + esc(t('rozbor-jak-poznat')) + '</b> ' + tucne(it.jak_poznat) + '</div>' : '') +
+            (zdroje ? '<div class="rozbor-zdroje"><b>' + esc(t('rozbor-zdroje')) + '</b><ul>' + zdroje + '</ul></div>' : '') +
+            '</div></details>';
+        }).join('');
+        if (location.hash.indexOf('#rozbor-') === 0) { var d = document.getElementById(location.hash.slice(1)); if (d) { d.open = true; } }
+      })
+      .catch(function () {});
+  })();
+
   /* ---------- Novinky od policie (soubor novinky.json) ---------- */
   (function () {
     var lists = document.querySelectorAll('.news-list');
@@ -607,6 +742,8 @@
         items.sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); });
         document.querySelectorAll('.news-date').forEach(function (el) { el.textContent = datum(data.aktualizovano || (items[0] && items[0].datum) || ''); });
         kreslitMapu(items);
+        var zp = document.getElementById('zdrojePolicie');
+        if (zp) zp.innerHTML = items.filter(function (it) { return bezpecnyOdkaz(it.odkaz); }).map(function (it) { return '<li><a href="' + esc(it.odkaz) + '" target="_blank" rel="noopener">' + esc(it.zdroj || 'Policie ČR') + ' – ' + esc(it.nadpis) + '</a> <span>(' + datum(it.datum) + ')</span></li>'; }).join('');
         lists.forEach(function (list) {
           var limit = +list.getAttribute('data-limit') || items.length;
           list.innerHTML = items.slice(0, limit).map(function (it) {
@@ -710,6 +847,36 @@
     form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
     input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input.value); } });
     if (sugg) sugg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { send(b.textContent); }); });
+
+    // Vzkaz redakci přímo z chatu (posílá se do vzkaz.php, čte ho člověk)
+    var vzBtn = document.getElementById('chatVzBtn'), vz = document.getElementById('chatVz'), uvod = document.getElementById('chatVzUvod');
+    if (vzBtn && vz) {
+      var vzMsg = null;
+      var rezim = function (on) {
+        vz.hidden = !on; form.hidden = on; panel.classList.toggle('vz-on', on); vzBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (on) { if (sugg) { sugg.remove(); sugg = null; } if (uvod) add('bot vz', uvod.innerHTML); setTimeout(function () { vz.zprava.focus(); }, 50); }
+        else input.focus();
+      };
+      vzBtn.addEventListener('click', function () { rezim(vz.hidden); });
+      vz.querySelector('.chat-vz-zpet').addEventListener('click', function () { rezim(false); });
+      vz.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var txt = vz.zprava.value.trim(), email = vz.email.value.trim(), b = vz.querySelector('button[type=submit]');
+        var chyba = function (k) { if (vzMsg) vzMsg.remove(); vzMsg = add('bot err', '<p>' + esc(t(k)) + '</p>'); };
+        if (txt.length < 5) { chyba('vzkaz-kratky'); vz.zprava.focus(); return; }
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { chyba('odber-email'); vz.email.focus(); return; }
+        if (location.protocol === 'file:') { chyba('vzkaz-chyba'); return; }
+        b.disabled = true;
+        fetch('vzkaz.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ zprava: txt, email: email, web: vz.web.value, stranka: 'chat' + (location.hash ? '-' + location.hash.slice(1) : '') }) })
+          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+          .then(function (x) {
+            if (x.ok && x.d.ok) { if (vzMsg) vzMsg.remove(); vzMsg = null; add('me', '<p>' + esc(txt) + '</p>'); add('bot', '<p>' + esc(t('vzkaz-chat-ok')) + '</p>'); vz.reset(); rezim(false); }
+            else chyba(x.d && x.d.chyba === 'limit' ? 'vzkaz-limit' : x.d && x.d.chyba === 'email' ? 'odber-email' : 'vzkaz-chyba');
+          })
+          .catch(function () { chyba('vzkaz-chyba'); })
+          .then(function () { b.disabled = false; });
+      });
+    }
   })();
 
   /* ---------- Slovníček: filtrování ---------- */
@@ -780,6 +947,87 @@
     }).catch(function () {});
   })();
 
+  /* ---------- Děda Láďa občas mrkne (jen u obrázků, které mají verzi se zavřenýma očima) ---------- */
+  (function () {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var MRK = ['dezinformace', 'hoaxy', 'mava', 'penize2', 'rozcileny', 'sedi-varuje', 'telefon', 'ukazuje-vpravo', 'vydeseny', 'stoji'];
+    var nacteno = {};
+    var mrkni = function () {
+      var imgs = document.querySelectorAll('img[src*="obrazky/dedecek/"]');
+      imgs.forEach(function (im) {
+        if (!im.offsetParent || im.dataset.mrka) return;
+        var m = /obrazky\/dedecek\/([a-z0-9-]+)\.png/.exec(im.getAttribute('src') || '');
+        if (!m || MRK.indexOf(m[1]) < 0) return;
+        var orig = im.getAttribute('src'), zav = 'obrazky/dedecek/' + m[1] + '-mrk.png';
+        if (!nacteno[zav]) { var p = new Image(); p.src = zav; nacteno[zav] = p; return; }
+        if (!nacteno[zav].complete) return;
+        im.dataset.mrka = '1'; im.setAttribute('src', zav);
+        setTimeout(function () { if (im.getAttribute('src') === zav) im.setAttribute('src', orig); delete im.dataset.mrka; }, 150);
+      });
+      setTimeout(mrkni, 3500 + Math.random() * 4000);
+    };
+    setTimeout(mrkni, 2500);
+  })();
+
+  /* ---------- Simulace podvodných telefonátů (vishing): záložky a přehrávače s křivkou ---------- */
+  (function () {
+    var sec = document.getElementById('vishing'); if (!sec || !window.fetch) return;
+    var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
+    var fmt = function (x) { x = Math.max(0, Math.floor(x)); return Math.floor(x / 60) + ':' + ('0' + x % 60).slice(-2); };
+    var hraci = [];
+    var tabs = sec.querySelectorAll('.vish-tab'), panels = sec.querySelectorAll('.vish-panel');
+    tabs.forEach(function (tb) {
+      tb.addEventListener('click', function () {
+        hraci.forEach(function (h) { h.au.pause(); });
+        tabs.forEach(function (o) { o.setAttribute('aria-selected', o === tb ? 'true' : 'false'); });
+        panels.forEach(function (p) { p.hidden = p.dataset.vish !== tb.dataset.vish; if (!p.hidden) { var h = hraci.filter(function (x) { return x.panel === p; })[0]; if (h) requestAnimationFrame(h.draw); } });
+      });
+    });
+    panels.forEach(function (panel) {
+      var card = panel.querySelector('.vish-audio'), au = card.querySelector('audio'), btn = card.querySelector('.ap-play'), lbl = card.querySelector('.ap-label'),
+          cv = card.querySelector('.ap-wave'), tm = card.querySelector('.ap-time');
+      var lines = Array.prototype.slice.call(panel.querySelectorAll('.call [data-seg]')), data = null, raf = null;
+      var segAt = function (tt) { for (var i = 0; i < data.useky.length; i++) if (tt >= data.useky[i].od && tt < data.useky[i].do) return i; return -1; };
+      var draw = function () {
+        if (!data || panel.hidden) return;
+        var dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight; if (!w) return;
+        if (cv.width !== Math.round(w * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+        var c = cv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, w, h);
+        var k = data.krivka, n = k.length, bw = w / n, pos = au.currentTime / data.delka;
+        var col = { volajici: css('--c8') || '#E04148', marie: css('--c3') || '#179E73', ring: css('--muted'), busy: css('--muted') };
+        for (var i = 0; i < n; i++) {
+          var si = segAt((i + .5) / n * data.delka), who = si > -1 ? data.useky[si].kdo : 'ring', v = Math.max(.04, k[i]) * (h / 2 - 2);
+          c.globalAlpha = (i / n) <= pos ? 1 : .32; c.fillStyle = col[who]; c.fillRect(i * bw + bw * .15, h / 2 - v, Math.max(1, bw * .7), v * 2);
+        }
+        c.globalAlpha = 1; c.fillStyle = css('--ink'); c.fillRect(pos * w - 1, 0, 2, h);
+        tm.textContent = fmt(au.currentTime) + ' / ' + fmt(data.delka);
+        var s2 = segAt(au.currentTime);
+        lines.forEach(function (l) { l.classList.toggle('speaking', !au.paused && s2 > -1 && +l.dataset.seg === s2); });
+      };
+      var loop = function () { draw(); raf = au.paused ? null : requestAnimationFrame(loop); };
+      var setBtn = function () { var on = !au.paused; card.classList.toggle('playing', on); lbl.textContent = on ? btn.dataset.pause : btn.dataset.play; btn.setAttribute('aria-label', lbl.textContent); };
+      hraci.push({ panel: panel, au: au, draw: draw });
+      fetch(card.dataset.json).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+        data = d; requestAnimationFrame(draw);
+        btn.addEventListener('click', function () { if (au.paused) { hraci.forEach(function (h) { if (h.au !== au) h.au.pause(); }); var a0 = document.getElementById('apAudio'); if (a0) a0.pause(); au.play(); } else au.pause(); });
+        au.addEventListener('play', function () { setBtn(); if (!raf) loop(); ping('vishing-' + panel.dataset.vish); });
+        au.addEventListener('pause', function () { setBtn(); draw(); });
+        au.addEventListener('ended', function () { setBtn(); draw(); if (window.dedaNastav && window.dedaTelefon) window.dedaNastav(window.dedaTelefon, '<b>' + t('hlaska-nachytat') + '</b> ' + t('hlaska-zaveste'), 'nenechte-se-nachytat,zaveste-a-zavolejte', true); });
+        au.addEventListener('seeked', draw);
+        cv.addEventListener('click', function (e) { var r = cv.getBoundingClientRect(); au.currentTime = (e.clientX - r.left) / r.width * data.delka; if (au.paused) btn.click(); });
+        lines.forEach(function (l) {
+          l.tabIndex = 0; l.setAttribute('role', 'button');
+          var go = function () { var sg = data.useky[+l.dataset.seg]; if (sg) { au.currentTime = sg.od; if (au.paused) btn.click(); } };
+          l.addEventListener('click', go);
+          l.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+        });
+        window.addEventListener('resize', draw);
+      }).catch(function () { card.hidden = true; });
+    });
+    // když se původní telefonát pustí, ostatní hovory se zastaví
+    var a0 = document.getElementById('apAudio'); if (a0) a0.addEventListener('play', function () { hraci.forEach(function (h) { h.au.pause(); }); });
+  })();
+
   /* ---------- Ukázky: záložky a nápověda ---------- */
   /* Děda v ukázkách je připevněný vlevo dole a komentuje vybranou ukázku */
   var ZALOZKA_HLAS = { sms: 'neklikejte-v-sms', mail: 'email-z-banky', bazar: 'bazar-kuryr', post: 'previtu-je-plny-internet', zas: 'zasilka', mami: 'ahoj-mami', invest: 'moc-vyhodne', web: 'falesny-web' };
@@ -802,9 +1050,27 @@
   var dedaU = document.getElementById('dedaUkazky');
   var dedaFix = function (html, hlas, mluv) { dedaNastav(dedaU, html, hlas, mluv); };
   dedaPripevni(dedaU);
+  document.querySelectorAll('.guide-fix[data-pohled]').forEach(dedaPripevni);
   window.dedaTelefon = document.getElementById('dedaTelefon');
   dedaPripevni(window.dedaTelefon);
   window.dedaNastav = dedaNastav;
+  // Děda v kritickém čtení: při přechodu na jinou stránku změní bublinu a řekne ji
+  window.dedaKrit = document.getElementById('dedaKrit');
+  dedaPripevni(window.dedaKrit);
+  var dkPuvodni = window.dedaKrit ? window.dedaKrit.querySelector('.guide-bubble').innerHTML.replace(/<span class="sr">.*?<\/span>/, '') : '';
+  var DK = { dezinformace: ['krit-emoce', 'krit-emoce', 'dezinformace'], hoaxy: ['krit-hoaxy', 'krit-hoaxy', 'hoaxy'], konspirace: ['krit-konspirace', 'krit-konspirace', 'nastvany-pocitac'], valka: ['krit-valka', 'krit-valka', 'rozcileny'], 'ze-siti': ['krit-ze-siti', 'krit-ze-siti', 'dezinformace'], historie: ['krit-historie', 'krit-historie', 'kniha'], politici: ['krit-politici', 'krit-politici', 'dezinformace'] };
+  var dkSlysel = {};
+  window.dedaKritView = function (id) {
+    var d = DK[id], el = window.dedaKrit;
+    if (!d || !el) return false;
+    var mluv = interakce && !dkSlysel[id];
+    dkSlysel[id] = true;
+    dedaNastav(el, d[0] ? t('deda-' + d[0]) : dkPuvodni, d[1], false);
+    var im = el.querySelector('.guide-img'); if (im && d[2]) { im.src = 'obrazky/dedecek/' + d[2] + '.png'; im.removeAttribute('width'); im.removeAttribute('height'); }
+    if (mluv && window.dedaHlasJednou) setTimeout(function () { window.dedaHlasJednou(d[1], el.querySelector('.ava-wrap') || el, 'krit-' + id); }, 900);
+    return true;
+  };
+  if (window.dedaKritView) window.dedaKritView(document.body.getAttribute('data-view') || '');
   var tabs = document.querySelectorAll('.tab');
   tabs.forEach(function (tb) {
     tb.addEventListener('click', function () {
@@ -891,60 +1157,66 @@
   };
   var nahodne = function (k, n) { return t(k + '-' + (1 + Math.floor(Math.random() * n))); };
 
-  /* ---------- Kvíz ---------- */
-  var Q = ((window.TEXTY && window.TEXTY.kviz) || []).map(function (q) {
-    return { src: q.situace, msg: q.zprava, bad: !!q['je-podvod'], why: q.vysvetleni };
-  });
-  var box = document.getElementById('quiz');
-  var i = 0, results = [];
-  function dots() {
-    return '<div class="qdots" aria-hidden="true">' + Q.map(function (_, k) {
-      var c = results[k] === true ? 'right' : results[k] === false ? 'wrong' : '';
-      if (k === i && results[k] === undefined) c += ' now';
-      return '<i class="' + c + '"></i>';
-    }).join('') + '</div>';
-  }
-  function render() {
-    if (i >= Q.length) {
-      var ok = results.filter(Boolean).length;
-      var msg = ok === Q.length ? t('kviz-vysledek-vse')
-        : ok >= Q.length - 2 ? t('kviz-vysledek-dobre')
-        : t('kviz-vysledek-slabsi');
-      box.innerHTML = '<div class="qprog"><span>' + t('kviz-hotovo') + '</span>' + dots() + '</div>' +
-        deda(ok === Q.length ? 'mava' : ok >= Q.length - 2 ? 'pratelsky' : 'kniha', t(ok === Q.length ? 'deda-konec-vse' : ok >= Q.length - 2 ? 'deda-konec-dobre' : 'deda-konec-slabsi'), 'big', ok === Q.length ? 'kviz-konec-vse' : ok >= Q.length - 2 ? 'kviz-konec-dobre' : 'kviz-konec-slabsi') +
-        '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + msg + '</p>' +
-        '<button class="btn primary" type="button" id="qagain">' + t('kviz-znovu') + '</button></div>';
-      if (ok >= Q.length - 2 && window.dedaHlas) window.dedaHlas('nas-nenachytate', box.querySelector('.deda-say'));
-      ping('kviz-hotovo');
-      document.getElementById('qagain').onclick = function () { i = 0; results = []; render(); };
-      return;
+  /* ---------- Kvízy (o podvodech a „Pravda, nebo hoax?“) ---------- */
+  function spustKviz(box, Q, c) {
+    if (!box || !Q.length) return;
+    var i = 0, results = [];
+    var pick = function (arr) { return arr[Math.floor(Math.random() * arr.length)]; };
+    function dots() {
+      return '<div class="qdots" aria-hidden="true">' + Q.map(function (_, k) {
+        var cl = results[k] === true ? 'right' : results[k] === false ? 'wrong' : '';
+        if (k === i && results[k] === undefined) cl += ' now';
+        return '<i class="' + cl + '"></i>';
+      }).join('') + '</div>';
     }
-    var q = Q[i];
-    box.innerHTML = '<div class="qprog"><span>' + t('kviz-otazka', { cislo: i + 1, celkem: Q.length }) + '</span>' + dots() + '</div>' +
-      '<div class="qcard"><span class="src">' + q.src + '</span><p class="msg">' + q.msg + '</p></div>' +
-      '<div class="qbtns"><button type="button" class="bad" id="qbad">' + t('kviz-podezrele') + '</button><button type="button" class="good" id="qgood">' + t('kviz-v-poradku') + '</button></div>' +
-      '<div id="qout">' + (i === 0 ? deda('pocitac2', t('deda-start'), '', 'kviz-start') : '') + '</div>';
-    document.getElementById('qbad').onclick = function () { answer(true, this); };
-    document.getElementById('qgood').onclick = function () { answer(false, this); };
+    function render() {
+      if (i >= Q.length) {
+        var ok = results.filter(Boolean).length;
+        var u = ok === Q.length ? 'vse' : ok >= Q.length - 2 ? 'dobre' : 'slabsi';
+        box.innerHTML = '<div class="qprog"><span>' + t('kviz-hotovo') + '</span>' + dots() + '</div>' +
+          deda(u === 'vse' ? 'mava' : u === 'dobre' ? 'pratelsky' : 'kniha', t(c.p + 'deda-konec-' + u), 'big', c.hp + 'konec-' + u) +
+          '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + t(c.p + 'kviz-vysledek-' + u) + '</p>' +
+          '<button class="btn primary" type="button">' + t('kviz-znovu') + '</button></div>';
+        if (c.hlasDobre && ok >= Q.length - 2 && window.dedaHlas) window.dedaHlas(c.hlasDobre, box.querySelector('.deda-say'));
+        ping(c.ping + '-hotovo');
+        box.querySelector('.qdone button').onclick = function () { i = 0; results = []; render(); };
+        return;
+      }
+      var q = Q[i];
+      box.innerHTML = '<div class="qprog"><span>' + t('kviz-otazka', { cislo: i + 1, celkem: Q.length }) + '</span>' + dots() + '</div>' +
+        '<div class="qcard"><span class="src">' + q.src + '</span>' + (q.img ? '<img class="qimg" src="' + q.img + '" alt="" loading="lazy">' : '') + '<p class="msg">' + q.msg + '</p></div>' +
+        '<div class="qbtns"><button type="button" class="bad">' + t(c.p + 'kviz-podezrele') + '</button><button type="button" class="good">' + t(c.p + 'kviz-v-poradku') + '</button></div>' +
+        '<div class="qout">' + (i === 0 ? deda('pocitac2', t(c.p + 'deda-start'), '', c.hp + 'start') : '') + '</div>';
+      box.querySelector('.qbtns .bad').onclick = function () { answer(true, this); };
+      box.querySelector('.qbtns .good').onclick = function () { answer(false, this); };
+    }
+    function answer(saidBad, el) {
+      var q = Q[i], right = saidBad === q.bad;
+      results[i] = right;
+      box.querySelectorAll('.qbtns button').forEach(function (b) { b.disabled = true; });
+      el.classList.add('picked');
+      box.querySelector('.qdots').outerHTML = dots();
+      var k = right ? pick(c.spravne) : pick(c.spatne);
+      box.querySelector('.qout').innerHTML =
+        deda(right ? 'mava' : 'vydeseny', t('deda-' + k), right ? 'ok' : 'oops', 'kviz-' + k) +
+        '<div class="qfeed ' + (right ? 'right' : 'wrong') + '"><b>' +
+        (right ? t('kviz-spravne') : t('kviz-spatne')) + ' ' + (q.bad ? t(c.p + 'kviz-situace-podezrela') : t(c.p + 'kviz-situace-v-poradku')) +
+        '</b><span>' + q.why + '</span></div>' +
+        '<div class="qnav"><button class="btn primary" type="button">' +
+        (i === Q.length - 1 ? t('kviz-zobrazit-vysledek') : t('kviz-dalsi')) + '</button></div>';
+      var nx = box.querySelector('.qnav button');
+      nx.onclick = function () { i++; render(); box.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); };
+      nx.focus({ preventScroll: true });
+    }
+    render();
   }
-  function answer(saidBad, el) {
-    var q = Q[i], right = saidBad === q.bad;
-    results[i] = right;
-    box.querySelectorAll('.qbtns button').forEach(function (b) { b.disabled = true; });
-    el.classList.add('picked');
-    box.querySelector('.qdots').outerHTML = dots();
-    document.getElementById('qout').innerHTML =
-      (function () { var k = right ? 'spravne-' + (1 + Math.floor(Math.random() * 3)) : 'spatne-' + (1 + Math.floor(Math.random() * 3)); return deda(right ? 'mava' : 'vydeseny', t('deda-' + k), right ? 'ok' : 'oops', 'kviz-' + k); })() +
-      '<div class="qfeed ' + (right ? 'right' : 'wrong') + '"><b>' +
-      (right ? t('kviz-spravne') : t('kviz-spatne')) + ' ' + (q.bad ? t('kviz-situace-podezrela') : t('kviz-situace-v-poradku')) +
-      '</b><span>' + q.why + '</span></div>' +
-      '<div class="qnav"><button class="btn primary" type="button" id="qnext">' +
-      (i === Q.length - 1 ? t('kviz-zobrazit-vysledek') : t('kviz-dalsi')) + '</button></div>';
-    var nx = document.getElementById('qnext');
-    nx.onclick = function () { i++; render(); box.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); };
-    nx.focus({ preventScroll: true });
-  }
-  if (box && Q.length) render();
+  var T = window.TEXTY || {};
+  spustKviz(document.getElementById('quiz'), (T.kviz || []).map(function (q) {
+    return { src: q.situace, msg: q.zprava, bad: !!q['je-podvod'], why: q.vysvetleni };
+  }), { p: '', hp: 'kviz-', ping: 'kviz', hlasDobre: 'nas-nenachytate', spravne: ['spravne-1', 'spravne-2', 'spravne-3'], spatne: ['spatne-1', 'spatne-2', 'spatne-3'] });
+  spustKviz(document.getElementById('quizHoax'), (T.kvizHoaxy || []).map(function (q) {
+    return { src: q.situace, msg: q.zprava, img: q.obrazek ? 'obrazky/kviz-hoaxy/' + q.obrazek : '', bad: !!q['je-podvod'], why: q.vysvetleni };
+  }), { p: 'hoax-', hp: 'kviz-hoax-', ping: 'kviz-hoaxy', hlasDobre: '', spravne: ['spravne-1', 'spravne-3'], spatne: ['spatne-1', 'spatne-2'] });
 
   /* ---------- Počítadlo návštěv (funguje na serveru s PHP) ---------- */
   (function () {

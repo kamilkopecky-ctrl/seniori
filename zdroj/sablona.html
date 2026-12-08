@@ -81,12 +81,14 @@
 <span><b>{{horni-lista.001-b}}</b></span>
 </a>
 <nav aria-label="{{horni-lista.013-popis}}" class="mainnav" id="mainnav">
-<ul><li><a data-view="podvody" href="#podvody">{{horni-lista.014-a}}</a></li><li><a data-view="ukazky" href="#ukazky">{{horni-lista.015-a}}</a></li><li><a data-view="telefon" href="#telefon">{{horni-lista.016-a}}</a></li><li><a data-view="ai" href="#ai">{{horni-lista.017-a}}</a></li><li><a data-view="pripady" href="#pripady">{{horni-lista.018-a}}</a></li><li><a data-view="dezinformace" href="#dezinformace">{{horni-lista.019-a}}</a></li><li><a data-view="kviz" href="#kviz">{{horni-lista.020-a}}</a></li><li><a data-view="novinky" href="#novinky">{{horni-lista.024-a}}</a></li></ul>
+<div class="mnav-grp" data-z="podnav"></div><div class="mnav-grp" data-z="subnav"></div>
 <a class="help-btn" data-view="pomoc" href="#pomoc"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>{{horni-lista.021-a}}</a>
 </nav>
 <button class="search-btn" id="searchBtn" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span class="sr">{{horni-lista.023-span}}</span></button>
 <button aria-controls="mainnav" aria-expanded="false" class="menu-btn" id="menuBtn" type="button"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr" id="menuLabel">{{horni-lista.022-span}}</span></button>
 </div>
+<nav aria-label="{{horni-lista.047-popis}}" class="subnav podnav" id="podnav"><div class="wrap"><span class="subnav-l">{{horni-lista.048-span}}</span><ul><li><a data-view="podvody" href="#podvody">{{horni-lista.014-a}}</a></li><li><a data-view="ukazky" href="#ukazky">{{horni-lista.015-a}}</a></li><li><a data-view="telefon" href="#telefon">{{horni-lista.016-a}}</a></li><li><a data-view="ai" href="#ai">{{horni-lista.017-a}}</a></li><li><a data-view="pripady" href="#pripady">{{horni-lista.018-a}}</a></li><li><a data-view="kviz" href="#kviz">{{horni-lista.020-a}}</a></li><li><a data-view="novinky" href="#novinky">{{horni-lista.024-a}}</a></li></ul></div></nav>
+<nav aria-label="{{horni-lista.040-popis}}" class="subnav" id="subnav"><div class="wrap"><span class="subnav-l">{{horni-lista.046-span}}</span><ul><li><a data-view="dezinformace" href="#dezinformace">{{horni-lista.019-a}}</a></li><li><a data-view="hoaxy" href="#hoaxy">{{horni-lista.041-a}}</a></li><li><a data-view="konspirace" href="#konspirace">{{horni-lista.042-a}}</a></li><li><a data-view="valka" href="#valka">{{horni-lista.043-a}}</a></li><li><a data-view="ze-siti" href="#ze-siti">{{horni-lista.044-a}}</a></li><li><a data-view="politici" href="#politici">{{politici.033-menu}}</a></li><li><a data-view="historie" href="#historie">{{historie.064-menu}}</a></li><li><a data-view="kviz-hoaxy" href="#kviz-hoaxy">{{horni-lista.045-a}}</a></li></ul></div></nav>
 </header>
 <main>
 <!-- ===================== ÚVOD ===================== -->
@@ -128,9 +130,19 @@
 <a class="hcard" href="#telefon"><img alt="" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/><span class="hc-body"><b>{{uvod.024-b}}</b><span class="desc">{{uvod.092-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.025-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="hcard" href="#ai"><img alt="" height="788" loading="lazy" src="obrazky/falesne-video-krypto.jpg" width="1400"/><span class="hc-body"><b>{{uvod.027-b}}</b><span class="desc">{{uvod.093-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.028-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="hcard" href="#pripady"><img alt="" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/><span class="hc-body"><b>{{uvod.030-b}}</b><span class="desc">{{uvod.094-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.031-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
-<a class="hcard" href="#dezinformace"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace.jpg" width="1400"/><span class="hc-body"><b>{{uvod.033-b}}</b><span class="desc">{{uvod.095-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="hcard" href="#kviz"><img alt="" height="788" loading="lazy" src="obrazky/kurz-pro-seniory.jpg" width="1400"/><span class="hc-body"><b>{{uvod.036-b}}</b><span class="desc">{{uvod.096-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.037-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="hcard help" href="#pomoc"><img alt="" height="788" loading="lazy" src="obrazky/volani-do-banky.jpg" width="1400"/><span class="hc-body"><b>{{uvod.039-b}}</b><span class="desc">{{uvod.097-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.040-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+<h2 class="ht-title ht-krit">{{uvod.130-text}}</h2>
+<div class="hcards hcards-krit">
+<a class="hcard" href="#dezinformace"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace-notebook.jpg" width="1400"/><span class="hc-body"><b>{{uvod.033-b}}</b><span class="desc">{{uvod.095-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#hoaxy"><img alt="" height="788" loading="lazy" src="obrazky/krit-hoaxy.jpg" width="1400"/><span class="hc-body"><b>{{uvod.131-b}}</b><span class="desc">{{uvod.132-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#konspirace"><img alt="" height="788" loading="lazy" src="obrazky/krit-konspirace.jpg" width="1400"/><span class="hc-body"><b>{{uvod.133-b}}</b><span class="desc">{{uvod.134-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#valka"><img alt="" height="788" loading="lazy" src="obrazky/krit-valka.jpg" width="1400"/><span class="hc-body"><b>{{uvod.137-b}}</b><span class="desc">{{uvod.138-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#ze-siti"><img alt="" height="788" loading="lazy" src="obrazky/krit-ze-siti.jpg" width="1400"/><span class="hc-body"><b>{{uvod.139-b}}</b><span class="desc">{{uvod.140-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#politici"><img alt="" height="788" loading="lazy" src="obrazky/dezinformace-tablet.jpg" width="1400"/><span class="hc-body"><b>{{uvod.141-b}}</b><span class="desc">{{uvod.142-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#historie"><img alt="" height="788" loading="lazy" src="obrazky/krit-historie.jpg" width="1400"/><span class="hc-body"><b>{{uvod.143-b}}</b><span class="desc">{{uvod.144-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="hcard" href="#kviz-hoaxy"><img alt="" height="788" loading="lazy" src="obrazky/krit-kviz.jpg" width="1400"/><span class="hc-body"><b>{{uvod.135-b}}</b><span class="desc">{{uvod.136-text}}</span></span><span class="hc-go"><span class="sr">{{uvod.034-text}}</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 </div>
 </div>
 </div>
@@ -268,7 +280,7 @@
 </div>
 <div class="view-body">
 <div class="wrap">
-<aside data-hlas="bublina-004" class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/ukazuje-vpravo.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.004-p}}</p></aside>
+<aside data-hlas="bublina-004" class="guide guide-fix" id="deda-podvody" data-pohled="podvody"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/ukazuje-vpravo.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.004-p}}</p></aside>
 <div class="tricks">
 <details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.006-obrazek}}" height="788" loading="lazy" src="obrazky/falesny-bankar-telefonat.jpg" width="1400"/></span>{{podvody.007-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.008-p}}</p><div class="tell">{{podvody.009-div}}</div></div></details>
 <details class="trick card lift"><summary><span class="tpic"><img alt="{{podvody.010-obrazek}}" height="788" loading="lazy" src="obrazky/vnuk-v-nouzi.jpg" width="1400"/></span>{{podvody.011-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p>{{podvody.012-p}}</p><div class="tell">{{podvody.013-div}}</div></div></details>
@@ -489,6 +501,71 @@
 <div data-seg="6" class="line you"><span class="who">{{telefon.017-span}}</span><span>{{telefon.018-span}}</span><span class="note">{{telefon.019-span}}</span></div>
 <div data-seg="7" class="line them"><span class="who">{{telefon.030-span}}</span><span>{{telefon.031-span}}</span><span class="note">{{telefon.032-span}}</span></div>
 </div>
+<section class="vish" id="vishing" aria-labelledby="h-vish">
+<h2 id="h-vish">{{vishing.001-h2}}</h2>
+<p class="vish-perex">{{vishing.002-p}}</p>
+<div class="vish-tabs" role="tablist">
+<button aria-selected="true" class="vish-tab" data-vish="banka" role="tab" type="button">{{vishing.010-tab}}</button>
+<button aria-selected="false" class="vish-tab" data-vish="policie" role="tab" type="button">{{vishing.011-tab}}</button>
+<button aria-selected="false" class="vish-tab" data-vish="investice" role="tab" type="button">{{vishing.012-tab}}</button>
+</div>
+<div class="vish-panel" data-vish="banka">
+<div class="audio-card card vish-audio" data-json="zvuk/vishing-banka.json"><span aria-hidden="true" class="audio-ico"><svg viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><div class="ap"><b>{{vishing.100-b}}</b><p>{{vishing.101-p}}</p>
+<div class="ap-row"><button class="ap-play" data-pause="{{telefon.034-span}}" data-play="{{telefon.033-span}}" type="button"><svg aria-hidden="true" class="i-play" viewbox="0 0 24 24"><path d="M7 4l13 8-13 8z"></path></svg><svg aria-hidden="true" class="i-pause" viewbox="0 0 24 24"><path d="M7 4h4v16H7zM13 4h4v16h-4z"></path></svg><span class="sr ap-label">{{telefon.033-span}}</span></button>
+<canvas aria-hidden="true" class="ap-wave" height="90" width="900"></canvas><span class="ap-time">0:00</span></div>
+<p class="ap-legend"><span class="lg them">{{telefon.035-span}}</span><span class="lg you">{{telefon.036-span}}</span><span class="lg-hint">{{telefon.037-span}}</span></p>
+<audio preload="none" src="zvuk/vishing-banka.mp3"></audio></div></div>
+<div class="call card">
+<div data-seg="1" class="line them"><span class="who">{{vishing.102-span}}</span><span>{{vishing.103-span}}</span><span class="note">{{vishing.104-span}}</span></div>
+<div data-seg="2" class="line you"><span class="who">{{vishing.105-span}}</span><span>{{vishing.106-span}}</span></div>
+<div data-seg="3" class="line them"><span class="who">{{vishing.107-span}}</span><span>{{vishing.108-span}}</span><span class="note">{{vishing.109-span}}</span></div>
+<div data-seg="4" class="line you"><span class="who">{{vishing.110-span}}</span><span>{{vishing.111-span}}</span></div>
+<div data-seg="5" class="line them"><span class="who">{{vishing.112-span}}</span><span>{{vishing.113-span}}</span><span class="note">{{vishing.114-span}}</span></div>
+<div data-seg="6" class="line you"><span class="who">{{vishing.115-span}}</span><span>{{vishing.116-span}}</span></div>
+<div data-seg="7" class="line them"><span class="who">{{vishing.117-span}}</span><span>{{vishing.118-span}}</span><span class="note">{{vishing.119-span}}</span></div>
+<div data-seg="8" class="line you"><span class="who">{{vishing.120-span}}</span><span>{{vishing.121-span}}</span></div>
+<div data-seg="9" class="line them"><span class="who">{{vishing.122-span}}</span><span>{{vishing.123-span}}</span><span class="note">{{vishing.124-span}}</span></div>
+<div data-seg="10" class="line you"><span class="who">{{vishing.125-span}}</span><span>{{vishing.126-span}}</span><span class="note note-ok">{{vishing.127-span}}</span></div>
+<div data-seg="11" class="line them"><span class="who">{{vishing.128-span}}</span><span>{{vishing.129-span}}</span><span class="note">{{vishing.130-span}}</span></div>
+<div data-seg="12" class="line you"><span class="who">{{vishing.131-span}}</span><span>{{vishing.132-span}}</span></div>
+</div></div>
+<div class="vish-panel" hidden data-vish="policie">
+<div class="audio-card card vish-audio" data-json="zvuk/vishing-policie.json"><span aria-hidden="true" class="audio-ico"><svg viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><div class="ap"><b>{{vishing.140-b}}</b><p>{{vishing.141-p}}</p>
+<div class="ap-row"><button class="ap-play" data-pause="{{telefon.034-span}}" data-play="{{telefon.033-span}}" type="button"><svg aria-hidden="true" class="i-play" viewbox="0 0 24 24"><path d="M7 4l13 8-13 8z"></path></svg><svg aria-hidden="true" class="i-pause" viewbox="0 0 24 24"><path d="M7 4h4v16H7zM13 4h4v16h-4z"></path></svg><span class="sr ap-label">{{telefon.033-span}}</span></button>
+<canvas aria-hidden="true" class="ap-wave" height="90" width="900"></canvas><span class="ap-time">0:00</span></div>
+<p class="ap-legend"><span class="lg them">{{telefon.035-span}}</span><span class="lg you">{{telefon.036-span}}</span><span class="lg-hint">{{telefon.037-span}}</span></p>
+<audio preload="none" src="zvuk/vishing-policie.mp3"></audio></div></div>
+<div class="call card">
+<div data-seg="1" class="line them"><span class="who">{{vishing.142-span}}</span><span>{{vishing.143-span}}</span><span class="note">{{vishing.144-span}}</span></div>
+<div data-seg="2" class="line you"><span class="who">{{vishing.145-span}}</span><span>{{vishing.146-span}}</span></div>
+<div data-seg="3" class="line them"><span class="who">{{vishing.147-span}}</span><span>{{vishing.148-span}}</span><span class="note">{{vishing.149-span}}</span></div>
+<div data-seg="4" class="line you"><span class="who">{{vishing.150-span}}</span><span>{{vishing.151-span}}</span></div>
+<div data-seg="5" class="line them"><span class="who">{{vishing.152-span}}</span><span>{{vishing.153-span}}</span><span class="note">{{vishing.154-span}}</span></div>
+<div data-seg="6" class="line you"><span class="who">{{vishing.155-span}}</span><span>{{vishing.156-span}}</span></div>
+<div data-seg="7" class="line them"><span class="who">{{vishing.157-span}}</span><span>{{vishing.158-span}}</span><span class="note">{{vishing.159-span}}</span></div>
+<div data-seg="8" class="line you"><span class="who">{{vishing.160-span}}</span><span>{{vishing.161-span}}</span></div>
+<div data-seg="9" class="line them"><span class="who">{{vishing.162-span}}</span><span>{{vishing.163-span}}</span><span class="note">{{vishing.164-span}}</span></div>
+<div data-seg="10" class="line you"><span class="who">{{vishing.165-span}}</span><span>{{vishing.166-span}}</span><span class="note note-ok">{{vishing.167-span}}</span></div>
+<div data-seg="11" class="line them"><span class="who">{{vishing.168-span}}</span><span>{{vishing.169-span}}</span><span class="note">{{vishing.170-span}}</span></div>
+<div data-seg="12" class="line you"><span class="who">{{vishing.171-span}}</span><span>{{vishing.172-span}}</span></div>
+</div></div>
+<div class="vish-panel" hidden data-vish="investice">
+<div class="audio-card card vish-audio" data-json="zvuk/vishing-investice.json"><span aria-hidden="true" class="audio-ico"><svg viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><div class="ap"><b>{{vishing.180-b}}</b><p>{{vishing.181-p}}</p>
+<div class="ap-row"><button class="ap-play" data-pause="{{telefon.034-span}}" data-play="{{telefon.033-span}}" type="button"><svg aria-hidden="true" class="i-play" viewbox="0 0 24 24"><path d="M7 4l13 8-13 8z"></path></svg><svg aria-hidden="true" class="i-pause" viewbox="0 0 24 24"><path d="M7 4h4v16H7zM13 4h4v16h-4z"></path></svg><span class="sr ap-label">{{telefon.033-span}}</span></button>
+<canvas aria-hidden="true" class="ap-wave" height="90" width="900"></canvas><span class="ap-time">0:00</span></div>
+<p class="ap-legend"><span class="lg them">{{telefon.035-span}}</span><span class="lg you">{{telefon.036-span}}</span><span class="lg-hint">{{telefon.037-span}}</span></p>
+<audio preload="none" src="zvuk/vishing-investice.mp3"></audio></div></div>
+<div class="call card">
+<div data-seg="1" class="line them"><span class="who">{{vishing.182-span}}</span><span>{{vishing.183-span}}</span><span class="note">{{vishing.184-span}}</span></div>
+<div data-seg="2" class="line you"><span class="who">{{vishing.185-span}}</span><span>{{vishing.186-span}}</span></div>
+<div data-seg="3" class="line them"><span class="who">{{vishing.187-span}}</span><span>{{vishing.188-span}}</span><span class="note">{{vishing.189-span}}</span></div>
+<div data-seg="4" class="line you"><span class="who">{{vishing.190-span}}</span><span>{{vishing.191-span}}</span></div>
+<div data-seg="5" class="line them"><span class="who">{{vishing.192-span}}</span><span>{{vishing.193-span}}</span><span class="note">{{vishing.194-span}}</span></div>
+<div data-seg="6" class="line you"><span class="who">{{vishing.195-span}}</span><span>{{vishing.196-span}}</span></div>
+<div data-seg="7" class="line them"><span class="who">{{vishing.197-span}}</span><span>{{vishing.198-span}}</span><span class="note">{{vishing.199-span}}</span></div>
+<div data-seg="8" class="line you"><span class="who">{{vishing.200-span}}</span><span>{{vishing.201-span}}</span><span class="note note-ok">{{vishing.202-span}}</span></div>
+</div></div>
+</section>
 <div class="photo-band card lift lift-sm">
 <img alt="{{telefon.020-obrazek}}" height="788" loading="lazy" src="obrazky/tajne-slovo.jpg" width="1400"/>
 <div class="txt">
@@ -518,7 +595,7 @@
 </div>
 <div class="view-body">
 <div class="wrap">
-<aside data-hlas="bublina-007" class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/stoji.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.007-p}}</p></aside>
+<aside data-hlas="bublina-007" class="guide guide-fix" id="deda-ai" data-pohled="ai"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/stoji.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.007-p}}</p></aside>
 <div class="example card" id="ex-video">
 <div aria-label="{{ai.006-popis}}" class="video">
 <div class="frame">
@@ -637,7 +714,7 @@
 </div>
 <div class="view-body">
 <div class="wrap">
-<aside data-hlas="bublina-008" class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/penize2.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.008-p}}</p></aside>
+<aside data-hlas="bublina-008" class="guide guide-fix" id="deda-pripady" data-pohled="pripady"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/penize2.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.008-p}}</p></aside>
 <div class="cases">
 <article class="case card lift"><span class="kind">{{pripady.006-span}}</span><span class="amt">{{pripady.007-span}}</span><p>{{pripady.008-p}}</p><p class="lesson">{{pripady.009-p}}</p></article>
 <article class="case card lift"><span class="kind">{{pripady.010-span}}</span><span class="amt">{{pripady.011-span}}</span><p>{{pripady.012-p}}</p><p class="lesson">{{pripady.013-p}}</p></article>
@@ -658,7 +735,7 @@
 <a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{dezinformace.001-text}}</a>
 <div class="head-grid">
 <div class="txt">
-<span class="eyebrow">{{dezinformace.002-span}}</span>
+<span class="eyebrow">{{kriticke.001-span}}</span>
 <h1 id="h-dez">{{dezinformace.003-h1}}</h1>
 <p class="lead">{{dezinformace.004-p}}</p>
 </div>
@@ -668,7 +745,7 @@
 </div>
 <div class="view-body">
 <div class="wrap">
-<aside data-hlas="bublina-009" class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/kniha.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.009-p}}</p></aside>
+<aside data-hlas="bublina-009" class="guide guide-fix" id="dedaKrit"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/kniha.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.009-p}}</p></aside>
 <div class="photo-band card lift lift-sm">
 <img alt="{{dezinformace.006-obrazek}}" height="788" loading="lazy" src="obrazky/dezinformace-senior-tablet.jpg" width="1400"/>
 <div class="txt">
@@ -684,7 +761,289 @@
 <li class="card lift"><strong>{{dezinformace.016-strong}}</strong><span>{{dezinformace.017-span}}</span></li>
 <li class="card lift"><strong>{{dezinformace.018-strong}}</strong><span>{{dezinformace.019-span}}</span></li>
 </ul>
-<div class="next"><p>{{dezinformace.020-p}}</p><div class="btns"><a class="btn" href="#uvod">{{dezinformace.021-a}}</a><a class="btn primary" href="#kviz">{{dezinformace.022-a}}</a></div></div>
+<div class="sub" id="proc-siri"><h2>{{proc.001-h2}}</h2><p>{{proc.002-p}}</p></div>
+<div class="proc-grid">
+<div class="card lift proc-k"><b>{{proc.003-b}}</b><p>{{proc.004-p}}</p></div>
+<div class="card lift proc-k"><b>{{proc.005-b}}</b><p>{{proc.006-p}}</p></div>
+<div class="card lift proc-k"><b>{{proc.007-b}}</b><p>{{proc.008-p}}</p></div>
+<div class="card lift proc-k"><b>{{proc.009-b}}</b><p>{{proc.010-p}}</p></div>
+<div class="card lift proc-k"><b>{{proc.011-b}}</b><p>{{proc.012-p}}</p></div>
+<div class="card lift proc-k"><b>{{proc.013-b}}</b><p>{{proc.014-p}}</p></div>
+</div>
+<div class="sub"><h3 class="proc-h3">{{proc.015-h3}}</h3></div>
+<div class="proc-pripady">
+<article class="card proc-p"><b>{{proc.016-b}}</b><p>{{proc.017-p}}</p><a href="https://zpravy.aktualne.cz/domaci/v-kladne-zacal-soud-s-muzi-obzalovanymi-za-nenavistne-vyroky/r~1d24a85e550a11edbe29ac1f6b220ee8/" rel="noopener" target="_blank">{{proc.018-a}}</a></article>
+<article class="card proc-p"><b>{{proc.019-b}}</b><p>{{proc.020-p}}</p><a href="https://echo24.cz/a/SjmXK/konspirace-usa-masova-strelba-soud-justice-jones" rel="noopener" target="_blank">{{proc.021-a}}</a></article>
+<article class="card proc-p"><b>{{proc.022-b}}</b><p>{{proc.023-p}}</p><a href="https://www.cbsnews.com/news/fake-news-macedonia-teen-shows-how-its-done" rel="noopener" target="_blank">{{proc.024-a}}</a></article>
+</div>
+<p class="proc-vice">{{proc.025-p}}</p>
+<div class="tell proc-rada">{{proc.026-div}}</div>
+<div class="card lez-box"><b class="lez-h">{{proc.040-h3}}</b><p>{{proc.041-p}}</p><ul><li>{{proc.042-p}}</li><li>{{proc.043-p}}</li><li>{{proc.044-p}}</li></ul><p class="lez-z">{{proc.045-p}}</p></div>
+<div class="sub"><h2>{{kriticke.101-text}}</h2></div>
+<div class="krit-cards">
+<a class="krit-card card lift" href="#hoaxy"><b>{{kriticke.102-text}}</b><span>{{kriticke.103-text}}</span><span aria-hidden="true" class="arr">→</span></a>
+<a class="krit-card card lift" href="#konspirace"><b>{{kriticke.104-text}}</b><span>{{kriticke.105-text}}</span><span aria-hidden="true" class="arr">→</span></a>
+<a class="krit-card card lift" href="#valka"><b>{{kriticke.106-text}}</b><span>{{kriticke.107-text}}</span><span aria-hidden="true" class="arr">→</span></a>
+<a class="krit-card card lift" href="#ze-siti"><b>{{kriticke.108-text}}</b><span>{{kriticke.109-text}}</span><span aria-hidden="true" class="arr">→</span></a>
+<a class="krit-card card lift" href="#politici"><b>{{politici.034-roz}}</b><span>{{politici.035-roz}}</span><span aria-hidden="true" class="arr">→</span></a>
+<a class="krit-card card lift" href="#historie"><b>{{historie.065-roz}}</b><span>{{historie.066-roz}}</span><span aria-hidden="true" class="arr">→</span></a>
+<a class="krit-card card lift" href="#kviz-hoaxy"><b>{{kriticke.110-text}}</b><span>{{kriticke.111-text}}</span><span aria-hidden="true" class="arr">→</span></a>
+</div>
+<div class="next"><p>{{dezinformace.020-p}}</p><div class="btns"><a class="btn" href="#uvod">{{dezinformace.021-a}}</a><a class="btn primary" href="#kviz-hoaxy">{{dezinformace.022-a}}</a></div></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-hoaxy" class="view krit" id="hoaxy">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#dezinformace"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{kriticke.002-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{kriticke.001-span}}</span>
+<h1 id="h-hoaxy">{{kriticke.020-h1}}</h1>
+<p class="lead">{{dezinformace.102-p}}</p>
+</div>
+<img alt="{{kriticke.021-obrazek}}" height="788" src="obrazky/krit-hoaxy.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="card pani-box"><span aria-hidden="true" class="pani-ico">💬</span><div><b>{{kriticke.120-b}}</b><p>{{kriticke.121-p}}</p></div></div>
+<ul class="checks">
+<li class="card lift"><strong>{{dezinformace.103-strong}}</strong><span>{{dezinformace.104-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.105-strong}}</strong><span>{{dezinformace.106-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.107-strong}}</strong><span>{{dezinformace.108-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.109-strong}}</strong><span>{{dezinformace.110-span}}</span></li>
+</ul>
+<div class="myths hoax-list">
+<div class="myth card lift"><span class="no">{{dezinformace.111-span}}</span><p class="m">{{dezinformace.112-p}}</p><p class="f">{{dezinformace.113-p}}</p></div>
+<div class="myth card lift"><span class="no">{{dezinformace.114-span}}</span><p class="m">{{dezinformace.115-p}}</p><p class="f">{{dezinformace.116-p}}</p></div>
+<div class="myth card lift"><span class="no">{{dezinformace.117-span}}</span><p class="m">{{dezinformace.118-p}}</p><p class="f">{{dezinformace.119-p}}</p></div>
+<div class="myth card lift"><span class="no">{{dezinformace.120-span}}</span><p class="m">{{dezinformace.121-p}}</p><p class="f">{{dezinformace.122-p}}</p></div>
+<div class="myth card lift"><span class="no">{{dezinformace.123-span}}</span><p class="m">{{dezinformace.124-p}}</p><p class="f">{{dezinformace.125-p}}</p></div>
+<div class="myth card lift"><span class="no">{{dezinformace.126-span}}</span><p class="m">{{dezinformace.127-p}}</p><p class="f">{{dezinformace.128-p}}</p></div>
+</div>
+<div class="tell hoax-tip">{{dezinformace.129-div}}</div>
+<p class="hoax-links"><a class="btn" href="https://www.hoax.cz" rel="noopener" target="_blank">{{dezinformace.196-a}}</a><a class="btn" href="https://www.e-bezpeci.cz/hoaxy/" rel="noopener" target="_blank">{{dezinformace.197-a}}</a></p>
+<div class="next"><p>{{kriticke.010-p}}</p><div class="btns"><a class="btn" href="#dezinformace">{{kriticke.002-text}}</a><a class="btn primary" href="#kviz-hoaxy">{{kriticke.011-a}}</a></div></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-konspirace" class="view krit" id="konspirace">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#dezinformace"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{kriticke.002-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{kriticke.001-span}}</span>
+<h1 id="h-konspirace">{{kriticke.030-h1}}</h1>
+<p class="lead">{{dezinformace.131-p}}</p>
+</div>
+<img alt="{{kriticke.031-obrazek}}" height="788" src="obrazky/krit-konspirace.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="tricks kons">
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.132-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-chemtrails.jpg" width="1400"/></span>{{dezinformace.132-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.133-b}}</b> {{dezinformace.134-p}}</p><p class="k-pravda"><b>{{dezinformace.135-b}}</b> {{dezinformace.136-p}}</p><div class="tell">{{dezinformace.137-div}}</div><p class="k-zdroj">{{zdroje-karet.301-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.138-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-5g.jpg" width="1400"/></span>{{dezinformace.138-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.139-b}}</b> {{dezinformace.140-p}}</p><p class="k-pravda"><b>{{dezinformace.141-b}}</b> {{dezinformace.142-p}}</p><div class="tell">{{dezinformace.143-div}}</div><p class="k-zdroj">{{zdroje-karet.302-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.144-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-ockovani.jpg" width="1400"/></span>{{dezinformace.144-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.145-b}}</b> {{dezinformace.146-p}}</p><p class="k-pravda"><b>{{dezinformace.147-b}}</b> {{dezinformace.148-p}}</p><div class="tell">{{dezinformace.149-div}}</div><p class="k-zdroj">{{zdroje-karet.303-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.150-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-zazracne-leky.jpg" width="1400"/></span>{{dezinformace.150-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.151-b}}</b> {{dezinformace.152-p}}</p><p class="k-pravda"><b>{{dezinformace.153-b}}</b> {{dezinformace.154-p}}</p><div class="tell">{{dezinformace.155-div}}</div><p class="k-zdroj">{{zdroje-karet.304-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.156-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-mesic.jpg" width="1400"/></span>{{dezinformace.156-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.157-b}}</b> {{dezinformace.158-p}}</p><p class="k-pravda"><b>{{dezinformace.159-b}}</b> {{dezinformace.160-p}}</p><div class="tell">{{dezinformace.161-div}}</div><p class="k-zdroj">{{zdroje-karet.305-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.162-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-placata-zeme.jpg" width="1400"/></span>{{dezinformace.162-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.163-b}}</b> {{dezinformace.164-p}}</p><p class="k-pravda"><b>{{dezinformace.165-b}}</b> {{dezinformace.166-p}}</p><div class="tell">{{dezinformace.167-div}}</div><p class="k-zdroj">{{zdroje-karet.306-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.168-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-tajna-vlada.jpg" width="1400"/></span>{{dezinformace.168-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.169-b}}</b> {{dezinformace.170-p}}</p><p class="k-pravda"><b>{{dezinformace.171-b}}</b> {{dezinformace.172-p}}</p><div class="tell">{{dezinformace.173-div}}</div><p class="k-zdroj">{{zdroje-karet.307-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.231-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-qanon.jpg" width="1400"/></span>{{dezinformace.231-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.232-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.233-p}}</p><div class="tell">{{dezinformace.234-div}}</div><p class="k-zdroj">{{zdroje-karet.308-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.174-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-hmyz-jidlo.jpg" width="1400"/></span>{{dezinformace.174-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.175-b}}</b> {{dezinformace.176-p}}</p><p class="k-pravda"><b>{{dezinformace.177-b}}</b> {{dezinformace.178-p}}</p><div class="tell">{{dezinformace.179-div}}</div><p class="k-zdroj">{{zdroje-karet.309-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.180-obrazek}}" height="788" loading="lazy" src="obrazky/konsp-hotovost.jpg" width="1400"/></span>{{dezinformace.180-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.182-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.184-p}}</p><div class="tell">{{dezinformace.185-div}}</div><p class="k-zdroj">{{zdroje-karet.310-p}}</p></div></details>
+</div>
+<div class="sub"><h2>{{dezinformace.186-h2}}</h2></div>
+<ul class="checks">
+<li class="card lift"><strong>{{dezinformace.187-strong}}</strong><span>{{dezinformace.188-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.189-strong}}</strong><span>{{dezinformace.190-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.191-strong}}</strong><span>{{dezinformace.192-span}}</span></li>
+<li class="card lift"><strong>{{dezinformace.193-strong}}</strong><span>{{dezinformace.194-span}}</span></li>
+</ul>
+<div class="tell kons-talk">{{dezinformace.195-div}}</div>
+<div class="next"><p>{{kriticke.010-p}}</p><div class="btns"><a class="btn" href="#dezinformace">{{kriticke.002-text}}</a><a class="btn primary" href="#kviz-hoaxy">{{kriticke.011-a}}</a></div></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-valka" class="view krit" id="valka">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#dezinformace"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{kriticke.002-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{kriticke.001-span}}</span>
+<h1 id="h-valka">{{kriticke.040-h1}}</h1>
+<p class="lead">{{dezinformace.199-p}}</p>
+</div>
+<img alt="{{kriticke.041-obrazek}}" height="788" src="obrazky/krit-valka.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="tricks kons">
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.200-obrazek}}" height="788" loading="lazy" src="obrazky/valka-buca.jpg" width="1400"/></span>{{dezinformace.200-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.201-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.202-p}}</p><div class="tell">{{dezinformace.203-div}}</div><p class="k-zdroj">{{zdroje-karet.311-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.204-obrazek}}" height="788" loading="lazy" src="obrazky/valka-biolaboratore.jpg" width="1400"/></span>{{dezinformace.204-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.205-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.206-p}}</p><div class="tell">{{dezinformace.207-div}}</div><p class="k-zdroj">{{zdroje-karet.312-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.208-obrazek}}" height="788" loading="lazy" src="obrazky/valka-fotomontaz.jpg" width="1400"/></span>{{dezinformace.208-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.209-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.210-p}}</p><div class="tell">{{dezinformace.211-div}}</div><p class="k-zdroj">{{zdroje-karet.313-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.212-obrazek}}" height="788" loading="lazy" src="obrazky/valka-deepfake.jpg" width="1400"/></span>{{dezinformace.212-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.213-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.214-p}}</p><div class="tell">{{dezinformace.215-div}}</div><p class="k-zdroj">{{zdroje-karet.314-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.216-obrazek}}" height="788" loading="lazy" src="obrazky/valka-pocitacova-hra.jpg" width="1400"/></span>{{dezinformace.216-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.217-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.218-p}}</p><div class="tell">{{dezinformace.219-div}}</div><p class="k-zdroj">{{zdroje-karet.315-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.220-obrazek}}" height="788" loading="lazy" src="obrazky/valka-uprchlici.jpg" width="1400"/></span>{{dezinformace.220-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.221-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.222-p}}</p><div class="tell">{{dezinformace.223-div}}</div><p class="k-zdroj">{{zdroje-karet.316-p}}</p></div></details>
+<details class="trick card lift"><summary><span class="tpic"><img alt="{{dezinformace.224-obrazek}}" height="788" loading="lazy" src="obrazky/valka-sbirka.jpg" width="1400"/></span>{{dezinformace.224-text}}<span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{dezinformace.225-p}}</p><p class="k-pravda"><b>{{dezinformace.183-b}}</b> {{dezinformace.226-p}}</p><div class="tell">{{dezinformace.227-div}}</div><p class="k-zdroj">{{zdroje-karet.317-p}}</p></div></details>
+</div>
+<div class="next"><p>{{kriticke.010-p}}</p><div class="btns"><a class="btn" href="#dezinformace">{{kriticke.002-text}}</a><a class="btn primary" href="#kviz-hoaxy">{{kriticke.011-a}}</a></div></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-ze-siti" class="view krit" id="ze-siti">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#dezinformace"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{kriticke.002-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{kriticke.001-span}}</span>
+<h1 id="h-ze-siti">{{kriticke.050-h1}}</h1>
+<p class="lead">{{dezinformace.229-p}}</p>
+</div>
+<img alt="{{kriticke.051-obrazek}}" height="788" src="obrazky/krit-ze-siti.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="rozbory" aria-live="polite"><p class="rozbory-prazdne">{{dezinformace.230-p}}</p></div>
+<div class="next"><p>{{kriticke.010-p}}</p><div class="btns"><a class="btn" href="#dezinformace">{{kriticke.002-text}}</a><a class="btn primary" href="#kviz-hoaxy">{{kriticke.011-a}}</a></div></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-politici" class="view krit" id="politici">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#dezinformace"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{kriticke.002-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{kriticke.001-span}}</span>
+<h1 id="h-politici">{{politici.001-h1}}</h1>
+<p class="lead">{{politici.002-p}}</p>
+</div>
+<img alt="{{politici.003-obrazek}}" height="788" src="obrazky/dezinformace-tablet.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="proc-grid pol-grid">
+<div class="card lift proc-k"><b>{{politici.004-b}}</b><p>{{politici.005-p}}</p></div>
+<div class="card lift proc-k"><b>{{politici.006-b}}</b><p>{{politici.007-p}}</p></div>
+<div class="card lift proc-k"><b>{{politici.008-b}}</b><p>{{politici.009-p}}</p></div>
+<div class="card lift proc-k"><b>{{politici.010-b}}</b><p>{{politici.011-p}}</p></div>
+</div>
+<div class="sub"><h2>{{politici.012-h2}}</h2><p>{{politici.013-p}}</p></div>
+<div class="proc-pripady pol-pripady">
+<article class="card proc-p"><b>{{politici.014-b}}</b><p>{{politici.015-p}}</p><a href="https://fullfact.org/europe/350-million-week-boris-johnson-statistics-authority-misuse/" rel="noopener" target="_blank">{{politici.016-a}}</a></article>
+<article class="card proc-p"><b>{{politici.017-b}}</b><p>{{politici.018-p}}</p><a href="https://theweek.com/speedreads/962166/trump-made-30573-false-claims-president-by-washington-posts-count" rel="noopener" target="_blank">{{politici.019-a}}</a></article>
+<article class="card proc-p"><b>{{politici.020-b}}</b><p>{{politici.021-p}}</p><a href="https://ct24.ceskatelevize.cz/domaci/2372113-politici-rikaji-nepravdu-asi-v-petine-pripadu-nemusi-ale-byt-vedoma-lez-rika-vedouci" rel="noopener" target="_blank">{{politici.022-a}}</a></article>
+</div>
+<p class="proc-vice">{{politici.023-p}}</p>
+<div class="sub"><h2>{{politici.024-h2}}</h2></div>
+<ul class="checks">
+<li class="card lift"><strong>{{politici.025-strong}}</strong><span>{{politici.026-span}}</span></li>
+<li class="card lift"><strong>{{politici.027-strong}}</strong><span>{{politici.028-span}}</span></li>
+<li class="card lift"><strong>{{politici.029-strong}}</strong><span>{{politici.030-span}}</span></li>
+<li class="card lift"><strong>{{politici.031-strong}}</strong><span>{{politici.032-span}}</span></li>
+</ul>
+<div class="next"><p>{{kriticke.010-p}}</p><div class="btns"><a class="btn" href="#dezinformace">{{kriticke.002-text}}</a><a class="btn primary" href="#kviz-hoaxy">{{kriticke.011-a}}</a></div></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-historie" class="view krit" id="historie">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#dezinformace"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{kriticke.002-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{kriticke.001-span}}</span>
+<h1 id="h-historie">{{historie.061-h1}}</h1>
+<p class="lead">{{historie.062-p}}</p>
+</div>
+<img alt="{{historie.063-obrazek}}" height="788" src="obrazky/krit-historie.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div class="hist-list">
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.001-rok}}</span><span class="hist-t">{{historie.002-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto"><img alt="{{historie.094-obrazek}}" height="733" loading="lazy" src="obrazky/historie-konstantinova-donace.jpg" width="1100"/><figcaption>{{historie.095-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.003-p}}</p><p class="k-pravda"><b>{{historie.004-b}}</b> {{historie.005-p}}</p><div class="tell">{{historie.006-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.019-rok}}</span><span class="hist-t">{{historie.020-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto hist-foto-uzka"><img alt="{{historie.092-obrazek}}" height="640" loading="lazy" src="obrazky/historie-napoleon.jpg" width="455"/><figcaption>{{historie.093-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.021-p}}</p><p class="k-pravda"><b>{{historie.022-b}}</b> {{historie.023-p}}</p><div class="tell">{{historie.024-div}}</div><p class="k-zdroj">{{zdroje-karet.320-p}}</p></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.007-rok}}</span><span class="hist-t">{{historie.008-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto hist-foto-uzka"><img alt="{{historie.096-obrazek}}" height="900" loading="lazy" src="obrazky/historie-rukopisy.jpg" width="664"/><figcaption>{{historie.097-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.009-p}}</p><p class="k-pravda"><b>{{historie.010-b}}</b> {{historie.011-p}}</p><div class="tell">{{historie.012-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.013-rok}}</span><span class="hist-t">{{historie.014-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto"><img alt="{{historie.098-obrazek}}" height="804" loading="lazy" src="obrazky/historie-mesicni-podvod.jpg" width="1100"/><figcaption>{{historie.099-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.015-p}}</p><p class="k-pravda"><b>{{historie.016-b}}</b> {{historie.017-p}}</p><div class="tell">{{historie.018-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.085-rok}}</span><span class="hist-t">{{historie.086-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto"><img alt="{{historie.090-obrazek}}" height="392" loading="lazy" src="obrazky/historie-hilsner.jpg" width="560"/><figcaption>{{historie.091-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.087-p}}</p><p class="k-pravda"><b>{{historie.016-b}}</b> {{historie.088-p}}</p><div class="tell">{{historie.089-div}}</div><p class="k-zdroj">{{zdroje-karet.319-p}}</p></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.025-rok}}</span><span class="hist-t">{{historie.026-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto hist-foto-uzka"><img alt="{{historie.100-obrazek}}" height="900" loading="lazy" src="obrazky/historie-protokoly.jpg" width="639"/><figcaption>{{historie.101-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.027-p}}</p><p class="k-pravda"><b>{{historie.028-b}}</b> {{historie.029-p}}</p><div class="tell">{{historie.030-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.031-rok}}</span><span class="hist-t">{{historie.032-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto"><img alt="{{historie.102-obrazek}}" height="446" loading="lazy" src="obrazky/historie-zmizeli-z-fotografii.jpg" width="1100"/><figcaption>{{historie.103-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.033-p}}</p><p class="k-pravda"><b>{{historie.034-b}}</b> {{historie.035-p}}</p><div class="tell">{{historie.036-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.037-rok}}</span><span class="hist-t">{{historie.038-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto hist-foto-uzka"><img alt="{{historie.104-obrazek}}" height="900" loading="lazy" src="obrazky/historie-valka-svetu.jpg" width="739"/><figcaption>{{historie.105-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.039-p}}</p><p class="k-pravda"><b>{{historie.040-b}}</b> {{historie.041-p}}</p><div class="tell">{{historie.042-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.043-rok}}</span><span class="hist-t">{{historie.044-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto"><img alt="{{historie.106-obrazek}}" height="825" loading="lazy" src="obrazky/historie-katyn.jpg" width="1100"/><figcaption>{{historie.107-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.045-p}}</p><p class="k-pravda"><b>{{historie.046-b}}</b> {{historie.047-p}}</p><div class="tell">{{historie.048-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.080-rok}}</span><span class="hist-t">{{historie.081-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.082-p}}</p><p class="k-pravda"><b>{{historie.034-b}}</b> {{historie.083-p}}</p><div class="tell">{{historie.084-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.049-rok}}</span><span class="hist-t">{{historie.050-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.051-p}}</p><p class="k-pravda"><b>{{historie.052-b}}</b> {{historie.053-p}}</p><div class="tell">{{historie.054-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.070-rok}}</span><span class="hist-t">{{historie.071-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto hist-foto-uzka"><img alt="{{historie.108-obrazek}}" height="900" loading="lazy" src="obrazky/historie-cernobyl.jpg" width="586"/><figcaption>{{historie.109-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.072-p}}</p><p class="k-pravda"><b>{{historie.034-b}}</b> {{historie.073-p}}</p><div class="tell">{{historie.074-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.055-rok}}</span><span class="hist-t">{{historie.056-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.057-p}}</p><p class="k-pravda"><b>{{historie.058-b}}</b> {{historie.059-p}}</p><div class="tell">{{historie.060-div}}</div></div></details>
+<details class="trick card lift hist"><summary><span class="hist-rok">{{historie.075-rok}}</span><span class="hist-t">{{historie.076-text}}</span><span aria-hidden="true" class="plus">+</span></summary><div class="more"><figure class="hist-foto hist-foto-mini"><img alt="{{historie.110-obrazek}}" height="171" loading="lazy" src="obrazky/historie-irak.jpg" width="252"/><figcaption>{{historie.111-popisek}}</figcaption></figure><p class="k-tvrzeni"><b>{{dezinformace.181-b}}</b> {{historie.077-p}}</p><p class="k-pravda"><b>{{historie.034-b}}</b> {{historie.078-p}}</p><div class="tell">{{historie.079-div}}</div></div></details>
+</div>
+<div class="next"><p>{{kriticke.010-p}}</p><div class="btns"><a class="btn" href="#dezinformace">{{kriticke.002-text}}</a><a class="btn primary" href="#kviz-hoaxy">{{kriticke.011-a}}</a></div></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-kviz-hoaxy" class="view krit" id="kviz-hoaxy">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#dezinformace"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{kriticke.002-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<span class="eyebrow">{{kriticke.001-span}}</span>
+<h1 id="h-kviz-hoaxy">{{kriticke.060-h1}}</h1>
+<p class="lead">{{kriticke.061-p}}</p>
+</div>
+<img alt="{{kriticke.064-obrazek}}" height="788" src="obrazky/krit-kviz.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap">
+<div aria-live="polite" class="quiz card" id="quizHoax"><p>{{kriticke.062-p}}</p></div>
+<p class="kviz-zdroj">{{kriticke.063-p}}</p>
+<div class="next"><p>{{kriticke.065-p}}</p><div class="btns"><a class="btn" href="#hoaxy">{{kriticke.066-a}}</a><a class="btn primary" href="#kviz">{{kriticke.067-a}}</a></div></div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="h-zdroje" class="view" id="zdroje">
+<div class="view-head">
+<div class="wrap">
+<a class="back" href="#uvod"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>{{dezinformace.001-text}}</a>
+<div class="head-grid">
+<div class="txt">
+<h1 id="h-zdroje">{{zdroje.036-h1}}</h1>
+<p class="lead">{{zdroje.037-p}}</p>
+</div>
+<img alt="" height="788" src="obrazky/kurz-pro-seniory.jpg" width="1400"/>
+</div>
+</div>
+</div>
+<div class="view-body">
+<div class="wrap zdroje-grid">
+<div class="card zdroje-sk"><h2>{{zdroje.001-h2}}</h2><ul><li><a href="https://policie.gov.cz" rel="noopener" target="_blank">{{zdroje.002-a}}</a></li><li><a href="https://coi.gov.cz/pro-spotrebitele/rizikove-e-shopy/" rel="noopener" target="_blank">{{zdroje.003-a}}</a></li><li><a href="https://www.e-bezpeci.cz" rel="noopener" target="_blank">{{zdroje.004-a}}</a></li></ul></div>
+<div class="card zdroje-sk"><h2>{{zdroje.005-h2}}</h2><ul><li><a href="https://www.e-bezpeci.cz/hoaxy/" rel="noopener" target="_blank">{{zdroje.006-a}}</a></li><li><a href="http://e-bezpeci.cz/index.php/rizikove-jevy-spojene-s-online-komunikaci/hoax-fake-news" rel="noopener" target="_blank">{{zdroje.007-a}}</a></li><li><a href="https://www.hoax.cz" rel="noopener" target="_blank">{{zdroje.008-a}}</a></li></ul></div>
+<div class="card zdroje-sk"><h2>{{zdroje.009-h2}}</h2><ul><li><a href="https://zpravy.aktualne.cz/domaci/v-kladne-zacal-soud-s-muzi-obzalovanymi-za-nenavistne-vyroky/r~1d24a85e550a11edbe29ac1f6b220ee8/" rel="noopener" target="_blank">{{zdroje.010-a}}</a></li><li><a href="https://echo24.cz/a/SjmXK/konspirace-usa-masova-strelba-soud-justice-jones" rel="noopener" target="_blank">{{zdroje.011-a}}</a></li><li><a href="https://www.seznamzpravy.cz/clanek/313664" rel="noopener" target="_blank">{{zdroje.012-a}}</a></li><li><a href="https://www.cbsnews.com/news/fake-news-macedonia-teen-shows-how-its-done" rel="noopener" target="_blank">{{zdroje.013-a}}</a></li><li><a href="https://www.seznamzpravy.cz/clanek/domaci-kauzy-kdo-v-cesku-vydelava-na-strachu-lidi-232386" rel="noopener" target="_blank">{{zdroje.014-a}}</a></li></ul></div>
+<div class="card zdroje-sk"><h2>{{zdroje.015-h2}}</h2><ul><li><a href="https://fullfact.org/europe/350-million-week-boris-johnson-statistics-authority-misuse/" rel="noopener" target="_blank">{{zdroje.016-a}}</a></li><li><a href="https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/leavecampaignclaimsduringbrexitdebate" rel="noopener" target="_blank">{{zdroje.017-a}}</a></li><li><a href="https://theweek.com/speedreads/962166/trump-made-30573-false-claims-president-by-washington-posts-count" rel="noopener" target="_blank">{{zdroje.018-a}}</a></li><li><a href="https://www.mediaite.com/politics/washington-post-fact-checker-tallies-how-many-false-claims-biden-made-in-first-100-days" rel="noopener" target="_blank">{{zdroje.019-a}}</a></li><li><a href="https://ct24.ceskatelevize.cz/domaci/2372113-politici-rikaji-nepravdu-asi-v-petine-pripadu-nemusi-ale-byt-vedoma-lez-rika-vedouci" rel="noopener" target="_blank">{{zdroje.020-a}}</a></li><li><a href="https://demagog.cz" rel="noopener" target="_blank">{{zdroje.021-a}}</a></li></ul></div>
+<div class="card zdroje-sk"><h2>{{zdroje.051-h2}}</h2><ul><li><a href="https://ct24.ceskatelevize.cz/clanek/veda/contrails-maji-zrejme-silny-vliv-na-klimaticke-zmeny-360605" rel="noopener" target="_blank">{{zdroje.052-a}}</a></li><li><a href="https://www.denik.cz/veda-a-technika/bile-cary-letadla-stihacky.html" rel="noopener" target="_blank">{{zdroje.053-a}}</a></li><li><a href="https://www.seznamzpravy.cz/clanek/313706" rel="noopener" target="_blank">{{zdroje.054-a}}</a></li><li><a href="https://www.lupa.cz/clanky/lukas-jelinek-szu-mobilni-site-neskodi-zdravi-drzime-je-na-uzde-expozicnimi-limity/" rel="noopener" target="_blank">{{zdroje.055-a}}</a></li><li><a href="https://www.echo24.cz/a/Sgzqe/site-5g-pry-muzou-za-koronavirus-je-to-fake-news-varuji-ceska-ministerstva" rel="noopener" target="_blank">{{zdroje.056-a}}</a></li><li><a href="https://www.sciencenews.org/?p=41492" rel="noopener" target="_blank">{{zdroje.057-a}}</a></li><li><a href="https://theconversation.com/mondays-medical-myth-the-mmr-vaccine-causes-autism-3739" rel="noopener" target="_blank">{{zdroje.058-a}}</a></li><li><a href="https://mzd.gov.cz/varovani-pred-konzumaci-doplnku-stravy-miracle-mineral-supplement/" rel="noopener" target="_blank">{{zdroje.059-a}}</a></li><li><a href="https://tn.nova.cz/zpravodajstvi/clanek/317908-experti-varuji-lecba-bazenovou-chemii-vas-muze-zabit" rel="noopener" target="_blank">{{zdroje.060-a}}</a></li><li><a href="https://www.novinky.cz/zahranicni/clanek/konspirace-kolem-pristani-na-mesici-buji-jednu-ztrestal-astronautuv-direkt-40290521" rel="noopener" target="_blank">{{zdroje.061-a}}</a></li><li><a href="https://www.rmg.co.uk/stories/topics/moon-landing-conspiracy-theories-debunked" rel="noopener" target="_blank">{{zdroje.062-a}}</a></li><li><a href="https://dml.cz/handle/10338.dmlcz/153140" rel="noopener" target="_blank">{{zdroje.063-a}}</a></li><li><a href="https://www.astronomy.com/astronomy-for-beginners/why-earth-is-not-flat-the-conspiracy-debunked/" rel="noopener" target="_blank">{{zdroje.064-a}}</a></li><li><a href="https://www.britannica.com/video/230845/did-you-know-The-Illuminati" rel="noopener" target="_blank">{{zdroje.065-a}}</a></li><li><a href="https://theweek.com/62399/what-is-the-illuminati-and-what-does-it-control" rel="noopener" target="_blank">{{zdroje.066-a}}</a></li><li><a href="https://ct24.ceskatelevize.cz/svet/3253768-twitter-smazal-pres-70-tisic-uctu-siricich-konspirace-qanon-jeji-vyznavaci-protestovali" rel="noopener" target="_blank">{{zdroje.067-a}}</a></li><li><a href="https://www.seznamzpravy.cz/clanek/famy-za-casu-qanon-konspiracni-teorie-a-vrazedna-praxe-172677" rel="noopener" target="_blank">{{zdroje.068-a}}</a></li><li><a href="https://slovakia.representation.ec.europa.eu/news/mytus-kvoli-tajnemu-nariadeniu-eu-budeme-jest-cvrcky-v-rozkoch-2023-02-01_sk" rel="noopener" target="_blank">{{zdroje.069-a}}</a></li><li><a href="https://www.echo24.cz/a/HYwv9/zpravy-domaci-nove-potraviny-eu-cervi-larvy-sarance-hmyz-povoleni" rel="noopener" target="_blank">{{zdroje.070-a}}</a></li><li><a href="https://www.epravo.cz/top/zakony/sbirka-zakonu/sb/2004/254" rel="noopener" target="_blank">{{zdroje.071-a}}</a></li><li><a href="https://www.finance.cz/clanky/novy-limit-pro-hotovostni-platby-se-blizi-jak-vysoky-bude-v-cesku/" rel="noopener" target="_blank">{{zdroje.072-a}}</a></li><li><a href="https://en.wikipedia.org/wiki/Reptilian_conspiracy_theory" rel="noopener" target="_blank">{{zdroje.073-a}}</a></li><li><a href="https://www.ibtimes.co.uk/crazy-world-david-icke-shape-shifting-reptiles-256068" rel="noopener" target="_blank">{{zdroje.074-a}}</a></li></ul></div>
+<div class="card zdroje-sk"><h2>{{zdroje.075-h2}}</h2><ul><li><a href="https://londonist.com/2015/02/napoleonic-propaganda-at-the-british-museum" rel="noopener" target="_blank">{{zdroje.076-a}}</a></li><li><a href="https://www.npg.org.uk/collections/search/portrait/mw62683" rel="noopener" target="_blank">{{zdroje.077-a}}</a></li><li><a href="https://hlidacipes.org/adam-drda-leopold-hilsner-nebyl-obeti-justicniho-omylu-ale-justicni-zvule/" rel="noopener" target="_blank">{{zdroje.078-a}}</a></li><li><a href="https://www.seznamzpravy.cz/clanek/309952" rel="noopener" target="_blank">{{zdroje.079-a}}</a></li><li><a href="https://ct24.ceskatelevize.cz/clanek/kultura/byl-hilsner-vrahem-nebo-obeti-ct-vysetruje-sto-let-stary-zlocin-v-polne-121065" rel="noopener" target="_blank">{{zdroje.080-a}}</a></li></ul><p class="muted">{{zdroje.081-p}}</p><ul><li><a href="https://commons.wikimedia.org/wiki/File:SanSilvestro_frescoes_ConstantineSilvestro_Scene7_NorthWall.jpg" rel="noopener" target="_blank">{{zdroje.082-a}}</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Rukopis_kralovedvorsky_ZlPha_1886.png" rel="noopener" target="_blank">{{zdroje.083-a}}</a></li><li><a href="https://lccn.loc.gov/2003665049" rel="noopener" target="_blank">{{zdroje.084-a}}</a></li><li><a href="https://commons.wikimedia.org/wiki/File:1905_Velikoe_v_malom_-_Serge_Nilus_-_Title_page_-_Facsimile_-_1920.jpg" rel="noopener" target="_blank">{{zdroje.085-a}}</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Nikolai_Yezhov_with_Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_original.jpg" rel="noopener" target="_blank">{{zdroje.086-a}}</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_Nikolai_Yezhov_removed.jpg" rel="noopener" target="_blank">{{zdroje.087-a}}</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Welles-Radio-Studio-1938.jpg" rel="noopener" target="_blank">{{zdroje.088-a}}</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Military_Cemetery_in_Warsaw_-_Katy%C5%84_memorial_(2023).jpg" rel="noopener" target="_blank">{{zdroje.089-a}}</a></li><li><a href="https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg" rel="noopener" target="_blank">{{zdroje.090-a}}</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Colin_Powell_anthrax_vial._5_Feb_2003_at_the_UN.jpg" rel="noopener" target="_blank">{{zdroje.091-a}}</a></li></ul></div>
+<div class="card zdroje-sk"><h2>{{zdroje.022-h2}}</h2><ul><li><a href="https://www.e-bezpeci.cz/hoaxy/" rel="noopener" target="_blank">{{zdroje.023-a}}</a></li><li><a href="https://mv.gov.cz/seznam-verejnych-sbirek" rel="noopener" target="_blank">{{zdroje.024-a}}</a></li><li><a href="https://www.seznamzpravy.cz/clanek/zahranicni-satelitni-snimky-jako-dukaz-ze-kreml-o-nasili-lze-197174" rel="noopener" target="_blank">{{zdroje.092-a}}</a></li><li><a href="https://cnn.iprima.cz/zkaza-v-ukrajinske-buci-satelitni-snimky-ukazuji-na-miste-masoveho-hrobu-dlouhy-prikop-89150" rel="noopener" target="_blank">{{zdroje.093-a}}</a></li><li><a href="https://www.ceskenoviny.cz/zpravy/2176133" rel="noopener" target="_blank">{{zdroje.094-a}}</a></li><li><a href="https://www.cbsnews.com/news/russia-us-ukraine-biological-weapons-lab-claims-un-security-council-vote/" rel="noopener" target="_blank">{{zdroje.095-a}}</a></li><li><a href="https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ukrajinci-vzdejte-se-hackeri-siri-na-webech-deepfake-video-se-zelenskym-40390683" rel="noopener" target="_blank">{{zdroje.096-a}}</a></li><li><a href="https://www.npr.org/2022/03/16/1087062648/deepfake-video-zelenskyy-experts-warn-tip-of-iceberg-in-info-war" rel="noopener" target="_blank">{{zdroje.097-a}}</a></li><li><a href="https://echo24.cz/a/HR8qb" rel="noopener" target="_blank">{{zdroje.098-a}}</a></li><li><a href="https://www.euronews.com/2023/01/03/trolls-are-using-this-life-like-video-game-to-spread-misinformation-about-the-ukraine-war" rel="noopener" target="_blank">{{zdroje.099-a}}</a></li><li><a href="https://www.novinky.cz/clanek/ekonomika-uprchlici-nedostavaji-desetitisicove-castky-reaguje-ministerstvo-na-fotku-sirici-se-po-internetu-40487064" rel="noopener" target="_blank">{{zdroje.100-a}}</a></li><li><a href="https://mpsv.gov.cz/web/cz/-/na-pravou-miru-humanitarni-davka-se-cerpa-na-celou-domacnost-ukrajinsti-uprchlici-prinasi-do-rozpoctu-miliardy" rel="noopener" target="_blank">{{zdroje.101-a}}</a></li><li><a href="https://policie.gov.cz/podvodne-sbirky" rel="noopener" target="_blank">{{zdroje.102-a}}</a></li><li><a href="https://www.ceskenoviny.cz/zpravy/2571513" rel="noopener" target="_blank">{{zdroje.103-a}}</a></li></ul></div>
+<div class="card zdroje-sk"><h2>{{zdroje.025-h2}}</h2><ul><li><a href="https://www.napisnam.cz" rel="noopener" target="_blank">{{zdroje.026-a}}</a></li><li><a href="https://www.panprokoukl.cz" rel="noopener" target="_blank">{{zdroje.027-a}}</a></li><li><a href="https://ai.e-bezpeci.cz/rizika" rel="noopener" target="_blank">{{zdroje.028-a}}</a></li><li><a href="https://institut.upol.cz/" rel="noopener" target="_blank">{{zdroje.029-a}}</a></li><li><a href="https://www.coi.gov.cz" rel="noopener" target="_blank">{{zdroje.030-a}}</a></li></ul></div>
+<div class="card zdroje-sk"><h2>{{zdroje.031-h2}}</h2><p class="muted">{{zdroje.032-p}}</p><ul id="zdrojePolicie"></ul></div>
+<div class="card zdroje-sk zdroje-pozn"><h2>{{zdroje.033-h2}}</h2><p>{{zdroje.034-p}}</p><form class="vzkaz" id="vzkaz" novalidate><p><b>{{zdroje.039-p}}</b></p><label for="vzkazText">{{zdroje.040-popis}}</label><textarea id="vzkazText" name="zprava" rows="5" maxlength="3000" required></textarea><label for="vzkazEmail">{{zdroje.041-popis}}</label><input autocomplete="email" id="vzkazEmail" inputmode="email" name="email" type="email" maxlength="190"/><input aria-hidden="true" autocomplete="off" class="odber-past" name="web" tabindex="-1" type="text"/><p class="vzkaz-pozn">{{zdroje.043-text}}</p><button class="btn primary" type="submit">{{zdroje.042-tlacitko}}</button><p aria-live="polite" class="odber-msg"></p></form></div>
 </div>
 </div>
 </section>
@@ -705,7 +1064,7 @@
 </div>
 <div class="view-body">
 <div class="wrap">
-<aside data-hlas="bublina-010" class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/pocitac2.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.010-p}}</p></aside>
+<aside data-hlas="bublina-010" class="guide guide-fix" id="deda-kviz" data-pohled="kviz"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/pocitac2.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.010-p}}</p></aside>
 <div aria-live="polite" class="quiz card" id="quiz"><p>{{kviz.006-p}}</p></div>
 <div class="next"><p>{{kviz.007-p}}</p><div class="btns"><a class="btn" href="#uvod">{{kviz.008-a}}</a><a class="btn orange" href="#pomoc">{{kviz.009-a}}</a></div></div>
 </div>
@@ -727,7 +1086,7 @@
 </div>
 </div>
 <div class="view-body">
-<div class="wrap"><aside data-hlas="bublina-011" class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/sedi-varuje.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.011-p}}</p></aside>
+<div class="wrap"><aside data-hlas="bublina-011" class="guide guide-fix" id="deda-novinky" data-pohled="novinky"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/sedi-varuje.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.011-p}}</p></aside>
 </div>
 <div class="wrap map-wrap" id="mapa">
 <div class="map-head"><h2>{{novinky.021-h2}}</h2><p>{{novinky.022-p}}</p></div>
@@ -764,6 +1123,7 @@
 </div>
 <aside class="news-side">
 <form class="card odber" id="odber" novalidate><b class="odber-h"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 7l9 6 9-6"></path></svg>{{novinky.027-b}}</b><p>{{novinky.028-text}}</p><label class="sr" for="odberEmail">{{novinky.029-popis}}</label><input autocomplete="email" id="odberEmail" inputmode="email" name="email" placeholder="{{novinky.029-popis}}" required="" type="email"/><input aria-hidden="true" autocomplete="off" class="odber-past" name="web" tabindex="-1" type="text"/><button class="btn primary" type="submit">{{novinky.030-button}}</button><p class="odber-msg" role="status"></p><small>{{novinky.031-text}}</small></form>
+<div class="card eb-novinky" hidden=""><b class="eb-h">{{novinky.030-b}}</b><ul id="ebNovinky"></ul><a class="eb-vice" href="https://www.e-bezpeci.cz" rel="noopener" target="_blank">{{novinky.031-a}}</a></div>
 <div class="card news-lesson"><b>{{novinky.013-b}}</b><p>{{novinky.014-text}}</p></div>
 <a class="pp-card pp-tall" href="https://www.panprokoukl.cz" rel="noopener" target="_blank"><img alt="" class="pp-figure" height="739" loading="lazy" src="obrazky/pan-prokoukl.png" width="324"/><span><b>{{novinky.010-b}}</b><span>{{novinky.011-text}}</span><span class="pp-go">{{novinky.012-a}}<svg aria-hidden="true" class="ext" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span></span></a>
 </aside>
@@ -787,7 +1147,7 @@
 </div>
 <div class="view-body">
 <div class="wrap gl-wrap">
-<aside data-hlas="bublina-012" class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/kniha.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.012-p}}</p></aside>
+<aside data-hlas="bublina-012" class="guide guide-fix" id="deda-slovnicek" data-pohled="slovnicek"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/kniha.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.012-p}}</p></aside>
 <div class="gl-filter"><label class="sr" for="glq">{{slovnicek.006-popis}}</label><svg aria-hidden="true" class="s-ico" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><input autocomplete="off" id="glq" placeholder="{{slovnicek.007-text}}" type="search"/></div>
 <dl class="glossary" id="glossary">
 <div class="gl-item"><dt>{{slovnicek.010-dt}}</dt><dd>{{slovnicek.011-dd}}</dd></div>
@@ -840,7 +1200,7 @@
 </div>
 <div class="view-body">
 <div class="wrap">
-<aside data-hlas="bublina-013" class="guide"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/pratelsky.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.013-p}}</p></aside>
+<aside data-hlas="bublina-013" class="guide guide-fix" id="deda-pomoc" data-pohled="pomoc"><img alt="" class="guide-img" height="520" loading="lazy" src="obrazky/dedecek/pratelsky.png" width="347"/><p class="guide-bubble"><span class="sr">{{pruvodce.001-text}}</span>{{pruvodce.013-p}}</p></aside>
 <ol class="steps">
 <li class="card"><div><strong>{{pomoc.006-strong}}</strong><span>{{pomoc.007-span}}</span></div></li>
 <li class="card"><div><strong>{{pomoc.008-strong}}</strong><span>{{pomoc.009-span}}</span></div></li>
@@ -901,19 +1261,28 @@
 <div class="wrap foot-bottom">
 <p class="visits" hidden="" id="visits"><span class="vnum" id="visitNum">0</span> <span id="visitText">{{paticka.003-span}}</span></p>
 <p>{{paticka.005-p}}</p>
+<p class="foot-zdroje"><a href="#zdroje">{{zdroje.038-paticka}}</a></p>
 <p class="ver">{{paticka.004-p}}</p>
 </div>
 </footer>
+<div aria-label="{{lista-novinek.001-popis}}" class="ticker" hidden="" id="ticker" role="region">
+<a class="ticker-l" href="#novinky">{{lista-novinek.002-text}}</a>
+<div class="ticker-okno"><div class="ticker-pas" id="tickerPas"></div></div>
+<button aria-label="{{lista-novinek.003-popis}}" aria-pressed="false" class="ticker-btn" id="tickerPauza" type="button"><svg aria-hidden="true" class="i-pauza" viewbox="0 0 24 24"><path d="M8 5v14M16 5v14"></path></svg><svg aria-hidden="true" class="i-hraj" viewbox="0 0 24 24"><path d="M7 5l12 7-12 7z"></path></svg></button>
+<button aria-label="{{lista-novinek.004-popis}}" class="ticker-btn" id="tickerZavri" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
 <button aria-controls="chat" aria-expanded="false" class="chat-fab" id="chatFab" type="button"><span aria-hidden="true" class="fab-ava"><img alt="" src="obrazky/dedecek/pratelsky.png"/></span><span>{{chat.001-span}}</span></button>
 <div aria-labelledby="chatTitle" class="chat" hidden id="chat" role="dialog">
 <div class="chat-top">
 <span aria-hidden="true" class="chat-ava"><img alt="" src="obrazky/dedecek/pratelsky.png"/></span>
 <span class="chat-ttl"><b id="chatTitle">{{chat.002-b}}</b><small>{{chat.003-small}}</small></span>
+<button class="chat-vz" id="chatVzBtn" type="button" aria-pressed="false" title="{{chat.015-span}}"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 7l9 6 9-6"></path></svg><span>{{chat.015-span}}</span></button>
 <button class="chat-x" id="chatClose" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg><span class="sr">{{chat.004-span}}</span></button>
 </div>
 <div aria-live="polite" class="chat-log" id="chatLog">
 <p class="chat-ai" role="note"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12" rx="3" width="16" x="4" y="8"></rect><path d="M12 8V4M9 13h.01M15 13h.01M9 17h6"></path></svg><span>{{chat.014-text}}</span></p>
 <div class="msg bot"><p>{{chat.005-text}}</p></div>
+<template id="chatVzUvod"><p>{{chat.016-text}}</p></template>
 <div class="chat-sugg" id="chatSugg"><span>{{chat.006-text}}</span>
 <button type="button">{{chat.007-a}}</button>
 <button type="button">{{chat.008-a}}</button>
@@ -925,6 +1294,7 @@
 <textarea id="chatInput" maxlength="1500" placeholder="{{chat.011-text}}" rows="2"></textarea>
 <button class="chat-send" type="submit"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12l16-8-6 16-2-7z"></path></svg><span class="sr">{{chat.012-span}}</span></button>
 </form>
+<form class="chat-vzform" hidden id="chatVz" novalidate><label for="chatVzText">{{chat.017-popis}}</label><textarea id="chatVzText" maxlength="3000" name="zprava" rows="2"></textarea><label for="chatVzEmail">{{chat.018-popis}}</label><input autocomplete="email" id="chatVzEmail" inputmode="email" maxlength="190" name="email" type="email"/><input aria-hidden="true" autocomplete="off" class="odber-past" name="web" tabindex="-1" type="text"/><p class="chat-vz-pozn">{{chat.021-text}}</p><div class="chat-vz-akce"><button class="btn primary" type="submit">{{chat.019-tlacitko}}</button><button class="btn chat-vz-zpet" type="button">{{chat.020-tlacitko}}</button></div></form>
 <p class="chat-note">{{chat.013-text}}</p>
 </div>
 </div>

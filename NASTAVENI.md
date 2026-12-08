@@ -71,3 +71,16 @@ Tabulky se vytvoří samy při prvním použití. Administrace ukazuje rozhovory
 
 Potvrzovací e-mail se posílá PHP funkcí `mail()`. Pokud nechodí, ověřte u hostingu odesílání pošty a SPF/DKIM pro adresu odesílatele.
 Když je ukládání rozhovorů zapnuté, chat to návštěvníkům sám oznámí v upozornění nad konverzací.
+
+## Vzkazy z webu (formulář na stránce Zdroje)
+
+Formulář posílá vzkazy do `vzkaz.php`. Vzkazy se ukládají do databáze (administrace → **Vzkazy z webu**). Aby chodily i e-mailem, vyplňte v `config.php`:
+
+```php
+'vzkazy_prijemce' => 'redakce@e-bezpeci.cz',
+```
+
+E-mail se odesílá stejně jako na webu E-Bezpečí:
+1. vlastní SMTP z `config.php` (`smtp_host`, `smtp_port`, `smtp_secure`, `smtp_user`, `smtp_pass`, `smtp_from`), přes přibalený PHPMailer ve složce `lib/`,
+2. když SMTP vyplněné není, použije se SMTP systému newsletterů E-Bezpečí na stejném hostingu (složka `newsletters` vedle webu; jinou cestu lze zadat v `newsletter_slozka`),
+3. nakonec PHP `mail()`.
