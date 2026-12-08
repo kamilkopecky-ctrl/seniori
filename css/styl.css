@@ -1852,3 +1852,27 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .zdroje-pozn { grid-column: 1 / -1; border-left: 5px solid #0E9DB0; }
 .foot-zdroje a { color: inherit; font-weight: 600; }
 @media (max-width: 860px) { .zdroje-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Co se tvrdí × Jak je to ve skutečnosti */
+.trick .more p.k-tvrzeni, .trick .more p.k-pravda { margin: 0; padding: 14px 16px 14px 52px; border-radius: 14px; position: relative; color: var(--ink); }
+.trick .more p.k-tvrzeni b, .trick .more p.k-pravda b { display: block; margin-bottom: 4px; font-family: var(--font-head); font-size: .92rem; text-transform: uppercase; letter-spacing: .04em; }
+.trick .more p.k-tvrzeni::before, .trick .more p.k-pravda::before { position: absolute; left: 14px; top: 13px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: .95rem; }
+.trick .more p.k-tvrzeni { background: #FDECEC; border-left: 4px solid #C62F3B; }
+.trick .more p.k-tvrzeni b { color: #A3222D; }
+.trick .more p.k-tvrzeni::before { content: "✕"; background: #C62F3B; }
+.trick .more p.k-pravda { background: #E6F5EE; border-left: 4px solid #17845F; }
+.trick .more p.k-pravda b { color: #11694B; }
+.trick .more p.k-pravda::before { content: "✓"; background: #17845F; }
+:root[data-theme="dark"] .trick .more p.k-tvrzeni { background: #3A1E22; }
+:root[data-theme="dark"] .trick .more p.k-pravda { background: #15352A; }
+:root[data-theme="dark"] .trick .more p.k-tvrzeni b { color: #FF9AA2; }
+:root[data-theme="dark"] .trick .more p.k-pravda b { color: #7FE0B5; }
+.trick .more p.k-zdroj { margin: 0; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+.trick .more p.k-zdroj b { color: var(--ink); }
+/* Formulář pro vzkazy (stránka Zdroje) */
+.vzkaz { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line, #dde5f0); display: grid; gap: 8px; }
+.vzkaz label { font-weight: 700; margin-top: 6px; }
+.vzkaz textarea, .vzkaz input[type=email] { font: inherit; font-size: 1.05rem; padding: 12px 14px; border-radius: 12px; border: 2px solid var(--line, #cfd9e8); background: #fff; color: #16233a; width: 100%; box-sizing: border-box; }
+.vzkaz textarea:focus, .vzkaz input[type=email]:focus { outline: 3px solid #2F6FDB55; border-color: #2F6FDB; }
+.vzkaz .vzkaz-pozn { font-size: .9rem; color: var(--muted); margin: 4px 0; }
+.vzkaz button { justify-self: start; }

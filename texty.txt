@@ -1908,10 +1908,10 @@ Co se tvrdí:
 Bílé čáry za letadly prý obsahují chemikálie, kterými nás někdo tajně oslabuje nebo ovládá počasí.
 
 [dezinformace.135-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.136-p] KONSPIRACE – JAK TO JE
-Jsou to kondenzační stopy. Motory vypouštějí horké plyny plné vodní páry. Ve výšce kolem 10 kilometrů je mráz kolem −40 °C, a tak pára okamžitě zmrzne na drobné ledové krystalky – podobně jako se vám v zimě kouří od úst. Jestli stopa hned zmizí, nebo vydrží a rozšíří se, záleží na vlhkosti vzduchu. Proto je obloha jednou plná čar a jindy čistá.
+Jsou to kondenzační stopy. Motory vypouštějí horké plyny plné vodní páry. Ve výšce kolem 10 kilometrů je mráz kolem −40 °C, a tak pára okamžitě zmrzne na drobné ledové krystalky – podobně jako se vám v zimě kouří od úst. Jestli stopa hned zmizí, nebo vydrží a rozšíří se, záleží na vlhkosti vzduchu. Proto je obloha jednou plná čar a jindy čistá. S počasím se přitom opravdu experimentuje: při takzvaném osévání mraků se do oblaků z letadel nebo ze země rozptyluje třeba jodid stříbrný, aby z nich víc pršelo nebo sněžilo ([Seznam Zprávy](https://www.seznamzpravy.cz/clanek/313706)). V indickém Dillí to zkoušeli i proto, aby déšť pročistil vzduch od smogu ([ČT24](https://ct24.ceskatelevize.cz/clanek/veda/v-dilli-se-snazi-o-umely-dest-ktery-by-ulevil-od-smogu-366594)). Nejde ale o tajný postřik lidí a s bílými čarami za dopravními letadly to nemá nic společného.
 
 [dezinformace.137-div] KONSPIRACE – RADA
 **Proč to zní věrohodně:** stopy vypadají každý den jinak a dřív jich bylo méně – protože se méně létalo. Žádný rozbor vzduchu, vody ani půdy ale tajný postřik neprokázal. A utajit by ho musely desetitisíce pilotů, mechaniků a vědců po celém světě.
@@ -1926,7 +1926,7 @@ Co se tvrdí:
 Vysílače 5G prý způsobují rakovinu a bolesti hlavy, nebo dokonce šířily covid.
 
 [dezinformace.141-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.142-p] KONSPIRACE – JAK TO JE
 Sítě 5G vysílají rádiové vlny, podobně jako rádio, televize nebo starší sítě 3G a 4G. Tyto vlny nemají dost energie, aby poškodily buňky v těle. Vysílače musí dodržovat přísné limity, které kontrolují úřady. Virus se rádiovými vlnami přenášet nemůže – covid se šířil i v zemích, kde žádné 5G nebylo.
@@ -1944,7 +1944,7 @@ Co se tvrdí:
 Očkovací látky prý obsahují čipy, kterými nás sledují, nebo způsobují u dětí autismus.
 
 [dezinformace.147-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.148-p] KONSPIRACE – JAK TO JE
 Čip, který by mohl cokoli vysílat, potřebuje baterii a anténu. Takový se tenkou jehlou protlačit nedá. A sledovat nás není potřeba – většina lidí nosí v kapse mobil s GPS. Strach z autismu vznikl kvůli studii z roku 1998, která se ukázala jako zfalšovaná. Její autor přišel o lékařskou licenci a velké výzkumy na milionech dětí souvislost nenašly.
@@ -1962,7 +1962,7 @@ Co se tvrdí:
 Existuje prý levný přírodní lék na rakovinu (třeba jedlá soda nebo „zázračný“ roztok MMS), který farmaceutické firmy tají, aby nepřišly o zisk.
 
 [dezinformace.153-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.154-p] KONSPIRACE – JAK TO JE
 Kdo by objevil lék, který opravdu léčí rakovinu, stal by se nejslavnějším vědcem světa a vydělal by miliardy – nikdo by ho netajil. Jedlá soda rakovinu neléčí. Roztok MMS je ve skutečnosti oxid chloričitý, tedy bělicí prostředek, a jeho pití vážně poškozuje zdraví. Největší nebezpečí je, když člověk kvůli „zázračnému léku“ odmítne skutečnou léčbu.
@@ -1980,7 +1980,7 @@ Co se tvrdí:
 Přistání na Měsíci prý bylo natočené ve filmovém studiu a celý svět byl podveden.
 
 [dezinformace.159-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.160-p] KONSPIRACE – JAK TO JE
 V letech 1969 až 1972 přistálo na Měsíci šest výprav a chodilo po něm dvanáct astronautů. Lety bedlivě sledoval i Sovětský svaz, tehdejší soupeř USA, který by podvod rád odhalil. Astronauti přivezli přes 380 kilogramů měsíčních hornin, které zkoumali vědci z celého světa. Na Měsíci nechali zrcadla, na která vědci dodnes míří laserem. A moderní sondy místa přistání vyfotografovaly i se stopami po astronautech.
@@ -1998,7 +1998,7 @@ Co se tvrdí:
 Země prý není koule, ale placka, a všechny fotky z vesmíru jsou podvrh.
 
 [dezinformace.165-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.166-p] KONSPIRACE – JAK TO JE
 Že je Země kulatá, věděli už staří Řekové před více než 2 000 lety. Viděli to podle kulatého stínu Země na Měsíci při zatmění. Lodě mizí za obzorem odspodu, letadla pravidelně obletí svět a Zemi z vesmíru fotí tisíce družic a astronautů z mnoha zemí, i z těch znepřátelených.
@@ -2007,19 +2007,19 @@ Jak to je:
 **Proč to zní věrohodně:** krajina kolem nás vypadá rovně, protože Země je obrovská. Zakřivení na krátkou vzdálenost okem nepoznáte.
 
 [dezinformace.168-text] KONSPIRACE – NÁZEV KARTY
-Tajná vláda: „Svět ovládá malá skupina mocných“
+Nový světový řád (NWO): „Svět tajně řídí hrstka mocných“
 
 [dezinformace.169-b] KONSPIRACE – POPISEK
 Co se tvrdí:
 
 [dezinformace.170-p] KONSPIRACE – CO SE TVRDÍ
-Všechny války, krize i volby prý tajně řídí jedna skupina lidí – „ilumináti“, „globalisté“ nebo jiní „tajní vládci“.
+Takzvaný „nový světový řád“ (anglicky New World Order, zkráceně NWO) má být tajný plán malé skupiny mocných – „iluminátů“, „globalistů“ nebo jiných „tajných vládců“. Prý chtějí zrušit státy, zavést jednu světovou vládu a lidi úplně ovládat. Za tímto plánem mají stát všechny války, krize, pandemie i volby.
 
 [dezinformace.171-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.172-p] KONSPIRACE – JAK TO JE
-Bohatí a mocní lidé opravdu mají vliv. Píše se o tom ale otevřeně a dá se to kontrolovat. Aby jedna skupina tajně řídila celý svět, muselo by tisíce lidí desítky let dokonale mlčet. Tak velké tajemství se ještě nikdy udržet nepodařilo.
+Bohatí a mocní lidé opravdu mají vliv, píše se o tom ale otevřeně a dá se to kontrolovat. Spolek iluminátů skutečně existoval – v Bavorsku od roku 1776 a už za pár let byl zakázán a rozpuštěn. Slova „nový světový řád“ zase politici používali úplně veřejně, když mluvili o spolupráci států po válkách. Aby jedna skupina tajně řídila celý svět, muselo by tisíce lidí desítky let dokonale mlčet. Tak velké tajemství se ještě nikdy udržet nepodařilo.
 
 [dezinformace.173-div] KONSPIRACE – RADA
 **Na co si dát pozor:** svět je složitý a náhody nás děsí, proto zní „někdo za tím stojí“ jednodušeji. Tyto teorie ale často vedou k nenávisti k určitým skupinám lidí – v minulosti nejčastěji k Židům.
@@ -2034,7 +2034,7 @@ Co se tvrdí:
 Brusel prý tajně přimíchává hmyz do potravin a chystá zákaz masa.
 
 [dezinformace.177-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.178-p] KONSPIRACE – JAK TO JE
 EU povolila prodej několika druhů hmyzu jako potraviny, třeba mouky z cvrčků. Nikdo je ale jíst nemusí a nikdo je nepřimíchá tajně – hmyz musí být vždy uvedený ve složení na obalu, i česky. Žádný zákaz masa ani řízků EU nenavrhla.
@@ -2052,7 +2052,7 @@ Co se tvrdí:
 Stát nebo EU prý brzy zakáže hotovost a všechny platby bude sledovat.
 
 [dezinformace.183-b] KONSPIRACE – POPISEK
-Jak to je:
+Jak je to ve skutečnosti:
 
 [dezinformace.184-p] KONSPIRACE – JAK TO JE
 Hotovost v Česku nikdo nezakazuje a koruna platí dál. Existuje jen limit pro velké platby: v hotovosti smíte za den zaplatit nejvýš 270 000 korun. Limit má ztížit praní špinavých peněz. Placení kartou přibývá, protože je pro mnoho lidí pohodlné, ne kvůli tajnému plánu.
@@ -2167,7 +2167,7 @@ Uprchlíci: „Ukrajinci dostávají víc než čeští důchodci“
 Ukrajinští uprchlíci prý dostávají od státu vysoké dávky, nemusí pracovat a jezdí v drahých autech.
 
 [dezinformace.222-p] VÁLKA – JAK TO JE
-Humanitární dávka pro uprchlíky je nízká – zhruba na úrovni životního minima, tedy mnohem méně, než je běžný důchod. Po několika měsících ji dostane jen ten, kdo si nemůže sám vydělat. Většina dospělých uprchlíků v Česku pracuje a platí daně i odvody. Drahá auta na ukrajinských značkách často patří lidem, kteří jsou v Česku jen na cestě, nebo jde o auta, která si přivezli z domova.
+Humanitární dávku dostává jen menší část uprchlíků, asi čtvrtina, a z velké části jde o děti. Podle ministerstva práce dělala průměrná měsíční částka na osobu zhruba 7 300 korun i s příspěvkem na bydlení – tedy mnohem méně, než je běžný důchod. Na běžné české dávky uprchlíci nárok nemají. Ti, kteří tu pracují, platí daně a odvody. Drahá auta na ukrajinských značkách často patří lidem, kteří jsou v Česku jen na cestě, nebo si je přivezli z domova.
 
 [dezinformace.223-div] VÁLKA – RADA
 **Proč to zní věrohodně:** jeden případ, který někdo vyfotí, se sdílí jako pravidlo. Takové zprávy často vyvolávají vztek a závist – a to je pro dezinformace typické.
@@ -2202,6 +2202,18 @@ Za „Q“ se skrýval anonymní uživatel internetových diskusních fór a nik
 
 [dezinformace.234-div] KONSPIRACE – RADA
 **Jak to poznáte:** tajemný „zasvěcenec“, hádanky místo důkazů a předpovědi, které se nikdy nesplní – a když se nesplní, prý je to „součást plánu“. Konspirace, která nikdy nemůže prohrát, nikdy nic nedokazuje.
+
+[dezinformace.235-text] KONSPIRACE – NÁZEV KARTY
+Reptiliáni: „Svět ovládají převlečení ještěři“
+
+[dezinformace.236-p] KONSPIRACE – CO SE TVRDÍ
+Mezi námi prý žijí ještěří bytosti z vesmíru, které umí měnit podobu a vypadají jako lidé. Mají sedět na nejvyšších místech – mezi politiky, bankéři a královskými rodinami – a tajně vládnout světu. Na videích se jim prý občas „blýskne ještěří oko“.
+
+[dezinformace.237-p] KONSPIRACE – JAK TO JE
+Tuto teorii proslavil britský bývalý sportovní komentátor David Icke, který o ní od roku 1999 píše knihy a vydělává na nich i na přednáškách. Žádný důkaz neexistuje. „Ještěří oči“ na videích jsou jen chyby v obraze, které vznikají při zpomalení nebo zmenšení záznamu. Odborníci upozorňují, že pod „ještěry“ se v těchto příbězích často skrývají staré pomluvy o Židech.
+
+[dezinformace.238-div] KONSPIRACE – RADA
+**Proč to zmiňujeme:** zní to jako vtip, ale podle průzkumu z USA tomu věří asi 4 lidé ze sta. Ukazuje to, že i úplně nesmyslný příběh si najde posluchače, když se dobře prodává.
 
 
 ======================================================================
@@ -3210,9 +3222,6 @@ Jak jsme texty připravili
 [zdroje.034-p] TEXT
 Texty o konspiračních teoriích a historii dezinformací připravila redakce E-Bezpečí z obecně dostupných encyklopedických a odborných zdrojů. Zdroje k jednotlivým tématům průběžně doplňujeme. Fotografie a ilustrace na webu jsou vytvořené pomocí umělé inteligence a nezobrazují skutečné lidi. Hlas dědy Ládi je také vytvořený umělou inteligencí.
 
-[zdroje.035-p] TEXT
-Našli jste chybu nebo znáte lepší zdroj? Napište nám přes [napisnam.cz](https://www.napisnam.cz).
-
 [zdroje.036-h1] NADPIS
 Zdroje a použité materiály
 
@@ -3221,6 +3230,80 @@ Na tomto webu vycházíme z ověřených zdrojů. Tady najdete na jednom místě
 
 [zdroje.038-paticka] ODKAZ V PATIČCE
 Zdroje a použité materiály
+
+[zdroje.039-p] TEXT – FORMULÁŘ
+Našli jste chybu nebo znáte lepší zdroj? Napište nám. Pokud chcete odpověď, připište svůj e-mail.
+
+[zdroje.040-popis] FORMULÁŘ – POPISEK ZPRÁVY
+Vaše zpráva
+
+[zdroje.041-popis] FORMULÁŘ – POPISEK E-MAILU
+Váš e-mail (nepovinné)
+
+[zdroje.042-tlacitko] FORMULÁŘ – TLAČÍTKO
+Odeslat
+
+[zdroje.043-text] FORMULÁŘ – UPOZORNĚNÍ
+Do zprávy nepište hesla, čísla karet ani rodná čísla. Pokud vás někdo podvedl a potřebujete poradit, napište raději do online poradny [napisnam.cz](https://www.napisnam.cz).
+
+# ===================== ZDROJE KE KARTÁM KONSPIRACÍ A VÁLKY =====================
+
+[zdroje-karet.301-p] ZDROJE KE KARTĚ: Chemtrails: „Stopy za letadly jsou jed, 
+**Zdroje:** [ČT24 – Contrails mají zřejmě silný vliv na klima](https://ct24.ceskatelevize.cz/clanek/veda/contrails-maji-zrejme-silny-vliv-na-klimaticke-zmeny-360605), [Deník – Bílé čáry za letadly: contrails, nebo chemtrails?](https://www.denik.cz/veda-a-technika/bile-cary-letadla-stihacky.html), [Seznam Zprávy – Vyvolávání deště skutečně funguje](https://www.seznamzpravy.cz/clanek/313706)
+
+[zdroje-karet.302-p] ZDROJE KE KARTĚ: 5G: „Nové sítě škodí zdraví a šíří nemoc
+**Zdroje:** [Lupa.cz – Lukáš Jelínek (SZÚ): Mobilní sítě neškodí zdraví](https://www.lupa.cz/clanky/lukas-jelinek-szu-mobilni-site-neskodi-zdravi-drzime-je-na-uzde-expozicnimi-limity/), [Echo24 – Sítě 5G prý můžou za koronavirus. Je to fake news, varují ministerstva](https://www.echo24.cz/a/Sgzqe/site-5g-pry-muzou-za-koronavirus-je-to-fake-news-varuji-ceska-ministerstva)
+
+[zdroje-karet.303-p] ZDROJE KE KARTĚ: Očkování: „Ve vakcínách jsou čipy“ a „oč
+**Zdroje:** [PBS – Lancet stáhl studii o MMR a autismu, autor přišel o licenci](https://www.pbs.org/newshour/nation/jou), [The Conversation – Mýtus: očkování MMR způsobuje autismus](https://theconversation.com/mondays-medical-myth-the-mmr-vaccine-causes-autism-3739)
+
+[zdroje-karet.304-p] ZDROJE KE KARTĚ: Zázračné léky: „Lékaři tají lék na rakov
+**Zdroje:** [Ministerstvo zdravotnictví – Varování před konzumací doplňku stravy MMS](https://mzd.gov.cz/varovani-pred-konzumaci-doplnku-stravy-miracle-mineral-supplement/), [TN.cz – Experti varují: „léčba“ bazénovou chemií vás může zabít](https://tn.nova.cz/zpravodajstvi/clanek/317908-experti-varuji-lecba-bazenovou-chemii-vas-muze-zabit)
+
+[zdroje-karet.305-p] ZDROJE KE KARTĚ: Měsíc: „Američané na Měsíci nikdy nebyli
+**Zdroje:** [Novinky.cz – Konspirace kolem přistání na Měsíci bují](https://www.novinky.cz/zahranicni/clanek/konspirace-kolem-pristani-na-mesici-buji-jednu-ztrestal-astronautuv-direkt-40290521), [Royal Museums Greenwich – Moon landing conspiracy theories debunked](https://www.rmg.co.uk/stories/topics/moon-landing-conspiracy-theories-debunked)
+
+[zdroje-karet.306-p] ZDROJE KE KARTĚ: Placatá Země: „Země je placka a vlády to
+**Zdroje:** [Rozhledy matematicko-fyzikální – Věda vs. konspirace: teorie ploché Země](https://dml.cz/handle/10338.dmlcz/153140), [Astronomy.com – Why Earth is not flat](https://www.astronomy.com/astronomy-for-beginners/why-earth-is-not-flat-the-conspiracy-debunked/)
+
+[zdroje-karet.307-p] ZDROJE KE KARTĚ: Tajná vláda: „Svět ovládá malá skupina m
+**Zdroje:** [Britannica – Is the Illuminati real?](https://www.britannica.com/video/230845/did-you-know-The-Illuminati), [The Week – Who are the Illuminati and what do they control?](https://theweek.com/62399/what-is-the-illuminati-and-what-does-it-control)
+
+[zdroje-karet.308-p] ZDROJE KE KARTĚ: QAnon: „Tajný Q odhaluje spiknutí elit“
+**Zdroje:** [ČT24 – Twitter smazal přes 70 tisíc účtů šířících konspiraci QAnon](https://ct24.ceskatelevize.cz/svet/3253768-twitter-smazal-pres-70-tisic-uctu-siricich-konspirace-qanon-jeji-vyznavaci-protestovali), [Seznam Zprávy – Fámy za časů QAnon](https://www.seznamzpravy.cz/clanek/famy-za-casu-qanon-konspiracni-teorie-a-vrazedna-praxe-172677)
+
+[zdroje-karet.309-p] ZDROJE KE KARTĚ: EU a jídlo: „Nařídí nám jíst hmyz a zaká
+**Zdroje:** [Zastoupení Evropské komise – Mýtus: kvůli tajnému nařízení EU budeme jíst cvrčky](https://slovakia.representation.ec.europa.eu/news/mytus-kvoli-tajnemu-nariadeniu-eu-budeme-jest-cvrcky-v-rozkoch-2023-02-01_sk), [Echo24 – Co už vám smí v EU na talíř: hmyz musí být označen](https://www.echo24.cz/a/HYwv9/zpravy-domaci-nove-potraviny-eu-cervi-larvy-sarance-hmyz-povoleni)
+
+[zdroje-karet.310-p] ZDROJE KE KARTĚ: Hotovost: „Vezmou nám peníze v hotovosti
+**Zdroje:** [Zákon č. 254/2004 Sb., o omezení plateb v hotovosti](https://www.epravo.cz/top/zakony/sbirka-zakonu/sb/2004/254), [Finance.cz – Nový limit pro hotovostní platby od roku 2027](https://www.finance.cz/clanky/novy-limit-pro-hotovostni-platby-se-blizi-jak-vysoky-bude-v-cesku/)
+
+[zdroje-karet.311-p] ZDROJE KE KARTĚ: Buča: „Mrtví v ulicích byli herci, všech
+**Zdroje:** [Seznam Zprávy – Satelitní snímky jako důkaz, že Kreml o násilí lže](https://www.seznamzpravy.cz/clanek/zahranicni-satelitni-snimky-jako-dukaz-ze-kreml-o-nasili-lze-197174), [CNN Prima News – Satelitní snímky z Buči](https://cnn.iprima.cz/zkaza-v-ukrajinske-buci-satelitni-snimky-ukazuji-na-miste-masoveho-hrobu-dlouhy-prikop-89150)
+
+[zdroje-karet.312-p] ZDROJE KE KARTĚ: Biolaboratoře: „Na Ukrajině Američané vy
+**Zdroje:** [České noviny (ČTK) – Jednání Rady bezpečnosti OSN o ruských obviněních](https://www.ceskenoviny.cz/zpravy/2176133), [CBS News – Rada bezpečnosti OSN odmítla ruský návrh na vyšetřování](https://www.cbsnews.com/news/russia-us-ukraine-biological-weapons-lab-claims-un-security-council-vote/)
+
+[zdroje-karet.313-p] ZDROJE KE KARTĚ: Zelenskyj: „Ukrajinský prezident je naci
+**Zdroje:** [E-Bezpečí – test Pravda, nebo lež?](https://www.e-bezpeci.cz/hoaxy/)
+
+[zdroje-karet.314-p] ZDROJE KE KARTĚ: Falešné video: „Zelenskyj vyzval vojáky,
+**Zdroje:** [Novinky.cz – „Ukrajinci, vzdejte se!“ říká Zelenskyj na deepfake videu](https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ukrajinci-vzdejte-se-hackeri-siri-na-webech-deepfake-video-se-zelenskym-40390683), [NPR – Deepfake video of Zelenskyy](https://www.npr.org/2022/03/16/1087062648/deepfake-video-zelenskyy-experts-warn-tip-of-iceberg-in-info-war)
+
+[zdroje-karet.315-p] ZDROJE KE KARTĚ: Záběry z bojiště, které jsou ve skutečno
+**Zdroje:** [Echo24 – Česká vojenská simulace je zneužívána ke tvorbě fake news](https://echo24.cz/a/HR8qb), [Euronews/AFP – Trolls are using this life-like video game](https://www.euronews.com/2023/01/03/trolls-are-using-this-life-like-video-game-to-spread-misinformation-about-the-ukraine-war)
+
+[zdroje-karet.316-p] ZDROJE KE KARTĚ: Uprchlíci: „Ukrajinci dostávají víc než 
+**Zdroje:** [Novinky.cz – Uprchlíci nedostávají desetitisícové částky, reaguje ministerstvo](https://www.novinky.cz/clanek/ekonomika-uprchlici-nedostavaji-desetitisicove-castky-reaguje-ministerstvo-na-fotku-sirici-se-po-internetu-40487064), [MPSV – Na pravou míru: humanitární dávka](https://mpsv.gov.cz/web/cz/-/na-pravou-miru-humanitarni-davka-se-cerpa-na-celou-domacnost-ukrajinsti-uprchlici-prinasi-do-rozpoctu-miliardy)
+
+[zdroje-karet.317-p] ZDROJE KE KARTĚ: Falešné sbírky: „Pomozte ukrajinským dět
+**Zdroje:** [Policie ČR – Podvodné sbírky](https://policie.gov.cz/podvodne-sbirky), [České noviny (ČTK) – Falešná sbírka na pomoc Ukrajině vybrala přes milion](https://www.ceskenoviny.cz/zpravy/2571513), [Ministerstvo vnitra – Seznam veřejných sbírek](https://mv.gov.cz/seznam-verejnych-sbirek)
+
+[zdroje-karet.318-p] ZDROJE KE KARTĚ: Reptiliáni
+**Zdroje:** [Wikipedie – Reptilian conspiracy theory](https://en.wikipedia.org/wiki/Reptilian_conspiracy_theory), [IBTimes – The Crazy World of David Icke](https://www.ibtimes.co.uk/crazy-world-david-icke-shape-shifting-reptiles-256068)
+
+[zdroje-karet.319-p] ZDROJE KE KARTĚ: Hilsneriáda
+**Zdroje:** [Seznam Zprávy – Smrt Anežky Hrůzové nebyla rituální vražda](https://www.seznamzpravy.cz/clanek/309952), [ČT24 – Byl Hilsner vrahem, nebo obětí?](https://ct24.ceskatelevize.cz/clanek/kultura/byl-hilsner-vrahem-nebo-obeti-ct-vysetruje-sto-let-stary-zlocin-v-polne-121065)
 
 # ===================== HISTORIE DEZINFORMACÍ =====================
 
@@ -3324,7 +3407,7 @@ Lidé, kteří zmizeli z fotografií
 Na oficiálních fotkách sovětského vůdce Stalina chyběli lidé, kteří s ním dřív stáli.
 
 [historie.034-b] HISTORIE – POPISEK
-Jak to bylo:
+Jak to bylo ve skutečnosti:
 
 [historie.035-p] HISTORIE – JAK TO BYLO
 Když někdo upadl v nemilost, byl často popraven a jeho obraz retušéři vymazali z fotografií. Například šéf tajné policie Nikolaj Ježov zmizel ze snímku, kde se procházel se Stalinem u kanálu. Upravovat fotky tedy uměli dávno před počítači.
@@ -3466,6 +3549,21 @@ Mandelinka se do Evropy dostala už v 19. století a postupně se šířila z Fr
 
 [historie.084-div] HISTORIE – POUČENÍ
 **Poučení:** propaganda ráda najde vnějšího nepřítele, na kterého lze svést problémy. Pomůže zeptat se: dává to vysvětlení opravdu smysl, nebo jen hledá viníka?
+
+[historie.085-rok] HISTORIE – ROK
+1899
+
+[historie.086-text] HISTORIE – NÁZEV
+Hilsneriáda: pověra o „rituální vraždě“
+
+[historie.087-p] HISTORIE – CO SE TVRDILO
+U Polné na Vysočině byla v březnu 1899 zavražděna švadlena Anežka Hrůzová. Brzy se rozšířila pověra, že ji zabili Židé, protože prý potřebují křesťanskou krev do velikonočních macesů. Noviny tu fámu horlivě šířily a z vraždy obvinily mladého židovského tuláka Leopolda Hilsnera.
+
+[historie.088-p] HISTORIE – JAK TO BYLO
+Žádná „rituální vražda“ neexistuje – je to stará pověra, kterou šířili nepřátelé Židů. Vyšetřování bylo zfušované a Hilsner byl odsouzen bez skutečných důkazů. Proti pověře se veřejně postavil profesor Tomáš Garrigue Masaryk, pozdější první prezident. Lidé ho za to uráželi a demonstrovali proti němu. Hilsner strávil ve vězení 19 let, než ho císař omilostnil. Kdo dívku skutečně zabil, se nikdy nezjistilo.
+
+[historie.089-div] HISTORIE – POUČENÍ
+**Poučení:** když se fáma spojí se strachem a nenávistí k určité skupině lidí, může zničit život nevinnému člověku. Masaryk ukázal, že je potřeba se ozvat, i když většina kolem křičí opak.
 
 # ===================== KVÍZ PRAVDA, NEBO HOAX? (zprávy z testu E-Bezpečí) =====================
 
@@ -4267,3 +4365,15 @@ lidé si už web prohlédli.
 
 [skript.pocitadlo-5] TEXT V PATIČCE (za počtem návštěvníků)
 lidí si už web prohlédlo.
+
+[skript.vzkaz-ok] SKRIPT – VZKAZ ODESLÁN
+Děkujeme, zprávu jsme dostali.
+
+[skript.vzkaz-kratky] SKRIPT – VZKAZ PRÁZDNÝ
+Napište prosím aspoň pár slov.
+
+[skript.vzkaz-chyba] SKRIPT – VZKAZ CHYBA
+Zprávu se nepodařilo odeslat. Zkuste to prosím později.
+
+[skript.vzkaz-limit] SKRIPT – VZKAZ LIMIT
+Poslali jste už hodně zpráv. Zkuste to prosím za hodinu.

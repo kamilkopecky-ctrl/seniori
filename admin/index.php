@@ -50,7 +50,7 @@ h2{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:0 0 8px}.two{d
 <?php
 $db = ebs_db();
 if (!$db) { echo '<main><div class="box">Databáze není dostupná. Zkontrolujte v config.php volby db_host, db_jmeno, db_uzivatel a db_heslo.<br><small>Hláška serveru: ' . $h($GLOBALS['ebs_db_chyba'][1] ?? '') . '</small></div></main></body></html>'; exit; }
-$co = in_array($_GET['co'] ?? '', ['odber', 'chat'], true) ? $_GET['co'] : 'stat';
+$co = in_array($_GET['co'] ?? '', ['odber', 'chat', 'vzkazy'], true) ? $_GET['co'] : 'stat';
 $o = ebs_tabulka('odber');
 if ($co === 'odber' && isset($_GET['export'])) {
     while (ob_get_level()) ob_end_clean();
@@ -61,8 +61,18 @@ if ($co === 'odber' && isset($_GET['export'])) {
     exit;
 }
 if ($co === 'odber' && isset($_POST['smazat'])) { $q = $db->prepare("DELETE FROM `$o` WHERE id=?"); $q->execute([(int) $_POST['smazat']]); }
-echo '<p class="nav"><a href="./"' . ($co === 'stat' ? ' class="on"' : '') . '>Statistiky</a><a href="?co=chat"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a></p>';
+echo '<p class="nav"><a href="./"' . ($co === 'stat' ? ' class="on"' : '') . '>Statistiky</a><a href="?co=chat"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a><a href="?co=vzkazy"' . ($co === 'vzkazy' ? ' class="on"' : '') . '>Vzkazy z webu</a></p>';
 if ($co === 'stat') { require __DIR__ . '/statistiky.inc.php'; echo '</main></body></html>'; exit; }
+if ($co === 'vzkazy') {
+    $vz = ebs_tabulka('vzkazy');
+    if (isset($_POST['smazat'])) { $q = $db->prepare("DELETE FROM `$vz` WHERE id=?"); $q->execute([(int) $_POST['smazat']]); }
+    if (isset($_POST['vyrizeno'])) { $q = $db->prepare("UPDATE `$vz` SET vyrizeno = 1 - vyrizeno WHERE id=?"); $q->execute([(int) $_POST['vyrizeno']]); }
+    echo '<div class="box">Vzkazy z formuláře na stránce Zdroje. ' . ($n['vzkazy_prijemce'] !== '' ? 'Nové vzkazy chodí také e-mailem na <b>' . $h($n['vzkazy_prijemce']) . '</b>.' : 'E-mailem zatím nechodí – v config.php vyplňte <code>vzkazy_prijemce</code>.') . '</div>';
+    echo '<div class="box"><table><tr><th>Kdy</th><th>Vzkaz</th><th>E-mail</th><th></th></tr>';
+    foreach ($db->query("SELECT id, cas, zprava, email, stranka, vyrizeno FROM `$vz` ORDER BY cas DESC LIMIT 300") as $r)
+        echo '<tr' . ($r['vyrizeno'] ? ' style="opacity:.5"' : '') . '><td>' . $h($r['cas']) . '</td><td style="white-space:pre-wrap">' . $h($r['zprava']) . '</td><td>' . ($r['email'] !== '' ? '<a href="mailto:' . $h($r['email']) . '">' . $h($r['email']) . '</a>' : '–') . '</td><td><form method="post"><input type="hidden" name="vyrizeno" value="' . (int) $r['id'] . '"><button style="color:#16233a;border-color:#cfd9e8">' . ($r['vyrizeno'] ? 'Vrátit' : 'Vyřízeno') . '</button></form><form method="post" onsubmit="return confirm(\'Smazat tento vzkaz?\')"><input type="hidden" name="smazat" value="' . (int) $r['id'] . '"><button>Smazat</button></form></td></tr>';
+    echo '</table></div></main></body></html>'; exit;
+}
 if ($co === 'odber') {
     $pot = (int) $db->query("SELECT COUNT(*) FROM `$o` WHERE stav='potvrzeno'")->fetchColumn();
     $ceka = (int) $db->query("SELECT COUNT(*) FROM `$o` WHERE stav='ceka'")->fetchColumn();

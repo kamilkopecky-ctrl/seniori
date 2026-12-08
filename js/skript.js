@@ -222,6 +222,28 @@
     });
   })();
 
+  /* ---------- Vzkaz redakci (stránka Zdroje, vzkaz.php) ---------- */
+  (function () {
+    var f = document.getElementById('vzkaz'); if (!f) return;
+    var msg = f.querySelector('.odber-msg'), btn = f.querySelector('button');
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var txt = f.zprava.value.trim(), email = f.email.value.trim();
+      msg.className = 'odber-msg';
+      if (txt.length < 5) { msg.textContent = t('vzkaz-kratky'); msg.classList.add('chyba'); f.zprava.focus(); return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = t('odber-email'); msg.classList.add('chyba'); f.email.focus(); return; }
+      btn.disabled = true;
+      fetch('vzkaz.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ zprava: txt, email: email, web: f.web.value, stranka: location.hash }) })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+        .then(function (x) {
+          if (x.ok && x.d.ok) { msg.textContent = t('vzkaz-ok'); msg.classList.add('ok'); f.reset(); }
+          else { msg.textContent = t(x.d && x.d.chyba === 'limit' ? 'vzkaz-limit' : x.d && x.d.chyba === 'email' ? 'odber-email' : x.d && x.d.chyba === 'kratky' ? 'vzkaz-kratky' : 'vzkaz-chyba'); msg.classList.add('chyba'); }
+        })
+        .catch(function () { msg.textContent = t('vzkaz-chyba'); msg.classList.add('chyba'); })
+        .then(function () { btn.disabled = false; });
+    });
+  })();
+
   /* ---------- Odkazy na konkrétní ukázku (data-tab) ---------- */
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-tab]'); if (!a) return;

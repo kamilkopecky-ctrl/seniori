@@ -36,6 +36,10 @@ function ebs_nastaveni() {
         'odber_potvrzovat' => false,   // true = posílat potvrzovací e-mail (až bude nastavené odesílání pošty)
         'odber_odesilatel' => 'seniori@e-bezpeci.cz',
         'web_adresa' => 'https://www.e-bezpeci.cz/seniori/',
+        'vzkazy_zapnuto' => true,
+        'vzkazy_prijemce' => '',        // kam posílat vzkazy z formuláře (prázdné = jen uložit do administrace)
+        'smtp_host' => '', 'smtp_port' => 465, 'smtp_secure' => 'ssl', 'smtp_user' => '', 'smtp_pass' => '', 'smtp_from' => '', 'smtp_from_name' => 'E-Bezpečí pro seniory',
+        'newsletter_slozka' => '',      // prázdné = hledá se složka newsletters vedle webu E-Bezpečí
     ];
     $soubor = __DIR__ . '/config.php';
     $vlastni = is_file($soubor) ? (require $soubor) : [];
@@ -73,6 +77,16 @@ function ebs_db() {
             prihlaseno DATETIME NOT NULL,
             potvrzeno DATETIME NULL
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $vz = ebs_tabulka('vzkazy');
+        $db->exec("CREATE TABLE IF NOT EXISTS `$vz` (
+            id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+            cas DATETIME NOT NULL,
+            zprava TEXT NOT NULL,
+            email VARCHAR(190) NOT NULL DEFAULT '',
+            stranka VARCHAR(80) NOT NULL DEFAULT '',
+            vyrizeno TINYINT(1) NOT NULL DEFAULT 0,
+            INDEX (cas)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
         $st = ebs_tabulka('stat');
         $db->exec("CREATE TABLE IF NOT EXISTS `$st` (
             den DATE NOT NULL,
@@ -88,7 +102,7 @@ function ebs_db() {
     }
     return $db;
 }
-function ebs_tabulka($co = 'chat') { $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']); return $p . ($co === 'odber' ? 'odber' : ($co === 'stat' ? 'statistiky' : 'chat_zpravy')); }
+function ebs_tabulka($co = 'chat') { $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']); return $p . ($co === 'odber' ? 'odber' : ($co === 'stat' ? 'statistiky' : ($co === 'vzkazy' ? 'vzkazy' : 'chat_zpravy'))); }
 
 // Denní statistika (počítadla po dnech). Bez databáze nedělá nic.
 function ebs_stat($klic, $o = 1) {
