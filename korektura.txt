@@ -1506,6 +1506,77 @@ Sdílení nepravdy není nevinná legrace. Když přepošleme lež, šíříme s
 
 Proto platí: když si nejste jistí, raději nesdílejte. Mlčení je lepší než šíření lži.
 
+Lži a polopravdy v politice
+---------------------------
+
+Politici potřebují vaše hlasy. Proto se snaží zaujmout, vyvolat emoce a slibovat. Někteří při tom přehánějí, vytrhávají čísla z kontextu nebo vědomě lžou. Platí to napříč politickým spektrem – nejde o jednu stranu, ale o to, abyste si tvrzení ověřovali u každého.
+
+Potřebují vaše hlasy
+
+Ve volbách vyhrává ten, kdo zaujme. Jednoduchý a silný slogan se pamatuje lépe než složitá pravda.
+
+Emoce prodávají
+
+Strach, vztek a pocit křivdy přivedou lidi k volbám spíš než klidná fakta. Proto politici často straší nebo hledají viníka.
+
+Čísla bez souvislostí
+
+Číslo může být pravdivé, a přesto zavádějící – když chybí, odkud je, za jaké období nebo co do něj nebylo započítáno.
+
+Sliby nic nestojí
+
+Slíbit se dá cokoli. Ověřit, jestli to jde splnit a kdo to zaplatí, už dá práci.
+
+Příklady ze světa i od nás
+--------------------------
+
+Vybrali jsme případy, které podrobně ověřili nezávislí kontroloři faktů nebo úřady. Kliknutím na odkaz si můžete přečíst víc.
+
+> Velká Británie, 2016: autobus s 350 miliony liber
+
+> Při hlasování o odchodu z EU jezdil autobus s nápisem, že Británie posílá do EU 350 milionů liber týdně a ty peníze by mohly jít na zdravotnictví. **Britský statistický úřad to opakovaně označil za zavádějící** – šlo o hrubou částku bez slev a peněz, které se do Británie vracely. Když tvrzení později zopakoval tehdejší ministr zahraničí, šéf úřadu to nazval jasným zneužitím oficiálních statistik.
+
+> Full Fact: £350 million EU claim „a clear misuse of official statistics“
+
+> USA: prezidenti pod drobnohledem
+
+> Kontroloři faktů deníku The Washington Post zaznamenali u prezidenta Donalda Trumpa za jeho první čtyřleté období **30 573 nepravdivých nebo zavádějících tvrzení**, v průměru asi 21 denně. Kontrolovali i jeho nástupce Joea Bidena: za prvních 100 dní mu napočítali 67 nepravdivých nebo zavádějících tvrzení a několikrát mu udělili nejhorší hodnocení „čtyři Pinocchia“.
+
+> The Week: Trump made 30,573 false claims as president
+
+> Česko: Demagog.cz
+
+> Nezávislý projekt Demagog.cz dlouhodobě ověřuje výroky českých politiků ze všech stran. Podle jeho vedoucího je **asi pětina výroků, které politik v průměru řekne, nepravdivá nebo zavádějící**. Ne vždy jde o vědomou lež – někdy se politik splete nebo přehání. Na webu Demagog.cz si můžete vyhledat kteréhokoli politika a podívat se, jak si vede.
+
+> ČT24: Politici říkají nepravdu asi v pětině případů
+
+Další příklad najdete v Historii dezinformací: válka v Iráku a zbraně hromadného ničení, které se nenašly.
+
+Jak si ověřit, co politik říká
+------------------------------
+
+Podívejte se na Demagog.cz
+
+Najdete tam ověřené výroky politiků všech stran.
+
+Ptejte se: odkud je to číslo?
+
+Seriózní politik umí říct zdroj. Když ho neví, buďte opatrní.
+
+Nevěřte jen svým
+
+Ověřujte i politiky, které máte rádi. Lžou a přehánějí napříč stranami.
+
+Hlídejte emoce
+
+Když vás projev hlavně rozzlobí nebo vyděsí, je to důvod zpomalit.
+
+Lži v politice
+
+Lži a polopravdy v politice
+
+Proč politici přehánějí a lžou a jak si jejich tvrzení ověřit.
+
 8. století
 
 Konstantinova donace: listina, která „dala“ papeži vládu nad Západem
@@ -1868,7 +1939,11 @@ Ukázky podvodů
 
 Jak ověřit zprávu
 
+Hoaxy o válce
+
 Rozbory příspěvků
+
+Kvíz o hoaxech
 
 Podvody
 
@@ -2095,6 +2170,8 @@ Ve válce se lže nejvíc. Fotkám a videím věřte, až když si je ověříte
 
 Tady rozebíráme příspěvky, které kolujou po sítích. Podívejte se, jak to s nimi doopravdy je.
 
+Politik potřebuje váš hlas. Proto si jeho sliby a čísla vždycky ověřte. Ať je z jakékoli strany.
+
 Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.
 
 Tip
@@ -2258,6 +2335,8 @@ Děda Láďa radí:
 Zavřít rozhovor s AI dědou Láďou
 
 Vaše otázka
+
+Senior s tabletem čte předvolební zprávy
 
 Zapněte tmavý režim
 

@@ -1575,7 +1575,7 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
 @media (prefers-reduced-motion: reduce) { .guide-fix.nove .guide-bubble { animation: none; } }
 body:not([data-view="ukazky"]) #dedaUkazky { display: none; }
 body:not([data-view="telefon"]) #dedaTelefon { display: none; }
-body:not([data-view="dezinformace"]):not([data-view="hoaxy"]):not([data-view="konspirace"]):not([data-view="valka"]):not([data-view="ze-siti"]):not([data-view="historie"]) #dedaKrit { display: none; }
+body:not([data-view="dezinformace"]):not([data-view="hoaxy"]):not([data-view="konspirace"]):not([data-view="valka"]):not([data-view="ze-siti"]):not([data-view="historie"]):not([data-view="politici"]) #dedaKrit { display: none; }
 
 /* 1.31 – prověření e-shopu */
 .eshop-band { padding: 46px 0; background: linear-gradient(135deg, #0F2747, #1B4FA8); color: #fff; }
@@ -1837,3 +1837,7 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .lez-box ul { margin: 0; padding-left: 22px; display: grid; gap: 8px; color: var(--muted); }
 .lez-box ul b { color: var(--ink); }
 .lez-z { font-weight: 600; }
+
+.pol-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .pol-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .pol-grid { grid-template-columns: minmax(0, 1fr); } }

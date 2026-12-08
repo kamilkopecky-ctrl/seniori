@@ -186,8 +186,7 @@
   "text": "Kvíz: pravda, nebo hoax?",
   "klice": [
    "uvod.135-b",
-   "kriticke.110-text",
-   "horni-lista.045-a"
+   "kriticke.110-text"
   ]
  },
  {
@@ -2558,8 +2557,7 @@
   "druh": "text",
   "text": "Hoaxy o válce na Ukrajině",
   "klice": [
-   "kriticke.106-text",
-   "horni-lista.043-a"
+   "kriticke.106-text"
   ]
  },
  {
@@ -4952,6 +4950,244 @@
   ]
  },
  {
+  "druh": "n2",
+  "text": "Lži a polopravdy v politice",
+  "klice": [
+   "politici.001-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Politici potřebují vaše hlasy. Proto se snaží zaujmout, vyvolat emoce a slibovat. Někteří při tom přehánějí, vytrhávají čísla z kontextu nebo vědomě lžou. Platí to napříč politickým spektrem – nejde o jednu stranu, ale o to, abyste si tvrzení ověřovali u každého.",
+  "klice": [
+   "politici.002-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Potřebují vaše hlasy",
+  "klice": [
+   "politici.004-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ve volbách vyhrává ten, kdo zaujme. Jednoduchý a silný slogan se pamatuje lépe než složitá pravda.",
+  "klice": [
+   "politici.005-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Emoce prodávají",
+  "klice": [
+   "politici.006-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Strach, vztek a pocit křivdy přivedou lidi k volbám spíš než klidná fakta. Proto politici často straší nebo hledají viníka.",
+  "klice": [
+   "politici.007-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Čísla bez souvislostí",
+  "klice": [
+   "politici.008-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Číslo může být pravdivé, a přesto zavádějící – když chybí, odkud je, za jaké období nebo co do něj nebylo započítáno.",
+  "klice": [
+   "politici.009-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Sliby nic nestojí",
+  "klice": [
+   "politici.010-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Slíbit se dá cokoli. Ověřit, jestli to jde splnit a kdo to zaplatí, už dá práci.",
+  "klice": [
+   "politici.011-p"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Příklady ze světa i od nás",
+  "klice": [
+   "politici.012-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vybrali jsme případy, které podrobně ověřili nezávislí kontroloři faktů nebo úřady. Kliknutím na odkaz si můžete přečíst víc.",
+  "klice": [
+   "politici.013-p"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "Velká Británie, 2016: autobus s 350 miliony liber",
+  "klice": [
+   "politici.014-b"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "Při hlasování o odchodu z EU jezdil autobus s nápisem, že Británie posílá do EU 350 milionů liber týdně a ty peníze by mohly jít na zdravotnictví. **Britský statistický úřad to opakovaně označil za zavádějící** – šlo o hrubou částku bez slev a peněz, které se do Británie vracely. Když tvrzení později zopakoval tehdejší ministr zahraničí, šéf úřadu to nazval jasným zneužitím oficiálních statistik.",
+  "klice": [
+   "politici.015-p"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "Full Fact: £350 million EU claim „a clear misuse of official statistics“",
+  "klice": [
+   "politici.016-a"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "USA: prezidenti pod drobnohledem",
+  "klice": [
+   "politici.017-b"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "Kontroloři faktů deníku The Washington Post zaznamenali u prezidenta Donalda Trumpa za jeho první čtyřleté období **30 573 nepravdivých nebo zavádějících tvrzení**, v průměru asi 21 denně. Kontrolovali i jeho nástupce Joea Bidena: za prvních 100 dní mu napočítali 67 nepravdivých nebo zavádějících tvrzení a několikrát mu udělili nejhorší hodnocení „čtyři Pinocchia“.",
+  "klice": [
+   "politici.018-p"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "The Week: Trump made 30,573 false claims as president",
+  "klice": [
+   "politici.019-a"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "Česko: Demagog.cz",
+  "klice": [
+   "politici.020-b"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "Nezávislý projekt Demagog.cz dlouhodobě ověřuje výroky českých politiků ze všech stran. Podle jeho vedoucího je **asi pětina výroků, které politik v průměru řekne, nepravdivá nebo zavádějící**. Ne vždy jde o vědomou lež – někdy se politik splete nebo přehání. Na webu Demagog.cz si můžete vyhledat kteréhokoli politika a podívat se, jak si vede.",
+  "klice": [
+   "politici.021-p"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "ČT24: Politici říkají nepravdu asi v pětině případů",
+  "klice": [
+   "politici.022-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Další příklad najdete v Historii dezinformací: válka v Iráku a zbraně hromadného ničení, které se nenašly.",
+  "klice": [
+   "politici.023-p"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Jak si ověřit, co politik říká",
+  "klice": [
+   "politici.024-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podívejte se na Demagog.cz",
+  "klice": [
+   "politici.025-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Najdete tam ověřené výroky politiků všech stran.",
+  "klice": [
+   "politici.026-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ptejte se: odkud je to číslo?",
+  "klice": [
+   "politici.027-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seriózní politik umí říct zdroj. Když ho neví, buďte opatrní.",
+  "klice": [
+   "politici.028-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nevěřte jen svým",
+  "klice": [
+   "politici.029-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ověřujte i politiky, které máte rádi. Lžou a přehánějí napříč stranami.",
+  "klice": [
+   "politici.030-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hlídejte emoce",
+  "klice": [
+   "politici.031-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Když vás projev hlavně rozzlobí nebo vyděsí, je to důvod zpomalit.",
+  "klice": [
+   "politici.032-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lži v politice",
+  "klice": [
+   "politici.033-menu"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lži a polopravdy v politice",
+  "klice": [
+   "politici.034-roz"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Proč politici přehánějí a lžou a jak si jejich tvrzení ověřit.",
+  "klice": [
+   "politici.035-roz"
+  ]
+ },
+ {
   "druh": "text",
   "text": "8. století",
   "klice": [
@@ -6162,9 +6398,23 @@
  },
  {
   "druh": "text",
+  "text": "Hoaxy o válce",
+  "klice": [
+   "horni-lista.043-a"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Rozbory příspěvků",
   "klice": [
    "horni-lista.044-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kvíz o hoaxech",
+  "klice": [
+   "horni-lista.045-a"
   ]
  },
  {
@@ -6934,6 +7184,13 @@
  },
  {
   "druh": "text",
+  "text": "Politik potřebuje váš hlas. Proto si jeho sliby a čísla vždycky ověřte. Ať je z jakékoli strany.",
+  "klice": [
+   "skript.deda-krit-politici"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.",
   "klice": [
    "skript.deda-krit-historie"
@@ -7497,6 +7754,13 @@
   "text": "Vaše otázka",
   "klice": [
    "chat.010-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Senior s tabletem čte předvolební zprávy",
+  "klice": [
+   "politici.003-obrazek"
   ]
  },
  {

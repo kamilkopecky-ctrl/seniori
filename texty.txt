@@ -111,13 +111,13 @@ Hoaxy
 Konspirační teorie
 
 [horni-lista.043-a] ODKAZ (druhá řada)
-Hoaxy o válce na Ukrajině
+Hoaxy o válce
 
 [horni-lista.044-a] ODKAZ (druhá řada)
 Rozbory příspěvků
 
 [horni-lista.045-a] ODKAZ (druhá řada)
-Kvíz: pravda, nebo hoax?
+Kvíz o hoaxech
 
 [horni-lista.047-popis] POPIS PRVNÍ ŘADY MENU (pro nevidomé)
 Podvody
@@ -2999,6 +2999,113 @@ Sdílení nepravdy není nevinná legrace. Když přepošleme lež, šíříme s
 [proc.045-p] ZÁVĚR
 Proto platí: když si nejste jistí, raději nesdílejte. Mlčení je lepší než šíření lži.
 
+# ===================== LŽI A POLOPRAVDY V POLITICE =====================
+
+[politici.001-h1] NADPIS
+Lži a polopravdy v politice
+
+[politici.002-p] PEREX
+Politici potřebují vaše hlasy. Proto se snaží zaujmout, vyvolat emoce a slibovat. Někteří při tom přehánějí, vytrhávají čísla z kontextu nebo vědomě lžou. Platí to napříč politickým spektrem – nejde o jednu stranu, ale o to, abyste si tvrzení ověřovali u každého.
+
+[politici.003-obrazek] POPIS OBRÁZKU
+Senior s tabletem čte předvolební zprávy
+
+[politici.004-b] DŮVOD – NÁZEV
+Potřebují vaše hlasy
+
+[politici.005-p] DŮVOD – TEXT
+Ve volbách vyhrává ten, kdo zaujme. Jednoduchý a silný slogan se pamatuje lépe než složitá pravda.
+
+[politici.006-b] DŮVOD – NÁZEV
+Emoce prodávají
+
+[politici.007-p] DŮVOD – TEXT
+Strach, vztek a pocit křivdy přivedou lidi k volbám spíš než klidná fakta. Proto politici často straší nebo hledají viníka.
+
+[politici.008-b] DŮVOD – NÁZEV
+Čísla bez souvislostí
+
+[politici.009-p] DŮVOD – TEXT
+Číslo může být pravdivé, a přesto zavádějící – když chybí, odkud je, za jaké období nebo co do něj nebylo započítáno.
+
+[politici.010-b] DŮVOD – NÁZEV
+Sliby nic nestojí
+
+[politici.011-p] DŮVOD – TEXT
+Slíbit se dá cokoli. Ověřit, jestli to jde splnit a kdo to zaplatí, už dá práci.
+
+[politici.012-h2] NADPIS
+Příklady ze světa i od nás
+
+[politici.013-p] TEXT
+Vybrali jsme případy, které podrobně ověřili nezávislí kontroloři faktů nebo úřady. Kliknutím na odkaz si můžete přečíst víc.
+
+[politici.014-b] PŘÍKLAD – NÁZEV
+Velká Británie, 2016: autobus s 350 miliony liber
+
+[politici.015-p] PŘÍKLAD – TEXT
+Při hlasování o odchodu z EU jezdil autobus s nápisem, že Británie posílá do EU 350 milionů liber týdně a ty peníze by mohly jít na zdravotnictví. **Britský statistický úřad to opakovaně označil za zavádějící** – šlo o hrubou částku bez slev a peněz, které se do Británie vracely. Když tvrzení později zopakoval tehdejší ministr zahraničí, šéf úřadu to nazval jasným zneužitím oficiálních statistik.
+
+[politici.016-a] PŘÍKLAD – ODKAZ NA ZDROJ
+Full Fact: £350 million EU claim „a clear misuse of official statistics“
+
+[politici.017-b] PŘÍKLAD – NÁZEV
+USA: prezidenti pod drobnohledem
+
+[politici.018-p] PŘÍKLAD – TEXT
+Kontroloři faktů deníku The Washington Post zaznamenali u prezidenta Donalda Trumpa za jeho první čtyřleté období **30 573 nepravdivých nebo zavádějících tvrzení**, v průměru asi 21 denně. Kontrolovali i jeho nástupce Joea Bidena: za prvních 100 dní mu napočítali 67 nepravdivých nebo zavádějících tvrzení a několikrát mu udělili nejhorší hodnocení „čtyři Pinocchia“.
+
+[politici.019-a] PŘÍKLAD – ODKAZ NA ZDROJ
+The Week: Trump made 30,573 false claims as president
+
+[politici.020-b] PŘÍKLAD – NÁZEV
+Česko: Demagog.cz
+
+[politici.021-p] PŘÍKLAD – TEXT
+Nezávislý projekt Demagog.cz dlouhodobě ověřuje výroky českých politiků ze všech stran. Podle jeho vedoucího je **asi pětina výroků, které politik v průměru řekne, nepravdivá nebo zavádějící**. Ne vždy jde o vědomou lež – někdy se politik splete nebo přehání. Na webu Demagog.cz si můžete vyhledat kteréhokoli politika a podívat se, jak si vede.
+
+[politici.022-a] PŘÍKLAD – ODKAZ NA ZDROJ
+ČT24: Politici říkají nepravdu asi v pětině případů
+
+[politici.023-p] ODKAZ
+Další příklad najdete v Historii dezinformací: válka v Iráku a zbraně hromadného ničení, které se nenašly.
+
+[politici.024-h2] NADPIS
+Jak si ověřit, co politik říká
+
+[politici.025-strong] TIP – NADPIS
+Podívejte se na Demagog.cz
+
+[politici.026-span] TIP – TEXT
+Najdete tam ověřené výroky politiků všech stran.
+
+[politici.027-strong] TIP – NADPIS
+Ptejte se: odkud je to číslo?
+
+[politici.028-span] TIP – TEXT
+Seriózní politik umí říct zdroj. Když ho neví, buďte opatrní.
+
+[politici.029-strong] TIP – NADPIS
+Nevěřte jen svým
+
+[politici.030-span] TIP – TEXT
+Ověřujte i politiky, které máte rádi. Lžou a přehánějí napříč stranami.
+
+[politici.031-strong] TIP – NADPIS
+Hlídejte emoce
+
+[politici.032-span] TIP – TEXT
+Když vás projev hlavně rozzlobí nebo vyděsí, je to důvod zpomalit.
+
+[politici.033-menu] ODKAZ (druhá řada menu)
+Lži v politice
+
+[politici.034-roz] ROZCESTNÍK – NÁZEV
+Lži a polopravdy v politice
+
+[politici.035-roz] ROZCESTNÍK – POPIS
+Proč politici přehánějí a lžou a jak si jejich tvrzení ověřit.
+
 # ===================== HISTORIE DEZINFORMACÍ =====================
 
 [historie.001-rok] HISTORIE – ROK
@@ -3945,6 +4052,9 @@ Ve válce se lže nejvíc. Fotkám a videím věřte, až když si je ověříte
 
 [skript.deda-krit-ze-siti] DĚDA LÁĎA (stránka Ze sociálních sítí)
 Tady rozebíráme příspěvky, které kolujou po sítích. Podívejte se, jak to s nimi doopravdy je.
+
+[skript.deda-krit-politici] DĚDA LÁĎA (stránka Lži v politice)
+Politik potřebuje váš hlas. Proto si jeho sliby a čísla vždycky ověřte. Ať je z jakékoli strany.
 
 [skript.deda-krit-historie] DĚDA LÁĎA (stránka Historie dezinformací)
 Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.

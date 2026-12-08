@@ -922,7 +922,7 @@
   window.dedaKrit = document.getElementById('dedaKrit');
   dedaPripevni(window.dedaKrit);
   var dkPuvodni = window.dedaKrit ? window.dedaKrit.querySelector('.guide-bubble').innerHTML.replace(/<span class="sr">.*?<\/span>/, '') : '';
-  var DK = { dezinformace: [null, 'bublina-009', 'dezinformace'], hoaxy: ['krit-hoaxy', 'krit-hoaxy', 'hoaxy'], konspirace: ['krit-konspirace', 'krit-konspirace', 'nastvany-pocitac'], valka: ['krit-valka', 'krit-valka', 'rozcileny'], 'ze-siti': ['krit-ze-siti', 'krit-ze-siti', 'dezinformace'], historie: ['krit-historie', 'krit-historie', 'kniha'] };
+  var DK = { dezinformace: [null, 'bublina-009', 'dezinformace'], hoaxy: ['krit-hoaxy', 'krit-hoaxy', 'hoaxy'], konspirace: ['krit-konspirace', 'krit-konspirace', 'nastvany-pocitac'], valka: ['krit-valka', 'krit-valka', 'rozcileny'], 'ze-siti': ['krit-ze-siti', 'krit-ze-siti', 'dezinformace'], historie: ['krit-historie', 'krit-historie', 'kniha'], politici: ['krit-politici', 'krit-politici', 'dezinformace'] };
   var dkSlysel = {};
   window.dedaKritView = function (id) {
     var d = DK[id], el = window.dedaKrit;
