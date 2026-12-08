@@ -548,6 +548,30 @@
   }
   })();
 
+  /* ---------- Články z hlavního webu E-Bezpečí (veřejné API, načítá se v prohlížeči) ---------- */
+  window.ebClanky = (function () {
+    var p = null;
+    return function () {
+      if (!p) p = (window.fetch ? fetch('https://www.e-bezpeci.cz/api/clanky?druh=article,news,kitchen&jazyk=cs&limit=8', { credentials: 'omit' })
+        .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) { return (d && d.items) || []; }).catch(function () { return []; }) : Promise.resolve([]));
+      return p;
+    };
+  })();
+  (function () {
+    var ul = document.getElementById('ebNovinky');
+    if (!ul) return;
+    var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    window.ebClanky().then(function (items) {
+      items = items.filter(function (it) { return /^https:\/\/(www\.)?e-bezpeci\.cz\//.test(it.url || ''); }).slice(0, 5);
+      if (!items.length) return;
+      ul.innerHTML = items.map(function (it) {
+        var d = new Date(String(it.published_at || '').replace(' ', 'T') + 'Z');
+        return '<li><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a>' + (isNaN(d) ? '' : '<span>' + d.getDate() + '. ' + (d.getMonth() + 1) + '. ' + d.getFullYear() + '</span>') + '</li>';
+      }).join('');
+      ul.closest('.eb-novinky').hidden = false;
+    });
+  })();
+
   /* ---------- Zpravodajská lišta dole (jen na počítači) ---------- */
   (function () {
     var bar = document.getElementById('ticker'), pas = document.getElementById('tickerPas');
@@ -559,7 +583,7 @@
     var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     var datum = function (iso) { var d = new Date(iso + 'T12:00:00'); return isNaN(d) ? '' : d.getDate() + '. ' + (d.getMonth() + 1) + '.'; };
     var nacti = function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
-    Promise.all([nacti('novinky.json'), nacti('lista.json')])
+    Promise.all([nacti('novinky.json'), nacti('lista.json'), window.ebClanky ? window.ebClanky() : []])
       .then(function (res) {
         var pol = ((res[0] && res[0].polozky) || []).slice().sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); }).slice(0, 10).map(function (it) {
           return '<a class="ticker-z" href="#novinky"><span class="ticker-st st-policie">' + esc(t('lista-policie')) + '</span><span class="ticker-d">' + esc(datum(it.datum)) + (it.kraj ? ' · ' + esc(it.kraj) : '') + '</span>' + esc(it.nadpis) + '</a>';
@@ -569,8 +593,11 @@
           var href = /^#[a-z0-9-]+$/.test(it.odkaz || '') || /^https:\/\//.test(it.odkaz || '') ? it.odkaz : '#uvod';
           return '<a class="ticker-z" href="' + esc(href) + '"' + (href.charAt(0) === '#' ? '' : ' target="_blank" rel="noopener"') + '><span class="ticker-st st-' + st + '">' + esc(t('lista-' + st)) + '</span>' + esc(it.text) + '</a>';
         });
+        var eb = (res[2] || []).filter(function (it) { return /^https:\/\/(www\.)?e-bezpeci\.cz\//.test(it.url || ''); }).slice(0, 6).map(function (it) {
+          return '<a class="ticker-z" href="' + esc(it.url) + '" target="_blank" rel="noopener"><span class="ticker-st st-ebezpeci">' + esc(t('lista-ebezpeci')) + '</span>' + esc(it.title) + '</a>';
+        });
         var items = [];
-        for (var k = 0; k < Math.max(pol.length, zaj.length); k++) { if (pol[k]) items.push(pol[k]); if (zaj[k]) items.push(zaj[k]); }
+        for (var k = 0; k < Math.max(pol.length, zaj.length, eb.length); k++) { if (pol[k]) items.push(pol[k]); if (zaj[k]) items.push(zaj[k]); if (eb[k]) items.push(eb[k]); }
         if (!items.length) return;
         var html = items.join('<span class="ticker-sep" aria-hidden="true">●</span>');
         pas.innerHTML = '<div class="ticker-in">' + html + '<span class="ticker-sep" aria-hidden="true">●</span></div><div class="ticker-in" aria-hidden="true">' + html.replace(/<a /g, '<a tabindex="-1" ') + '<span class="ticker-sep">●</span></div>';

@@ -1220,6 +1220,10 @@ Pan Prokoukl je postava preventivní kampaně, která srozumitelně ukazuje, jak
 
 Otevřít web Pana Prokoukla
 
+Novinky z E-Bezpečí
+
+Všechny články na e-bezpeci.cz
+
 Co z toho plyne
 ---------------
 
@@ -2028,6 +2032,8 @@ Tip
 Víte, že…
 
 Nové
+
+E-Bezpečí
 
 Výborně, na tohle jste nenaletěli!
 

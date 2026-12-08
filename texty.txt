@@ -2466,6 +2466,12 @@ Pan Prokoukl je postava preventivní kampaně, která srozumitelně ukazuje, jak
 [novinky.012-a] ODKAZ
 Otevřít web Pana Prokoukla
 
+[novinky.030-b] NADPIS BOXU S ČLÁNKY Z E-BEZPEČÍ (načítají se samy z e-bezpeci.cz)
+Novinky z E-Bezpečí
+
+[novinky.031-a] ODKAZ
+Všechny články na e-bezpeci.cz
+
 [novinky.013-b] NADPIS KARTY
 Co z toho plyne
 
@@ -3850,6 +3856,9 @@ Víte, že…
 
 [skript.lista-nove] LIŠTA DOLE – ŠTÍTEK
 Nové
+
+[skript.lista-ebezpeci] LIŠTA DOLE – ŠTÍTEK (články z e-bezpeci.cz)
+E-Bezpečí
 
 [skript.deda-spravne-1] DĚDA LÁĎA (kvíz, správná odpověď)
 Výborně, na tohle jste nenaletěli!

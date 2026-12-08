@@ -3976,6 +3976,20 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Novinky z E-Bezpečí",
+  "klice": [
+   "novinky.030-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Všechny články na e-bezpeci.cz",
+  "klice": [
+   "novinky.031-a"
+  ]
+ },
+ {
   "druh": "n2",
   "text": "Co z toho plyne",
   "klice": [
@@ -6705,6 +6719,13 @@
   "text": "Nové",
   "klice": [
    "skript.lista-nove"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "E-Bezpečí",
+  "klice": [
+   "skript.lista-ebezpeci"
   ]
  },
  {
