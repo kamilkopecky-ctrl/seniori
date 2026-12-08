@@ -1731,3 +1731,59 @@ body.has-ticker .chat-fab, body.has-ticker .chat { bottom: 64px; }
 body.has-ticker .deda-toast { bottom: 64px; }
 body.has-ticker .guide-fix { bottom: 60px; }
 @media (prefers-reduced-motion: reduce) { .ticker-pas { animation: none; } .ticker-okno { overflow-x: auto; } .ticker-l::before { animation: none; } }
+
+/* ---------- Dvě řady menu: podvody a kritické čtení (1.35) ---------- */
+.mainnav { justify-content: flex-end; }
+.mnav-grp { display: none; }
+.topbar.compact .mnav-grp { display: block; }
+.mnav-h { margin: 6px 0 2px; font-family: var(--font-head); font-weight: 700; font-size: .9rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.topbar.compact .subnav { display: none; }
+.subnav .wrap { flex-wrap: wrap; overflow: visible; row-gap: 0; }
+.subnav-l { min-width: 13.5em; }
+.podnav { background: color-mix(in srgb, var(--b50) 75%, var(--surface)); border-top: 1px solid var(--line); }
+.podnav .subnav-l { color: var(--b600); }
+.podnav ul a::after { background: var(--b500); }
+.podnav ul a:hover { background: var(--b100); color: var(--b600); }
+.podnav ul a[aria-current="page"] { color: var(--b600); }
+.subnav + .subnav { border-top: 1px solid var(--line); }
+:root[data-theme="dark"] .podnav { background: #142A47; }
+:root[data-theme="dark"] .podnav .subnav-l, :root[data-theme="dark"] .podnav ul a[aria-current="page"] { color: var(--b400); }
+.subnav ul { flex-wrap: wrap; }
+.subnav ul a { font-size: 1.04rem; padding: 8px 12px; }
+.subnav .wrap { flex-wrap: nowrap; align-items: center; }
+.subnav ul { flex: 1; min-width: 0; }
+.subnav-l { min-width: 0; width: 12.5em; flex: none; }
+.podnav .subnav-l { width: 12.5em; }
+body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display: none !important; }
+.subnav-l { width: 8.6em; white-space: normal; line-height: 1.2; font-size: .9rem; }
+.subnav ul a { padding: 8px 11px; }
+#dedaKrit .guide-img { width: auto; height: 150px; }
+@media (max-width: 900px) { #dedaKrit .guide-img { height: 108px; } }
+
+/* Historie jako časová osa */
+.hist-list { gap: 22px; padding-left: 150px; }
+.hist-list::before { content: ""; position: absolute; left: 118px; top: 10px; bottom: 10px; width: 4px; border-radius: 4px; background: linear-gradient(180deg, #0E9DB0, var(--b500)); opacity: .55; }
+.hist { position: relative; overflow: visible; }
+.hist summary { grid-template-columns: minmax(0, 1fr) 28px; }
+.hist-rok { position: absolute; right: calc(100% + 46px); top: 16px; width: 112px; padding: 8px 6px; font-size: .98rem; background: var(--surface); border: 2px solid #0E9DB0; box-shadow: var(--shadow-sm, 0 4px 10px rgba(13,43,82,.12)); }
+.hist::before { content: ""; position: absolute; left: -40px; top: 24px; width: 18px; height: 18px; border-radius: 50%; background: #0E9DB0; border: 4px solid var(--bg); box-shadow: 0 0 0 2px #0E9DB0; }
+.hist[open]::before { background: var(--orange, #F08A24); box-shadow: 0 0 0 2px var(--orange, #F08A24); }
+.hist::after { content: ""; position: absolute; left: -22px; top: 32px; width: 22px; height: 2px; background: #0E9DB0; opacity: .6; }
+@media (max-width: 700px) {
+  .hist-list { padding-left: 34px; }
+  .hist-list::before { left: 12px; }
+  .hist::before { left: -31px; }
+  .hist::after { left: -14px; width: 14px; }
+  .hist-rok { position: static; width: auto; grid-column: 1 / -1; justify-self: start; border-width: 1.5px; box-shadow: none; }
+  .hist summary { grid-template-columns: minmax(0, 1fr) 28px; }
+}
+.podnav .subnav-l, .subnav-l { width: 7.4em; }
+.hist summary { text-align: left; justify-items: start; }
+@media (max-width: 1420px) { .subnav ul a { font-size: .98rem; padding: 8px 9px; } .subnav ul a::after { left: 9px; right: 9px; } }
+.topbar > .wrap { padding-block: 8px; }
+.subnav .wrap { padding-block: 2px !important; }
+.subnav ul a { padding: 7px 9px; font-size: 1rem; }
+.subnav ul a::after { left: 9px; right: 9px; bottom: 3px; }
+.podnav .subnav-l, .subnav-l { width: 6.6em; font-size: .85rem; }
+@media (max-width: 1360px) { .subnav ul a { font-size: .95rem; padding: 7px 7px; } .subnav ul a::after { left: 7px; right: 7px; } }
+.subnav ul a { font-size: .95rem; padding: 7px 7px; } .subnav ul a::after { left: 7px; right: 7px; }

@@ -288,17 +288,17 @@
     menuBtn.setAttribute('aria-expanded', 'false');
     menuLabel.textContent = t('menu-otevrit');
   }
+  // v mobilním menu zobrazíme obě řady (podvody a kritické čtení) pod sebou
+  if (nav) nav.querySelectorAll('.mnav-grp').forEach(function (g) {
+    var src = document.getElementById(g.getAttribute('data-z'));
+    if (!src) return;
+    var l = src.querySelector('.subnav-l'), u = src.querySelector('ul');
+    g.innerHTML = '<p class="mnav-h">' + (l ? l.textContent.replace(/:\s*$/, '') : '') + '</p>';
+    g.appendChild(u.cloneNode(true));
+  });
   function fitMenu() {
     if (!topbar) return;
-    topbar.classList.remove('compact');
-    var wrap = topbar.querySelector('.wrap');
-    var cs = getComputedStyle(wrap);
-    var available = wrap.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    var brand = topbar.querySelector('.brand'), ul = nav.querySelector('ul'), help = nav.querySelector('.help-btn');
-    // potřebná šířka: logo + položky menu + tlačítko pomoci + mezery
-    var sb = document.getElementById('searchBtn');
-    var need = brand.getBoundingClientRect().width + ul.scrollWidth + 12 + help.getBoundingClientRect().width + 16 + (sb ? sb.offsetWidth + 16 : 0) + 4;
-    var tooWide = need > available || window.innerWidth < 760;
+    var tooWide = window.innerWidth < 1260;
     topbar.classList.toggle('compact', tooWide);
     if (!tooWide) closeMenu();
   }
@@ -888,7 +888,7 @@
   window.dedaKrit = document.getElementById('dedaKrit');
   dedaPripevni(window.dedaKrit);
   var dkPuvodni = window.dedaKrit ? window.dedaKrit.querySelector('.guide-bubble').innerHTML.replace(/<span class="sr">.*?<\/span>/, '') : '';
-  var DK = { dezinformace: [null, 'bublina-009'], hoaxy: ['krit-hoaxy', 'krit-hoaxy'], konspirace: ['krit-konspirace', 'krit-konspirace'], valka: ['krit-valka', 'krit-valka'], 'ze-siti': ['krit-ze-siti', 'krit-ze-siti'], historie: ['krit-historie', 'krit-historie'] };
+  var DK = { dezinformace: [null, 'bublina-009', 'dezinformace'], hoaxy: ['krit-hoaxy', 'krit-hoaxy', 'hoaxy'], konspirace: ['krit-konspirace', 'krit-konspirace', 'nastvany-pocitac'], valka: ['krit-valka', 'krit-valka', 'rozcileny'], 'ze-siti': ['krit-ze-siti', 'krit-ze-siti', 'dezinformace'], historie: ['krit-historie', 'krit-historie', 'kniha'] };
   var dkSlysel = {};
   window.dedaKritView = function (id) {
     var d = DK[id], el = window.dedaKrit;
@@ -896,6 +896,7 @@
     var mluv = interakce && !dkSlysel[id];
     dkSlysel[id] = true;
     dedaNastav(el, d[0] ? t('deda-' + d[0]) : dkPuvodni, d[1], false);
+    var im = el.querySelector('.guide-img'); if (im && d[2]) { im.src = 'obrazky/dedecek/' + d[2] + '.png'; im.removeAttribute('width'); im.removeAttribute('height'); }
     if (mluv && window.dedaHlasJednou) setTimeout(function () { window.dedaHlasJednou(d[1], el.querySelector('.ava-wrap') || el, 'krit-' + id); }, 900);
     return true;
   };

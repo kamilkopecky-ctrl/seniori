@@ -135,7 +135,7 @@
  },
  {
   "druh": "text",
-  "text": "Vyberte si téma",
+  "text": "Podvody: vyberte si téma",
   "klice": [
    "uvod.117-text"
   ]
@@ -170,7 +170,8 @@
   "text": "Konspirační teorie",
   "klice": [
    "uvod.133-b",
-   "kriticke.104-text"
+   "kriticke.104-text",
+   "horni-lista.042-a"
   ]
  },
  {
@@ -182,10 +183,10 @@
  },
  {
   "druh": "text",
-  "text": "Pravda, nebo hoax?",
+  "text": "Kvíz: pravda, nebo hoax?",
   "klice": [
    "uvod.135-b",
-   "kriticke.060-h1",
+   "kriticke.110-text",
    "horni-lista.045-a"
   ]
  },
@@ -289,7 +290,7 @@
  },
  {
   "druh": "n2",
-  "text": "Ukázky zpráv",
+  "text": "Ukázky podvodných zpráv",
   "klice": [
    "uvod.021-b"
   ]
@@ -347,7 +348,8 @@
   "druh": "text",
   "text": "Falešná videa a hlasy",
   "klice": [
-   "uvod.028-text"
+   "uvod.028-text",
+   "horni-lista.017-a"
   ]
  },
  {
@@ -373,7 +375,7 @@
  },
  {
   "druh": "n2",
-  "text": "Dezinformace",
+  "text": "Jak ověřit zprávu",
   "klice": [
    "uvod.033-b"
   ]
@@ -394,7 +396,7 @@
  },
  {
   "druh": "n2",
-  "text": "Kvíz",
+  "text": "Kvíz o podvodech",
   "klice": [
    "uvod.036-b"
   ]
@@ -1160,11 +1162,9 @@
  },
  {
   "druh": "text",
-  "text": "Ukázky",
+  "text": "Ukázky podvodných zpráv",
   "klice": [
-   "ukazky.002-span",
-   "horni-lista.015-a",
-   "paticka.009-a"
+   "ukazky.002-span"
   ]
  },
  {
@@ -1729,11 +1729,10 @@
  },
  {
   "druh": "text",
-  "text": "Telefonát",
+  "text": "Podvodný telefonát",
   "klice": [
    "telefon.002-span",
-   "horni-lista.016-a",
-   "paticka.010-a"
+   "horni-lista.016-a"
   ]
  },
  {
@@ -1960,11 +1959,9 @@
  },
  {
   "druh": "text",
-  "text": "Umělá inteligence",
+  "text": "Falešná videa a hlasy (umělá inteligence)",
   "klice": [
-   "ai.002-span",
-   "horni-lista.017-a",
-   "paticka.011-a"
+   "ai.002-span"
   ]
  },
  {
@@ -2294,7 +2291,8 @@
   "druh": "text",
   "text": "Skutečné případy",
   "klice": [
-   "pripady.002-span"
+   "pripady.002-span",
+   "horni-lista.018-a"
   ]
  },
  {
@@ -2537,7 +2535,7 @@
  },
  {
   "druh": "text",
-  "text": "Pokračujte dál",
+  "text": "Další témata kritického čtení",
   "klice": [
    "kriticke.101-text"
   ]
@@ -2558,7 +2556,7 @@
  },
  {
   "druh": "text",
-  "text": "Válka na Ukrajině",
+  "text": "Hoaxy o válce na Ukrajině",
   "klice": [
    "kriticke.106-text",
    "horni-lista.043-a"
@@ -2573,10 +2571,9 @@
  },
  {
   "druh": "text",
-  "text": "Ze sociálních sítí",
+  "text": "Rozbory příspěvků ze sociálních sítí",
   "klice": [
-   "kriticke.108-text",
-   "horni-lista.044-a"
+   "kriticke.108-text"
   ]
  },
  {
@@ -2584,13 +2581,6 @@
   "text": "Rozbory konkrétních příspěvků, které kolují po internetu.",
   "klice": [
    "kriticke.109-text"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Kvíz: Pravda, nebo hoax?",
-  "klice": [
-   "kriticke.110-text"
   ]
  },
  {
@@ -2687,6 +2677,13 @@
  },
  {
   "druh": "text",
+  "text": "Pravda, nebo hoax?",
+  "klice": [
+   "kriticke.060-h1"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "U každé zprávy rozhodněte, jestli je pravdivá, nebo jde o hoax. Některé neuvěřitelné příběhy se opravdu staly – a některé docela obyčejně znějící zprávy jsou smyšlené.",
   "klice": [
    "kriticke.061-p"
@@ -2717,7 +2714,9 @@
   "druh": "text",
   "text": "Kvíz o podvodech",
   "klice": [
-   "kriticke.067-a"
+   "kriticke.067-a",
+   "kviz.002-span",
+   "horni-lista.020-a"
   ]
  },
  {
@@ -2750,7 +2749,7 @@
  },
  {
   "druh": "n2",
-  "text": "Položte si těchto pět otázek",
+  "text": "Než zprávě uvěříte, položte si těchto pět otázek",
   "klice": [
    "dezinformace.009-h2"
   ]
@@ -3591,11 +3590,30 @@
  },
  {
   "druh": "text",
-  "text": "Kvíz",
+  "text": "QAnon: „Tajný Q odhaluje spiknutí elit“",
   "klice": [
-   "kviz.002-span",
-   "horni-lista.020-a",
-   "paticka.014-a"
+   "dezinformace.231-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Anonymní „Q“, který prý pracuje vysoko ve vládě USA, od roku 2017 posílá na internetu tajné zprávy. Podle nich svět ovládá skupina zkažených elit, které unášejí děti, a brzy přijde velký den zúčtování.",
+  "klice": [
+   "dezinformace.232-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Za „Q“ se skrýval anonymní uživatel internetových diskusních fór a nikdy nedoložil nic z toho, co tvrdil. Jeho předpovědi se opakovaně nesplnily – ohlášené zatýkání ani „den zúčtování“ nepřišly. Hnutí přesto rostlo, za pandemie se rozšířilo i do Evropy včetně Česka a část jeho stoupenců se zapojila do násilí. Americká FBI ho v roce 2019 označila za možnou hrozbu domácího terorismu.",
+  "klice": [
+   "dezinformace.233-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Jak to poznáte:** tajemný „zasvěcenec“, hádanky místo důkazů a předpovědi, které se nikdy nesplní – a když se nesplní, prý je to „součást plánu“. Konspirace, která nikdy nemůže prohrát, nikdy nic nedokazuje.",
+  "klice": [
+   "dezinformace.234-div"
   ]
  },
  {
@@ -3890,6 +3908,7 @@
   "text": "Novinky od policie",
   "klice": [
    "novinky.002-span",
+   "horni-lista.024-a",
    "paticka.020-a"
   ]
  },
@@ -4220,7 +4239,6 @@
   "text": "Dezinformace",
   "klice": [
    "slovnicek.024-dt",
-   "horni-lista.019-a",
    "paticka.013-a"
   ]
  },
@@ -5069,23 +5087,122 @@
  },
  {
   "druh": "text",
-  "text": "Historie",
-  "klice": [
-   "historie.064-menu"
-  ]
- },
- {
-  "druh": "text",
   "text": "Historie dezinformací",
   "klice": [
+   "historie.064-menu",
    "historie.065-roz"
   ]
  },
  {
   "druh": "text",
-  "text": "Napoleon, padělané rukopisy, upravené fotky a další příklady z minulosti.",
+  "text": "Napoleon, americký brouk, Černobyl, válka v Iráku a další příklady z minulosti.",
   "klice": [
    "historie.066-roz"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1986",
+  "klice": [
+   "historie.070-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Černobyl: „Situace je pod kontrolou“",
+  "klice": [
+   "historie.071-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Po výbuchu jaderné elektrárny v Černobylu tvrdily sovětské úřady, že jde o menší nehodu, situace je pod kontrolou a lidem nic nehrozí.",
+  "klice": [
+   "historie.072-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Elektrárna vybuchla 26. dubna 1986. Sovětská média o tom poprvé krátce informovala až po dvou dnech, když zvýšenou radiaci naměřili ve Švédsku. V Kyjevě se 1. máje konal prvomájový průvod, jako by se nic nestalo. Také československá média riziko zlehčovala a lidé se nedozvěděli, jak se chránit.",
+  "klice": [
+   "historie.073-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** mlčení a zlehčování je také dezinformace. Když úřady zatajují nepříjemné zprávy, lidé nemohou dělat rozumná rozhodnutí.",
+  "klice": [
+   "historie.074-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "2003",
+  "klice": [
+   "historie.075-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Irák: zbraně hromadného ničení, které se nenašly",
+  "klice": [
+   "historie.076-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vlády USA a Velké Británie tvrdily, že irácký diktátor Saddám Husajn má zbraně hromadného ničení (chemické a biologické) a že představuje bezprostřední hrozbu. Bylo to jedno z hlavních zdůvodnění války.",
+  "klice": [
+   "historie.077-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Po invazi žádné takové zbraně nalezeny nebyly. Důležitý informátor s krycím jménem „Curveball“ později přiznal, že si informace vymyslel. Americký ministr zahraničí Colin Powell, který důkazy předložil v OSN, svůj projev později označil za skvrnu ve své kariéře. Vyšetřování v USA i Británii ukázalo, že zpravodajské informace byly nespolehlivé a vlády je podaly jako jistější, než byly.",
+  "klice": [
+   "historie.078-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** i vážné instituce se mohou mýlit nebo přehánět. Proto je dobré chtít důkazy – a vědět, odkud pocházejí.",
+  "klice": [
+   "historie.079-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1950",
+  "klice": [
+   "historie.080-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Americký brouk: mandelinky shozené z letadel",
+  "klice": [
+   "historie.081-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Komunistická propaganda tvrdila, že mandelinku bramborovou – „amerického brouka“ – shazují nad Československem americká letadla, aby zničila úrodu brambor a poškodila socialismus.",
+  "klice": [
+   "historie.082-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Mandelinka se do Evropy dostala už v 19. století a postupně se šířila z Francie a Německa na východ. Do Československa přirozeně dolétla a rozšířila se po polích. Režim z ní přesto udělal symbol nepřítele: vznikaly plakáty, básničky i povinné brigády, při kterých děti brouky sbíraly.",
+  "klice": [
+   "historie.083-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** propaganda ráda najde vnějšího nepřítele, na kterého lze svést problémy. Pomůže zeptat se: dává to vysvětlení opravdu smysl, nebo jen hledá viníka?",
+  "klice": [
+   "historie.084-div"
   ]
  },
  {
@@ -5778,17 +5895,37 @@
  },
  {
   "druh": "text",
-  "text": "Případy",
+  "text": "Ukázky podvodů",
   "klice": [
-   "horni-lista.018-a",
-   "paticka.012-a"
+   "horni-lista.015-a"
   ]
  },
  {
   "druh": "text",
-  "text": "Konspirace",
+  "text": "Jak ověřit zprávu",
   "klice": [
-   "horni-lista.042-a"
+   "horni-lista.019-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Rozbory příspěvků",
+  "klice": [
+   "horni-lista.044-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvody",
+  "klice": [
+   "horni-lista.047-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvody:",
+  "klice": [
+   "horni-lista.048-span"
   ]
  },
  {
@@ -5796,13 +5933,6 @@
   "text": "Kritické čtení informací:",
   "klice": [
    "horni-lista.046-span"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Novinky",
-  "klice": [
-   "horni-lista.024-a"
   ]
  },
  {
@@ -5894,6 +6024,41 @@
   "text": "Kapitoly",
   "klice": [
    "paticka.007-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ukázky",
+  "klice": [
+   "paticka.009-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Telefonát",
+  "klice": [
+   "paticka.010-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Umělá inteligence",
+  "klice": [
+   "paticka.011-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Případy",
+  "klice": [
+   "paticka.012-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kvíz",
+  "klice": [
+   "paticka.014-a"
   ]
  },
  {

@@ -90,34 +90,40 @@ Hlavní menu
 Druhy podvodů
 
 [horni-lista.015-a] ODKAZ
-Ukázky
+Ukázky podvodů
 
 [horni-lista.016-a] ODKAZ
-Telefonát
+Podvodný telefonát
 
 [horni-lista.017-a] ODKAZ
-Umělá inteligence
+Falešná videa a hlasy
 
 [horni-lista.018-a] ODKAZ
-Případy
+Skutečné případy
 
 [horni-lista.019-a] ODKAZ
-Dezinformace
+Jak ověřit zprávu
 
 [horni-lista.041-a] ODKAZ (druhá řada)
 Hoaxy
 
 [horni-lista.042-a] ODKAZ (druhá řada)
-Konspirace
+Konspirační teorie
 
 [horni-lista.043-a] ODKAZ (druhá řada)
-Válka na Ukrajině
+Hoaxy o válce na Ukrajině
 
 [horni-lista.044-a] ODKAZ (druhá řada)
-Ze sociálních sítí
+Rozbory příspěvků
 
 [horni-lista.045-a] ODKAZ (druhá řada)
-Pravda, nebo hoax?
+Kvíz: pravda, nebo hoax?
+
+[horni-lista.047-popis] POPIS PRVNÍ ŘADY MENU (pro nevidomé)
+Podvody
+
+[horni-lista.048-span] NÁZEV PRVNÍ ŘADY MENU
+Podvody:
 
 [horni-lista.040-popis] POPIS DRUHÉ ŘADY MENU (pro nevidomé)
 Kritické čtení informací
@@ -126,10 +132,10 @@ Kritické čtení informací
 Kritické čtení informací:
 
 [horni-lista.020-a] ODKAZ
-Kvíz
+Kvíz o podvodech
 
 [horni-lista.024-a] ODKAZ
-Novinky
+Novinky od policie
 
 [horni-lista.025-a] ODKAZ
 Online poradna napisnam.cz
@@ -229,7 +235,7 @@ falešné video
 podvodný e-shop
 
 [uvod.117-text] TEXT
-Vyberte si téma
+Podvody: vyberte si téma
 
 [uvod.130-text] ÚVOD – NADPIS DRUHÉ SKUPINY TÉMAT
 Kritické čtení informací
@@ -247,7 +253,7 @@ Konspirační teorie
 Chemtrails, 5G a další – jak to je doopravdy
 
 [uvod.135-b] ÚVOD – KARTA
-Pravda, nebo hoax?
+Kvíz: pravda, nebo hoax?
 
 [uvod.136-text] ÚVOD – KARTA POPIS
 Kvíz: poznáte smyšlenou zprávu?
@@ -309,7 +315,7 @@ Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.
 --- Dlaždice 2 ---
 
 [uvod.021-b] NÁZEV DLAŽDICE
-Ukázky zpráv
+Ukázky podvodných zpráv
 
 [uvod.091-text] TEXT
 Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.
@@ -353,7 +359,7 @@ Přečtěte si příběhy lidí, kteří se s podvodem setkali.
 --- Dlaždice 6 ---
 
 [uvod.033-b] NÁZEV DLAŽDICE
-Dezinformace
+Jak ověřit zprávu
 
 [uvod.095-text] TEXT
 Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.
@@ -364,7 +370,7 @@ Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.
 --- Dlaždice 7 ---
 
 [uvod.036-b] NÁZEV DLAŽDICE
-Kvíz
+Kvíz o podvodech
 
 [uvod.096-text] TEXT
 Vyzkoušejte si, jak byste reagovali v různých situacích.
@@ -831,7 +837,7 @@ KAPITOLA 2: UKÁZKY
 Zpět na úvod
 
 [ukazky.002-span] ŠTÍTEK
-Ukázky
+Ukázky podvodných zpráv
 
 [ukazky.003-h1] NADPIS KAPITOLY
 Podvodná zpráva se často snaží vyvolat strach nebo spěch
@@ -1145,7 +1151,7 @@ KAPITOLA 3: TELEFONÁT
 Zpět na úvod
 
 [telefon.002-span] ŠTÍTEK
-Telefonát
+Podvodný telefonát
 
 [telefon.003-h1] NADPIS KAPITOLY
 Jak může znít podvodný telefonát od „vnuka“
@@ -1281,7 +1287,7 @@ KAPITOLA 4: UMĚLÁ INTELIGENCE
 Zpět na úvod
 
 [ai.002-span] ŠTÍTEK
-Umělá inteligence
+Falešná videa a hlasy (umělá inteligence)
 
 [ai.003-h1] NADPIS KAPITOLY
 Umělá inteligence může napodobit tvář i hlas
@@ -1631,7 +1637,7 @@ Kritické čtení informací
 Zpět na rozcestník
 
 [kriticke.101-text] ROZCESTNÍK – NADPIS
-Pokračujte dál
+Další témata kritického čtení
 
 [kriticke.102-text] ROZCESTNÍK – NÁZEV
 Hoaxy
@@ -1646,19 +1652,19 @@ Konspirační teorie
 Chemtrails, 5G, plochá Země a další. Srozumitelně, jak to je doopravdy.
 
 [kriticke.106-text] ROZCESTNÍK – NÁZEV
-Válka na Ukrajině
+Hoaxy o válce na Ukrajině
 
 [kriticke.107-text] ROZCESTNÍK – POPIS
 Podvržené fotky, videa a smyšlené příběhy kolem války.
 
 [kriticke.108-text] ROZCESTNÍK – NÁZEV
-Ze sociálních sítí
+Rozbory příspěvků ze sociálních sítí
 
 [kriticke.109-text] ROZCESTNÍK – POPIS
 Rozbory konkrétních příspěvků, které kolují po internetu.
 
 [kriticke.110-text] ROZCESTNÍK – NÁZEV
-Kvíz: Pravda, nebo hoax?
+Kvíz: pravda, nebo hoax?
 
 [kriticke.111-text] ROZCESTNÍK – POPIS
 Vyzkoušejte si, jestli poznáte smyšlenou zprávu.
@@ -1744,7 +1750,7 @@ Fotografie bouře může být stará a graf může vynechávat důležité souvi
 ---
 
 [dezinformace.009-h2] NADPIS
-Položte si těchto pět otázek
+Než zprávě uvěříte, položte si těchto pět otázek
 
 --- Otázka k ověření zprávy 1 ---
 
@@ -2179,6 +2185,18 @@ Vybíráme příspěvky, které se v Česku šíří po Facebooku, WhatsAppu a d
 [dezinformace.230-p] TEXT, KDYŽ JEŠTĚ NENÍ ŽÁDNÝ ROZBOR
 První rozbory tu brzy přibudou.
 
+[dezinformace.231-text] KONSPIRACE – NÁZEV KARTY
+QAnon: „Tajný Q odhaluje spiknutí elit“
+
+[dezinformace.232-p] KONSPIRACE – CO SE TVRDÍ
+Anonymní „Q“, který prý pracuje vysoko ve vládě USA, od roku 2017 posílá na internetu tajné zprávy. Podle nich svět ovládá skupina zkažených elit, které unášejí děti, a brzy přijde velký den zúčtování.
+
+[dezinformace.233-p] KONSPIRACE – JAK TO JE
+Za „Q“ se skrýval anonymní uživatel internetových diskusních fór a nikdy nedoložil nic z toho, co tvrdil. Jeho předpovědi se opakovaně nesplnily – ohlášené zatýkání ani „den zúčtování“ nepřišly. Hnutí přesto rostlo, za pandemie se rozšířilo i do Evropy včetně Česka a část jeho stoupenců se zapojila do násilí. Americká FBI ho v roce 2019 označila za možnou hrozbu domácího terorismu.
+
+[dezinformace.234-div] KONSPIRACE – RADA
+**Jak to poznáte:** tajemný „zasvěcenec“, hádanky místo důkazů a předpovědi, které se nikdy nesplní – a když se nesplní, prý je to „součást plánu“. Konspirace, která nikdy nemůže prohrát, nikdy nic nedokazuje.
+
 
 ======================================================================
 KAPITOLA 7: KVÍZ
@@ -2190,7 +2208,7 @@ KAPITOLA 7: KVÍZ
 Zpět na úvod
 
 [kviz.002-span] ŠTÍTEK
-Kvíz
+Kvíz o podvodech
 
 [kviz.003-h1] NADPIS KAPITOLY
 Co byste v těchto situacích udělali vy?
@@ -3063,13 +3081,58 @@ Padělané listiny, vymyšlené senzace, upravené fotky i lži šířené tajn�
 Starší člověk čte noviny
 
 [historie.064-menu] ODKAZ (druhá řada menu)
-Historie
+Historie dezinformací
 
 [historie.065-roz] ROZCESTNÍK – NÁZEV
 Historie dezinformací
 
 [historie.066-roz] ROZCESTNÍK – POPIS
-Napoleon, padělané rukopisy, upravené fotky a další příklady z minulosti.
+Napoleon, americký brouk, Černobyl, válka v Iráku a další příklady z minulosti.
+
+[historie.070-rok] HISTORIE – ROK
+1986
+
+[historie.071-text] HISTORIE – NÁZEV
+Černobyl: „Situace je pod kontrolou“
+
+[historie.072-p] HISTORIE – CO SE TVRDILO
+Po výbuchu jaderné elektrárny v Černobylu tvrdily sovětské úřady, že jde o menší nehodu, situace je pod kontrolou a lidem nic nehrozí.
+
+[historie.073-p] HISTORIE – JAK TO BYLO
+Elektrárna vybuchla 26. dubna 1986. Sovětská média o tom poprvé krátce informovala až po dvou dnech, když zvýšenou radiaci naměřili ve Švédsku. V Kyjevě se 1. máje konal prvomájový průvod, jako by se nic nestalo. Také československá média riziko zlehčovala a lidé se nedozvěděli, jak se chránit.
+
+[historie.074-div] HISTORIE – POUČENÍ
+**Poučení:** mlčení a zlehčování je také dezinformace. Když úřady zatajují nepříjemné zprávy, lidé nemohou dělat rozumná rozhodnutí.
+
+[historie.075-rok] HISTORIE – ROK
+2003
+
+[historie.076-text] HISTORIE – NÁZEV
+Irák: zbraně hromadného ničení, které se nenašly
+
+[historie.077-p] HISTORIE – CO SE TVRDILO
+Vlády USA a Velké Británie tvrdily, že irácký diktátor Saddám Husajn má zbraně hromadného ničení (chemické a biologické) a že představuje bezprostřední hrozbu. Bylo to jedno z hlavních zdůvodnění války.
+
+[historie.078-p] HISTORIE – JAK TO BYLO
+Po invazi žádné takové zbraně nalezeny nebyly. Důležitý informátor s krycím jménem „Curveball“ později přiznal, že si informace vymyslel. Americký ministr zahraničí Colin Powell, který důkazy předložil v OSN, svůj projev později označil za skvrnu ve své kariéře. Vyšetřování v USA i Británii ukázalo, že zpravodajské informace byly nespolehlivé a vlády je podaly jako jistější, než byly.
+
+[historie.079-div] HISTORIE – POUČENÍ
+**Poučení:** i vážné instituce se mohou mýlit nebo přehánět. Proto je dobré chtít důkazy – a vědět, odkud pocházejí.
+
+[historie.080-rok] HISTORIE – ROK
+1950
+
+[historie.081-text] HISTORIE – NÁZEV
+Americký brouk: mandelinky shozené z letadel
+
+[historie.082-p] HISTORIE – CO SE TVRDILO
+Komunistická propaganda tvrdila, že mandelinku bramborovou – „amerického brouka“ – shazují nad Československem americká letadla, aby zničila úrodu brambor a poškodila socialismus.
+
+[historie.083-p] HISTORIE – JAK TO BYLO
+Mandelinka se do Evropy dostala už v 19. století a postupně se šířila z Francie a Německa na východ. Do Československa přirozeně dolétla a rozšířila se po polích. Režim z ní přesto udělal symbol nepřítele: vznikaly plakáty, básničky i povinné brigády, při kterých děti brouky sbíraly.
+
+[historie.084-div] HISTORIE – POUČENÍ
+**Poučení:** propaganda ráda najde vnějšího nepřítele, na kterého lze svést problémy. Pomůže zeptat se: dává to vysvětlení opravdu smysl, nebo jen hledá viníka?
 
 # ===================== KVÍZ PRAVDA, NEBO HOAX? (zprávy z testu E-Bezpečí) =====================
 

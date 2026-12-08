@@ -42,7 +42,7 @@ falešné video
 
 podvodný e-shop
 
-Vyberte si téma
+Podvody: vyberte si téma
 
 Kritické čtení informací
 
@@ -54,7 +54,7 @@ Konspirační teorie
 
 Chemtrails, 5G a další – jak to je doopravdy
 
-Pravda, nebo hoax?
+Kvíz: pravda, nebo hoax?
 
 Kvíz: poznáte smyšlenou zprávu?
 
@@ -90,8 +90,8 @@ Podívejte se, jaké triky podvodníci používají a co by vás mělo zarazit.
 
 15 příkladů
 
-Ukázky zpráv
-------------
+Ukázky podvodných zpráv
+-----------------------
 
 Prohlédněte si podezřelé SMS, e-maily a další zprávy a zkuste odhalit varovné znaky.
 
@@ -118,15 +118,15 @@ Přečtěte si příběhy lidí, kteří se s podvodem setkali.
 
 6 případů
 
-Dezinformace
-------------
+Jak ověřit zprávu
+-----------------
 
 Než zprávu pošlete dál, zkuste si ověřit, odkud pochází.
 
 5 otázek
 
-Kvíz
-----
+Kvíz o podvodech
+----------------
 
 Vyzkoušejte si, jak byste reagovali v různých situacích.
 
@@ -368,7 +368,7 @@ Chcete si prohlédnout, jak mohou podvodné zprávy vypadat? Podívejte se na ko
 
 Prohlédnout si ukázky
 
-Ukázky
+Ukázky podvodných zpráv
 
 
 Podvodná zpráva se často snaží vyvolat strach nebo spěch
@@ -538,7 +538,7 @@ Najdete šest míst, která by vás měla zarazit?
 
 **Co můžete udělat:** Na reklamu neklikejte a nikam nezadávejte své údaje. O investicích se raďte jen se svou bankou nebo poradcem, kterého znáte osobně. Reklamu můžete sociální síti nahlásit.
 
-Telefonát
+Podvodný telefonát
 
 
 Jak může znít podvodný telefonát od „vnuka“
@@ -606,7 +606,7 @@ Víte, že umělá inteligence umí napodobit i obraz?
 
 Pokračujte umělou inteligencí
 
-Umělá inteligence
+Falešná videa a hlasy (umělá inteligence)
 
 
 Umělá inteligence může napodobit tvář i hlas
@@ -783,21 +783,19 @@ Skrýt lištu se zprávami
 
 Zpět na rozcestník
 
-Pokračujte dál
+Další témata kritického čtení
 
 Poplašné zprávy, které se šíří samy. Jak je poznat a co s nimi.
 
 Chemtrails, 5G, plochá Země a další. Srozumitelně, jak to je doopravdy.
 
-Válka na Ukrajině
+Hoaxy o válce na Ukrajině
 
 Podvržené fotky, videa a smyšlené příběhy kolem války.
 
-Ze sociálních sítí
+Rozbory příspěvků ze sociálních sítí
 
 Rozbory konkrétních příspěvků, které kolují po internetu.
-
-Kvíz: Pravda, nebo hoax?
 
 Vyzkoušejte si, jestli poznáte smyšlenou zprávu.
 
@@ -825,6 +823,8 @@ Kvíz se načítá…
 
 Zprávy pocházejí z testu **Pravda, nebo lež?** na webu E-Bezpečí.
 
+Pravda, nebo hoax?
+
 U každé zprávy rozhodněte, jestli je pravdivá, nebo jde o hoax. Některé neuvěřitelné příběhy se opravdu staly – a některé docela obyčejně znějící zprávy jsou smyšlené.
 
 Senioři na kurzu bezpečnosti na internetu
@@ -846,8 +846,8 @@ Strašidelná zpráva ještě nemusí být pravdivá
 
 Fotografie bouře může být stará a graf může vynechávat důležité souvislosti. Pokud ve vás zpráva vyvolá silné emoce, dopřejte si chvíli a ověřte si její původ.
 
-Položte si těchto pět otázek
-----------------------------
+Než zprávě uvěříte, položte si těchto pět otázek
+------------------------------------------------
 
 Kdo zprávu napsal?
 ------------------
@@ -1087,7 +1087,13 @@ Vybíráme příspěvky, které se v Česku šíří po Facebooku, WhatsAppu a d
 
 První rozbory tu brzy přibudou.
 
-Kvíz
+QAnon: „Tajný Q odhaluje spiknutí elit“
+
+Anonymní „Q“, který prý pracuje vysoko ve vládě USA, od roku 2017 posílá na internetu tajné zprávy. Podle nich svět ovládá skupina zkažených elit, které unášejí děti, a brzy přijde velký den zúčtování.
+
+Za „Q“ se skrýval anonymní uživatel internetových diskusních fór a nikdy nedoložil nic z toho, co tvrdil. Jeho předpovědi se opakovaně nesplnily – ohlášené zatýkání ani „den zúčtování“ nepřišly. Hnutí přesto rostlo, za pandemie se rozšířilo i do Evropy včetně Česka a část jeho stoupenců se zapojila do násilí. Americká FBI ho v roce 2019 označila za možnou hrozbu domácího terorismu.
+
+**Jak to poznáte:** tajemný „zasvěcenec“, hádanky místo důkazů a předpovědi, které se nikdy nesplní – a když se nesplní, prý je to „součást plánu“. Konspirace, která nikdy nemůže prohrát, nikdy nic nedokazuje.
 
 
 Co byste v těchto situacích udělali vy?
@@ -1534,11 +1540,39 @@ Padělané listiny, vymyšlené senzace, upravené fotky i lži šířené tajn�
 
 Starší člověk čte noviny
 
-Historie
-
 Historie dezinformací
 
-Napoleon, padělané rukopisy, upravené fotky a další příklady z minulosti.
+Napoleon, americký brouk, Černobyl, válka v Iráku a další příklady z minulosti.
+
+1986
+
+Černobyl: „Situace je pod kontrolou“
+
+Po výbuchu jaderné elektrárny v Černobylu tvrdily sovětské úřady, že jde o menší nehodu, situace je pod kontrolou a lidem nic nehrozí.
+
+Elektrárna vybuchla 26. dubna 1986. Sovětská média o tom poprvé krátce informovala až po dvou dnech, když zvýšenou radiaci naměřili ve Švédsku. V Kyjevě se 1. máje konal prvomájový průvod, jako by se nic nestalo. Také československá média riziko zlehčovala a lidé se nedozvěděli, jak se chránit.
+
+**Poučení:** mlčení a zlehčování je také dezinformace. Když úřady zatajují nepříjemné zprávy, lidé nemohou dělat rozumná rozhodnutí.
+
+2003
+
+Irák: zbraně hromadného ničení, které se nenašly
+
+Vlády USA a Velké Británie tvrdily, že irácký diktátor Saddám Husajn má zbraně hromadného ničení (chemické a biologické) a že představuje bezprostřední hrozbu. Bylo to jedno z hlavních zdůvodnění války.
+
+Po invazi žádné takové zbraně nalezeny nebyly. Důležitý informátor s krycím jménem „Curveball“ později přiznal, že si informace vymyslel. Americký ministr zahraničí Colin Powell, který důkazy předložil v OSN, svůj projev později označil za skvrnu ve své kariéře. Vyšetřování v USA i Británii ukázalo, že zpravodajské informace byly nespolehlivé a vlády je podaly jako jistější, než byly.
+
+**Poučení:** i vážné instituce se mohou mýlit nebo přehánět. Proto je dobré chtít důkazy – a vědět, odkud pocházejí.
+
+1950
+
+Americký brouk: mandelinky shozené z letadel
+
+Komunistická propaganda tvrdila, že mandelinku bramborovou – „amerického brouka“ – shazují nad Československem americká letadla, aby zničila úrodu brambor a poškodila socialismus.
+
+Mandelinka se do Evropy dostala už v 19. století a postupně se šířila z Francie a Německa na východ. Do Československa přirozeně dolétla a rozšířila se po polích. Režim z ní přesto udělal symbol nepřítele: vznikaly plakáty, básničky i povinné brigády, při kterých děti brouky sbíraly.
+
+**Poučení:** propaganda ráda najde vnějšího nepřítele, na kterého lze svést problémy. Pomůže zeptat se: dává to vysvětlení opravdu smysl, nebo jen hledá viníka?
 
 Řetězový e-mail
 ---------------
@@ -1756,13 +1790,17 @@ Projekt E-Bezpečí
 
 Pomáháme lidem s problémy na internetu
 
-Případy
+Ukázky podvodů
 
-Konspirace
+Jak ověřit zprávu
+
+Rozbory příspěvků
+
+Podvody
+
+Podvody:
 
 Kritické čtení informací:
-
-Novinky
 
 Online poradna napisnam.cz
 
@@ -1793,6 +1831,16 @@ O projektu
 
 Kapitoly
 --------
+
+Ukázky
+
+Telefonát
+
+Umělá inteligence
+
+Případy
+
+Kvíz
 
 Rychlá pomoc
 ------------
