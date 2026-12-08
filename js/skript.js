@@ -337,8 +337,10 @@
     });
     closeMenu();
     // při prvním vstupu do kapitoly děda přečte text své bubliny (stejný zvuk jako reproduktor)
+    var kritDeda = window.dedaKritView && window.dedaKritView(id);
     var gUvod = document.querySelector('#' + id + ' .guide[data-hlas]');
-    if (id !== 'uvod' && gUvod && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou(gUvod.getAttribute('data-hlas'), gUvod, 'kapitola-' + id); }, 900);
+    if (kritDeda) {}
+    else if (id !== 'uvod' && gUvod && window.dedaHlasJednou && interakce) setTimeout(function () { window.dedaHlasJednou(gUvod.getAttribute('data-hlas'), gUvod, 'kapitola-' + id); }, 900);
     else if (id !== 'uvod' && id !== 'kviz' && window.dedaHlaska) setTimeout(function () { window.dedaHlaska(); }, 2500);
     if (target) {
       setTimeout(function () { target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 30);
@@ -360,6 +362,8 @@
   });
   window.addEventListener('hashchange', function () { show(location.hash, true); });
   show(location.hash, false);
+  // prohlížeč při načtení s #kotvou skočí na začátek kapitoly pod lištu – vrátíme stránku nahoru
+  window.addEventListener('load', function () { var h = (location.hash || '').slice(1); if (ids.indexOf(h) !== -1) setTimeout(function () { window.scrollTo(0, 0); }, 0); });
 
   /* ---------- Střídání fotek v pozadí úvodu ---------- */
   (function () {
@@ -542,6 +546,47 @@
       setTimeout(function () { q.focus({ preventScroll: true }); form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); }, 60);
     });
   }
+  })();
+
+  /* ---------- Zpravodajská lišta dole (jen na počítači) ---------- */
+  (function () {
+    var bar = document.getElementById('ticker'), pas = document.getElementById('tickerPas');
+    if (!bar || !pas || !window.fetch || !window.matchMedia) return;
+    var mq = window.matchMedia('(min-width: 900px) and (pointer: fine)');
+    var zavreno = false;
+    try { zavreno = sessionStorage.getItem('ebs-ticker') === 'skryto'; } catch (e) {}
+    if (zavreno) return;
+    var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var datum = function (iso) { var d = new Date(iso + 'T12:00:00'); return isNaN(d) ? '' : d.getDate() + '. ' + (d.getMonth() + 1) + '.'; };
+    fetch('novinky.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (data) {
+        var items = ((data && data.polozky) || []).slice().sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); }).slice(0, 12);
+        if (!items.length) return;
+        var html = items.map(function (it) {
+          return '<a class="ticker-z" href="#novinky"><span class="ticker-d">' + esc(datum(it.datum)) + (it.kraj ? ' · ' + esc(it.kraj) : '') + '</span>' + esc(it.nadpis) + '</a>';
+        }).join('<span class="ticker-sep" aria-hidden="true">●</span>');
+        pas.innerHTML = '<div class="ticker-in">' + html + '<span class="ticker-sep" aria-hidden="true">●</span></div><div class="ticker-in" aria-hidden="true">' + html.replace(/<a /g, '<a tabindex="-1" ') + '<span class="ticker-sep">●</span></div>';
+        var nastav = function () {
+          var on = mq.matches;
+          bar.hidden = !on;
+          document.body.classList.toggle('has-ticker', on);
+          if (on) { var w = pas.firstChild.offsetWidth; pas.style.setProperty('--ticker-dur', Math.max(40, Math.round(w / 45)) + 's'); }
+        };
+        nastav();
+        if (mq.addEventListener) mq.addEventListener('change', nastav);
+        var pauza = document.getElementById('tickerPauza');
+        pauza.addEventListener('click', function () {
+          var p = bar.classList.toggle('stop');
+          pauza.setAttribute('aria-pressed', p ? 'true' : 'false');
+        });
+        document.getElementById('tickerZavri').addEventListener('click', function () {
+          bar.hidden = true; document.body.classList.remove('has-ticker');
+          try { sessionStorage.setItem('ebs-ticker', 'skryto'); } catch (e) {}
+          if (mq.removeEventListener) mq.removeEventListener('change', nastav);
+        });
+      })
+      .catch(function () {});
   })();
 
   /* ---------- Ze sociálních sítí: rozbory příspěvků (soubor rozbory.json) ---------- */
@@ -839,6 +884,22 @@
   window.dedaTelefon = document.getElementById('dedaTelefon');
   dedaPripevni(window.dedaTelefon);
   window.dedaNastav = dedaNastav;
+  // Děda v kritickém čtení: při přechodu na jinou stránku změní bublinu a řekne ji
+  window.dedaKrit = document.getElementById('dedaKrit');
+  dedaPripevni(window.dedaKrit);
+  var dkPuvodni = window.dedaKrit ? window.dedaKrit.querySelector('.guide-bubble').innerHTML.replace(/<span class="sr">.*?<\/span>/, '') : '';
+  var DK = { dezinformace: [null, 'bublina-009'], hoaxy: ['krit-hoaxy', 'krit-hoaxy'], konspirace: ['krit-konspirace', 'krit-konspirace'], valka: ['krit-valka', 'krit-valka'], 'ze-siti': ['krit-ze-siti', 'krit-ze-siti'], historie: ['krit-historie', 'krit-historie'] };
+  var dkSlysel = {};
+  window.dedaKritView = function (id) {
+    var d = DK[id], el = window.dedaKrit;
+    if (!d || !el) return false;
+    var mluv = interakce && !dkSlysel[id];
+    dkSlysel[id] = true;
+    dedaNastav(el, d[0] ? t('deda-' + d[0]) : dkPuvodni, d[1], false);
+    if (mluv && window.dedaHlasJednou) setTimeout(function () { window.dedaHlasJednou(d[1], el.querySelector('.ava-wrap') || el, 'krit-' + id); }, 900);
+    return true;
+  };
+  if (window.dedaKritView) window.dedaKritView(document.body.getAttribute('data-view') || '');
   var tabs = document.querySelectorAll('.tab');
   tabs.forEach(function (tb) {
     tb.addEventListener('click', function () {
@@ -925,60 +986,66 @@
   };
   var nahodne = function (k, n) { return t(k + '-' + (1 + Math.floor(Math.random() * n))); };
 
-  /* ---------- Kvíz ---------- */
-  var Q = ((window.TEXTY && window.TEXTY.kviz) || []).map(function (q) {
-    return { src: q.situace, msg: q.zprava, bad: !!q['je-podvod'], why: q.vysvetleni };
-  });
-  var box = document.getElementById('quiz');
-  var i = 0, results = [];
-  function dots() {
-    return '<div class="qdots" aria-hidden="true">' + Q.map(function (_, k) {
-      var c = results[k] === true ? 'right' : results[k] === false ? 'wrong' : '';
-      if (k === i && results[k] === undefined) c += ' now';
-      return '<i class="' + c + '"></i>';
-    }).join('') + '</div>';
-  }
-  function render() {
-    if (i >= Q.length) {
-      var ok = results.filter(Boolean).length;
-      var msg = ok === Q.length ? t('kviz-vysledek-vse')
-        : ok >= Q.length - 2 ? t('kviz-vysledek-dobre')
-        : t('kviz-vysledek-slabsi');
-      box.innerHTML = '<div class="qprog"><span>' + t('kviz-hotovo') + '</span>' + dots() + '</div>' +
-        deda(ok === Q.length ? 'mava' : ok >= Q.length - 2 ? 'pratelsky' : 'kniha', t(ok === Q.length ? 'deda-konec-vse' : ok >= Q.length - 2 ? 'deda-konec-dobre' : 'deda-konec-slabsi'), 'big', ok === Q.length ? 'kviz-konec-vse' : ok >= Q.length - 2 ? 'kviz-konec-dobre' : 'kviz-konec-slabsi') +
-        '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + msg + '</p>' +
-        '<button class="btn primary" type="button" id="qagain">' + t('kviz-znovu') + '</button></div>';
-      if (ok >= Q.length - 2 && window.dedaHlas) window.dedaHlas('nas-nenachytate', box.querySelector('.deda-say'));
-      ping('kviz-hotovo');
-      document.getElementById('qagain').onclick = function () { i = 0; results = []; render(); };
-      return;
+  /* ---------- Kvízy (o podvodech a „Pravda, nebo hoax?“) ---------- */
+  function spustKviz(box, Q, c) {
+    if (!box || !Q.length) return;
+    var i = 0, results = [];
+    var pick = function (arr) { return arr[Math.floor(Math.random() * arr.length)]; };
+    function dots() {
+      return '<div class="qdots" aria-hidden="true">' + Q.map(function (_, k) {
+        var cl = results[k] === true ? 'right' : results[k] === false ? 'wrong' : '';
+        if (k === i && results[k] === undefined) cl += ' now';
+        return '<i class="' + cl + '"></i>';
+      }).join('') + '</div>';
     }
-    var q = Q[i];
-    box.innerHTML = '<div class="qprog"><span>' + t('kviz-otazka', { cislo: i + 1, celkem: Q.length }) + '</span>' + dots() + '</div>' +
-      '<div class="qcard"><span class="src">' + q.src + '</span><p class="msg">' + q.msg + '</p></div>' +
-      '<div class="qbtns"><button type="button" class="bad" id="qbad">' + t('kviz-podezrele') + '</button><button type="button" class="good" id="qgood">' + t('kviz-v-poradku') + '</button></div>' +
-      '<div id="qout">' + (i === 0 ? deda('pocitac2', t('deda-start'), '', 'kviz-start') : '') + '</div>';
-    document.getElementById('qbad').onclick = function () { answer(true, this); };
-    document.getElementById('qgood').onclick = function () { answer(false, this); };
+    function render() {
+      if (i >= Q.length) {
+        var ok = results.filter(Boolean).length;
+        var u = ok === Q.length ? 'vse' : ok >= Q.length - 2 ? 'dobre' : 'slabsi';
+        box.innerHTML = '<div class="qprog"><span>' + t('kviz-hotovo') + '</span>' + dots() + '</div>' +
+          deda(u === 'vse' ? 'mava' : u === 'dobre' ? 'pratelsky' : 'kniha', t(c.p + 'deda-konec-' + u), 'big', c.hp + 'konec-' + u) +
+          '<div class="qdone"><span class="score">' + t('kviz-skore', { spravne: ok, celkem: Q.length }) + '</span><p>' + t(c.p + 'kviz-vysledek-' + u) + '</p>' +
+          '<button class="btn primary" type="button">' + t('kviz-znovu') + '</button></div>';
+        if (c.hlasDobre && ok >= Q.length - 2 && window.dedaHlas) window.dedaHlas(c.hlasDobre, box.querySelector('.deda-say'));
+        ping(c.ping + '-hotovo');
+        box.querySelector('.qdone button').onclick = function () { i = 0; results = []; render(); };
+        return;
+      }
+      var q = Q[i];
+      box.innerHTML = '<div class="qprog"><span>' + t('kviz-otazka', { cislo: i + 1, celkem: Q.length }) + '</span>' + dots() + '</div>' +
+        '<div class="qcard"><span class="src">' + q.src + '</span>' + (q.img ? '<img class="qimg" src="' + q.img + '" alt="" loading="lazy">' : '') + '<p class="msg">' + q.msg + '</p></div>' +
+        '<div class="qbtns"><button type="button" class="bad">' + t(c.p + 'kviz-podezrele') + '</button><button type="button" class="good">' + t(c.p + 'kviz-v-poradku') + '</button></div>' +
+        '<div class="qout">' + (i === 0 ? deda('pocitac2', t(c.p + 'deda-start'), '', c.hp + 'start') : '') + '</div>';
+      box.querySelector('.qbtns .bad').onclick = function () { answer(true, this); };
+      box.querySelector('.qbtns .good').onclick = function () { answer(false, this); };
+    }
+    function answer(saidBad, el) {
+      var q = Q[i], right = saidBad === q.bad;
+      results[i] = right;
+      box.querySelectorAll('.qbtns button').forEach(function (b) { b.disabled = true; });
+      el.classList.add('picked');
+      box.querySelector('.qdots').outerHTML = dots();
+      var k = right ? pick(c.spravne) : pick(c.spatne);
+      box.querySelector('.qout').innerHTML =
+        deda(right ? 'mava' : 'vydeseny', t('deda-' + k), right ? 'ok' : 'oops', 'kviz-' + k) +
+        '<div class="qfeed ' + (right ? 'right' : 'wrong') + '"><b>' +
+        (right ? t('kviz-spravne') : t('kviz-spatne')) + ' ' + (q.bad ? t(c.p + 'kviz-situace-podezrela') : t(c.p + 'kviz-situace-v-poradku')) +
+        '</b><span>' + q.why + '</span></div>' +
+        '<div class="qnav"><button class="btn primary" type="button">' +
+        (i === Q.length - 1 ? t('kviz-zobrazit-vysledek') : t('kviz-dalsi')) + '</button></div>';
+      var nx = box.querySelector('.qnav button');
+      nx.onclick = function () { i++; render(); box.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); };
+      nx.focus({ preventScroll: true });
+    }
+    render();
   }
-  function answer(saidBad, el) {
-    var q = Q[i], right = saidBad === q.bad;
-    results[i] = right;
-    box.querySelectorAll('.qbtns button').forEach(function (b) { b.disabled = true; });
-    el.classList.add('picked');
-    box.querySelector('.qdots').outerHTML = dots();
-    document.getElementById('qout').innerHTML =
-      (function () { var k = right ? 'spravne-' + (1 + Math.floor(Math.random() * 3)) : 'spatne-' + (1 + Math.floor(Math.random() * 3)); return deda(right ? 'mava' : 'vydeseny', t('deda-' + k), right ? 'ok' : 'oops', 'kviz-' + k); })() +
-      '<div class="qfeed ' + (right ? 'right' : 'wrong') + '"><b>' +
-      (right ? t('kviz-spravne') : t('kviz-spatne')) + ' ' + (q.bad ? t('kviz-situace-podezrela') : t('kviz-situace-v-poradku')) +
-      '</b><span>' + q.why + '</span></div>' +
-      '<div class="qnav"><button class="btn primary" type="button" id="qnext">' +
-      (i === Q.length - 1 ? t('kviz-zobrazit-vysledek') : t('kviz-dalsi')) + '</button></div>';
-    var nx = document.getElementById('qnext');
-    nx.onclick = function () { i++; render(); box.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); };
-    nx.focus({ preventScroll: true });
-  }
-  if (box && Q.length) render();
+  var T = window.TEXTY || {};
+  spustKviz(document.getElementById('quiz'), (T.kviz || []).map(function (q) {
+    return { src: q.situace, msg: q.zprava, bad: !!q['je-podvod'], why: q.vysvetleni };
+  }), { p: '', hp: 'kviz-', ping: 'kviz', hlasDobre: 'nas-nenachytate', spravne: ['spravne-1', 'spravne-2', 'spravne-3'], spatne: ['spatne-1', 'spatne-2', 'spatne-3'] });
+  spustKviz(document.getElementById('quizHoax'), (T.kvizHoaxy || []).map(function (q) {
+    return { src: q.situace, msg: q.zprava, img: q.obrazek ? 'obrazky/kviz-hoaxy/' + q.obrazek : '', bad: !!q['je-podvod'], why: q.vysvetleni };
+  }), { p: 'hoax-', hp: 'kviz-hoax-', ping: 'kviz-hoaxy', hlasDobre: '', spravne: ['spravne-1', 'spravne-3'], spatne: ['spatne-1', 'spatne-2'] });
 
   /* ---------- Počítadlo návštěv (funguje na serveru s PHP) ---------- */
   (function () {

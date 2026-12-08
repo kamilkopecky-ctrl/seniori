@@ -76,6 +76,19 @@ def main():
         for c in ('situace', 'zprava', 'odpoved', 'vysvetleni'):
             pouzite.add(f'kviz-otazky.{i}-{c}')
         i += 1
+    kviz_hoaxy = []
+    i = 1
+    while f'kviz-hoaxy.{i}-situace' in texty:
+        odpoved = texty.get(f'kviz-hoaxy.{i}-odpoved', '').strip().lower()
+        if odpoved not in ('hoax', 'pravda'):
+            sys.exit(f'U otázky kvízu hoaxů {i} musí být SPRÁVNÁ ODPOVĚĎ „hoax“, nebo „pravda“ '
+                     f'(řádek {cisla_radku.get(f"kviz-hoaxy.{i}-odpoved", "?")}).')
+        kviz_hoaxy.append({'situace': texty[f'kviz-hoaxy.{i}-situace'], 'zprava': texty[f'kviz-hoaxy.{i}-zprava'],
+                           'obrazek': texty.get(f'kviz-hoaxy.{i}-obrazek', '').strip(),
+                           'je-podvod': odpoved == 'hoax', 'vysvetleni': texty[f'kviz-hoaxy.{i}-vysvetleni']})
+        for c in ('situace', 'zprava', 'obrazek', 'odpoved', 'vysvetleni'):
+            pouzite.add(f'kviz-hoaxy.{i}-{c}')
+        i += 1
     skript = {k.split('.', 1)[1]: v for k, v in texty.items() if k.startswith('skript.')}
     pouzite.update(f'skript.{k}' for k in skript)
 
@@ -86,7 +99,7 @@ def main():
     def nahrad(m):
         klic = m.group(1)
         if klic == '@texty-skriptu':
-            js = json.dumps({'skript': skript, 'kviz': kviz}, ensure_ascii=False).replace('</', '<\\/')
+            js = json.dumps({'skript': skript, 'kviz': kviz, 'kvizHoaxy': kviz_hoaxy}, ensure_ascii=False).replace('</', '<\\/')
             return f'<script>window.TEXTY = {js};</script>'
         if klic not in texty:
             chybejici.append(klic)

@@ -1575,6 +1575,7 @@ img.mluvi { animation: dedaMluvi .35s ease-in-out infinite alternate; transform-
 @media (prefers-reduced-motion: reduce) { .guide-fix.nove .guide-bubble { animation: none; } }
 body:not([data-view="ukazky"]) #dedaUkazky { display: none; }
 body:not([data-view="telefon"]) #dedaTelefon { display: none; }
+body:not([data-view="dezinformace"]):not([data-view="hoaxy"]):not([data-view="konspirace"]):not([data-view="valka"]):not([data-view="ze-siti"]):not([data-view="historie"]) #dedaKrit { display: none; }
 
 /* 1.31 – prověření e-shopu */
 .eshop-band { padding: 46px 0; background: linear-gradient(135deg, #0F2747, #1B4FA8); color: #fff; }
@@ -1667,3 +1668,66 @@ body:not([data-view="telefon"]) #dedaTelefon { display: none; }
 .rozbor-zdroje { font-size: .92rem; }
 .rozbor-zdroje ul { margin: 6px 0 0; padding-left: 20px; }
 @media (max-width: 600px) { .rozbor summary { grid-template-columns: 84px minmax(0, 1fr) 28px; gap: 12px; } .rozbor-tvrzeni { font-size: 1rem; } }
+
+/* ---------- Druhá řada menu: kritické čtení informací ---------- */
+.mainnav ul a { font-size: 1.04rem; padding: 10px 12px; }
+.subnav { border-top: 1px solid var(--line); background: color-mix(in srgb, var(--teal-soft, #DDF2F1) 70%, var(--surface)); }
+.subnav .wrap { display: flex; align-items: center; gap: 6px 14px; padding-block: 4px !important; max-width: 1240px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; justify-content: flex-start; }
+.subnav-l { flex: none; font-family: var(--font-head); font-weight: 700; font-size: .95rem; color: #0E6F7A; white-space: nowrap; }
+.subnav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; }
+.subnav ul a { position: relative; display: block; padding: 9px 12px; border-radius: 10px; white-space: nowrap; text-decoration: none; color: var(--ink); font-family: var(--font-head); font-weight: 500; font-size: 1.02rem; transition: background .2s ease, color .2s ease; }
+.subnav ul a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 4px; height: 2px; border-radius: 2px; background: #0E9DB0; transform: scaleX(0); transition: transform .25s ease; }
+.subnav ul a:hover { background: rgba(14,157,176,.12); color: #0E6F7A; }
+.subnav ul a:hover::after, .subnav ul a[aria-current="page"]::after { transform: scaleX(1); }
+.subnav ul a[aria-current="page"] { color: #0E6F7A; font-weight: 600; }
+:root[data-theme="dark"] .subnav { background: #10313A; }
+:root[data-theme="dark"] .subnav-l, :root[data-theme="dark"] .subnav ul a[aria-current="page"] { color: #6FD3DF; }
+@media (max-width: 760px) { .subnav-l { display: none; } .subnav ul a { font-size: .98rem; padding: 9px 10px; } }
+
+/* Rozcestník kritického čtení */
+.krit-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.krit-card { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; padding: 20px 22px; text-decoration: none; color: var(--ink); border-left: 5px solid #0E9DB0; }
+.krit-card b { font-family: var(--font-head); font-size: 1.15rem; }
+.krit-card span:not(.arr) { grid-column: 1; color: var(--muted); font-size: .96rem; }
+.krit-card .arr { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 1.5rem; color: #0E9DB0; transition: transform .2s ease; }
+.krit-card:hover .arr { transform: translateX(4px); }
+.view.krit .eyebrow, #dezinformace .eyebrow { background: rgba(111,211,223,.22); color: #BFF3F8; border-color: rgba(111,211,223,.4); }
+.kviz-zdroj { text-align: center; color: var(--muted); font-size: .92rem; }
+.qcard .qimg { display: block; width: 100%; max-height: 340px; object-fit: contain; border-radius: 12px; margin: 4px 0 10px; background: #fff; }
+html { scroll-padding-top: 150px; }
+.ht-krit { margin-top: 26px; } .hcards-krit .hcard { border-top: 4px solid #0E9DB0; }
+
+/* Historie dezinformací */
+.hist-list { display: grid; gap: 14px; max-width: 920px; margin: 0 auto; width: 100%; position: relative; }
+.hist summary { grid-template-columns: 130px minmax(0, 1fr) 28px; padding: 16px 20px; }
+.hist-rok { font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; color: #0E6F7A; background: rgba(14,157,176,.12); border-radius: 12px; padding: 10px 8px; text-align: center; line-height: 1.2; }
+.hist-t { font-size: 1.12rem; }
+:root[data-theme="dark"] .hist-rok { color: #6FD3DF; }
+@media (max-width: 600px) { .hist summary { grid-template-columns: 1fr 28px; } .hist-rok { grid-column: 1 / -1; justify-self: start; padding: 6px 12px; } }
+.hist .more { text-align: left; }
+
+/* ---------- Zpravodajská lišta dole (jen na počítači) ---------- */
+.ticker { position: fixed; left: 0; right: 0; bottom: 0; z-index: 54; height: 46px; display: flex; align-items: stretch; background: #0D2B52; color: #FFFFFF; box-shadow: 0 -6px 20px -10px rgba(0,0,0,.5); font-size: 1rem; }
+.ticker[hidden] { display: none; }
+.ticker-l { flex: none; display: flex; align-items: center; gap: 8px; padding: 0 18px; background: #C62F3B; color: #fff; font-family: var(--font-head); font-weight: 700; text-decoration: none; white-space: nowrap; letter-spacing: .02em; }
+.ticker-l::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #fff; animation: tickerBlik 1.6s ease-in-out infinite; }
+@keyframes tickerBlik { 50% { opacity: .25; } }
+.ticker-okno { flex: 1; overflow: hidden; position: relative; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent); }
+.ticker-pas { display: flex; width: max-content; height: 100%; align-items: center; animation: tickerJed var(--ticker-dur, 80s) linear infinite; }
+.ticker-in { display: flex; align-items: center; flex: none; }
+.ticker:hover .ticker-pas, .ticker:focus-within .ticker-pas, .ticker.stop .ticker-pas { animation-play-state: paused; }
+@keyframes tickerJed { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.ticker-z { color: #FFFFFF; text-decoration: none; white-space: nowrap; padding: 0 6px; font-weight: 500; }
+.ticker-z:hover { text-decoration: underline; }
+.ticker-d { color: #FFC58A; font-weight: 600; margin-right: 8px; }
+.ticker-sep { color: #5E8FD6; margin: 0 18px; font-size: .7rem; }
+.ticker-btn { flex: none; width: 46px; border: 0; border-left: 1px solid rgba(255,255,255,.15); background: transparent; color: #fff; cursor: pointer; display: grid; place-items: center; }
+.ticker-btn:hover { background: rgba(255,255,255,.1); }
+.ticker-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.ticker-btn .i-hraj { display: none; fill: currentColor; }
+.ticker.stop .ticker-btn .i-pauza { display: none; } .ticker.stop .ticker-btn .i-hraj { display: block; }
+body.has-ticker { padding-bottom: 46px; }
+body.has-ticker .chat-fab, body.has-ticker .chat { bottom: 64px; }
+body.has-ticker .deda-toast { bottom: 64px; }
+body.has-ticker .guide-fix { bottom: 60px; }
+@media (prefers-reduced-motion: reduce) { .ticker-pas { animation: none; } .ticker-okno { overflow-x: auto; } .ticker-l::before { animation: none; } }

@@ -141,6 +141,62 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Kritické čtení informací",
+  "klice": [
+   "uvod.130-text",
+   "kriticke.001-span",
+   "horni-lista.040-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoaxy",
+  "klice": [
+   "uvod.131-b",
+   "kriticke.102-text",
+   "horni-lista.041-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Poplašné zprávy, které se šíří samy",
+  "klice": [
+   "uvod.132-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Konspirační teorie",
+  "klice": [
+   "uvod.133-b",
+   "kriticke.104-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Chemtrails, 5G a další – jak to je doopravdy",
+  "klice": [
+   "uvod.134-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pravda, nebo hoax?",
+  "klice": [
+   "uvod.135-b",
+   "kriticke.060-h1",
+   "horni-lista.045-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kvíz: poznáte smyšlenou zprávu?",
+  "klice": [
+   "uvod.136-text"
+  ]
+ },
+ {
   "druh": "n2",
   "text": "Podvodníci často vytvářejí pocit, že musíte jednat hned",
   "klice": [
@@ -2446,12 +2502,222 @@
  },
  {
   "druh": "text",
-  "text": "Dezinformace",
+  "text": "Nejnovější zprávy o podvodech",
   "klice": [
-   "dezinformace.002-span",
-   "slovnicek.024-dt",
-   "horni-lista.019-a",
-   "paticka.013-a"
+   "lista-novinek.001-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Aktuálně od policie",
+  "klice": [
+   "lista-novinek.002-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zastavit posouvání zpráv",
+  "klice": [
+   "lista-novinek.003-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Skrýt lištu se zprávami",
+  "klice": [
+   "lista-novinek.004-popis"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zpět na rozcestník",
+  "klice": [
+   "kriticke.002-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pokračujte dál",
+  "klice": [
+   "kriticke.101-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Poplašné zprávy, které se šíří samy. Jak je poznat a co s nimi.",
+  "klice": [
+   "kriticke.103-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Chemtrails, 5G, plochá Země a další. Srozumitelně, jak to je doopravdy.",
+  "klice": [
+   "kriticke.105-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Válka na Ukrajině",
+  "klice": [
+   "kriticke.106-text",
+   "horni-lista.043-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvržené fotky, videa a smyšlené příběhy kolem války.",
+  "klice": [
+   "kriticke.107-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ze sociálních sítí",
+  "klice": [
+   "kriticke.108-text",
+   "horni-lista.044-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Rozbory konkrétních příspěvků, které kolují po internetu.",
+  "klice": [
+   "kriticke.109-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kvíz: Pravda, nebo hoax?",
+  "klice": [
+   "kriticke.110-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vyzkoušejte si, jestli poznáte smyšlenou zprávu.",
+  "klice": [
+   "kriticke.111-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Chcete si vyzkoušet, jestli poznáte hoax?",
+  "klice": [
+   "kriticke.010-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Spusťte kvíz",
+  "klice": [
+   "kriticke.011-a",
+   "dezinformace.022-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoaxy: poplašné zprávy, které se šíří samy",
+  "klice": [
+   "kriticke.020-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Senior s tabletem čte poplašnou zprávu",
+  "klice": [
+   "kriticke.021-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Konspirační teorie srozumitelně",
+  "klice": [
+   "kriticke.030-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ilustrace k dezinformacím",
+  "klice": [
+   "kriticke.031-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoaxy a konspirace kolem války na Ukrajině",
+  "klice": [
+   "kriticke.040-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší žena u notebooku čte znepokojivé zprávy",
+  "klice": [
+   "kriticke.041-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ze sociálních sítí: rozbory příspěvků",
+  "klice": [
+   "kriticke.050-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Senior s tabletem prochází sociální síť",
+  "klice": [
+   "kriticke.051-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kvíz se načítá…",
+  "klice": [
+   "kriticke.062-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zprávy pocházejí z testu **Pravda, nebo lež?** na webu E-Bezpečí.",
+  "klice": [
+   "kriticke.063-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "U každé zprávy rozhodněte, jestli je pravdivá, nebo jde o hoax. Některé neuvěřitelné příběhy se opravdu staly – a některé docela obyčejně znějící zprávy jsou smyšlené.",
+  "klice": [
+   "kriticke.061-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Senioři na kurzu bezpečnosti na internetu",
+  "klice": [
+   "kriticke.064-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Chcete vědět víc?",
+  "klice": [
+   "kriticke.065-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přečíst si o hoaxech",
+  "klice": [
+   "kriticke.066-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kvíz o podvodech",
+  "klice": [
+   "kriticke.067-a"
   ]
  },
  {
@@ -2564,20 +2830,6 @@
   "text": "Chcete si vyzkoušet, co už umíte?",
   "klice": [
    "dezinformace.020-p"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Spusťte kvíz",
-  "klice": [
-   "dezinformace.022-a"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Hoaxy: poplašné zprávy, které se šíří samy",
-  "klice": [
-   "dezinformace.101-h2"
   ]
  },
  {
@@ -2745,13 +2997,6 @@
   "text": "**Než zprávu přepošlete:** zadejte její začátek do vyhledávače spolu se slovem „hoax“. Známé hoaxy vyvrací například web hoax.cz. A pokud si chcete vyzkoušet, jestli hoax poznáte, zkuste **test hoaxů na webu E-Bezpečí**.",
   "klice": [
    "dezinformace.129-div"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Konspirační teorie srozumitelně",
-  "klice": [
-   "dezinformace.130-h2"
   ]
  },
  {
@@ -3129,13 +3374,6 @@
  },
  {
   "druh": "text",
-  "text": "Hoaxy a konspirace kolem války na Ukrajině",
-  "klice": [
-   "dezinformace.198-h2"
-  ]
- },
- {
-  "druh": "text",
   "text": "Válka je pro šiřitele dezinformací ideální příležitost. Lidé mají strach, sledují zprávy a chtějí pomáhat. Objevují se podvržené fotky a videa, smyšlené příběhy i výzvy k darům, které končí v kapsách podvodníků. Tady jsou příklady, které se v Česku šířily nejčastěji.",
   "klice": [
    "dezinformace.199-p"
@@ -3335,13 +3573,6 @@
   "text": "**Jak pomáhat bezpečně:** posílejte peníze jen známým organizacím, a to přes jejich vlastní webové stránky. Sbírku si můžete ověřit v Registru veřejných sbírek, který vede Ministerstvo vnitra. Nikdy neposílejte peníze přes odkaz v neznámé zprávě.",
   "klice": [
    "dezinformace.227-div"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Ze sociálních sítí: rozbory příspěvků",
-  "klice": [
-   "dezinformace.228-h2"
   ]
  },
  {
@@ -3986,6 +4217,15 @@
  },
  {
   "druh": "text",
+  "text": "Dezinformace",
+  "klice": [
+   "slovnicek.024-dt",
+   "horni-lista.019-a",
+   "paticka.013-a"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Nepravdivá nebo zkreslená zpráva, kterou někdo šíří záměrně, aby lidi vyděsil, rozhádal nebo z nich vylákal peníze.",
   "klice": [
    "slovnicek.025-dd"
@@ -4441,6 +4681,872 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "8. století",
+  "klice": [
+   "historie.001-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Konstantinova donace: listina, která „dala“ papeži vládu nad Západem",
+  "klice": [
+   "historie.002-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Římský císař Konstantin prý ve 4. století daroval papeži vládu nad Římem a celou západní částí říše. Listina se po staletí používala jako důkaz.",
+  "klice": [
+   "historie.003-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Jak to bylo:",
+  "klice": [
+   "historie.004-b",
+   "historie.010-b",
+   "historie.016-b",
+   "historie.022-b",
+   "historie.028-b",
+   "historie.034-b",
+   "historie.040-b",
+   "historie.046-b",
+   "historie.052-b",
+   "historie.058-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Listina byla padělek vyrobený asi o 400 let později. V roce 1440 to dokázal učenec Lorenzo Valla: text obsahoval slova a obraty, které se ve 4. století vůbec nepoužívaly.",
+  "klice": [
+   "historie.005-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** i „úřední“ dokument může být podvrh. Prozradí ho detaily, které do své doby nepatří.",
+  "klice": [
+   "historie.006-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1817",
+  "klice": [
+   "historie.007-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Rukopisy královédvorský a zelenohorský",
+  "klice": [
+   "historie.008-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "V zapomenutých sklepích se našly staročeské básně ze 13. století a ještě starší. Měly dokázat, že Češi měli bohatou literaturu dřív než Němci.",
+  "klice": [
+   "historie.009-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Šlo o padělky z 19. století. Vědci včetně pozdějšího prezidenta T. G. Masaryka a jazykovědce Jana Gebauera to v 80. letech 19. století doložili rozborem jazyka. Mnoho lidí je za to tehdy označilo za zrádce národa.",
+  "klice": [
+   "historie.011-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** nejsnáz uvěříme tomu, co lichotí nám nebo „našim“. A kdo upozorní na nepříjemnou pravdu, bývá terčem útoků.",
+  "klice": [
+   "historie.012-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1835",
+  "klice": [
+   "historie.013-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Velký měsíční podvod",
+  "klice": [
+   "historie.014-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Americké noviny The Sun otiskly sérii článků: slavný astronom prý novým dalekohledem objevil na Měsíci lesy, zvířata a okřídlené lidi.",
+  "klice": [
+   "historie.015-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Všechno si vymysleli novináři. Noviny tím ale zvedly prodej a lidé o „objevu“ nadšeně debatovali celé týdny.",
+  "klice": [
+   "historie.017-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** senzace se prodává. Kdo vydělává na pozornosti, nemusí se moc starat o pravdu.",
+  "klice": [
+   "historie.018-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1800–1815",
+  "klice": [
+   "historie.019-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Napoleon byl prý mrňous",
+  "klice": [
+   "historie.020-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Francouzský císař Napoleon Bonaparte byl malý, a proto prý tolik toužil po moci.",
+  "klice": [
+   "historie.021-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Napoleon měřil zhruba 168 centimetrů, tedy na svou dobu průměr. Mýtus pomohly vytvořit britské karikatury, které ho kreslily jako vzteklého trpaslíka, a také záměna francouzských a anglických palců. Přezdívka „malý kaprál“ navíc vyjadřovala oblibu u vojáků, ne jeho výšku.",
+  "klice": [
+   "historie.023-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** opakovaný obrázek se nám vryje do paměti, i když je nepravdivý. Propaganda nemusí lhát slovy – stačí karikatura.",
+  "klice": [
+   "historie.024-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "asi 1903",
+  "klice": [
+   "historie.025-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Protokoly sionských mudrců",
+  "klice": [
+   "historie.026-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tajný dokument prý odhaluje plán Židů ovládnout svět.",
+  "klice": [
+   "historie.027-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Šlo o padělek, který vznikl pravděpodobně v okruhu ruské carské tajné policie. Velké části textu byly opsané ze staršího francouzského satirického spisu, který se se Židy vůbec nezabýval. Přesto se Protokoly šířily dál a nacisté je využívali ke štvaní proti Židům.",
+  "klice": [
+   "historie.029-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** lež, která hledá viníka, může mít strašné následky. Konspirace o „tajných vládcích“ dodnes vycházejí z podobného vzorce.",
+  "klice": [
+   "historie.030-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1930. léta",
+  "klice": [
+   "historie.031-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lidé, kteří zmizeli z fotografií",
+  "klice": [
+   "historie.032-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Na oficiálních fotkách sovětského vůdce Stalina chyběli lidé, kteří s ním dřív stáli.",
+  "klice": [
+   "historie.033-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Když někdo upadl v nemilost, byl často popraven a jeho obraz retušéři vymazali z fotografií. Například šéf tajné policie Nikolaj Ježov zmizel ze snímku, kde se procházel se Stalinem u kanálu. Upravovat fotky tedy uměli dávno před počítači.",
+  "klice": [
+   "historie.035-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** fotka nemusí ukazovat, jak to opravdu bylo. Dnes to s pomocí umělé inteligence zvládne kdokoli.",
+  "klice": [
+   "historie.036-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1938",
+  "klice": [
+   "historie.037-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Válka světů v rozhlase",
+  "klice": [
+   "historie.038-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Rozhlasová hra o útoku Marťanů prý v Americe vyvolala masovou paniku, lidé utíkali z domovů.",
+  "klice": [
+   "historie.039-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hra Orsona Wellese opravdu vyděsila část posluchačů. Velkou paniku ale z velké části „vyrobily“ noviny, které chtěly ukázat, že rozhlas je nebezpečný a nespolehlivý. Pověst o masové hysterii je tak sama napůl mýtem.",
+  "klice": [
+   "historie.041-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** i zpráva o dezinformaci může být přehnaná. Vyplatí se ptát, kdo z příběhu těží.",
+  "klice": [
+   "historie.042-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1940–1990",
+  "klice": [
+   "historie.043-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Katyň: vina svalená na jiné",
+  "klice": [
+   "historie.044-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Masový hrob tisíců polských důstojníků v lese u Katyně měli podle Sovětského svazu na svědomí Němci.",
+  "klice": [
+   "historie.045-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Polské zajatce v roce 1940 zavraždila sovětská tajná policie NKVD. Sovětský svaz to přiznal až v roce 1990. Za komunismu se o pravdě nesmělo mluvit ani v Polsku a Československu.",
+  "klice": [
+   "historie.047-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** státní propaganda dokáže lež udržet celá desetiletí. Proto je důležité mít svobodná média a otevřené archivy.",
+  "klice": [
+   "historie.048-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "1983",
+  "klice": [
+   "historie.049-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Operace INFEKCE: „AIDS vyrobili Američané“",
+  "klice": [
+   "historie.050-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Virus HIV, který způsobuje AIDS, prý vyrobila americká armáda v laboratoři jako biologickou zbraň.",
+  "klice": [
+   "historie.051-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tuto lež cíleně šířila sovětská tajná služba KGB. Začala článkem v málo známých indických novinách a přes další země se dostala do médií po celém světě. Pomáhaly jí i další tajné služby východního bloku včetně československé StB.",
+  "klice": [
+   "historie.053-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** dezinformace se často „vyperou“ přes vzdálený a neznámý zdroj, aby vypadaly důvěryhodně. Stejně to funguje i dnes.",
+  "klice": [
+   "historie.054-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "17. 11. 1989",
+  "klice": [
+   "historie.055-rok"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Mrtvý student Martin Šmíd",
+  "klice": [
+   "historie.056-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Při zásahu proti studentské demonstraci v Praze byl prý ubit student Martin Šmíd.",
+  "klice": [
+   "historie.057-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Žádný student nezemřel. Zprávu rozšířili lidé, kteří uvěřili inscenaci – „mrtvého“ hrál příslušník StB. Fáma přesto pomohla vyburcovat veřejnost. Proč tajná policie něco takového nastražila, se dodnes vyšetřuje a vykládá různě.",
+  "klice": [
+   "historie.059-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Poučení:** i v dobrém úmyslu se šíří nepravdy. A nepravda nakonec vždycky vyjde najevo.",
+  "klice": [
+   "historie.060-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Historie dezinformací: lhalo se odjakživa",
+  "klice": [
+   "historie.061-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Padělané listiny, vymyšlené senzace, upravené fotky i lži šířené tajnými službami. Dezinformace nejsou vynálezem internetu – internet je jen dokáže rozšířit rychleji. Na příkladech z historie uvidíte, že triky se opakují.",
+  "klice": [
+   "historie.062-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší člověk čte noviny",
+  "klice": [
+   "historie.063-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Historie",
+  "klice": [
+   "historie.064-menu"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Historie dezinformací",
+  "klice": [
+   "historie.065-roz"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Napoleon, padělané rukopisy, upravené fotky a další příklady z minulosti.",
+  "klice": [
+   "historie.066-roz"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Řetězový e-mail",
+  "klice": [
+   "kviz-hoaxy.1-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Když vás násilník donutí vybrat peníze z bankomatu, zadejte PIN pozpátku. Automat peníze vydá a zároveň přivolá policii. Přepošlete co nejvíce lidem!",
+  "klice": [
+   "kviz-hoaxy.1-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-01.jpg",
+  "klice": [
+   "kviz-hoaxy.1-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "hoax",
+  "klice": [
+   "kviz-hoaxy.1-odpoved",
+   "kviz-hoaxy.3-odpoved",
+   "kviz-hoaxy.5-odpoved",
+   "kviz-hoaxy.7-odpoved",
+   "kviz-hoaxy.9-odpoved",
+   "kviz-hoaxy.11-odpoved",
+   "kviz-hoaxy.13-odpoved",
+   "kviz-hoaxy.15-odpoved",
+   "kviz-hoaxy.16-odpoved"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax, který internetem koluje už od roku 2007. Žádný bankomat takovou funkci nemá. V nouzi volejte 158 nebo 112.",
+  "klice": [
+   "kviz-hoaxy.1-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Zpráva ze světa",
+  "klice": [
+   "kviz-hoaxy.2-situace",
+   "kviz-hoaxy.10-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Želva v Thajsku postupně spolykala skoro tisíc mincí, které jí do nádrže házeli pověrčiví lidé. Veterináři jí při operaci vyndali pět kilogramů mincí.",
+  "klice": [
+   "kviz-hoaxy.2-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-02.jpg",
+  "klice": [
+   "kviz-hoaxy.2-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "pravda",
+  "klice": [
+   "kviz-hoaxy.2-odpoved",
+   "kviz-hoaxy.4-odpoved",
+   "kviz-hoaxy.6-odpoved",
+   "kviz-hoaxy.8-odpoved",
+   "kviz-hoaxy.10-odpoved",
+   "kviz-hoaxy.12-odpoved",
+   "kviz-hoaxy.14-odpoved"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to pravda. O želvě s přezdívkou „spořicí prasátko“ psala světová média včetně agentury Reuters.",
+  "klice": [
+   "kviz-hoaxy.2-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Fotka na Facebooku",
+  "klice": [
+   "kviz-hoaxy.3-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Posílej to dál!!! To je nádraží v Chebu. Migranti, které vyhostili z Německa. Televize o tom mlčí!",
+  "klice": [
+   "kviz-hoaxy.3-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-03.jpg",
+  "klice": [
+   "kviz-hoaxy.3-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax. Fotka je koláž – prázdný vlak doplněný davem cestujících z Indonésie. Nic takového se v Chebu nestalo.",
+  "klice": [
+   "kviz-hoaxy.3-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Zpráva z Německa",
+  "klice": [
+   "kviz-hoaxy.4-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "91letá důchodkyně v norimberském muzeu vyplnila propiskou křížovku na vystaveném obraze, který byl pojištěný na 80 000 eur. Obraz totiž vyzýval: „Doplňte slova.“",
+  "klice": [
+   "kviz-hoaxy.4-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-04.jpg",
+  "klice": [
+   "kviz-hoaxy.4-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to pravda. Událost se opravdu stala a psala o ní i česká média.",
+  "klice": [
+   "kviz-hoaxy.4-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Článek z novin",
+  "klice": [
+   "kviz-hoaxy.5-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Novela zákona zavádí houbařský lístek. Bez něj nesmíte do lesa na houby. Stojí 2 000 Kč ročně a musíte složit zkoušku z poznávání hub.",
+  "klice": [
+   "kviz-hoaxy.5-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-05.jpg",
+  "klice": [
+   "kviz-hoaxy.5-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax. Šlo o novinářskou recesi z rubriky „Víkendová kachna“. Houby pro svou potřebu sbírat smíte.",
+  "klice": [
+   "kviz-hoaxy.5-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Zajímavost",
+  "klice": [
+   "kviz-hoaxy.6-situace",
+   "kviz-hoaxy.12-situace",
+   "kviz-hoaxy.14-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "V roce 1945 přežil kohout v Coloradu bez hlavy celých 18 měsíců.",
+  "klice": [
+   "kviz-hoaxy.6-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-06.jpg",
+  "klice": [
+   "kviz-hoaxy.6-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to pravda. Kohout Mike přežil, protože mu zůstala zachovaná část mozku. Psala o něm třeba BBC.",
+  "klice": [
+   "kviz-hoaxy.6-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Příspěvek na Facebooku",
+  "klice": [
+   "kviz-hoaxy.7-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kamarád byl na testu na covid. Za měsíc si vytáhl z nosu tohle – nanočip, který vám zdravotník při testu strčí do nosu!",
+  "klice": [
+   "kviz-hoaxy.7-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-07.jpg",
+  "klice": [
+   "kviz-hoaxy.7-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax. Na fotce je ve skutečnosti „nejmenší Bible na světě“ – drobná destička, na kterou izraelští vědci vyryli text Starého zákona.",
+  "klice": [
+   "kviz-hoaxy.7-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Z historie",
+  "klice": [
+   "kviz-hoaxy.8-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Za druhé světové války sloužil v polské armádě medvěd jménem Wojtek. Nosil bedny s municí a dostal hodnost desátníka.",
+  "klice": [
+   "kviz-hoaxy.8-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-08.jpg",
+  "klice": [
+   "kviz-hoaxy.8-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to pravda. Medvěd Wojtek opravdu sloužil u polských vojáků a má dokonce své sochy.",
+  "klice": [
+   "kviz-hoaxy.8-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Zpráva z internetu",
+  "klice": [
+   "kviz-hoaxy.9-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "EU chce zakázat Krtečka. Je černý a kope díry v zemi, a to už se dnes nesluší.",
+  "klice": [
+   "kviz-hoaxy.9-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-09.jpg",
+  "klice": [
+   "kviz-hoaxy.9-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax. Šlo o vtipnou vymyšlenou zprávu, kterou lidé začali sdílet vážně.",
+  "klice": [
+   "kviz-hoaxy.9-vysvetleni"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Při povodních v Pákistánu v roce 2010 utekly miliony pavouků do korun stromů a pavučinami je obalily celé dokola.",
+  "klice": [
+   "kviz-hoaxy.10-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-10.jpg",
+  "klice": [
+   "kviz-hoaxy.10-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to pravda. Fotky zahalených stromů obletěly svět.",
+  "klice": [
+   "kviz-hoaxy.10-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Obrázek na sociální síti",
+  "klice": [
+   "kviz-hoaxy.11-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vyměním svůj důchod za 45 let práce za kapesné migrantů v ČR – 21 000 Kč měsíčně.",
+  "klice": [
+   "kviz-hoaxy.11-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-11.jpg",
+  "klice": [
+   "kviz-hoaxy.11-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax. Žádné takové „kapesné“ neexistuje. Stejný obrázek se šířil i v jiných zemích, jen s jinými částkami.",
+  "klice": [
+   "kviz-hoaxy.11-vysvetleni"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Existují drobní živočichové, kteří přežijí teploty od 150 °C až po −273 °C, obrovský tlak i radiaci tisíckrát silnější, než jakou snese člověk.",
+  "klice": [
+   "kviz-hoaxy.12-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-12.jpg",
+  "klice": [
+   "kviz-hoaxy.12-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to pravda. Jsou to želvušky – mikroskopičtí živočichové, kteří patří k nejodolnějším na světě.",
+  "klice": [
+   "kviz-hoaxy.12-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Dobrá rada",
+  "klice": [
+   "kviz-hoaxy.13-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Když najdete ptáče vypadlé z hnízda, nedotýkejte se ho! Zůstal by na něm váš pach a rodiče by ho odvrhli.",
+  "klice": [
+   "kviz-hoaxy.13-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-13.jpg",
+  "klice": [
+   "kviz-hoaxy.13-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax, přesněji rozšířený mýtus. Ptáci mají slabý čich a pach člověka necítí. Nejlepší je ptáče opatrně vrátit do hnízda.",
+  "klice": [
+   "kviz-hoaxy.13-vysvetleni"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Toto strašidelně vypadající zvíře uloví a sní svou kořist za méně než desetinu sekundy. A umí čichat i pod vodou.",
+  "klice": [
+   "kviz-hoaxy.14-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-14.jpg",
+  "klice": [
+   "kviz-hoaxy.14-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to pravda. Je to krtek hvězdonosý ze Severní Ameriky.",
+  "klice": [
+   "kviz-hoaxy.14-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Všeobecně známá věc",
+  "klice": [
+   "kviz-hoaxy.15-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Býci nesnášejí červenou barvu, proto mají toreadoři červené plachty.",
+  "klice": [
+   "kviz-hoaxy.15-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-15.jpg",
+  "klice": [
+   "kviz-hoaxy.15-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax. Býci červenou barvu nerozliší. Reagují na pohyb plachty, ne na její barvu.",
+  "klice": [
+   "kviz-hoaxy.15-vysvetleni"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Slavná fotka",
+  "klice": [
+   "kviz-hoaxy.16-situace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Albert Einstein odjíždí na kole od výbuchu atomové bomby, kterou pomáhal testovat.",
+  "klice": [
+   "kviz-hoaxy.16-zprava"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "zprava-16.jpg",
+  "klice": [
+   "kviz-hoaxy.16-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax. Je to koláž. Fotka Einsteina na kole je z roku 1933, výbuch z roku 1962 – sedm let po jeho smrti.",
+  "klice": [
+   "kviz-hoaxy.16-vysvetleni"
+  ]
+ },
+ {
   "druh": "n2",
   "text": "Přišla vám SMS z neznámého čísla",
   "klice": [
@@ -4676,6 +5782,20 @@
   "klice": [
    "horni-lista.018-a",
    "paticka.012-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Konspirace",
+  "klice": [
+   "horni-lista.042-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kritické čtení informací:",
+  "klice": [
+   "horni-lista.046-span"
   ]
  },
  {
@@ -5286,6 +6406,118 @@
   "text": "Zkuste kvíz znovu",
   "klice": [
    "skript.kviz-znovu"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to hoax",
+  "klice": [
+   "skript.hoax-kviz-podezrele"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Je to pravda",
+  "klice": [
+   "skript.hoax-kviz-v-poradku"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tahle zpráva je hoax.",
+  "klice": [
+   "skript.hoax-kviz-situace-podezrela"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tahle zpráva je pravdivá.",
+  "klice": [
+   "skript.hoax-kviz-situace-v-poradku"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Výborně! Smyšlenou zprávu poznáte na první pohled.",
+  "klice": [
+   "skript.hoax-kviz-vysledek-vse"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vedli jste si velmi dobře. Projděte si ještě, jak hoax poznat.",
+  "klice": [
+   "skript.hoax-kviz-vysledek-dobre"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nevadí, některé zprávy jsou opravdu zrádné. Přečtěte si, jak hoax poznat, a zkuste kvíz znovu.",
+  "klice": [
+   "skript.hoax-kviz-vysledek-slabsi"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přečtěte si zprávu a rozhodněte: je pravdivá, nebo je to hoax? Pozor, někdy je pravda neuvěřitelnější než výmysl.",
+  "klice": [
+   "skript.hoax-deda-start"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Klobouk dolů! Na vás si žádný hoax nepřijde.",
+  "klice": [
+   "skript.hoax-deda-konec-vse"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "To se povedlo! Pár zpráv vás potrápilo, ale máte dobrý čich na nesmysly.",
+  "klice": [
+   "skript.hoax-deda-konec-dobre"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nic si z toho nedělejte. Hoaxy jsou mazané. Přečtěte si, jak je poznat, a zkuste to znovu.",
+  "klice": [
+   "skript.hoax-deda-konec-slabsi"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Než něco přepošlete dál, zkuste to nejdřív vyhledat. Hoaxy žijou z toho, že je lidi posílají bez přemýšlení.",
+  "klice": [
+   "skript.deda-krit-hoaxy"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Když někdo tvrdí, že za vším stojí tajné spiknutí, chtějte důkazy. Video z internetu důkaz není.",
+  "klice": [
+   "skript.deda-krit-konspirace"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ve válce se lže nejvíc. Fotkám a videím věřte, až když si je ověříte.",
+  "klice": [
+   "skript.deda-krit-valka"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tady rozebíráme příspěvky, které kolujou po sítích. Podívejte se, jak to s nimi doopravdy je.",
+  "klice": [
+   "skript.deda-krit-ze-siti"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.",
+  "klice": [
+   "skript.deda-krit-historie"
   ]
  },
  {

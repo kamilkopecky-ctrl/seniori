@@ -104,6 +104,27 @@ Případy
 [horni-lista.019-a] ODKAZ
 Dezinformace
 
+[horni-lista.041-a] ODKAZ (druhá řada)
+Hoaxy
+
+[horni-lista.042-a] ODKAZ (druhá řada)
+Konspirace
+
+[horni-lista.043-a] ODKAZ (druhá řada)
+Válka na Ukrajině
+
+[horni-lista.044-a] ODKAZ (druhá řada)
+Ze sociálních sítí
+
+[horni-lista.045-a] ODKAZ (druhá řada)
+Pravda, nebo hoax?
+
+[horni-lista.040-popis] POPIS DRUHÉ ŘADY MENU (pro nevidomé)
+Kritické čtení informací
+
+[horni-lista.046-span] NÁZEV DRUHÉ ŘADY MENU
+Kritické čtení informací:
+
 [horni-lista.020-a] ODKAZ
 Kvíz
 
@@ -209,6 +230,27 @@ podvodný e-shop
 
 [uvod.117-text] TEXT
 Vyberte si téma
+
+[uvod.130-text] ÚVOD – NADPIS DRUHÉ SKUPINY TÉMAT
+Kritické čtení informací
+
+[uvod.131-b] ÚVOD – KARTA
+Hoaxy
+
+[uvod.132-text] ÚVOD – KARTA POPIS
+Poplašné zprávy, které se šíří samy
+
+[uvod.133-b] ÚVOD – KARTA
+Konspirační teorie
+
+[uvod.134-text] ÚVOD – KARTA POPIS
+Chemtrails, 5G a další – jak to je doopravdy
+
+[uvod.135-b] ÚVOD – KARTA
+Pravda, nebo hoax?
+
+[uvod.136-text] ÚVOD – KARTA POPIS
+Kvíz: poznáte smyšlenou zprávu?
 
 [uvod.007-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší pár sedí večer doma na pohovce a společně si prohlíží telefon
@@ -1566,11 +1608,118 @@ KAPITOLA 6: DEZINFORMACE
 
 --- Záhlaví kapitoly ---
 
+# ===================== LIŠTA NOVINEK DOLE (jen na počítači) =====================
+
+[lista-novinek.001-popis] POPIS LIŠTY (pro nevidomé)
+Nejnovější zprávy o podvodech
+
+[lista-novinek.002-text] NÁZEV VLEVO NA LIŠTĚ
+Aktuálně od policie
+
+[lista-novinek.003-popis] TLAČÍTKO ZASTAVIT/SPUSTIT (pro nevidomé)
+Zastavit posouvání zpráv
+
+[lista-novinek.004-popis] TLAČÍTKO ZAVŘÍT (pro nevidomé)
+Skrýt lištu se zprávami
+
+# ===================== KRITICKÉ ČTENÍ INFORMACÍ (stránky Hoaxy, Konspirace, Válka, Ze sítí, Kvíz) =====================
+
+[kriticke.001-span] ŠTÍTEK NAD NADPISEM (všechny stránky kritického čtení)
+Kritické čtení informací
+
+[kriticke.002-text] TLAČÍTKO ZPĚT (stránky kritického čtení)
+Zpět na rozcestník
+
+[kriticke.101-text] ROZCESTNÍK – NADPIS
+Pokračujte dál
+
+[kriticke.102-text] ROZCESTNÍK – NÁZEV
+Hoaxy
+
+[kriticke.103-text] ROZCESTNÍK – POPIS
+Poplašné zprávy, které se šíří samy. Jak je poznat a co s nimi.
+
+[kriticke.104-text] ROZCESTNÍK – NÁZEV
+Konspirační teorie
+
+[kriticke.105-text] ROZCESTNÍK – POPIS
+Chemtrails, 5G, plochá Země a další. Srozumitelně, jak to je doopravdy.
+
+[kriticke.106-text] ROZCESTNÍK – NÁZEV
+Válka na Ukrajině
+
+[kriticke.107-text] ROZCESTNÍK – POPIS
+Podvržené fotky, videa a smyšlené příběhy kolem války.
+
+[kriticke.108-text] ROZCESTNÍK – NÁZEV
+Ze sociálních sítí
+
+[kriticke.109-text] ROZCESTNÍK – POPIS
+Rozbory konkrétních příspěvků, které kolují po internetu.
+
+[kriticke.110-text] ROZCESTNÍK – NÁZEV
+Kvíz: Pravda, nebo hoax?
+
+[kriticke.111-text] ROZCESTNÍK – POPIS
+Vyzkoušejte si, jestli poznáte smyšlenou zprávu.
+
+[kriticke.010-p] TEXT NA KONCI STRÁNKY
+Chcete si vyzkoušet, jestli poznáte hoax?
+
+[kriticke.011-a] TLAČÍTKO
+Spusťte kvíz
+
+[kriticke.020-h1] HOAXY – NADPIS
+Hoaxy: poplašné zprávy, které se šíří samy
+
+[kriticke.021-obrazek] HOAXY – POPIS OBRÁZKU
+Senior s tabletem čte poplašnou zprávu
+
+[kriticke.030-h1] KONSPIRACE – NADPIS
+Konspirační teorie srozumitelně
+
+[kriticke.031-obrazek] KONSPIRACE – POPIS OBRÁZKU
+Ilustrace k dezinformacím
+
+[kriticke.040-h1] VÁLKA – NADPIS
+Hoaxy a konspirace kolem války na Ukrajině
+
+[kriticke.041-obrazek] VÁLKA – POPIS OBRÁZKU
+Starší žena u notebooku čte znepokojivé zprávy
+
+[kriticke.050-h1] ZE SÍTÍ – NADPIS
+Ze sociálních sítí: rozbory příspěvků
+
+[kriticke.051-obrazek] ZE SÍTÍ – POPIS OBRÁZKU
+Senior s tabletem prochází sociální síť
+
+[kriticke.062-p] KVÍZ – TEXT, NEŽ SE NAČTE
+Kvíz se načítá…
+
+[kriticke.063-p] KVÍZ – ZDROJ OTÁZEK
+Zprávy pocházejí z testu **Pravda, nebo lež?** na webu E-Bezpečí.
+
+[kriticke.060-h1] KVÍZ – NADPIS
+Pravda, nebo hoax?
+
+[kriticke.061-p] KVÍZ – PEREX
+U každé zprávy rozhodněte, jestli je pravdivá, nebo jde o hoax. Některé neuvěřitelné příběhy se opravdu staly – a některé docela obyčejně znějící zprávy jsou smyšlené.
+
+[kriticke.064-obrazek] KVÍZ – POPIS OBRÁZKU
+Senioři na kurzu bezpečnosti na internetu
+
+[kriticke.065-p] KVÍZ – TEXT NA KONCI
+Chcete vědět víc?
+
+[kriticke.066-a] TLAČÍTKO
+Přečíst si o hoaxech
+
+[kriticke.067-a] TLAČÍTKO
+Kvíz o podvodech
+
 [dezinformace.001-text] TLAČÍTKO
 Zpět na úvod
 
-[dezinformace.002-span] ŠTÍTEK
-Dezinformace
 
 [dezinformace.003-h1] NADPIS KAPITOLY
 Než zprávu pošlete dál, zkuste si ověřit, odkud pochází
@@ -1648,8 +1797,6 @@ Zpět na úvod
 [dezinformace.022-a] TLAČÍTKO
 Spusťte kvíz
 
-[dezinformace.101-h2] NADPIS (hoaxy)
-Hoaxy: poplašné zprávy, které se šíří samy
 
 [dezinformace.102-p] ÚVODNÍ TEXT (hoaxy)
 Hoax je smyšlená nebo poplašná zpráva. Lidé ji většinou posílají dál v dobré víře – chtějí varovat rodinu a známé. Právě tím se hoax šíří rychleji než pravda. Někdy jen obtěžuje, jindy straší, radí nebezpečné věci nebo chystá půdu pro podvodníky.
@@ -1735,8 +1882,6 @@ Nepravda. Mobil vyzařuje příliš málo energie, vajíčko se ani neohřeje. P
 [dezinformace.129-div] RADA (hoaxy)
 **Než zprávu přepošlete:** zadejte její začátek do vyhledávače spolu se slovem „hoax“. Známé hoaxy vyvrací například web hoax.cz. A pokud si chcete vyzkoušet, jestli hoax poznáte, zkuste **test hoaxů na webu E-Bezpečí**.
 
-[dezinformace.130-h2] NADPIS (konspirační teorie)
-Konspirační teorie srozumitelně
 
 [dezinformace.131-p] ÚVODNÍ TEXT (konspirační teorie)
 Konspirační teorie tvrdí, že za důležitými událostmi stojí tajné spiknutí mocných, které před námi někdo skrývá. Lákají, protože nabízejí jednoduché vysvětlení složitých věcí a dávají pocit, že znáte pravdu, kterou ostatní nevidí. Důkazy pro ně ale chybí. A když se objeví důkaz proti, prohlásí se i ten za součást spiknutí. Klepněte na téma a dozvíte se, jak to je doopravdy.
@@ -1939,8 +2084,6 @@ Web hoax.cz
 [dezinformace.197-a] TLAČÍTKO
 Test hoaxů na E-Bezpečí
 
-[dezinformace.198-h2] NADPIS (válka na Ukrajině)
-Hoaxy a konspirace kolem války na Ukrajině
 
 [dezinformace.199-p] ÚVODNÍ TEXT (válka na Ukrajině)
 Válka je pro šiřitele dezinformací ideální příležitost. Lidé mají strach, sledují zprávy a chtějí pomáhat. Objevují se podvržené fotky a videa, smyšlené příběhy i výzvy k darům, které končí v kapsách podvodníků. Tady jsou příklady, které se v Česku šířily nejčastěji.
@@ -2029,8 +2172,6 @@ Na sociálních sítích, v e-mailech i u dveří se objevují výzvy k darům p
 [dezinformace.227-div] VÁLKA – RADA
 **Jak pomáhat bezpečně:** posílejte peníze jen známým organizacím, a to přes jejich vlastní webové stránky. Sbírku si můžete ověřit v Registru veřejných sbírek, který vede Ministerstvo vnitra. Nikdy neposílejte peníze přes odkaz v neznámé zprávě.
 
-[dezinformace.228-h2] NADPIS (ze sociálních sítí)
-Ze sociálních sítí: rozbory příspěvků
 
 [dezinformace.229-p] ÚVODNÍ TEXT (ze sociálních sítí)
 Vybíráme příspěvky, které se v Česku šíří po Facebooku, WhatsAppu a dalších sítích, a vysvětlujeme, jak je to doopravdy. Klepněte na příspěvek a přečtete si rozbor. Jména a fotky soukromých lidí na obrázcích zakrýváme.
@@ -2730,6 +2871,480 @@ KAPITOLA 7: OTÁZKY KVÍZU
 ======================================================================
 # U řádku ODPOVĚĎ pište jen slovo „podvod“, nebo „v pořádku“.
 
+# ===================== HISTORIE DEZINFORMACÍ =====================
+
+[historie.001-rok] HISTORIE – ROK
+8. století
+
+[historie.002-text] HISTORIE – NÁZEV
+Konstantinova donace: listina, která „dala“ papeži vládu nad Západem
+
+[historie.003-p] HISTORIE – CO SE TVRDILO
+Římský císař Konstantin prý ve 4. století daroval papeži vládu nad Římem a celou západní částí říše. Listina se po staletí používala jako důkaz.
+
+[historie.004-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.005-p] HISTORIE – JAK TO BYLO
+Listina byla padělek vyrobený asi o 400 let později. V roce 1440 to dokázal učenec Lorenzo Valla: text obsahoval slova a obraty, které se ve 4. století vůbec nepoužívaly.
+
+[historie.006-div] HISTORIE – POUČENÍ
+**Poučení:** i „úřední“ dokument může být podvrh. Prozradí ho detaily, které do své doby nepatří.
+
+[historie.007-rok] HISTORIE – ROK
+1817
+
+[historie.008-text] HISTORIE – NÁZEV
+Rukopisy královédvorský a zelenohorský
+
+[historie.009-p] HISTORIE – CO SE TVRDILO
+V zapomenutých sklepích se našly staročeské básně ze 13. století a ještě starší. Měly dokázat, že Češi měli bohatou literaturu dřív než Němci.
+
+[historie.010-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.011-p] HISTORIE – JAK TO BYLO
+Šlo o padělky z 19. století. Vědci včetně pozdějšího prezidenta T. G. Masaryka a jazykovědce Jana Gebauera to v 80. letech 19. století doložili rozborem jazyka. Mnoho lidí je za to tehdy označilo za zrádce národa.
+
+[historie.012-div] HISTORIE – POUČENÍ
+**Poučení:** nejsnáz uvěříme tomu, co lichotí nám nebo „našim“. A kdo upozorní na nepříjemnou pravdu, bývá terčem útoků.
+
+[historie.013-rok] HISTORIE – ROK
+1835
+
+[historie.014-text] HISTORIE – NÁZEV
+Velký měsíční podvod
+
+[historie.015-p] HISTORIE – CO SE TVRDILO
+Americké noviny The Sun otiskly sérii článků: slavný astronom prý novým dalekohledem objevil na Měsíci lesy, zvířata a okřídlené lidi.
+
+[historie.016-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.017-p] HISTORIE – JAK TO BYLO
+Všechno si vymysleli novináři. Noviny tím ale zvedly prodej a lidé o „objevu“ nadšeně debatovali celé týdny.
+
+[historie.018-div] HISTORIE – POUČENÍ
+**Poučení:** senzace se prodává. Kdo vydělává na pozornosti, nemusí se moc starat o pravdu.
+
+[historie.019-rok] HISTORIE – ROK
+1800–1815
+
+[historie.020-text] HISTORIE – NÁZEV
+Napoleon byl prý mrňous
+
+[historie.021-p] HISTORIE – CO SE TVRDILO
+Francouzský císař Napoleon Bonaparte byl malý, a proto prý tolik toužil po moci.
+
+[historie.022-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.023-p] HISTORIE – JAK TO BYLO
+Napoleon měřil zhruba 168 centimetrů, tedy na svou dobu průměr. Mýtus pomohly vytvořit britské karikatury, které ho kreslily jako vzteklého trpaslíka, a také záměna francouzských a anglických palců. Přezdívka „malý kaprál“ navíc vyjadřovala oblibu u vojáků, ne jeho výšku.
+
+[historie.024-div] HISTORIE – POUČENÍ
+**Poučení:** opakovaný obrázek se nám vryje do paměti, i když je nepravdivý. Propaganda nemusí lhát slovy – stačí karikatura.
+
+[historie.025-rok] HISTORIE – ROK
+asi 1903
+
+[historie.026-text] HISTORIE – NÁZEV
+Protokoly sionských mudrců
+
+[historie.027-p] HISTORIE – CO SE TVRDILO
+Tajný dokument prý odhaluje plán Židů ovládnout svět.
+
+[historie.028-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.029-p] HISTORIE – JAK TO BYLO
+Šlo o padělek, který vznikl pravděpodobně v okruhu ruské carské tajné policie. Velké části textu byly opsané ze staršího francouzského satirického spisu, který se se Židy vůbec nezabýval. Přesto se Protokoly šířily dál a nacisté je využívali ke štvaní proti Židům.
+
+[historie.030-div] HISTORIE – POUČENÍ
+**Poučení:** lež, která hledá viníka, může mít strašné následky. Konspirace o „tajných vládcích“ dodnes vycházejí z podobného vzorce.
+
+[historie.031-rok] HISTORIE – ROK
+1930. léta
+
+[historie.032-text] HISTORIE – NÁZEV
+Lidé, kteří zmizeli z fotografií
+
+[historie.033-p] HISTORIE – CO SE TVRDILO
+Na oficiálních fotkách sovětského vůdce Stalina chyběli lidé, kteří s ním dřív stáli.
+
+[historie.034-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.035-p] HISTORIE – JAK TO BYLO
+Když někdo upadl v nemilost, byl často popraven a jeho obraz retušéři vymazali z fotografií. Například šéf tajné policie Nikolaj Ježov zmizel ze snímku, kde se procházel se Stalinem u kanálu. Upravovat fotky tedy uměli dávno před počítači.
+
+[historie.036-div] HISTORIE – POUČENÍ
+**Poučení:** fotka nemusí ukazovat, jak to opravdu bylo. Dnes to s pomocí umělé inteligence zvládne kdokoli.
+
+[historie.037-rok] HISTORIE – ROK
+1938
+
+[historie.038-text] HISTORIE – NÁZEV
+Válka světů v rozhlase
+
+[historie.039-p] HISTORIE – CO SE TVRDILO
+Rozhlasová hra o útoku Marťanů prý v Americe vyvolala masovou paniku, lidé utíkali z domovů.
+
+[historie.040-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.041-p] HISTORIE – JAK TO BYLO
+Hra Orsona Wellese opravdu vyděsila část posluchačů. Velkou paniku ale z velké části „vyrobily“ noviny, které chtěly ukázat, že rozhlas je nebezpečný a nespolehlivý. Pověst o masové hysterii je tak sama napůl mýtem.
+
+[historie.042-div] HISTORIE – POUČENÍ
+**Poučení:** i zpráva o dezinformaci může být přehnaná. Vyplatí se ptát, kdo z příběhu těží.
+
+[historie.043-rok] HISTORIE – ROK
+1940–1990
+
+[historie.044-text] HISTORIE – NÁZEV
+Katyň: vina svalená na jiné
+
+[historie.045-p] HISTORIE – CO SE TVRDILO
+Masový hrob tisíců polských důstojníků v lese u Katyně měli podle Sovětského svazu na svědomí Němci.
+
+[historie.046-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.047-p] HISTORIE – JAK TO BYLO
+Polské zajatce v roce 1940 zavraždila sovětská tajná policie NKVD. Sovětský svaz to přiznal až v roce 1990. Za komunismu se o pravdě nesmělo mluvit ani v Polsku a Československu.
+
+[historie.048-div] HISTORIE – POUČENÍ
+**Poučení:** státní propaganda dokáže lež udržet celá desetiletí. Proto je důležité mít svobodná média a otevřené archivy.
+
+[historie.049-rok] HISTORIE – ROK
+1983
+
+[historie.050-text] HISTORIE – NÁZEV
+Operace INFEKCE: „AIDS vyrobili Američané“
+
+[historie.051-p] HISTORIE – CO SE TVRDILO
+Virus HIV, který způsobuje AIDS, prý vyrobila americká armáda v laboratoři jako biologickou zbraň.
+
+[historie.052-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.053-p] HISTORIE – JAK TO BYLO
+Tuto lež cíleně šířila sovětská tajná služba KGB. Začala článkem v málo známých indických novinách a přes další země se dostala do médií po celém světě. Pomáhaly jí i další tajné služby východního bloku včetně československé StB.
+
+[historie.054-div] HISTORIE – POUČENÍ
+**Poučení:** dezinformace se často „vyperou“ přes vzdálený a neznámý zdroj, aby vypadaly důvěryhodně. Stejně to funguje i dnes.
+
+[historie.055-rok] HISTORIE – ROK
+17. 11. 1989
+
+[historie.056-text] HISTORIE – NÁZEV
+Mrtvý student Martin Šmíd
+
+[historie.057-p] HISTORIE – CO SE TVRDILO
+Při zásahu proti studentské demonstraci v Praze byl prý ubit student Martin Šmíd.
+
+[historie.058-b] HISTORIE – POPISEK
+Jak to bylo:
+
+[historie.059-p] HISTORIE – JAK TO BYLO
+Žádný student nezemřel. Zprávu rozšířili lidé, kteří uvěřili inscenaci – „mrtvého“ hrál příslušník StB. Fáma přesto pomohla vyburcovat veřejnost. Proč tajná policie něco takového nastražila, se dodnes vyšetřuje a vykládá různě.
+
+[historie.060-div] HISTORIE – POUČENÍ
+**Poučení:** i v dobrém úmyslu se šíří nepravdy. A nepravda nakonec vždycky vyjde najevo.
+
+[historie.061-h1] HISTORIE – NADPIS
+Historie dezinformací: lhalo se odjakživa
+
+[historie.062-p] HISTORIE – PEREX
+Padělané listiny, vymyšlené senzace, upravené fotky i lži šířené tajnými službami. Dezinformace nejsou vynálezem internetu – internet je jen dokáže rozšířit rychleji. Na příkladech z historie uvidíte, že triky se opakují.
+
+[historie.063-obrazek] HISTORIE – POPIS OBRÁZKU
+Starší člověk čte noviny
+
+[historie.064-menu] ODKAZ (druhá řada menu)
+Historie
+
+[historie.065-roz] ROZCESTNÍK – NÁZEV
+Historie dezinformací
+
+[historie.066-roz] ROZCESTNÍK – POPIS
+Napoleon, padělané rukopisy, upravené fotky a další příklady z minulosti.
+
+# ===================== KVÍZ PRAVDA, NEBO HOAX? (zprávy z testu E-Bezpečí) =====================
+
+--- Otázka kvízu hoaxů 1 ---
+
+[kviz-hoaxy.1-situace] NADPIS OTÁZKY
+Řetězový e-mail
+
+[kviz-hoaxy.1-zprava] ZPRÁVA
+Když vás násilník donutí vybrat peníze z bankomatu, zadejte PIN pozpátku. Automat peníze vydá a zároveň přivolá policii. Přepošlete co nejvíce lidem!
+
+[kviz-hoaxy.1-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-01.jpg
+
+[kviz-hoaxy.1-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.1-vysvetleni] VYSVĚTLENÍ
+Hoax, který internetem koluje už od roku 2007. Žádný bankomat takovou funkci nemá. V nouzi volejte 158 nebo 112.
+
+--- Otázka kvízu hoaxů 2 ---
+
+[kviz-hoaxy.2-situace] NADPIS OTÁZKY
+Zpráva ze světa
+
+[kviz-hoaxy.2-zprava] ZPRÁVA
+Želva v Thajsku postupně spolykala skoro tisíc mincí, které jí do nádrže házeli pověrčiví lidé. Veterináři jí při operaci vyndali pět kilogramů mincí.
+
+[kviz-hoaxy.2-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-02.jpg
+
+[kviz-hoaxy.2-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.2-vysvetleni] VYSVĚTLENÍ
+Je to pravda. O želvě s přezdívkou „spořicí prasátko“ psala světová média včetně agentury Reuters.
+
+--- Otázka kvízu hoaxů 3 ---
+
+[kviz-hoaxy.3-situace] NADPIS OTÁZKY
+Fotka na Facebooku
+
+[kviz-hoaxy.3-zprava] ZPRÁVA
+Posílej to dál!!! To je nádraží v Chebu. Migranti, které vyhostili z Německa. Televize o tom mlčí!
+
+[kviz-hoaxy.3-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-03.jpg
+
+[kviz-hoaxy.3-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.3-vysvetleni] VYSVĚTLENÍ
+Hoax. Fotka je koláž – prázdný vlak doplněný davem cestujících z Indonésie. Nic takového se v Chebu nestalo.
+
+--- Otázka kvízu hoaxů 4 ---
+
+[kviz-hoaxy.4-situace] NADPIS OTÁZKY
+Zpráva z Německa
+
+[kviz-hoaxy.4-zprava] ZPRÁVA
+91letá důchodkyně v norimberském muzeu vyplnila propiskou křížovku na vystaveném obraze, který byl pojištěný na 80 000 eur. Obraz totiž vyzýval: „Doplňte slova.“
+
+[kviz-hoaxy.4-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-04.jpg
+
+[kviz-hoaxy.4-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.4-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Událost se opravdu stala a psala o ní i česká média.
+
+--- Otázka kvízu hoaxů 5 ---
+
+[kviz-hoaxy.5-situace] NADPIS OTÁZKY
+Článek z novin
+
+[kviz-hoaxy.5-zprava] ZPRÁVA
+Novela zákona zavádí houbařský lístek. Bez něj nesmíte do lesa na houby. Stojí 2 000 Kč ročně a musíte složit zkoušku z poznávání hub.
+
+[kviz-hoaxy.5-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-05.jpg
+
+[kviz-hoaxy.5-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.5-vysvetleni] VYSVĚTLENÍ
+Hoax. Šlo o novinářskou recesi z rubriky „Víkendová kachna“. Houby pro svou potřebu sbírat smíte.
+
+--- Otázka kvízu hoaxů 6 ---
+
+[kviz-hoaxy.6-situace] NADPIS OTÁZKY
+Zajímavost
+
+[kviz-hoaxy.6-zprava] ZPRÁVA
+V roce 1945 přežil kohout v Coloradu bez hlavy celých 18 měsíců.
+
+[kviz-hoaxy.6-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-06.jpg
+
+[kviz-hoaxy.6-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.6-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Kohout Mike přežil, protože mu zůstala zachovaná část mozku. Psala o něm třeba BBC.
+
+--- Otázka kvízu hoaxů 7 ---
+
+[kviz-hoaxy.7-situace] NADPIS OTÁZKY
+Příspěvek na Facebooku
+
+[kviz-hoaxy.7-zprava] ZPRÁVA
+Kamarád byl na testu na covid. Za měsíc si vytáhl z nosu tohle – nanočip, který vám zdravotník při testu strčí do nosu!
+
+[kviz-hoaxy.7-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-07.jpg
+
+[kviz-hoaxy.7-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.7-vysvetleni] VYSVĚTLENÍ
+Hoax. Na fotce je ve skutečnosti „nejmenší Bible na světě“ – drobná destička, na kterou izraelští vědci vyryli text Starého zákona.
+
+--- Otázka kvízu hoaxů 8 ---
+
+[kviz-hoaxy.8-situace] NADPIS OTÁZKY
+Z historie
+
+[kviz-hoaxy.8-zprava] ZPRÁVA
+Za druhé světové války sloužil v polské armádě medvěd jménem Wojtek. Nosil bedny s municí a dostal hodnost desátníka.
+
+[kviz-hoaxy.8-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-08.jpg
+
+[kviz-hoaxy.8-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.8-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Medvěd Wojtek opravdu sloužil u polských vojáků a má dokonce své sochy.
+
+--- Otázka kvízu hoaxů 9 ---
+
+[kviz-hoaxy.9-situace] NADPIS OTÁZKY
+Zpráva z internetu
+
+[kviz-hoaxy.9-zprava] ZPRÁVA
+EU chce zakázat Krtečka. Je černý a kope díry v zemi, a to už se dnes nesluší.
+
+[kviz-hoaxy.9-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-09.jpg
+
+[kviz-hoaxy.9-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.9-vysvetleni] VYSVĚTLENÍ
+Hoax. Šlo o vtipnou vymyšlenou zprávu, kterou lidé začali sdílet vážně.
+
+--- Otázka kvízu hoaxů 10 ---
+
+[kviz-hoaxy.10-situace] NADPIS OTÁZKY
+Zpráva ze světa
+
+[kviz-hoaxy.10-zprava] ZPRÁVA
+Při povodních v Pákistánu v roce 2010 utekly miliony pavouků do korun stromů a pavučinami je obalily celé dokola.
+
+[kviz-hoaxy.10-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-10.jpg
+
+[kviz-hoaxy.10-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.10-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Fotky zahalených stromů obletěly svět.
+
+--- Otázka kvízu hoaxů 11 ---
+
+[kviz-hoaxy.11-situace] NADPIS OTÁZKY
+Obrázek na sociální síti
+
+[kviz-hoaxy.11-zprava] ZPRÁVA
+Vyměním svůj důchod za 45 let práce za kapesné migrantů v ČR – 21 000 Kč měsíčně.
+
+[kviz-hoaxy.11-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-11.jpg
+
+[kviz-hoaxy.11-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.11-vysvetleni] VYSVĚTLENÍ
+Hoax. Žádné takové „kapesné“ neexistuje. Stejný obrázek se šířil i v jiných zemích, jen s jinými částkami.
+
+--- Otázka kvízu hoaxů 12 ---
+
+[kviz-hoaxy.12-situace] NADPIS OTÁZKY
+Zajímavost
+
+[kviz-hoaxy.12-zprava] ZPRÁVA
+Existují drobní živočichové, kteří přežijí teploty od 150 °C až po −273 °C, obrovský tlak i radiaci tisíckrát silnější, než jakou snese člověk.
+
+[kviz-hoaxy.12-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-12.jpg
+
+[kviz-hoaxy.12-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.12-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Jsou to želvušky – mikroskopičtí živočichové, kteří patří k nejodolnějším na světě.
+
+--- Otázka kvízu hoaxů 13 ---
+
+[kviz-hoaxy.13-situace] NADPIS OTÁZKY
+Dobrá rada
+
+[kviz-hoaxy.13-zprava] ZPRÁVA
+Když najdete ptáče vypadlé z hnízda, nedotýkejte se ho! Zůstal by na něm váš pach a rodiče by ho odvrhli.
+
+[kviz-hoaxy.13-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-13.jpg
+
+[kviz-hoaxy.13-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.13-vysvetleni] VYSVĚTLENÍ
+Hoax, přesněji rozšířený mýtus. Ptáci mají slabý čich a pach člověka necítí. Nejlepší je ptáče opatrně vrátit do hnízda.
+
+--- Otázka kvízu hoaxů 14 ---
+
+[kviz-hoaxy.14-situace] NADPIS OTÁZKY
+Zajímavost
+
+[kviz-hoaxy.14-zprava] ZPRÁVA
+Toto strašidelně vypadající zvíře uloví a sní svou kořist za méně než desetinu sekundy. A umí čichat i pod vodou.
+
+[kviz-hoaxy.14-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-14.jpg
+
+[kviz-hoaxy.14-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+pravda
+
+[kviz-hoaxy.14-vysvetleni] VYSVĚTLENÍ
+Je to pravda. Je to krtek hvězdonosý ze Severní Ameriky.
+
+--- Otázka kvízu hoaxů 15 ---
+
+[kviz-hoaxy.15-situace] NADPIS OTÁZKY
+Všeobecně známá věc
+
+[kviz-hoaxy.15-zprava] ZPRÁVA
+Býci nesnášejí červenou barvu, proto mají toreadoři červené plachty.
+
+[kviz-hoaxy.15-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-15.jpg
+
+[kviz-hoaxy.15-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.15-vysvetleni] VYSVĚTLENÍ
+Hoax. Býci červenou barvu nerozliší. Reagují na pohyb plachty, ne na její barvu.
+
+--- Otázka kvízu hoaxů 16 ---
+
+[kviz-hoaxy.16-situace] NADPIS OTÁZKY
+Slavná fotka
+
+[kviz-hoaxy.16-zprava] ZPRÁVA
+Albert Einstein odjíždí na kole od výbuchu atomové bomby, kterou pomáhal testovat.
+
+[kviz-hoaxy.16-obrazek] OBRÁZEK (soubor ve složce obrazky/kviz-hoaxy)
+zprava-16.jpg
+
+[kviz-hoaxy.16-odpoved] SPRÁVNÁ ODPOVĚĎ (hoax / pravda)
+hoax
+
+[kviz-hoaxy.16-vysvetleni] VYSVĚTLENÍ
+Hoax. Je to koláž. Fotka Einsteina na kole je z roku 1933, výbuch z roku 1962 – sedm let po jeho smrti.
+
 --- Otázka kvízu 1 ---
 
 [kviz-otazky.1-situace] NADPIS OTÁZKY
@@ -3112,6 +3727,54 @@ Nevadí, právě proto se to učíme. Projděte si ukázky a zkuste kvíz znovu.
 
 [skript.kviz-znovu] TLAČÍTKO
 Zkuste kvíz znovu
+
+[skript.hoax-kviz-podezrele] TLAČÍTKO (kvíz hoaxů)
+Je to hoax
+
+[skript.hoax-kviz-v-poradku] TLAČÍTKO (kvíz hoaxů)
+Je to pravda
+
+[skript.hoax-kviz-situace-podezrela] TEXT (kvíz hoaxů)
+Tahle zpráva je hoax.
+
+[skript.hoax-kviz-situace-v-poradku] TEXT (kvíz hoaxů)
+Tahle zpráva je pravdivá.
+
+[skript.hoax-kviz-vysledek-vse] TEXT (kvíz hoaxů)
+Výborně! Smyšlenou zprávu poznáte na první pohled.
+
+[skript.hoax-kviz-vysledek-dobre] TEXT (kvíz hoaxů)
+Vedli jste si velmi dobře. Projděte si ještě, jak hoax poznat.
+
+[skript.hoax-kviz-vysledek-slabsi] TEXT (kvíz hoaxů)
+Nevadí, některé zprávy jsou opravdu zrádné. Přečtěte si, jak hoax poznat, a zkuste kvíz znovu.
+
+[skript.hoax-deda-start] DĚDA LÁĎA (kvíz hoaxů, začátek)
+Přečtěte si zprávu a rozhodněte: je pravdivá, nebo je to hoax? Pozor, někdy je pravda neuvěřitelnější než výmysl.
+
+[skript.hoax-deda-konec-vse] DĚDA LÁĎA (kvíz hoaxů, všechno správně)
+Klobouk dolů! Na vás si žádný hoax nepřijde.
+
+[skript.hoax-deda-konec-dobre] DĚDA LÁĎA (kvíz hoaxů, skoro všechno)
+To se povedlo! Pár zpráv vás potrápilo, ale máte dobrý čich na nesmysly.
+
+[skript.hoax-deda-konec-slabsi] DĚDA LÁĎA (kvíz hoaxů, víc chyb)
+Nic si z toho nedělejte. Hoaxy jsou mazané. Přečtěte si, jak je poznat, a zkuste to znovu.
+
+[skript.deda-krit-hoaxy] DĚDA LÁĎA (stránka Hoaxy)
+Než něco přepošlete dál, zkuste to nejdřív vyhledat. Hoaxy žijou z toho, že je lidi posílají bez přemýšlení.
+
+[skript.deda-krit-konspirace] DĚDA LÁĎA (stránka Konspirace)
+Když někdo tvrdí, že za vším stojí tajné spiknutí, chtějte důkazy. Video z internetu důkaz není.
+
+[skript.deda-krit-valka] DĚDA LÁĎA (stránka Válka na Ukrajině)
+Ve válce se lže nejvíc. Fotkám a videím věřte, až když si je ověříte.
+
+[skript.deda-krit-ze-siti] DĚDA LÁĎA (stránka Ze sociálních sítí)
+Tady rozebíráme příspěvky, které kolujou po sítích. Podívejte se, jak to s nimi doopravdy je.
+
+[skript.deda-krit-historie] DĚDA LÁĎA (stránka Historie dezinformací)
+Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.
 
 [skript.deda-spravne-1] DĚDA LÁĎA (kvíz, správná odpověď)
 Výborně, na tohle jste nenaletěli!
