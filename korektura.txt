@@ -58,6 +58,22 @@ Kvíz: pravda, nebo hoax?
 
 Kvíz: poznáte smyšlenou zprávu?
 
+Hoaxy o válce
+
+Lži o válce na Ukrajině a jak je poznat
+
+Rozbory příspěvků
+
+Co koluje na sítích a jak je to doopravdy
+
+Lži v politice
+
+Proč někteří politici lžou a jak je ověřit
+
+Historie dezinformací
+
+Od Napoleona po Irák – lži, které změnily dějiny
+
 Podvodníci často vytvářejí pocit, že musíte jednat hned
 -------------------------------------------------------
 
@@ -1593,8 +1609,6 @@ Hlídejte emoce
 
 Když vás projev hlavně rozzlobí nebo vyděsí, je to důvod zpomalit.
 
-Lži v politice
-
 Lži a polopravdy v politice
 
 Proč politici přehánějí a lžou a jak si jejich tvrzení ověřit.
@@ -1830,8 +1844,6 @@ Historie dezinformací: lhalo se odjakživa
 Padělané listiny, vymyšlené senzace, upravené fotky i lži šířené tajnými službami. Dezinformace nejsou vynálezem internetu – internet je jen dokáže rozšířit rychleji. Na příkladech z historie uvidíte, že triky se opakují.
 
 Starší člověk čte noviny
-
-Historie dezinformací
 
 Napoleon, americký brouk, Černobyl, válka v Iráku a další příklady z minulosti.
 
@@ -2096,10 +2108,6 @@ Pomáháme lidem s problémy na internetu
 Ukázky podvodů
 
 Jak ověřit zprávu
-
-Hoaxy o válce
-
-Rozbory příspěvků
 
 Kvíz o hoaxech
 

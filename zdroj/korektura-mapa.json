@@ -197,6 +197,67 @@
   ]
  },
  {
+  "druh": "text",
+  "text": "Hoaxy o válce",
+  "klice": [
+   "uvod.137-b",
+   "horni-lista.043-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lži o válce na Ukrajině a jak je poznat",
+  "klice": [
+   "uvod.138-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Rozbory příspěvků",
+  "klice": [
+   "uvod.139-b",
+   "horni-lista.044-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Co koluje na sítích a jak je to doopravdy",
+  "klice": [
+   "uvod.140-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lži v politice",
+  "klice": [
+   "uvod.141-b",
+   "politici.033-menu"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Proč někteří politici lžou a jak je ověřit",
+  "klice": [
+   "uvod.142-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Historie dezinformací",
+  "klice": [
+   "uvod.143-b",
+   "historie.064-menu",
+   "historie.065-roz"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Od Napoleona po Irák – lži, které změnily dějiny",
+  "klice": [
+   "uvod.144-text"
+  ]
+ },
+ {
   "druh": "n2",
   "text": "Podvodníci často vytvářejí pocit, že musíte jednat hned",
   "klice": [
@@ -5247,13 +5308,6 @@
  },
  {
   "druh": "text",
-  "text": "Lži v politice",
-  "klice": [
-   "politici.033-menu"
-  ]
- },
- {
-  "druh": "text",
   "text": "Lži a polopravdy v politice",
   "klice": [
    "politici.034-roz",
@@ -6079,14 +6133,6 @@
   "text": "Starší člověk čte noviny",
   "klice": [
    "historie.063-obrazek"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Historie dezinformací",
-  "klice": [
-   "historie.064-menu",
-   "historie.065-roz"
   ]
  },
  {
@@ -6943,20 +6989,6 @@
   "text": "Jak ověřit zprávu",
   "klice": [
    "horni-lista.019-a"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Hoaxy o válce",
-  "klice": [
-   "horni-lista.043-a"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Rozbory příspěvků",
-  "klice": [
-   "horni-lista.044-a"
   ]
  },
  {

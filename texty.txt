@@ -258,6 +258,30 @@ Kvíz: pravda, nebo hoax?
 [uvod.136-text] ÚVOD – KARTA POPIS
 Kvíz: poznáte smyšlenou zprávu?
 
+[uvod.137-b] ÚVOD – KARTA
+Hoaxy o válce
+
+[uvod.138-text] ÚVOD – KARTA POPIS
+Lži o válce na Ukrajině a jak je poznat
+
+[uvod.139-b] ÚVOD – KARTA
+Rozbory příspěvků
+
+[uvod.140-text] ÚVOD – KARTA POPIS
+Co koluje na sítích a jak je to doopravdy
+
+[uvod.141-b] ÚVOD – KARTA
+Lži v politice
+
+[uvod.142-text] ÚVOD – KARTA POPIS
+Proč někteří politici lžou a jak je ověřit
+
+[uvod.143-b] ÚVOD – KARTA
+Historie dezinformací
+
+[uvod.144-text] ÚVOD – KARTA POPIS
+Od Napoleona po Irák – lži, které změnily dějiny
+
 [uvod.007-obrazek] POPIS OBRÁZKU (slyší ho nevidomí, na stránce není vidět)
 Starší pár sedí večer doma na pohovce a společně si prohlíží telefon
 
