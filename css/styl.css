@@ -1893,3 +1893,6 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 :root[data-theme="dark"] .msg.bot.vz { background: #16294A; border-color: #2E4F85; }
 .chat.vz-on .chat-note { display: none; }
 .chat-vzform { padding-bottom: 12px; }
+.hist-foto { margin: 0 0 14px; max-width: 560px; }
+.hist-foto img { width: 100%; height: auto; border-radius: 14px; display: block; filter: grayscale(.15); }
+.hist-foto figcaption { font-size: .88rem; color: var(--muted); margin-top: 6px; }

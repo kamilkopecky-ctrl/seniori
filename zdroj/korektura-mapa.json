@@ -5669,7 +5669,7 @@
  },
  {
   "druh": "text",
-  "text": "**Zdroje:** [Seznam Zprávy – Smrt Anežky Hrůzové nebyla rituální vražda](https://www.seznamzpravy.cz/clanek/309952), [ČT24 – Byl Hilsner vrahem, nebo obětí?](https://ct24.ceskatelevize.cz/clanek/kultura/byl-hilsner-vrahem-nebo-obeti-ct-vysetruje-sto-let-stary-zlocin-v-polne-121065)",
+  "text": "**Zdroje:** [Hlídací pes – Adam Drda: Leopold Hilsner nebyl obětí justičního omylu, ale justiční zvůle](https://hlidacipes.org/adam-drda-leopold-hilsner-nebyl-obeti-justicniho-omylu-ale-justicni-zvule/), [Seznam Zprávy – Smrt Anežky Hrůzové nebyla rituální vražda](https://www.seznamzpravy.cz/clanek/309952), [ČT24 – Byl Hilsner vrahem, nebo obětí?](https://ct24.ceskatelevize.cz/clanek/kultura/byl-hilsner-vrahem-nebo-obeti-ct-vysetruje-sto-let-stary-zlocin-v-polne-121065)",
   "klice": [
    "zdroje-karet.319-p"
   ]
@@ -6210,7 +6210,7 @@
  },
  {
   "druh": "text",
-  "text": "Žádná „rituální vražda“ neexistuje – je to stará pověra, kterou šířili nepřátelé Židů. Vyšetřování bylo zfušované a Hilsner byl odsouzen bez skutečných důkazů. Proti pověře se veřejně postavil profesor Tomáš Garrigue Masaryk, pozdější první prezident. Lidé ho za to uráželi a demonstrovali proti němu. Hilsner strávil ve vězení 19 let, než ho císař omilostnil. Kdo dívku skutečně zabil, se nikdy nezjistilo.",
+  "text": "Žádná „rituální vražda“ neexistuje – je to stará pověra, kterou šířili nepřátelé Židů. Vyšetřování bylo zfušované a soud se nechal strhnout předsudky. Hilsnera v roce 1899 v Kutné Hoře odsoudili k smrti. Rozsudek byl zrušen, ale při novém procesu v Písku dostal trest smrti znovu. Císař mu ho v roce 1901 změnil na doživotí a v roce 1918 ho omilostnil – ve vězení strávil přes 18 let. Proti pověře se veřejně postavil profesor Tomáš Garrigue Masaryk, pozdější první prezident, a lidé ho za to uráželi. Kdo dívku skutečně zabil, se nikdy nezjistilo. Hilsner nebyl dodnes úředně rehabilitován.",
   "klice": [
    "historie.088-p"
   ]
@@ -6220,6 +6220,13 @@
   "text": "**Poučení:** když se fáma spojí se strachem a nenávistí k určité skupině lidí, může zničit život nevinnému člověku. Masaryk ukázal, že je potřeba se ozvat, i když většina kolem křičí opak.",
   "klice": [
    "historie.089-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Anežka Hrůzová (vlevo) a Leopold Hilsner na dobové fotografii a kresbě z roku 1899.",
+  "klice": [
+   "historie.091-popisek"
   ]
  },
  {
@@ -8317,6 +8324,132 @@
   "text": "Senior s tabletem čte předvolební zprávy",
   "klice": [
    "politici.003-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Senior s vnučkou se dívají na bílé čáry za letadly na obloze",
+  "klice": [
+   "dezinformace.132-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší žena s telefonem na lavičce v parku, v dálce stožár mobilní sítě",
+  "klice": [
+   "dezinformace.138-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lékařka vysvětluje staršímu pánovi očkování",
+  "klice": [
+   "dezinformace.144-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší žena nedůvěřivě hledí na reklamu na zázračný lék v notebooku",
+  "klice": [
+   "dezinformace.150-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starý pán se dívá dalekohledem na Měsíc, na parapetu fotka z přistání na Měsíci",
+  "klice": [
+   "dezinformace.156-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší žena se dívá na moře k obzoru, kde mizí plachetnice",
+  "klice": [
+   "dezinformace.162-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Dva senioři v kavárně, pán drží obrázek oka v pyramidě",
+  "klice": [
+   "dezinformace.168-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starý pán čte příspěvky na notebooku, dcera se na něj ustaraně dívá",
+  "klice": [
+   "dezinformace.231-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší pár v obchodě čte složení na obalu potraviny",
+  "klice": [
+   "dezinformace.174-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starý pán platí v obchodě hotovostí, za ním žena platí telefonem",
+  "klice": [
+   "dezinformace.180-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší žena porovnává dva satelitní snímky na notebooku",
+  "klice": [
+   "dezinformace.200-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vědkyně v laboratoři vysvětluje staršímu pánovi, co vidí na tabletu",
+  "klice": [
+   "dezinformace.204-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší pán porovnává na monitoru původní a upravenou fotografii",
+  "klice": [
+   "dezinformace.208-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší žena sleduje video v televizi a ověřuje ho v telefonu",
+  "klice": [
+   "dezinformace.212-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vnuk hraje počítačovou hru s letadlem, děda vidí stejný záběr v telefonu",
+  "klice": [
+   "dezinformace.216-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší paní nakupuje zeleninu, prodavačka se na ni usmívá",
+  "klice": [
+   "dezinformace.220-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Starší žena v telefonu vidí výzvu ke sbírce s plyšovým medvídkem",
+  "klice": [
+   "dezinformace.224-obrazek"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Dobová fotografie Anežky Hrůzové a kresba Leopolda Hilsnera",
+  "klice": [
+   "historie.090-obrazek"
   ]
  },
  {
