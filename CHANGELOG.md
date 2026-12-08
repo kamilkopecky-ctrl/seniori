@@ -8,6 +8,17 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.35.0 · 8. 12. 2026
+- **Nová část Kritické čtení informací** (druhá řada menu): Jak ověřit zprávu (pět otázek, proč lidé šíří dezinformace, lež může ublížit), Hoaxy, Konspirační teorie (chemtrails, 5G, očkování, zázračné léky, Měsíc, placatá Země, Nový světový řád, reptiliáni, QAnon, EU a jídlo, hotovost), Hoaxy o válce na Ukrajině, Rozbory příspěvků ze sociálních sítí, Lži v politice, Historie dezinformací (časová osa od Konstantinovy donace po Irák, včetně Napoleona a vraždy Anežky Hrůzové) a Kvíz Pravda, nebo hoax? (16 zpráv z testu E-Bezpečí).
+- Karty konspirací a hoaxů: oddělené „Co se tvrdí“ a „Jak je to ve skutečnosti“, ke každé kartě zdroje, nové fotky; v historii dobové obrázky s uvedením autora a licence.
+- Telefonát: tři nové simulace podvodných hovorů (falešná bankéřka, falešný policista, falešný investiční poradce) s animovanou křivkou hlasu, přepisem a poznámkami, čeho si všimnout.
+- Děda Láďa je připevněný vlevo dole na všech stránkách kromě úvodu, na stránkách kritického čtení mluví vlastní hlášky a občas mrkne.
+- Chat s dědou: tlačítko „Napsat nám“ pro dotaz nebo připomínku redakci; formulář pro vzkazy i na stránce Zdroje (vzkaz.php, administrace „Vzkazy z webu“, e-mail přes SMTP jako na E-Bezpečí – v config.php vyplnit vzkazy_prijemce).
+- Nová stránka Zdroje a použité materiály (odkaz v patičce).
+- Lišta s novinkami dole (na počítači): zprávy policie, tipy a články E-Bezpečí.
+- Úvod: dlaždice po třech, všechny stránky kritického čtení, výraznější nadpisy; upřesněné omyly (displej telefonu, pan prezident).
+- Opravené fotky se špatně otočeným displejem.
+
 ## 1.34.2 · 8. 12. 2026
 - Druhy podvodů, „Falešné investice“: nový obrázek (obrazky/trik-investice2.jpg) – seniorka gestem odmítá nabídku na notebooku, obrazovka je otočená správně.
 
