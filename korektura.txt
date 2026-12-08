@@ -44,7 +44,7 @@ podvodný e-shop
 
 Podvody: vyberte si téma
 
-Kritické čtení informací
+Dezinformace a hoaxy
 
 Hoaxy
 
@@ -799,7 +799,7 @@ Skrýt lištu se zprávami
 
 Zpět na rozcestník
 
-Další témata kritického čtení
+Další témata o dezinformacích a hoaxech
 
 Poplašné zprávy, které se šíří samy. Jak je poznat a co s nimi.
 
@@ -2373,7 +2373,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.35.1 · 8. 12. 2026
+Verze 1.35.2 · 8. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 

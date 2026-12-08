@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.35.2 · 8. 12. 2026
+- Část „Kritické čtení informací“ se jmenuje konkrétněji **Dezinformace a hoaxy** (menu, úvodní stránka, štítky stránek).
+
 ## 1.35.1 · 8. 12. 2026
 - Nové hlavní menu: místo dvou řad odkazů jsou v záhlaví dvě rozbalovací tlačítka „Podvody“ a „Kritické čtení informací“. Aktuální stránka je zvýrazněná, menu se zavře klepnutím mimo nebo klávesou Esc. Na menších obrazovkách zůstává menu pod tlačítkem se třemi čárkami.
 

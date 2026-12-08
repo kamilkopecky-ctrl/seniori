@@ -126,10 +126,10 @@ Podvody
 Podvody
 
 [horni-lista.040-popis] POPIS DRUHÉ ŘADY MENU (pro nevidomé)
-Kritické čtení informací
+Dezinformace a hoaxy
 
 [horni-lista.046-span] NÁZEV DRUHÉ ŘADY MENU
-Kritické čtení informací
+Dezinformace a hoaxy
 
 [horni-lista.020-a] ODKAZ
 Kvíz o podvodech
@@ -238,7 +238,7 @@ podvodný e-shop
 Podvody: vyberte si téma
 
 [uvod.130-text] ÚVOD – NADPIS DRUHÉ SKUPINY TÉMAT
-Kritické čtení informací
+Dezinformace a hoaxy
 
 [uvod.131-b] ÚVOD – KARTA
 Hoaxy
@@ -1655,13 +1655,13 @@ Skrýt lištu se zprávami
 # ===================== KRITICKÉ ČTENÍ INFORMACÍ (stránky Hoaxy, Konspirace, Válka, Ze sítí, Kvíz) =====================
 
 [kriticke.001-span] ŠTÍTEK NAD NADPISEM (všechny stránky kritického čtení)
-Kritické čtení informací
+Dezinformace a hoaxy
 
 [kriticke.002-text] TLAČÍTKO ZPĚT (stránky kritického čtení)
 Zpět na rozcestník
 
 [kriticke.101-text] ROZCESTNÍK – NADPIS
-Další témata kritického čtení
+Další témata o dezinformacích a hoaxech
 
 [kriticke.102-text] ROZCESTNÍK – NÁZEV
 Hoaxy
@@ -2899,7 +2899,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.35.1 · 8. 12. 2026
+Verze 1.35.2 · 8. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.

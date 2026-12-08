@@ -142,7 +142,7 @@
  },
  {
   "druh": "text",
-  "text": "Kritické čtení informací",
+  "text": "Dezinformace a hoaxy",
   "klice": [
    "uvod.130-text",
    "kriticke.001-span",
@@ -2614,7 +2614,7 @@
  },
  {
   "druh": "text",
-  "text": "Další témata kritického čtení",
+  "text": "Další témata o dezinformacích a hoaxech",
   "klice": [
    "kriticke.101-text"
   ]
@@ -7947,7 +7947,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.35.1 · 8. 12. 2026",
+  "text": "Verze 1.35.2 · 8. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
