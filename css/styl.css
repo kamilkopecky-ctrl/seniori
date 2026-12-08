@@ -1841,3 +1841,14 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .pol-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 1100px) { .pol-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .pol-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Zdroje */
+.zdroje-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.zdroje-sk { padding: 22px 24px; display: grid; gap: 10px; }
+.zdroje-sk h2 { font-size: 1.2rem; margin: 0; }
+.zdroje-sk ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.zdroje-sk li span { color: var(--muted); font-size: .88rem; }
+.zdroje-sk p { margin: 0; }
+.zdroje-pozn { grid-column: 1 / -1; border-left: 5px solid #0E9DB0; }
+.foot-zdroje a { color: inherit; font-weight: 600; }
+@media (max-width: 860px) { .zdroje-grid { grid-template-columns: minmax(0, 1fr); } }

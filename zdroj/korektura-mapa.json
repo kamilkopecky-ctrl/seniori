@@ -2557,7 +2557,8 @@
   "druh": "text",
   "text": "Hoaxy o válce na Ukrajině",
   "klice": [
-   "kriticke.106-text"
+   "kriticke.106-text",
+   "zdroje.022-h2"
   ]
  },
  {
@@ -5177,7 +5178,8 @@
   "druh": "text",
   "text": "Lži a polopravdy v politice",
   "klice": [
-   "politici.034-roz"
+   "politici.034-roz",
+   "zdroje.015-h2"
   ]
  },
  {
@@ -5185,6 +5187,259 @@
   "text": "Proč politici přehánějí a lžou a jak si jejich tvrzení ověřit.",
   "klice": [
    "politici.035-roz"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Data, která se na web načítají automaticky",
+  "klice": [
+   "zdroje.001-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Policie ČR – zprávy krajských ředitelství (novinky a mapa podvodů)",
+  "klice": [
+   "zdroje.002-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Česká obchodní inspekce – seznam rizikových e-shopů (otevřená data)",
+  "klice": [
+   "zdroje.003-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "E-Bezpečí – nejnovější články (lišta dole a stránka Novinky)",
+  "klice": [
+   "zdroje.004-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoaxy a kvíz Pravda, nebo hoax?",
+  "klice": [
+   "zdroje.005-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "E-Bezpečí – test Pravda, nebo lež? (zprávy a obrázky v kvízu)",
+  "klice": [
+   "zdroje.006-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "E-Bezpečí – Logo žáby neoznačuje hmyz v potravinách, jde o hoax",
+  "klice": [
+   "zdroje.007-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax.cz – databáze hoaxů a řetězových zpráv",
+  "klice": [
+   "zdroje.008-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Proč lidé šíří dezinformace",
+  "klice": [
+   "zdroje.009-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Aktuálně.cz – Nevěřím tomu, dělám to pro peníze, hájil se dezinformátor",
+  "klice": [
+   "zdroje.010-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Echo24 – Konspirátor musí zaplatit 49 milionů dolarů (Alex Jones)",
+  "klice": [
+   "zdroje.011-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seznam Zprávy – Soud snížil Jonesovi trest za šíření dezinformací",
+  "klice": [
+   "zdroje.012-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "CBS News / AP – In Macedonia's fake news hub, this teen shows how it's done",
+  "klice": [
+   "zdroje.013-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seznam Zprávy – Přehled těch, kteří v Česku vydělávají na strachu lidí",
+  "klice": [
+   "zdroje.014-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Full Fact – £350 million EU claim „a clear misuse of official statistics“",
+  "klice": [
+   "zdroje.016-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "UK Statistics Authority – dopis ministru zahraničí k částce 350 milionů liber",
+  "klice": [
+   "zdroje.017-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "The Week – Trump made 30,573 false claims as president (podle The Washington Post)",
+  "klice": [
+   "zdroje.018-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Mediaite – Washington Post Fact Checker: 67 nepravdivých tvrzení Bidena za 100 dní",
+  "klice": [
+   "zdroje.019-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "ČT24 – Politici říkají nepravdu asi v pětině případů (Demagog.cz)",
+  "klice": [
+   "zdroje.020-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Demagog.cz – ověřování výroků politiků",
+  "klice": [
+   "zdroje.021-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "E-Bezpečí – test Pravda, nebo lež? (fotomontáž s tričkem)",
+  "klice": [
+   "zdroje.023-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ministerstvo vnitra – Seznam veřejných sbírek",
+  "klice": [
+   "zdroje.024-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pomoc, poradenství a partneři",
+  "klice": [
+   "zdroje.025-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Online poradna napisnam.cz",
+  "klice": [
+   "zdroje.026-a",
+   "horni-lista.025-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pan Prokoukl – preventivní kampaň",
+  "klice": [
+   "zdroje.027-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "E-Bezpečí – umělá inteligence a její rizika",
+  "klice": [
+   "zdroje.028-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Institut, Pedagogická fakulta Univerzity Palackého v Olomouci",
+  "klice": [
+   "zdroje.029-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Česká obchodní inspekce",
+  "klice": [
+   "zdroje.030-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zprávy policie použité na webu",
+  "klice": [
+   "zdroje.031-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Seznam se načítá ze souboru s novinkami a každý týden se doplňuje.",
+  "klice": [
+   "zdroje.032-p"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Jak jsme texty připravili",
+  "klice": [
+   "zdroje.033-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Texty o konspiračních teoriích a historii dezinformací připravila redakce E-Bezpečí z obecně dostupných encyklopedických a odborných zdrojů. Zdroje k jednotlivým tématům průběžně doplňujeme. Fotografie a ilustrace na webu jsou vytvořené pomocí umělé inteligence a nezobrazují skutečné lidi. Hlas dědy Ládi je také vytvořený umělou inteligencí.",
+  "klice": [
+   "zdroje.034-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Našli jste chybu nebo znáte lepší zdroj? Napište nám přes [napisnam.cz](https://www.napisnam.cz).",
+  "klice": [
+   "zdroje.035-p"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Zdroje a použité materiály",
+  "klice": [
+   "zdroje.036-h1"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Na tomto webu vycházíme z ověřených zdrojů. Tady najdete na jednom místě odkazy na všechno, z čeho jsme čerpali.",
+  "klice": [
+   "zdroje.037-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zdroje a použité materiály",
+  "klice": [
+   "zdroje.038-paticka"
   ]
  },
  {
@@ -6436,13 +6691,6 @@
   "text": "Kritické čtení informací:",
   "klice": [
    "horni-lista.046-span"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Online poradna napisnam.cz",
-  "klice": [
-   "horni-lista.025-a"
   ]
  },
  {

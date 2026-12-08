@@ -720,6 +720,8 @@
         items.sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); });
         document.querySelectorAll('.news-date').forEach(function (el) { el.textContent = datum(data.aktualizovano || (items[0] && items[0].datum) || ''); });
         kreslitMapu(items);
+        var zp = document.getElementById('zdrojePolicie');
+        if (zp) zp.innerHTML = items.filter(function (it) { return bezpecnyOdkaz(it.odkaz); }).map(function (it) { return '<li><a href="' + esc(it.odkaz) + '" target="_blank" rel="noopener">' + esc(it.zdroj || 'Policie ČR') + ' – ' + esc(it.nadpis) + '</a> <span>(' + datum(it.datum) + ')</span></li>'; }).join('');
         lists.forEach(function (list) {
           var limit = +list.getAttribute('data-limit') || items.length;
           list.innerHTML = items.slice(0, limit).map(function (it) {

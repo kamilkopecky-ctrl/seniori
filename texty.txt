@@ -3106,6 +3106,122 @@ Lži a polopravdy v politice
 [politici.035-roz] ROZCESTNÍK – POPIS
 Proč politici přehánějí a lžou a jak si jejich tvrzení ověřit.
 
+# ===================== STRÁNKA ZDROJE (odkaz v patičce) =====================
+
+[zdroje.001-h2] NADPIS SKUPINY
+Data, která se na web načítají automaticky
+
+[zdroje.002-a] NÁZEV ODKAZU
+Policie ČR – zprávy krajských ředitelství (novinky a mapa podvodů)
+
+[zdroje.003-a] NÁZEV ODKAZU
+Česká obchodní inspekce – seznam rizikových e-shopů (otevřená data)
+
+[zdroje.004-a] NÁZEV ODKAZU
+E-Bezpečí – nejnovější články (lišta dole a stránka Novinky)
+
+[zdroje.005-h2] NADPIS SKUPINY
+Hoaxy a kvíz Pravda, nebo hoax?
+
+[zdroje.006-a] NÁZEV ODKAZU
+E-Bezpečí – test Pravda, nebo lež? (zprávy a obrázky v kvízu)
+
+[zdroje.007-a] NÁZEV ODKAZU
+E-Bezpečí – Logo žáby neoznačuje hmyz v potravinách, jde o hoax
+
+[zdroje.008-a] NÁZEV ODKAZU
+Hoax.cz – databáze hoaxů a řetězových zpráv
+
+[zdroje.009-h2] NADPIS SKUPINY
+Proč lidé šíří dezinformace
+
+[zdroje.010-a] NÁZEV ODKAZU
+Aktuálně.cz – Nevěřím tomu, dělám to pro peníze, hájil se dezinformátor
+
+[zdroje.011-a] NÁZEV ODKAZU
+Echo24 – Konspirátor musí zaplatit 49 milionů dolarů (Alex Jones)
+
+[zdroje.012-a] NÁZEV ODKAZU
+Seznam Zprávy – Soud snížil Jonesovi trest za šíření dezinformací
+
+[zdroje.013-a] NÁZEV ODKAZU
+CBS News / AP – In Macedonia's fake news hub, this teen shows how it's done
+
+[zdroje.014-a] NÁZEV ODKAZU
+Seznam Zprávy – Přehled těch, kteří v Česku vydělávají na strachu lidí
+
+[zdroje.015-h2] NADPIS SKUPINY
+Lži a polopravdy v politice
+
+[zdroje.016-a] NÁZEV ODKAZU
+Full Fact – £350 million EU claim „a clear misuse of official statistics“
+
+[zdroje.017-a] NÁZEV ODKAZU
+UK Statistics Authority – dopis ministru zahraničí k částce 350 milionů liber
+
+[zdroje.018-a] NÁZEV ODKAZU
+The Week – Trump made 30,573 false claims as president (podle The Washington Post)
+
+[zdroje.019-a] NÁZEV ODKAZU
+Mediaite – Washington Post Fact Checker: 67 nepravdivých tvrzení Bidena za 100 dní
+
+[zdroje.020-a] NÁZEV ODKAZU
+ČT24 – Politici říkají nepravdu asi v pětině případů (Demagog.cz)
+
+[zdroje.021-a] NÁZEV ODKAZU
+Demagog.cz – ověřování výroků politiků
+
+[zdroje.022-h2] NADPIS SKUPINY
+Hoaxy o válce na Ukrajině
+
+[zdroje.023-a] NÁZEV ODKAZU
+E-Bezpečí – test Pravda, nebo lež? (fotomontáž s tričkem)
+
+[zdroje.024-a] NÁZEV ODKAZU
+Ministerstvo vnitra – Seznam veřejných sbírek
+
+[zdroje.025-h2] NADPIS SKUPINY
+Pomoc, poradenství a partneři
+
+[zdroje.026-a] NÁZEV ODKAZU
+Online poradna napisnam.cz
+
+[zdroje.027-a] NÁZEV ODKAZU
+Pan Prokoukl – preventivní kampaň
+
+[zdroje.028-a] NÁZEV ODKAZU
+E-Bezpečí – umělá inteligence a její rizika
+
+[zdroje.029-a] NÁZEV ODKAZU
+Institut, Pedagogická fakulta Univerzity Palackého v Olomouci
+
+[zdroje.030-a] NÁZEV ODKAZU
+Česká obchodní inspekce
+
+[zdroje.031-h2] NADPIS SKUPINY
+Zprávy policie použité na webu
+
+[zdroje.032-p] TEXT
+Seznam se načítá ze souboru s novinkami a každý týden se doplňuje.
+
+[zdroje.033-h2] NADPIS
+Jak jsme texty připravili
+
+[zdroje.034-p] TEXT
+Texty o konspiračních teoriích a historii dezinformací připravila redakce E-Bezpečí z obecně dostupných encyklopedických a odborných zdrojů. Zdroje k jednotlivým tématům průběžně doplňujeme. Fotografie a ilustrace na webu jsou vytvořené pomocí umělé inteligence a nezobrazují skutečné lidi. Hlas dědy Ládi je také vytvořený umělou inteligencí.
+
+[zdroje.035-p] TEXT
+Našli jste chybu nebo znáte lepší zdroj? Napište nám přes [napisnam.cz](https://www.napisnam.cz).
+
+[zdroje.036-h1] NADPIS
+Zdroje a použité materiály
+
+[zdroje.037-p] PEREX
+Na tomto webu vycházíme z ověřených zdrojů. Tady najdete na jednom místě odkazy na všechno, z čeho jsme čerpali.
+
+[zdroje.038-paticka] ODKAZ V PATIČCE
+Zdroje a použité materiály
+
 # ===================== HISTORIE DEZINFORMACÍ =====================
 
 [historie.001-rok] HISTORIE – ROK
