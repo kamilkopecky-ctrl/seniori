@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.34.2 · 8. 12. 2026
+- Druhy podvodů, „Falešné investice“: nový obrázek (obrazky/trik-investice2.jpg) – seniorka gestem odmítá nabídku na notebooku, obrazovka je otočená správně.
+
 ## 1.34.1 · 7. 12. 2026
 - Hlavička stránky: delší název pro vyhledávače, sdílecí obrázek 1200×630 (obrazky/og-obrazek.jpg), Open Graph a Twitter karty, ikony (favicon, Apple, Android), manifest, barva lišty prohlížeče a strukturovaná data pro Google.
 
