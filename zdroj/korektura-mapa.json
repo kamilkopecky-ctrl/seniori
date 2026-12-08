@@ -2592,6 +2592,20 @@
  },
  {
   "druh": "text",
+  "text": "Jedna paní povídala…",
+  "klice": [
+   "kriticke.120-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Spousta zpráv, které kolují po internetu, jsou obyčejné fámy. Někdo si je vymyslí nebo něco špatně pochopí, a další lidé je posílají dál, aniž by si je ověřili. Každý přidá kousek a za pár dní „to ví každý“. Ale nikdo neví, odkud to vlastně je. Na internetu to funguje stejně jako „jedna paní povídala“ – jen se to šíří k tisícům lidí během pár hodin.",
+  "klice": [
+   "kriticke.121-p"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Chcete si vyzkoušet, jestli poznáte hoax?",
   "klice": [
    "kriticke.010-p"
@@ -6849,7 +6863,7 @@
  },
  {
   "druh": "text",
-  "text": "Než něco přepošlete dál, zkuste to nejdřív vyhledat. Hoaxy žijou z toho, že je lidi posílají bez přemýšlení.",
+  "text": "Spousta zpráv na internetu jsou jen fámy. Někdo si je vymyslí a lidi je šíří dál, aniž by si je ověřili. To je jak „jedna paní povídala“.",
   "klice": [
    "skript.deda-krit-hoaxy"
   ]

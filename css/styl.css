@@ -1826,3 +1826,7 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .proc-vice { text-align: center; color: var(--muted); }
 .proc-rada { max-width: 52em; justify-self: center; text-align: center; }
 @media (max-width: 960px) { .proc-grid, .proc-pripady { grid-template-columns: minmax(0, 1fr); } }
+.pani-box { display: flex; gap: 18px; align-items: flex-start; padding: 22px 26px; max-width: 900px; margin: 0 auto; width: 100%; border-left: 6px solid #E07A1F; background: color-mix(in srgb, var(--orange-soft, #FFEBD6) 55%, var(--surface)); }
+.pani-ico { font-size: 2.2rem; line-height: 1; }
+.pani-box b { font-family: var(--font-head); font-size: 1.3rem; display: block; margin-bottom: 6px; }
+.pani-box p { margin: 0; font-size: 1.05rem; }

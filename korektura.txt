@@ -799,6 +799,10 @@ Rozbory konkrétních příspěvků, které kolují po internetu.
 
 Vyzkoušejte si, jestli poznáte smyšlenou zprávu.
 
+Jedna paní povídala…
+
+Spousta zpráv, které kolují po internetu, jsou obyčejné fámy. Někdo si je vymyslí nebo něco špatně pochopí, a další lidé je posílají dál, aniž by si je ověřili. Každý přidá kousek a za pár dní „to ví každý“. Ale nikdo neví, odkud to vlastně je. Na internetu to funguje stejně jako „jedna paní povídala“ – jen se to šíří k tisícům lidí během pár hodin.
+
 Chcete si vyzkoušet, jestli poznáte hoax?
 
 Spusťte kvíz
@@ -2071,7 +2075,7 @@ To se povedlo! Pár zpráv vás potrápilo, ale máte dobrý čich na nesmysly.
 
 Nic si z toho nedělejte. Hoaxy jsou mazané. Přečtěte si, jak je poznat, a zkuste to znovu.
 
-Než něco přepošlete dál, zkuste to nejdřív vyhledat. Hoaxy žijou z toho, že je lidi posílají bez přemýšlení.
+Spousta zpráv na internetu jsou jen fámy. Někdo si je vymyslí a lidi je šíří dál, aniž by si je ověřili. To je jak „jedna paní povídala“.
 
 Když někdo tvrdí, že za vším stojí tajné spiknutí, chtějte důkazy. Video z internetu důkaz není.
 
