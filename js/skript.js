@@ -553,7 +553,7 @@
     var p = null;
     return function () {
       if (!p) p = (window.fetch ? fetch('https://www.e-bezpeci.cz/api/clanky?druh=article,news,kitchen&jazyk=cs&limit=8', { credentials: 'omit' })
-        .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) { return (d && d.items) || []; }).catch(function () { return []; }) : Promise.resolve([]));
+        .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) { return ((d && d.items) || []).filter(function (it) { return !/senior/i.test((it.url || '') + ' ' + (it.title || '')); }); }).catch(function () { return []; }) : Promise.resolve([]));
       return p;
     };
   })();

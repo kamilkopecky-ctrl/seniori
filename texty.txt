@@ -2895,6 +2895,86 @@ KAPITOLA 7: OTÁZKY KVÍZU
 ======================================================================
 # U řádku ODPOVĚĎ pište jen slovo „podvod“, nebo „v pořádku“.
 
+# ===================== PROČ LIDÉ ŠÍŘÍ DEZINFORMACE (stránka Jak ověřit zprávu) =====================
+
+[proc.001-h2] NADPIS
+Proč lidé šíří dezinformace?
+
+[proc.002-p] ÚVOD
+Za nepravdivou zprávou nemusí stát jen omyl. Často za ní stojí peníze, moc nebo snaha vyvolat strach. Když víte proč, snáz poznáte, komu nevěřit.
+
+[proc.003-b] DŮVOD – NÁZEV
+Peníze
+
+[proc.004-p] DŮVOD – TEXT
+Každé kliknutí na článek nese peníze z reklamy. Další peníze posílají příznivci jako „dary“ nebo si u šiřitelů kupují zázračné doplňky stravy a knihy. Čím strašidelnější zpráva, tím víc kliknutí.
+
+[proc.005-b] DŮVOD – NÁZEV
+Pozornost a sledovanost
+
+[proc.006-p] DŮVOD – TEXT
+Šokující tvrzení se sdílí mnohem rychleji než nudná pravda. Kdo chce mít hodně sledujících, často sáhne po přehánění nebo lži.
+
+[proc.007-b] DŮVOD – NÁZEV
+Politika a cizí státy
+
+[proc.008-p] DŮVOD – TEXT
+Některé dezinformace šíří organizované skupiny nebo cizí státy. Chtějí lidi rozhádat, oslabit důvěru ve volby, úřady a média a prosadit své zájmy.
+
+[proc.009-b] DŮVOD – NÁZEV
+Strach a dobrý úmysl
+
+[proc.010-p] DŮVOD – TEXT
+Většina lidí, kteří zprávu přepošlou, to myslí dobře. Chtějí varovat rodinu a známé. Právě díky nim se ale lež dostane nejdál.
+
+[proc.011-b] DŮVOD – NÁZEV
+Pocit, že vím víc
+
+[proc.012-p] DŮVOD – TEXT
+Konspirace dávají pocit, že patříte k těm, kdo „znají pravdu“. Kolem šiřitelů vznikají skupiny, kde se lidé navzájem utvrzují.
+
+[proc.013-b] DŮVOD – NÁZEV
+Vztek a zábava
+
+[proc.014-p] DŮVOD – TEXT
+Někdo chce jen provokovat, vyvolat hádku nebo se pobavit, jak lidé naletí. Říká se tomu trolling.
+
+[proc.015-h3] NADPIS
+Přiznali to sami: lež jim vydělávala
+
+[proc.016-b] PŘÍPAD – KDO
+Muž z Kladenska, 2022
+
+[proc.017-p] PŘÍPAD – TEXT
+„Nevěřím tomu, dělám to pro peníze.“ Dva muži natočili a živě vysílali video se lživými a nenávistnými výroky o Ukrajincích. Jeden z nich u soudu řekl, že tomu, co ve videu tvrdil, sám nevěřil – šlo mu o sledovanost. Připustil, že mu na účet přišly desítky stokorunových darů. Soud oba muže za nenávistné výroky potrestal.
+
+[proc.018-a] PŘÍPAD – ODKAZ NA ZDROJ
+Aktuálně.cz: Nevěřím tomu, dělám to pro peníze, hájil se dezinformátor
+
+[proc.019-b] PŘÍPAD – KDO
+Alex Jones, USA
+
+[proc.020-p] PŘÍPAD – TEXT
+Americký moderátor roky tvrdil svým milionům posluchačů, že střelba na základní škole Sandy Hook, při které zemřelo 20 dětí a 6 dospělých, byla zinscenovaná a rodiče jsou herci. Na svém pořadu přitom prodával doplňky stravy a další zboží. U soudu v roce 2022 přiznal, že střelba byla skutečná. Poroty mu nařídily zaplatit rodinám obětí odškodné v celkové výši přes miliardu dolarů. Část odškodného soud později snížil.
+
+[proc.021-a] PŘÍPAD – ODKAZ NA ZDROJ
+Echo24: Konspirátor musí zaplatit 49 milionů dolarů
+
+[proc.022-b] PŘÍPAD – KDO
+Teenageři z Velesu, Severní Makedonie
+
+[proc.023-p] PŘÍPAD – TEXT
+Během amerických prezidentských voleb v roce 2016 provozovali mladí lidé z malého města Veles přes sto webů s vymyšlenými zprávami o americké politice. Nešlo jim o politiku, ale o peníze z reklamy. Jeden z nich novinářům agentury AP vysvětloval, proč je lež výnosnější než pravda.
+
+[proc.024-a] PŘÍPAD – ODKAZ NA ZDROJ
+CBS News / AP: In Macedonia's fake news hub, this teen shows how it's done
+
+[proc.025-p] ODKAZ
+Další čtení: [Seznam Zprávy – Přehled těch, kteří v Česku vydělávají na strachu lidí](https://www.seznamzpravy.cz/clanek/domaci-kauzy-kdo-v-cesku-vydelava-na-strachu-lidi-232386)
+
+[proc.026-div] RADA
+**Zeptejte se: kdo na téhle zprávě vydělá?** Když autor žádá o dary, prodává „zázračné“ výrobky nebo vás nabádá ke sdílení, je to důvod k opatrnosti.
+
 # ===================== HISTORIE DEZINFORMACÍ =====================
 
 [historie.001-rok] HISTORIE – ROK

@@ -1811,3 +1811,18 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .eb-novinky li a:hover { color: var(--b600); text-decoration: underline; }
 .eb-novinky li span { color: var(--muted); font-size: .85rem; }
 .eb-vice { font-weight: 600; font-size: .95rem; }
+
+/* Proč lidé šíří dezinformace */
+.proc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.proc-k { padding: 20px 22px; display: grid; gap: 8px; align-content: start; border-top: 4px solid #0E9DB0; }
+.proc-k b { font-family: var(--font-head); font-size: 1.12rem; }
+.proc-k p { color: var(--muted); margin: 0; }
+.proc-h3 { font-size: 1.5rem; margin: 0; }
+.proc-pripady { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.proc-p { padding: 20px 22px; display: grid; gap: 10px; align-content: start; border-left: 5px solid #C62F3B; }
+.proc-p b { font-family: var(--font-head); font-size: 1.08rem; }
+.proc-p p { margin: 0; color: var(--muted); }
+.proc-p a { font-weight: 600; font-size: .94rem; }
+.proc-vice { text-align: center; color: var(--muted); }
+.proc-rada { max-width: 52em; justify-self: center; text-align: center; }
+@media (max-width: 960px) { .proc-grid, .proc-pripady { grid-template-columns: minmax(0, 1fr); } }
