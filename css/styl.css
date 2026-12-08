@@ -1913,3 +1913,15 @@ body:not([data-view="pomoc"]) #deda-pomoc { display: none; }
 /* Výraznější nadpisy nad dlaždicemi na úvodu */
 .ht-title { font-family: var(--font-head); font-size: 1.6rem; font-weight: 800; letter-spacing: 0; margin: 0 0 4px; }
 @media (max-width: 700px) { .ht-title { font-size: 1.3rem; } }
+/* Simulace podvodných telefonátů (vishing) */
+.vish { max-width: 860px; margin: 40px auto 10px; display: grid; gap: 16px; }
+.vish h2 { text-align: center; margin: 0; }
+.vish-perex { text-align: center; color: var(--muted); margin: 0 auto; max-width: 680px; }
+.vish-tabs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.vish-tab { font: inherit; font-size: 1.05rem; font-weight: 700; padding: 12px 20px; border-radius: 999px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.vish-tab:hover { border-color: var(--b600); }
+.vish-tab[aria-selected="true"] { background: var(--b600); border-color: var(--b600); color: #FFFFFF; }
+.vish-panel { display: grid; gap: 16px; }
+.vish-panel[hidden] { display: none; }
+.call .note.note-ok { color: var(--c3); }
+.call .note.note-ok { background: color-mix(in srgb, var(--c3) 12%, var(--surface)); }

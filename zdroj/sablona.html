@@ -501,6 +501,71 @@
 <div data-seg="6" class="line you"><span class="who">{{telefon.017-span}}</span><span>{{telefon.018-span}}</span><span class="note">{{telefon.019-span}}</span></div>
 <div data-seg="7" class="line them"><span class="who">{{telefon.030-span}}</span><span>{{telefon.031-span}}</span><span class="note">{{telefon.032-span}}</span></div>
 </div>
+<section class="vish" id="vishing" aria-labelledby="h-vish">
+<h2 id="h-vish">{{vishing.001-h2}}</h2>
+<p class="vish-perex">{{vishing.002-p}}</p>
+<div class="vish-tabs" role="tablist">
+<button aria-selected="true" class="vish-tab" data-vish="banka" role="tab" type="button">{{vishing.010-tab}}</button>
+<button aria-selected="false" class="vish-tab" data-vish="policie" role="tab" type="button">{{vishing.011-tab}}</button>
+<button aria-selected="false" class="vish-tab" data-vish="investice" role="tab" type="button">{{vishing.012-tab}}</button>
+</div>
+<div class="vish-panel" data-vish="banka">
+<div class="audio-card card vish-audio" data-json="zvuk/vishing-banka.json"><span aria-hidden="true" class="audio-ico"><svg viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><div class="ap"><b>{{vishing.100-b}}</b><p>{{vishing.101-p}}</p>
+<div class="ap-row"><button class="ap-play" data-pause="{{telefon.034-span}}" data-play="{{telefon.033-span}}" type="button"><svg aria-hidden="true" class="i-play" viewbox="0 0 24 24"><path d="M7 4l13 8-13 8z"></path></svg><svg aria-hidden="true" class="i-pause" viewbox="0 0 24 24"><path d="M7 4h4v16H7zM13 4h4v16h-4z"></path></svg><span class="sr ap-label">{{telefon.033-span}}</span></button>
+<canvas aria-hidden="true" class="ap-wave" height="90" width="900"></canvas><span class="ap-time">0:00</span></div>
+<p class="ap-legend"><span class="lg them">{{telefon.035-span}}</span><span class="lg you">{{telefon.036-span}}</span><span class="lg-hint">{{telefon.037-span}}</span></p>
+<audio preload="none" src="zvuk/vishing-banka.mp3"></audio></div></div>
+<div class="call card">
+<div data-seg="1" class="line them"><span class="who">{{vishing.102-span}}</span><span>{{vishing.103-span}}</span><span class="note">{{vishing.104-span}}</span></div>
+<div data-seg="2" class="line you"><span class="who">{{vishing.105-span}}</span><span>{{vishing.106-span}}</span></div>
+<div data-seg="3" class="line them"><span class="who">{{vishing.107-span}}</span><span>{{vishing.108-span}}</span><span class="note">{{vishing.109-span}}</span></div>
+<div data-seg="4" class="line you"><span class="who">{{vishing.110-span}}</span><span>{{vishing.111-span}}</span></div>
+<div data-seg="5" class="line them"><span class="who">{{vishing.112-span}}</span><span>{{vishing.113-span}}</span><span class="note">{{vishing.114-span}}</span></div>
+<div data-seg="6" class="line you"><span class="who">{{vishing.115-span}}</span><span>{{vishing.116-span}}</span></div>
+<div data-seg="7" class="line them"><span class="who">{{vishing.117-span}}</span><span>{{vishing.118-span}}</span><span class="note">{{vishing.119-span}}</span></div>
+<div data-seg="8" class="line you"><span class="who">{{vishing.120-span}}</span><span>{{vishing.121-span}}</span></div>
+<div data-seg="9" class="line them"><span class="who">{{vishing.122-span}}</span><span>{{vishing.123-span}}</span><span class="note">{{vishing.124-span}}</span></div>
+<div data-seg="10" class="line you"><span class="who">{{vishing.125-span}}</span><span>{{vishing.126-span}}</span><span class="note note-ok">{{vishing.127-span}}</span></div>
+<div data-seg="11" class="line them"><span class="who">{{vishing.128-span}}</span><span>{{vishing.129-span}}</span><span class="note">{{vishing.130-span}}</span></div>
+<div data-seg="12" class="line you"><span class="who">{{vishing.131-span}}</span><span>{{vishing.132-span}}</span></div>
+</div></div>
+<div class="vish-panel" hidden data-vish="policie">
+<div class="audio-card card vish-audio" data-json="zvuk/vishing-policie.json"><span aria-hidden="true" class="audio-ico"><svg viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><div class="ap"><b>{{vishing.140-b}}</b><p>{{vishing.141-p}}</p>
+<div class="ap-row"><button class="ap-play" data-pause="{{telefon.034-span}}" data-play="{{telefon.033-span}}" type="button"><svg aria-hidden="true" class="i-play" viewbox="0 0 24 24"><path d="M7 4l13 8-13 8z"></path></svg><svg aria-hidden="true" class="i-pause" viewbox="0 0 24 24"><path d="M7 4h4v16H7zM13 4h4v16h-4z"></path></svg><span class="sr ap-label">{{telefon.033-span}}</span></button>
+<canvas aria-hidden="true" class="ap-wave" height="90" width="900"></canvas><span class="ap-time">0:00</span></div>
+<p class="ap-legend"><span class="lg them">{{telefon.035-span}}</span><span class="lg you">{{telefon.036-span}}</span><span class="lg-hint">{{telefon.037-span}}</span></p>
+<audio preload="none" src="zvuk/vishing-policie.mp3"></audio></div></div>
+<div class="call card">
+<div data-seg="1" class="line them"><span class="who">{{vishing.142-span}}</span><span>{{vishing.143-span}}</span><span class="note">{{vishing.144-span}}</span></div>
+<div data-seg="2" class="line you"><span class="who">{{vishing.145-span}}</span><span>{{vishing.146-span}}</span></div>
+<div data-seg="3" class="line them"><span class="who">{{vishing.147-span}}</span><span>{{vishing.148-span}}</span><span class="note">{{vishing.149-span}}</span></div>
+<div data-seg="4" class="line you"><span class="who">{{vishing.150-span}}</span><span>{{vishing.151-span}}</span></div>
+<div data-seg="5" class="line them"><span class="who">{{vishing.152-span}}</span><span>{{vishing.153-span}}</span><span class="note">{{vishing.154-span}}</span></div>
+<div data-seg="6" class="line you"><span class="who">{{vishing.155-span}}</span><span>{{vishing.156-span}}</span></div>
+<div data-seg="7" class="line them"><span class="who">{{vishing.157-span}}</span><span>{{vishing.158-span}}</span><span class="note">{{vishing.159-span}}</span></div>
+<div data-seg="8" class="line you"><span class="who">{{vishing.160-span}}</span><span>{{vishing.161-span}}</span></div>
+<div data-seg="9" class="line them"><span class="who">{{vishing.162-span}}</span><span>{{vishing.163-span}}</span><span class="note">{{vishing.164-span}}</span></div>
+<div data-seg="10" class="line you"><span class="who">{{vishing.165-span}}</span><span>{{vishing.166-span}}</span><span class="note note-ok">{{vishing.167-span}}</span></div>
+<div data-seg="11" class="line them"><span class="who">{{vishing.168-span}}</span><span>{{vishing.169-span}}</span><span class="note">{{vishing.170-span}}</span></div>
+<div data-seg="12" class="line you"><span class="who">{{vishing.171-span}}</span><span>{{vishing.172-span}}</span></div>
+</div></div>
+<div class="vish-panel" hidden data-vish="investice">
+<div class="audio-card card vish-audio" data-json="zvuk/vishing-investice.json"><span aria-hidden="true" class="audio-ico"><svg viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span><div class="ap"><b>{{vishing.180-b}}</b><p>{{vishing.181-p}}</p>
+<div class="ap-row"><button class="ap-play" data-pause="{{telefon.034-span}}" data-play="{{telefon.033-span}}" type="button"><svg aria-hidden="true" class="i-play" viewbox="0 0 24 24"><path d="M7 4l13 8-13 8z"></path></svg><svg aria-hidden="true" class="i-pause" viewbox="0 0 24 24"><path d="M7 4h4v16H7zM13 4h4v16h-4z"></path></svg><span class="sr ap-label">{{telefon.033-span}}</span></button>
+<canvas aria-hidden="true" class="ap-wave" height="90" width="900"></canvas><span class="ap-time">0:00</span></div>
+<p class="ap-legend"><span class="lg them">{{telefon.035-span}}</span><span class="lg you">{{telefon.036-span}}</span><span class="lg-hint">{{telefon.037-span}}</span></p>
+<audio preload="none" src="zvuk/vishing-investice.mp3"></audio></div></div>
+<div class="call card">
+<div data-seg="1" class="line them"><span class="who">{{vishing.182-span}}</span><span>{{vishing.183-span}}</span><span class="note">{{vishing.184-span}}</span></div>
+<div data-seg="2" class="line you"><span class="who">{{vishing.185-span}}</span><span>{{vishing.186-span}}</span></div>
+<div data-seg="3" class="line them"><span class="who">{{vishing.187-span}}</span><span>{{vishing.188-span}}</span><span class="note">{{vishing.189-span}}</span></div>
+<div data-seg="4" class="line you"><span class="who">{{vishing.190-span}}</span><span>{{vishing.191-span}}</span></div>
+<div data-seg="5" class="line them"><span class="who">{{vishing.192-span}}</span><span>{{vishing.193-span}}</span><span class="note">{{vishing.194-span}}</span></div>
+<div data-seg="6" class="line you"><span class="who">{{vishing.195-span}}</span><span>{{vishing.196-span}}</span></div>
+<div data-seg="7" class="line them"><span class="who">{{vishing.197-span}}</span><span>{{vishing.198-span}}</span><span class="note">{{vishing.199-span}}</span></div>
+<div data-seg="8" class="line you"><span class="who">{{vishing.200-span}}</span><span>{{vishing.201-span}}</span><span class="note note-ok">{{vishing.202-span}}</span></div>
+</div></div>
+</section>
 <div class="photo-band card lift lift-sm">
 <img alt="{{telefon.020-obrazek}}" height="788" loading="lazy" src="obrazky/tajne-slovo.jpg" width="1400"/>
 <div class="txt">

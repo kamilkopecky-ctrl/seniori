@@ -947,6 +947,65 @@
     }).catch(function () {});
   })();
 
+  /* ---------- Simulace podvodných telefonátů (vishing): záložky a přehrávače s křivkou ---------- */
+  (function () {
+    var sec = document.getElementById('vishing'); if (!sec || !window.fetch) return;
+    var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
+    var fmt = function (x) { x = Math.max(0, Math.floor(x)); return Math.floor(x / 60) + ':' + ('0' + x % 60).slice(-2); };
+    var hraci = [];
+    var tabs = sec.querySelectorAll('.vish-tab'), panels = sec.querySelectorAll('.vish-panel');
+    tabs.forEach(function (tb) {
+      tb.addEventListener('click', function () {
+        hraci.forEach(function (h) { h.au.pause(); });
+        tabs.forEach(function (o) { o.setAttribute('aria-selected', o === tb ? 'true' : 'false'); });
+        panels.forEach(function (p) { p.hidden = p.dataset.vish !== tb.dataset.vish; if (!p.hidden) { var h = hraci.filter(function (x) { return x.panel === p; })[0]; if (h) requestAnimationFrame(h.draw); } });
+      });
+    });
+    panels.forEach(function (panel) {
+      var card = panel.querySelector('.vish-audio'), au = card.querySelector('audio'), btn = card.querySelector('.ap-play'), lbl = card.querySelector('.ap-label'),
+          cv = card.querySelector('.ap-wave'), tm = card.querySelector('.ap-time');
+      var lines = Array.prototype.slice.call(panel.querySelectorAll('.call [data-seg]')), data = null, raf = null;
+      var segAt = function (tt) { for (var i = 0; i < data.useky.length; i++) if (tt >= data.useky[i].od && tt < data.useky[i].do) return i; return -1; };
+      var draw = function () {
+        if (!data || panel.hidden) return;
+        var dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight; if (!w) return;
+        if (cv.width !== Math.round(w * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+        var c = cv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, w, h);
+        var k = data.krivka, n = k.length, bw = w / n, pos = au.currentTime / data.delka;
+        var col = { volajici: css('--c8') || '#E04148', marie: css('--c3') || '#179E73', ring: css('--muted'), busy: css('--muted') };
+        for (var i = 0; i < n; i++) {
+          var si = segAt((i + .5) / n * data.delka), who = si > -1 ? data.useky[si].kdo : 'ring', v = Math.max(.04, k[i]) * (h / 2 - 2);
+          c.globalAlpha = (i / n) <= pos ? 1 : .32; c.fillStyle = col[who]; c.fillRect(i * bw + bw * .15, h / 2 - v, Math.max(1, bw * .7), v * 2);
+        }
+        c.globalAlpha = 1; c.fillStyle = css('--ink'); c.fillRect(pos * w - 1, 0, 2, h);
+        tm.textContent = fmt(au.currentTime) + ' / ' + fmt(data.delka);
+        var s2 = segAt(au.currentTime);
+        lines.forEach(function (l) { l.classList.toggle('speaking', !au.paused && s2 > -1 && +l.dataset.seg === s2); });
+      };
+      var loop = function () { draw(); raf = au.paused ? null : requestAnimationFrame(loop); };
+      var setBtn = function () { var on = !au.paused; card.classList.toggle('playing', on); lbl.textContent = on ? btn.dataset.pause : btn.dataset.play; btn.setAttribute('aria-label', lbl.textContent); };
+      hraci.push({ panel: panel, au: au, draw: draw });
+      fetch(card.dataset.json).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+        data = d; requestAnimationFrame(draw);
+        btn.addEventListener('click', function () { if (au.paused) { hraci.forEach(function (h) { if (h.au !== au) h.au.pause(); }); var a0 = document.getElementById('apAudio'); if (a0) a0.pause(); au.play(); } else au.pause(); });
+        au.addEventListener('play', function () { setBtn(); if (!raf) loop(); ping('vishing-' + panel.dataset.vish); });
+        au.addEventListener('pause', function () { setBtn(); draw(); });
+        au.addEventListener('ended', function () { setBtn(); draw(); if (window.dedaNastav && window.dedaTelefon) window.dedaNastav(window.dedaTelefon, '<b>' + t('hlaska-nachytat') + '</b> ' + t('hlaska-zaveste'), 'nenechte-se-nachytat,zaveste-a-zavolejte', true); });
+        au.addEventListener('seeked', draw);
+        cv.addEventListener('click', function (e) { var r = cv.getBoundingClientRect(); au.currentTime = (e.clientX - r.left) / r.width * data.delka; if (au.paused) btn.click(); });
+        lines.forEach(function (l) {
+          l.tabIndex = 0; l.setAttribute('role', 'button');
+          var go = function () { var sg = data.useky[+l.dataset.seg]; if (sg) { au.currentTime = sg.od; if (au.paused) btn.click(); } };
+          l.addEventListener('click', go);
+          l.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+        });
+        window.addEventListener('resize', draw);
+      }).catch(function () { card.hidden = true; });
+    });
+    // když se původní telefonát pustí, ostatní hovory se zastaví
+    var a0 = document.getElementById('apAudio'); if (a0) a0.addEventListener('play', function () { hraci.forEach(function (h) { h.au.pause(); }); });
+  })();
+
   /* ---------- Ukázky: záložky a nápověda ---------- */
   /* Děda v ukázkách je připevněný vlevo dole a komentuje vybranou ukázku */
   var ZALOZKA_HLAS = { sms: 'neklikejte-v-sms', mail: 'email-z-banky', bazar: 'bazar-kuryr', post: 'previtu-je-plny-internet', zas: 'zasilka', mami: 'ahoj-mami', invest: 'moc-vyhodne', web: 'falesny-web' };
