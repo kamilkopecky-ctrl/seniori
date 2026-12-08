@@ -2735,14 +2735,14 @@
  },
  {
   "druh": "n2",
-  "text": "Strašidelná zpráva ještě nemusí být pravdivá",
+  "text": "Když vás zpráva vyděsí, zpomalte",
   "klice": [
    "dezinformace.007-h2"
   ]
  },
  {
   "druh": "text",
-  "text": "Fotografie bouře může být stará a graf může vynechávat důležité souvislosti. Pokud ve vás zpráva vyvolá silné emoce, dopřejte si chvíli a ověřte si její původ.",
+  "text": "Dezinformace často používají staré fotky z úplně jiných událostí nebo čísla vytržená z kontextu. Spoléhají na to, že se leknete a zprávu hned pošlete dál. Když ve vás něco vyvolá strach nebo vztek, dejte si chvilku a nejdřív zjistěte, odkud zpráva pochází.",
   "klice": [
    "dezinformace.008-p"
   ]

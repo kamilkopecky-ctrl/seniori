@@ -1742,10 +1742,10 @@ Starší žena u notebooku vyděšeně čte zprávu o katastrofě s výzvami ke 
 Starší muž v křesle s nedůvěrou čte na tabletu zprávu o bouři a padajícím grafu
 
 [dezinformace.007-h2] NADPIS
-Strašidelná zpráva ještě nemusí být pravdivá
+Když vás zpráva vyděsí, zpomalte
 
 [dezinformace.008-p] TEXT
-Fotografie bouře může být stará a graf může vynechávat důležité souvislosti. Pokud ve vás zpráva vyvolá silné emoce, dopřejte si chvíli a ověřte si její původ.
+Dezinformace často používají staré fotky z úplně jiných událostí nebo čísla vytržená z kontextu. Spoléhají na to, že se leknete a zprávu hned pošlete dál. Když ve vás něco vyvolá strach nebo vztek, dejte si chvilku a nejdřív zjistěte, odkud zpráva pochází.
 
 ---
 
