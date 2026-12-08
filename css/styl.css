@@ -1831,3 +1831,9 @@ body:has(.topbar.open) .guide-fix, body:has(.topbar.open) .deda-toast { display:
 .pani-box b { font-family: var(--font-head); font-size: 1.3rem; display: block; margin-bottom: 6px; }
 .pani-box p { margin: 0; font-size: 1.05rem; }
 .proc-p p b { color: var(--ink); }
+.lez-box { max-width: 900px; margin: 0 auto; width: 100%; padding: 24px 28px; border-left: 6px solid #C62F3B; display: grid; gap: 10px; }
+.lez-h { font-family: var(--font-head); font-size: 1.35rem; }
+.lez-box p { margin: 0; }
+.lez-box ul { margin: 0; padding-left: 22px; display: grid; gap: 8px; color: var(--muted); }
+.lez-box ul b { color: var(--ink); }
+.lez-z { font-weight: 600; }

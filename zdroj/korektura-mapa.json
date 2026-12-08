@@ -4611,7 +4611,8 @@
   "druh": "text",
   "text": "Než něco přepošlete dál, zkuste si to ověřit. Pravdivá zpráva bude platit i za pět minut.",
   "klice": [
-   "pruvodce.009-p"
+   "pruvodce.009-p",
+   "skript.hlaska-pet-minut"
   ]
  },
  {
@@ -4906,6 +4907,48 @@
   "text": "**Zeptejte se: kdo na téhle zprávě vydělá?** Když autor žádá o dary, prodává „zázračné“ výrobky nebo vás nabádá ke sdílení, je to důvod k opatrnosti.",
   "klice": [
    "proc.026-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lež může někomu skutečně ublížit",
+  "klice": [
+   "proc.040-h3"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Sdílení nepravdy není nevinná legrace. Když přepošleme lež, šíříme spolu s ní strach, vztek a často i nenávist ke konkrétním lidem. A ta se může obrátit proti skutečným lidem.",
+  "klice": [
+   "proc.041-p"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "**Rodiče zabitých dětí** ze školy Sandy Hook roky dostávali výhrůžky od lidí, kteří uvěřili, že jsou „herci“.",
+  "klice": [
+   "proc.042-p"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "**V roce 2016 přišel do pizzerie ve Washingtonu muž se zbraní**, protože uvěřil vymyšlené zprávě, že se tam skrývá tajná zločinecká síť. Naštěstí nikoho nezranil.",
+  "klice": [
+   "proc.043-p"
+  ]
+ },
+ {
+  "druh": "priklad",
+  "text": "**Hoaxy o uprchlících, menšinách nebo sousedech** vedou k nadávkám, šikaně a někdy i k napadení lidí, kteří nic neudělali.",
+  "klice": [
+   "proc.044-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Proto platí: když si nejste jistí, raději nesdílejte. Mlčení je lepší než šíření lži.",
+  "klice": [
+   "proc.045-p"
   ]
  },
  {
@@ -6922,6 +6965,13 @@
   "text": "E-Bezpečí",
   "klice": [
    "skript.lista-ebezpeci"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Lež není nevinná. Když šíříme nepravdy, šíříme i strach a nenávist. A to může někomu opravdu ublížit.",
+  "klice": [
+   "skript.hlaska-lez"
   ]
  },
  {

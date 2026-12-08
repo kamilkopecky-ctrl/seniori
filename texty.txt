@@ -2981,6 +2981,24 @@ Další čtení: [Seznam Zprávy – Přehled těch, kteří v Česku vyděláva
 [proc.026-div] RADA
 **Zeptejte se: kdo na téhle zprávě vydělá?** Když autor žádá o dary, prodává „zázračné“ výrobky nebo vás nabádá ke sdílení, je to důvod k opatrnosti.
 
+[proc.040-h3] NADPIS – LEŽ UBLIŽUJE
+Lež může někomu skutečně ublížit
+
+[proc.041-p] TEXT – LEŽ UBLIŽUJE
+Sdílení nepravdy není nevinná legrace. Když přepošleme lež, šíříme spolu s ní strach, vztek a často i nenávist ke konkrétním lidem. A ta se může obrátit proti skutečným lidem.
+
+[proc.042-p] PŘÍKLAD 1
+**Rodiče zabitých dětí** ze školy Sandy Hook roky dostávali výhrůžky od lidí, kteří uvěřili, že jsou „herci“.
+
+[proc.043-p] PŘÍKLAD 2
+**V roce 2016 přišel do pizzerie ve Washingtonu muž se zbraní**, protože uvěřil vymyšlené zprávě, že se tam skrývá tajná zločinecká síť. Naštěstí nikoho nezranil.
+
+[proc.044-p] PŘÍKLAD 3
+**Hoaxy o uprchlících, menšinách nebo sousedech** vedou k nadávkám, šikaně a někdy i k napadení lidí, kteří nic neudělali.
+
+[proc.045-p] ZÁVĚR
+Proto platí: když si nejste jistí, raději nesdílejte. Mlčení je lepší než šíření lži.
+
 # ===================== HISTORIE DEZINFORMACÍ =====================
 
 [historie.001-rok] HISTORIE – ROK
@@ -3945,6 +3963,12 @@ Nové
 
 [skript.lista-ebezpeci] LIŠTA DOLE – ŠTÍTEK (články z e-bezpeci.cz)
 E-Bezpečí
+
+[skript.hlaska-lez] DĚDA LÁĎA – NÁHODNÁ HLÁŠKA
+Lež není nevinná. Když šíříme nepravdy, šíříme i strach a nenávist. A to může někomu opravdu ublížit.
+
+[skript.hlaska-pet-minut] DĚDA LÁĎA – NÁHODNÁ HLÁŠKA
+Než něco přepošlete dál, zkuste si to ověřit. Pravdivá zpráva bude platit i za pět minut.
 
 [skript.deda-spravne-1] DĚDA LÁĎA (kvíz, správná odpověď)
 Výborně, na tohle jste nenaletěli!
