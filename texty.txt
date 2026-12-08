@@ -1620,7 +1620,7 @@ KAPITOLA 6: DEZINFORMACE
 Nejnovější zprávy o podvodech
 
 [lista-novinek.002-text] NÁZEV VLEVO NA LIŠTĚ
-Aktuálně od policie
+Aktuálně
 
 [lista-novinek.003-popis] TLAČÍTKO ZASTAVIT/SPUSTIT (pro nevidomé)
 Zastavit posouvání zpráv
@@ -3838,6 +3838,18 @@ Tady rozebíráme příspěvky, které kolujou po sítích. Podívejte se, jak t
 
 [skript.deda-krit-historie] DĚDA LÁĎA (stránka Historie dezinformací)
 Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.
+
+[skript.lista-policie] LIŠTA DOLE – ŠTÍTEK
+Policie
+
+[skript.lista-tip] LIŠTA DOLE – ŠTÍTEK
+Tip
+
+[skript.lista-vite] LIŠTA DOLE – ŠTÍTEK
+Víte, že…
+
+[skript.lista-nove] LIŠTA DOLE – ŠTÍTEK
+Nové
 
 [skript.deda-spravne-1] DĚDA LÁĎA (kvíz, správná odpověď)
 Výborně, na tohle jste nenaletěli!

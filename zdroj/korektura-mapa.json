@@ -2507,7 +2507,7 @@
  },
  {
   "druh": "text",
-  "text": "Aktuálně od policie",
+  "text": "Aktuálně",
   "klice": [
    "lista-novinek.002-text"
   ]
@@ -6072,7 +6072,8 @@
   "druh": "text",
   "text": "Policie",
   "klice": [
-   "paticka.016-text"
+   "paticka.016-text",
+   "skript.lista-policie"
   ]
  },
  {
@@ -6683,6 +6684,27 @@
   "text": "Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.",
   "klice": [
    "skript.deda-krit-historie"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tip",
+  "klice": [
+   "skript.lista-tip"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Víte, že…",
+  "klice": [
+   "skript.lista-vite"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nové",
+  "klice": [
+   "skript.lista-nove"
   ]
  },
  {

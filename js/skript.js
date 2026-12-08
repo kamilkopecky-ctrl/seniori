@@ -558,14 +558,21 @@
     if (zavreno) return;
     var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     var datum = function (iso) { var d = new Date(iso + 'T12:00:00'); return isNaN(d) ? '' : d.getDate() + '. ' + (d.getMonth() + 1) + '.'; };
-    fetch('novinky.json', { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
-      .then(function (data) {
-        var items = ((data && data.polozky) || []).slice().sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); }).slice(0, 12);
+    var nacti = function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+    Promise.all([nacti('novinky.json'), nacti('lista.json')])
+      .then(function (res) {
+        var pol = ((res[0] && res[0].polozky) || []).slice().sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); }).slice(0, 10).map(function (it) {
+          return '<a class="ticker-z" href="#novinky"><span class="ticker-st st-policie">' + esc(t('lista-policie')) + '</span><span class="ticker-d">' + esc(datum(it.datum)) + (it.kraj ? ' · ' + esc(it.kraj) : '') + '</span>' + esc(it.nadpis) + '</a>';
+        });
+        var zaj = ((res[1] && res[1].polozky) || []).map(function (it) {
+          var st = /^(tip|vite|nove)$/.test(it.stitek) ? it.stitek : 'tip';
+          var href = /^#[a-z0-9-]+$/.test(it.odkaz || '') || /^https:\/\//.test(it.odkaz || '') ? it.odkaz : '#uvod';
+          return '<a class="ticker-z" href="' + esc(href) + '"' + (href.charAt(0) === '#' ? '' : ' target="_blank" rel="noopener"') + '><span class="ticker-st st-' + st + '">' + esc(t('lista-' + st)) + '</span>' + esc(it.text) + '</a>';
+        });
+        var items = [];
+        for (var k = 0; k < Math.max(pol.length, zaj.length); k++) { if (pol[k]) items.push(pol[k]); if (zaj[k]) items.push(zaj[k]); }
         if (!items.length) return;
-        var html = items.map(function (it) {
-          return '<a class="ticker-z" href="#novinky"><span class="ticker-d">' + esc(datum(it.datum)) + (it.kraj ? ' · ' + esc(it.kraj) : '') + '</span>' + esc(it.nadpis) + '</a>';
-        }).join('<span class="ticker-sep" aria-hidden="true">●</span>');
+        var html = items.join('<span class="ticker-sep" aria-hidden="true">●</span>');
         pas.innerHTML = '<div class="ticker-in">' + html + '<span class="ticker-sep" aria-hidden="true">●</span></div><div class="ticker-in" aria-hidden="true">' + html.replace(/<a /g, '<a tabindex="-1" ') + '<span class="ticker-sep">●</span></div>';
         var nastav = function () {
           var on = mq.matches;

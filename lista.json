@@ -1,0 +1,15 @@
+{
+ "poznamka": "Zajímavosti do běžící lišty dole (jen na počítači). Střídají se se zprávami od policie z novinky.json. stitek: tip | vite | nove. odkaz: kotva na webu (#hoaxy) nebo https adresa.",
+ "polozky": [
+  {"stitek": "tip", "text": "Banka vás nikdy nepožádá, abyste peníze převedli na „bezpečný účet“.", "odkaz": "#podvody"},
+  {"stitek": "vite", "text": "Napoleon nebyl malý – měřil asi 168 cm. Mýtus vznikl z britských karikatur.", "odkaz": "#historie"},
+  {"stitek": "nove", "text": "Vyzkoušejte si nový kvíz Pravda, nebo hoax?", "odkaz": "#kviz-hoaxy"},
+  {"stitek": "tip", "text": "Domluvte se s rodinou na tajném slově. Podvodník ho nebude znát.", "odkaz": "#telefon"},
+  {"stitek": "vite", "text": "Bílé čáry za letadly jsou zmrzlá vodní pára, ne chemikálie.", "odkaz": "#konspirace"},
+  {"stitek": "tip", "text": "Kód z esemesky nikomu neříkejte – ani „bance“, ani „policii“.", "odkaz": "#podvody"},
+  {"stitek": "vite", "text": "Umělá inteligence dokáže napodobit hlas vašeho blízkého z pár vteřin nahrávky.", "odkaz": "#ai"},
+  {"stitek": "tip", "text": "Než zprávu přepošlete, zadejte její začátek do vyhledávače spolu se slovem hoax.", "odkaz": "#hoaxy"},
+  {"stitek": "nove", "text": "Nakupujete na internetu? Prověřte si e-shop v databázi rizikových obchodů.", "odkaz": "#uvod"},
+  {"stitek": "vite", "text": "Už v roce 1950 komunisté tvrdili, že mandelinky shazují americká letadla.", "odkaz": "#historie"}
+ ]
+}

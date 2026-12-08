@@ -775,7 +775,7 @@ Pokračujte dezinformacemi
 
 Nejnovější zprávy o podvodech
 
-Aktuálně od policie
+Aktuálně
 
 Zastavit posouvání zpráv
 
@@ -2022,6 +2022,12 @@ Ve válce se lže nejvíc. Fotkám a videím věřte, až když si je ověříte
 Tady rozebíráme příspěvky, které kolujou po sítích. Podívejte se, jak to s nimi doopravdy je.
 
 Lhalo se odjakživa. Jen dřív na to bylo potřeba pero a papír, dneska stačí jedno kliknutí.
+
+Tip
+
+Víte, že…
+
+Nové
 
 Výborně, na tohle jste nenaletěli!
 
