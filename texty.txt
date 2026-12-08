@@ -1939,6 +1939,96 @@ Web hoax.cz
 [dezinformace.197-a] TLAČÍTKO
 Test hoaxů na E-Bezpečí
 
+[dezinformace.198-h2] NADPIS (válka na Ukrajině)
+Hoaxy a konspirace kolem války na Ukrajině
+
+[dezinformace.199-p] ÚVODNÍ TEXT (válka na Ukrajině)
+Válka je pro šiřitele dezinformací ideální příležitost. Lidé mají strach, sledují zprávy a chtějí pomáhat. Objevují se podvržené fotky a videa, smyšlené příběhy i výzvy k darům, které končí v kapsách podvodníků. Tady jsou příklady, které se v Česku šířily nejčastěji.
+
+[dezinformace.200-text] VÁLKA – NÁZEV KARTY
+Buča: „Mrtví v ulicích byli herci, všechno bylo nahrané“
+
+[dezinformace.201-p] VÁLKA – CO SE TVRDÍ
+Záběry zabitých civilistů z ukrajinského města Buča prý byly zinscenované. „Mrtví“ se na videu údajně hýbali.
+
+[dezinformace.202-p] VÁLKA – JAK TO JE
+Satelitní snímky pořízené v době, kdy město ještě obsazovala ruská armáda, ukazují těla na ulicích na stejných místech, kde je později natočili novináři. Případ vyšetřovali mezinárodní vyšetřovatelé a novináři z mnoha zemí, hovořili se svědky a ohledali těla. Údajný „pohyb mrtvého“ na videu vysvětlili ověřovatelé jako zkreslení obrazu přes čelní sklo auta, ze kterého se natáčelo.
+
+[dezinformace.203-div] VÁLKA – RADA
+**Proč to zní věrohodně:** tak strašné věci si nechceme připustit, a proto je lákavé uvěřit, že se nestaly. Zpomalené a zvětšené video navíc snadno vytvoří dojem, že „něco nesedí“.
+
+[dezinformace.204-text] VÁLKA – NÁZEV KARTY
+Biolaboratoře: „Na Ukrajině Američané vyráběli biologické zbraně“
+
+[dezinformace.205-p] VÁLKA – CO SE TVRDÍ
+Na Ukrajině prý byly tajné americké laboratoře, které vyvíjely nebezpečné viry jako zbraň.
+
+[dezinformace.206-p] VÁLKA – JAK TO JE
+Na Ukrajině jsou laboratoře, které patří ukrajinskému ministerstvu zdravotnictví a dalším úřadům. Spojené státy pomáhaly s jejich vybavením – kvůli sledování nemocí, třeba vztekliny nebo tuberkulózy, a bezpečnému uložení vzorků, které tam zůstaly ještě ze Sovětského svazu. O laboratořích se psalo veřejně. Rusko obvinění přednášelo i v Radě bezpečnosti OSN, žádný důkaz o výrobě zbraní ale nepředložilo.
+
+[dezinformace.207-div] VÁLKA – RADA
+**Proč to zní věrohodně:** slovo „laboratoř“ spolu s „Amerika“ a „virus“ zní po covidu hrozivě. Skutečná a veřejná věc se tu jen zabalí do strašidelného příběhu.
+
+[dezinformace.208-text] VÁLKA – NÁZEV KARTY
+Zelenskyj: „Ukrajinský prezident je nacista, nosí hákový kříž“
+
+[dezinformace.209-p] VÁLKA – CO SE TVRDÍ
+Na sociálních sítích koluje fotka, na které ukrajinský prezident drží tričko s hákovým křížem.
+
+[dezinformace.210-p] VÁLKA – JAK TO JE
+Fotka je upravená. Na původním snímku drží tričko s číslem 95 – podle jeho bývalé herecké skupiny. Volodymyr Zelenskyj je navíc židovského původu a část jeho rodiny zahynula za druhé světové války.
+
+[dezinformace.211-div] VÁLKA – RADA
+**Jak to poznáte:** zkuste fotku vyhledat podle obrázku, třeba v Googlu přes ikonu fotoaparátu. Často najdete původní snímek a hned vidíte, co bylo změněno.
+
+[dezinformace.212-text] VÁLKA – NÁZEV KARTY
+Falešné video: „Zelenskyj vyzval vojáky, ať se vzdají“
+
+[dezinformace.213-p] VÁLKA – CO SE TVRDÍ
+Na začátku války se objevilo video, ve kterém ukrajinský prezident údajně vyzývá vojáky, aby složili zbraně.
+
+[dezinformace.214-p] VÁLKA – JAK TO JE
+Šlo o deepfake – video vytvořené umělou inteligencí. Hackeři ho dostali i na web ukrajinské televize. Prezident ho obratem vyvrátil vlastním videem. Tehdy byl podvrh ještě dost neohrabaný, dnes už jsou falešná videa mnohem přesvědčivější.
+
+[dezinformace.215-div] VÁLKA – RADA
+**Na co si dát pozor:** když známý člověk ve videu říká něco nečekaného, ověřte si to ve zprávách. Víc o falešných videích najdete v části Umělá inteligence.
+
+[dezinformace.216-text] VÁLKA – NÁZEV KARTY
+Záběry z bojiště, které jsou ve skutečnosti počítačová hra
+
+[dezinformace.217-p] VÁLKA – CO SE TVRDÍ
+Na sítích kolují „dramatická videa z fronty“ – sestřelená letadla, útoky tanků nebo protivzdušná obrana v noci.
+
+[dezinformace.218-p] VÁLKA – JAK TO JE
+Řada takových videí pochází z počítačových her, které vypadají velmi realisticky. Jiná jsou sice skutečná, ale stará – pocházejí z jiných válek nebo z vojenských cvičení. Kdo je sdílí, často ani netuší, že šíří podvrh.
+
+[dezinformace.219-div] VÁLKA – RADA
+**Jak to poznáte:** podezřelá je chybějící informace, kde a kdy video vzniklo. Pomůže také zeptat se vnoučat – hráči hru často poznají na první pohled.
+
+[dezinformace.220-text] VÁLKA – NÁZEV KARTY
+Uprchlíci: „Ukrajinci dostávají víc než čeští důchodci“
+
+[dezinformace.221-p] VÁLKA – CO SE TVRDÍ
+Ukrajinští uprchlíci prý dostávají od státu vysoké dávky, nemusí pracovat a jezdí v drahých autech.
+
+[dezinformace.222-p] VÁLKA – JAK TO JE
+Humanitární dávka pro uprchlíky je nízká – zhruba na úrovni životního minima, tedy mnohem méně, než je běžný důchod. Po několika měsících ji dostane jen ten, kdo si nemůže sám vydělat. Většina dospělých uprchlíků v Česku pracuje a platí daně i odvody. Drahá auta na ukrajinských značkách často patří lidem, kteří jsou v Česku jen na cestě, nebo jde o auta, která si přivezli z domova.
+
+[dezinformace.223-div] VÁLKA – RADA
+**Proč to zní věrohodně:** jeden případ, který někdo vyfotí, se sdílí jako pravidlo. Takové zprávy často vyvolávají vztek a závist – a to je pro dezinformace typické.
+
+[dezinformace.224-text] VÁLKA – NÁZEV KARTY
+Falešné sbírky: „Pomozte ukrajinským dětem“
+
+[dezinformace.225-p] VÁLKA – CO SE TVRDÍ
+Na sociálních sítích, v e-mailech i u dveří se objevují výzvy k darům pro oběti války.
+
+[dezinformace.226-p] VÁLKA – JAK TO JE
+Část sbírek je skutečná, ale podvodníci rychle napodobí jejich vzhled i texty. Peníze z falešné sbírky nikdy nedojdou tam, kam jste chtěli.
+
+[dezinformace.227-div] VÁLKA – RADA
+**Jak pomáhat bezpečně:** posílejte peníze jen známým organizacím, a to přes jejich vlastní webové stránky. Sbírku si můžete ověřit v Registru veřejných sbírek, který vede Ministerstvo vnitra. Nikdy neposílejte peníze přes odkaz v neznámé zprávě.
+
 
 ======================================================================
 KAPITOLA 7: KVÍZ
