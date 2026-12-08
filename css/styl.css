@@ -1630,3 +1630,13 @@ body:not([data-view="telefon"]) #dedaTelefon { display: none; }
 .guide-img[src*="pocitac2"] { width: 210px; }
 .deda-say img[src*="pocitac2"] { width: 130px; }
 @media (max-width: 700px) { .guide-img[src*="pocitac2"] { width: 140px; } .deda-say img[src*="pocitac2"] { width: 96px; } }
+
+/* Hoaxy a konspirační teorie (Dezinformace) */
+.hoax-list { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.hoax-list .no { color: #fff; background: var(--c8, #E04148); }
+.hoax-list .m::before { content: "„"; } .hoax-list .m::after { content: "“"; }
+.hoax-tip, .kons-talk { max-width: 52em; justify-self: center; text-align: center; padding: 16px 20px; font-size: 1rem; }
+.hoax-links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 0; }
+.kons .tpic.ticon { aspect-ratio: 16 / 7; }
+.kons .more p b { color: var(--ink); }
+.kons .more { text-align: left; }

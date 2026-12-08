@@ -2575,6 +2575,560 @@
  },
  {
   "druh": "text",
+  "text": "Hoaxy: poplašné zprávy, které se šíří samy",
+  "klice": [
+   "dezinformace.101-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax je smyšlená nebo poplašná zpráva. Lidé ji většinou posílají dál v dobré víře – chtějí varovat rodinu a známé. Právě tím se hoax šíří rychleji než pravda. Někdy jen obtěžuje, jindy straší, radí nebezpečné věci nebo chystá půdu pro podvodníky.",
+  "klice": [
+   "dezinformace.102-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "„Pošlete to všem známým!“",
+  "klice": [
+   "dezinformace.103-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Výzva k rozeslání je nejčastější znak hoaxu. Pravdivé varování žádný řetěz nepotřebuje.",
+  "klice": [
+   "dezinformace.104-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "„Potvrdil to odborník“",
+  "klice": [
+   "dezinformace.105-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Ale bez jména, data a odkazu. Zkuste ho dohledat – často neexistuje.",
+  "klice": [
+   "dezinformace.106-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "„Než to smažou!“",
+  "klice": [
+   "dezinformace.107-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Strašení cenzurou má zabránit tomu, abyste si zprávu ověřili.",
+  "klice": [
+   "dezinformace.108-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "„Ihned! Dnes! Pozor!“",
+  "klice": [
+   "dezinformace.109-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Spěch a strach. Hoax chce, abyste jednali dřív, než se zamyslíte.",
+  "klice": [
+   "dezinformace.110-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hoax",
+  "klice": [
+   "dezinformace.111-span",
+   "dezinformace.114-span",
+   "dezinformace.117-span",
+   "dezinformace.120-span",
+   "dezinformace.123-span",
+   "dezinformace.126-span",
+   "slovnicek.030-dt"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "V nouzi zadejte do bankomatu PIN pozpátku a přivoláte policii.",
+  "klice": [
+   "dezinformace.112-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nepravda. Žádný bankomat takovou funkci nemá. Zpráva koluje internetem už od roku 2007. V nouzi volejte 158 nebo 112.",
+  "klice": [
+   "dezinformace.113-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Logo se žábou na potravinách prozrazuje, že je v nich hmyz.",
+  "klice": [
+   "dezinformace.115-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nepravda. Žabka je logo organizace Rainforest Alliance, která označuje kávu, čaj nebo kakao pěstované šetrně k přírodě. Když potravina hmyz obsahuje, musí to být napsané ve složení.",
+  "klice": [
+   "dezinformace.116-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "EU chce zakázat Krtečka, protože je černý a kope díry.",
+  "klice": [
+   "dezinformace.118-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Výmysl, který vznikl jako vtip. Lidé ho ale sdíleli vážně. Satirické zprávy se často šíří bez upozornění, že jde o žert.",
+  "klice": [
+   "dezinformace.119-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kdo sbírá houby bez houbařského lístku, půjde do vězení.",
+  "klice": [
+   "dezinformace.121-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nepravda. Žádný houbařský lístek neexistuje. Houby v lese pro svou potřebu sbírat smíte.",
+  "klice": [
+   "dezinformace.122-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zkopírujte na svou zeď, že Facebooku nedáváte souhlas s vašimi fotkami.",
+  "klice": [
+   "dezinformace.124-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nesmysl. Takový příspěvek nemá žádný účinek a vrací se každých pár let. Co Facebook smí, určují podmínky, se kterými jste souhlasili při registraci.",
+  "klice": [
+   "dezinformace.125-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vajíčko se dá uvařit mezi dvěma zapnutými mobily.",
+  "klice": [
+   "dezinformace.127-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nepravda. Mobil vyzařuje příliš málo energie, vajíčko se ani neohřeje. Původně šlo o recesi.",
+  "klice": [
+   "dezinformace.128-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Než zprávu přepošlete:** zadejte její začátek do vyhledávače spolu se slovem „hoax“. Známé hoaxy vyvrací například web hoax.cz. A pokud si chcete vyzkoušet, jestli hoax poznáte, zkuste **test hoaxů na webu E-Bezpečí**.",
+  "klice": [
+   "dezinformace.129-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Konspirační teorie srozumitelně",
+  "klice": [
+   "dezinformace.130-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Konspirační teorie tvrdí, že za důležitými událostmi stojí tajné spiknutí mocných, které před námi někdo skrývá. Lákají, protože nabízejí jednoduché vysvětlení složitých věcí a dávají pocit, že znáte pravdu, kterou ostatní nevidí. Důkazy pro ně ale chybí. A když se objeví důkaz proti, prohlásí se i ten za součást spiknutí. Klepněte na téma a dozvíte se, jak to je doopravdy.",
+  "klice": [
+   "dezinformace.131-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Chemtrails: „Stopy za letadly jsou jed, kterým nás postřikují“",
+  "klice": [
+   "dezinformace.132-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Co se tvrdí:",
+  "klice": [
+   "dezinformace.133-b",
+   "dezinformace.139-b",
+   "dezinformace.145-b",
+   "dezinformace.151-b",
+   "dezinformace.157-b",
+   "dezinformace.163-b",
+   "dezinformace.169-b",
+   "dezinformace.175-b",
+   "dezinformace.181-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Bílé čáry za letadly prý obsahují chemikálie, kterými nás někdo tajně oslabuje nebo ovládá počasí.",
+  "klice": [
+   "dezinformace.134-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Jak to je:",
+  "klice": [
+   "dezinformace.135-b",
+   "dezinformace.141-b",
+   "dezinformace.147-b",
+   "dezinformace.153-b",
+   "dezinformace.159-b",
+   "dezinformace.165-b",
+   "dezinformace.171-b",
+   "dezinformace.177-b",
+   "dezinformace.183-b"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Jsou to kondenzační stopy. Motory vypouštějí horké plyny plné vodní páry. Ve výšce kolem 10 kilometrů je mráz kolem −40 °C, a tak pára okamžitě zmrzne na drobné ledové krystalky – podobně jako se vám v zimě kouří od úst. Jestli stopa hned zmizí, nebo vydrží a rozšíří se, záleží na vlhkosti vzduchu. Proto je obloha jednou plná čar a jindy čistá.",
+  "klice": [
+   "dezinformace.136-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Proč to zní věrohodně:** stopy vypadají každý den jinak a dřív jich bylo méně – protože se méně létalo. Žádný rozbor vzduchu, vody ani půdy ale tajný postřik neprokázal. A utajit by ho musely desetitisíce pilotů, mechaniků a vědců po celém světě.",
+  "klice": [
+   "dezinformace.137-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "5G: „Nové sítě škodí zdraví a šíří nemoci“",
+  "klice": [
+   "dezinformace.138-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vysílače 5G prý způsobují rakovinu a bolesti hlavy, nebo dokonce šířily covid.",
+  "klice": [
+   "dezinformace.140-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Sítě 5G vysílají rádiové vlny, podobně jako rádio, televize nebo starší sítě 3G a 4G. Tyto vlny nemají dost energie, aby poškodily buňky v těle. Vysílače musí dodržovat přísné limity, které kontrolují úřady. Virus se rádiovými vlnami přenášet nemůže – covid se šířil i v zemích, kde žádné 5G nebylo.",
+  "klice": [
+   "dezinformace.142-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Proč to zní věrohodně:** nové technologii, kterou nevidíme, lidé přirozeně nedůvěřují. A 5G se začalo zavádět ve stejné době, kdy přišla pandemie. To, že se dvě věci staly současně, ale neznamená, že jedna způsobila druhou.",
+  "klice": [
+   "dezinformace.143-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Očkování: „Ve vakcínách jsou čipy“ a „očkování způsobuje autismus“",
+  "klice": [
+   "dezinformace.144-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Očkovací látky prý obsahují čipy, kterými nás sledují, nebo způsobují u dětí autismus.",
+  "klice": [
+   "dezinformace.146-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Čip, který by mohl cokoli vysílat, potřebuje baterii a anténu. Takový se tenkou jehlou protlačit nedá. A sledovat nás není potřeba – většina lidí nosí v kapse mobil s GPS. Strach z autismu vznikl kvůli studii z roku 1998, která se ukázala jako zfalšovaná. Její autor přišel o lékařskou licenci a velké výzkumy na milionech dětí souvislost nenašly.",
+  "klice": [
+   "dezinformace.148-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Na co si dát pozor:** o očkování se poraďte se svým lékařem, ne s videem na sociální síti. Lékař zná vaše zdraví a může vám vysvětlit přínosy i rizika.",
+  "klice": [
+   "dezinformace.149-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zázračné léky: „Lékaři tají lék na rakovinu“",
+  "klice": [
+   "dezinformace.150-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Existuje prý levný přírodní lék na rakovinu (třeba jedlá soda nebo „zázračný“ roztok MMS), který farmaceutické firmy tají, aby nepřišly o zisk.",
+  "klice": [
+   "dezinformace.152-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Kdo by objevil lék, který opravdu léčí rakovinu, stal by se nejslavnějším vědcem světa a vydělal by miliardy – nikdo by ho netajil. Jedlá soda rakovinu neléčí. Roztok MMS je ve skutečnosti oxid chloričitý, tedy bělicí prostředek, a jeho pití vážně poškozuje zdraví. Největší nebezpečí je, když člověk kvůli „zázračnému léku“ odmítne skutečnou léčbu.",
+  "klice": [
+   "dezinformace.154-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Jak to poznáte:** lék „na všechno“, příběhy uzdravených místo výsledků výzkumu a obvykle možnost si ho rovnou objednat. Kdo tvrdí, že „lékaři to tají“, často sám něco prodává.",
+  "klice": [
+   "dezinformace.155-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Měsíc: „Američané na Měsíci nikdy nebyli, natočili to ve studiu“",
+  "klice": [
+   "dezinformace.156-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Přistání na Měsíci prý bylo natočené ve filmovém studiu a celý svět byl podveden.",
+  "klice": [
+   "dezinformace.158-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "V letech 1969 až 1972 přistálo na Měsíci šest výprav a chodilo po něm dvanáct astronautů. Lety bedlivě sledoval i Sovětský svaz, tehdejší soupeř USA, který by podvod rád odhalil. Astronauti přivezli přes 380 kilogramů měsíčních hornin, které zkoumali vědci z celého světa. Na Měsíci nechali zrcadla, na která vědci dodnes míří laserem. A moderní sondy místa přistání vyfotografovaly i se stopami po astronautech.",
+  "klice": [
+   "dezinformace.160-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Proč to zní věrohodně:** „vlajka vlaje, i když na Měsíci nefouká vítr“ – vlajka měla vodorovnou tyčku, aby nevisela. „Na fotkách chybějí hvězdy“ – fotoaparát nastavený na jasně osvětlený povrch slabé hvězdy nezachytí. Stejně jako vy je nevyfotíte mobilem pod pouliční lampou.",
+  "klice": [
+   "dezinformace.161-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Plochá Země: „Země je placka a vlády to tají“",
+  "klice": [
+   "dezinformace.162-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Země prý není koule, ale placka, a všechny fotky z vesmíru jsou podvrh.",
+  "klice": [
+   "dezinformace.164-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Že je Země kulatá, věděli už staří Řekové před více než 2 000 lety. Viděli to podle kulatého stínu Země na Měsíci při zatmění. Lodě mizí za obzorem odspodu, letadla pravidelně obletí svět a Zemi z vesmíru fotí tisíce družic a astronautů z mnoha zemí, i z těch znepřátelených.",
+  "klice": [
+   "dezinformace.166-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Proč to zní věrohodně:** krajina kolem nás vypadá rovně, protože Země je obrovská. Zakřivení na krátkou vzdálenost okem nepoznáte.",
+  "klice": [
+   "dezinformace.167-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Tajná vláda: „Svět ovládá malá skupina mocných“",
+  "klice": [
+   "dezinformace.168-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Všechny války, krize i volby prý tajně řídí jedna skupina lidí – „ilumináti“, „globalisté“ nebo jiní „tajní vládci“.",
+  "klice": [
+   "dezinformace.170-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Bohatí a mocní lidé opravdu mají vliv. Píše se o tom ale otevřeně a dá se to kontrolovat. Aby jedna skupina tajně řídila celý svět, muselo by tisíce lidí desítky let dokonale mlčet. Tak velké tajemství se ještě nikdy udržet nepodařilo.",
+  "klice": [
+   "dezinformace.172-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Na co si dát pozor:** svět je složitý a náhody nás děsí, proto zní „někdo za tím stojí“ jednodušeji. Tyto teorie ale často vedou k nenávisti k určitým skupinám lidí – v minulosti nejčastěji k Židům.",
+  "klice": [
+   "dezinformace.173-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "EU a jídlo: „Nařídí nám jíst hmyz a zakáže řízky“",
+  "klice": [
+   "dezinformace.174-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Brusel prý tajně přimíchává hmyz do potravin a chystá zákaz masa.",
+  "klice": [
+   "dezinformace.176-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "EU povolila prodej několika druhů hmyzu jako potraviny, třeba mouky z cvrčků. Nikdo je ale jíst nemusí a nikdo je nepřimíchá tajně – hmyz musí být vždy uvedený ve složení na obalu, i česky. Žádný zákaz masa ani řízků EU nenavrhla.",
+  "klice": [
+   "dezinformace.178-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Proč to zní věrohodně:** zprávy o „bruselských zákazech“ vyvolávají vztek, a proto se dobře sdílejí. Často vycházejí ze skutečné drobnosti, kterou někdo přifoukne.",
+  "klice": [
+   "dezinformace.179-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hotovost: „Vezmou nám peníze v hotovosti, aby nás mohli sledovat“",
+  "klice": [
+   "dezinformace.180-text"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Stát nebo EU prý brzy zakáže hotovost a všechny platby bude sledovat.",
+  "klice": [
+   "dezinformace.182-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Hotovost v Česku nikdo nezakazuje a koruna platí dál. Existuje jen limit pro velké platby: v hotovosti smíte za den zaplatit nejvýš 270 000 korun. Limit má ztížit praní špinavých peněz. Placení kartou přibývá, protože je pro mnoho lidí pohodlné, ne kvůli tajnému plánu.",
+  "klice": [
+   "dezinformace.184-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Dobrá rada:** mít doma trochu hotovosti je rozumné – třeba pro případ výpadku proudu. Ale nikdy ji nedávejte nikomu, kdo vám volá, že jsou vaše peníze „v ohrožení“. To je podvod.",
+  "klice": [
+   "dezinformace.185-div"
+  ]
+ },
+ {
+  "druh": "n2",
+  "text": "Jak poznat konspirační teorii",
+  "klice": [
+   "dezinformace.186-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vysvětluje všechno",
+  "klice": [
+   "dezinformace.187-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Jedno spiknutí prý stojí za vším – za nemocemi, válkami i počasím.",
+  "klice": [
+   "dezinformace.188-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nedá se vyvrátit",
+  "klice": [
+   "dezinformace.189-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Každý důkaz proti prohlásí za další důkaz, že spiknutí existuje.",
+  "klice": [
+   "dezinformace.190-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Opírá se o videa a příběhy",
+  "klice": [
+   "dezinformace.191-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Místo ověřitelných dat a výzkumů nabízí „nezávislé odborníky“ a svědectví.",
+  "klice": [
+   "dezinformace.192-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Často něco prodává",
+  "klice": [
+   "dezinformace.193-strong"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zázračné léky, knihy, kurzy nebo předplatné „necenzurovaných“ zpráv.",
+  "klice": [
+   "dezinformace.194-span"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "**Když blízký člověk konspiracím věří:** nezesměšňujte ho a nehádejte se o všem naráz. Zeptejte se, odkud to ví, a nabídněte, že si to spolu ověříte. Mluvte o jedné konkrétní věci a buďte trpěliví – názory se mění pomalu. Nejvíc pomáhá, když cítí, že ho berete vážně.",
+  "klice": [
+   "dezinformace.195-div"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Web hoax.cz",
+  "klice": [
+   "dezinformace.196-a"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Test hoaxů na E-Bezpečí",
+  "klice": [
+   "dezinformace.197-a"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Kvíz",
   "klice": [
    "kviz.002-span",
@@ -3232,13 +3786,6 @@
   "text": "Internetový obchod, který vypadá důvěryhodně, ale zboží nepošle nebo pošle padělek. Často láká na velké slevy.",
   "klice": [
    "slovnicek.029-dd"
-  ]
- },
- {
-  "druh": "text",
-  "text": "Hoax",
-  "klice": [
-   "slovnicek.030-dt"
   ]
  },
  {

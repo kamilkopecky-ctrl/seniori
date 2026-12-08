@@ -1648,6 +1648,297 @@ Zpět na úvod
 [dezinformace.022-a] TLAČÍTKO
 Spusťte kvíz
 
+[dezinformace.101-h2] NADPIS (hoaxy)
+Hoaxy: poplašné zprávy, které se šíří samy
+
+[dezinformace.102-p] ÚVODNÍ TEXT (hoaxy)
+Hoax je smyšlená nebo poplašná zpráva. Lidé ji většinou posílají dál v dobré víře – chtějí varovat rodinu a známé. Právě tím se hoax šíří rychleji než pravda. Někdy jen obtěžuje, jindy straší, radí nebezpečné věci nebo chystá půdu pro podvodníky.
+
+[dezinformace.103-strong] ZNAK HOAXU – NADPIS
+„Pošlete to všem známým!“
+
+[dezinformace.104-span] ZNAK HOAXU – TEXT
+Výzva k rozeslání je nejčastější znak hoaxu. Pravdivé varování žádný řetěz nepotřebuje.
+
+[dezinformace.105-strong] ZNAK HOAXU – NADPIS
+„Potvrdil to odborník“
+
+[dezinformace.106-span] ZNAK HOAXU – TEXT
+Ale bez jména, data a odkazu. Zkuste ho dohledat – často neexistuje.
+
+[dezinformace.107-strong] ZNAK HOAXU – NADPIS
+„Než to smažou!“
+
+[dezinformace.108-span] ZNAK HOAXU – TEXT
+Strašení cenzurou má zabránit tomu, abyste si zprávu ověřili.
+
+[dezinformace.109-strong] ZNAK HOAXU – NADPIS
+„Ihned! Dnes! Pozor!“
+
+[dezinformace.110-span] ZNAK HOAXU – TEXT
+Spěch a strach. Hoax chce, abyste jednali dřív, než se zamyslíte.
+
+[dezinformace.111-span] ŠTÍTEK
+Hoax
+
+[dezinformace.112-p] HOAX – CO SE TVRDÍ
+V nouzi zadejte do bankomatu PIN pozpátku a přivoláte policii.
+
+[dezinformace.113-p] HOAX – JAK TO JE
+Nepravda. Žádný bankomat takovou funkci nemá. Zpráva koluje internetem už od roku 2007. V nouzi volejte 158 nebo 112.
+
+[dezinformace.114-span] ŠTÍTEK
+Hoax
+
+[dezinformace.115-p] HOAX – CO SE TVRDÍ
+Logo se žábou na potravinách prozrazuje, že je v nich hmyz.
+
+[dezinformace.116-p] HOAX – JAK TO JE
+Nepravda. Žabka je logo organizace Rainforest Alliance, která označuje kávu, čaj nebo kakao pěstované šetrně k přírodě. Když potravina hmyz obsahuje, musí to být napsané ve složení.
+
+[dezinformace.117-span] ŠTÍTEK
+Hoax
+
+[dezinformace.118-p] HOAX – CO SE TVRDÍ
+EU chce zakázat Krtečka, protože je černý a kope díry.
+
+[dezinformace.119-p] HOAX – JAK TO JE
+Výmysl, který vznikl jako vtip. Lidé ho ale sdíleli vážně. Satirické zprávy se často šíří bez upozornění, že jde o žert.
+
+[dezinformace.120-span] ŠTÍTEK
+Hoax
+
+[dezinformace.121-p] HOAX – CO SE TVRDÍ
+Kdo sbírá houby bez houbařského lístku, půjde do vězení.
+
+[dezinformace.122-p] HOAX – JAK TO JE
+Nepravda. Žádný houbařský lístek neexistuje. Houby v lese pro svou potřebu sbírat smíte.
+
+[dezinformace.123-span] ŠTÍTEK
+Hoax
+
+[dezinformace.124-p] HOAX – CO SE TVRDÍ
+Zkopírujte na svou zeď, že Facebooku nedáváte souhlas s vašimi fotkami.
+
+[dezinformace.125-p] HOAX – JAK TO JE
+Nesmysl. Takový příspěvek nemá žádný účinek a vrací se každých pár let. Co Facebook smí, určují podmínky, se kterými jste souhlasili při registraci.
+
+[dezinformace.126-span] ŠTÍTEK
+Hoax
+
+[dezinformace.127-p] HOAX – CO SE TVRDÍ
+Vajíčko se dá uvařit mezi dvěma zapnutými mobily.
+
+[dezinformace.128-p] HOAX – JAK TO JE
+Nepravda. Mobil vyzařuje příliš málo energie, vajíčko se ani neohřeje. Původně šlo o recesi.
+
+[dezinformace.129-div] RADA (hoaxy)
+**Než zprávu přepošlete:** zadejte její začátek do vyhledávače spolu se slovem „hoax“. Známé hoaxy vyvrací například web hoax.cz. A pokud si chcete vyzkoušet, jestli hoax poznáte, zkuste **test hoaxů na webu E-Bezpečí**.
+
+[dezinformace.130-h2] NADPIS (konspirační teorie)
+Konspirační teorie srozumitelně
+
+[dezinformace.131-p] ÚVODNÍ TEXT (konspirační teorie)
+Konspirační teorie tvrdí, že za důležitými událostmi stojí tajné spiknutí mocných, které před námi někdo skrývá. Lákají, protože nabízejí jednoduché vysvětlení složitých věcí a dávají pocit, že znáte pravdu, kterou ostatní nevidí. Důkazy pro ně ale chybí. A když se objeví důkaz proti, prohlásí se i ten za součást spiknutí. Klepněte na téma a dozvíte se, jak to je doopravdy.
+
+[dezinformace.132-text] KONSPIRACE – NÁZEV KARTY
+Chemtrails: „Stopy za letadly jsou jed, kterým nás postřikují“
+
+[dezinformace.133-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.134-p] KONSPIRACE – CO SE TVRDÍ
+Bílé čáry za letadly prý obsahují chemikálie, kterými nás někdo tajně oslabuje nebo ovládá počasí.
+
+[dezinformace.135-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.136-p] KONSPIRACE – JAK TO JE
+Jsou to kondenzační stopy. Motory vypouštějí horké plyny plné vodní páry. Ve výšce kolem 10 kilometrů je mráz kolem −40 °C, a tak pára okamžitě zmrzne na drobné ledové krystalky – podobně jako se vám v zimě kouří od úst. Jestli stopa hned zmizí, nebo vydrží a rozšíří se, záleží na vlhkosti vzduchu. Proto je obloha jednou plná čar a jindy čistá.
+
+[dezinformace.137-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** stopy vypadají každý den jinak a dřív jich bylo méně – protože se méně létalo. Žádný rozbor vzduchu, vody ani půdy ale tajný postřik neprokázal. A utajit by ho musely desetitisíce pilotů, mechaniků a vědců po celém světě.
+
+[dezinformace.138-text] KONSPIRACE – NÁZEV KARTY
+5G: „Nové sítě škodí zdraví a šíří nemoci“
+
+[dezinformace.139-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.140-p] KONSPIRACE – CO SE TVRDÍ
+Vysílače 5G prý způsobují rakovinu a bolesti hlavy, nebo dokonce šířily covid.
+
+[dezinformace.141-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.142-p] KONSPIRACE – JAK TO JE
+Sítě 5G vysílají rádiové vlny, podobně jako rádio, televize nebo starší sítě 3G a 4G. Tyto vlny nemají dost energie, aby poškodily buňky v těle. Vysílače musí dodržovat přísné limity, které kontrolují úřady. Virus se rádiovými vlnami přenášet nemůže – covid se šířil i v zemích, kde žádné 5G nebylo.
+
+[dezinformace.143-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** nové technologii, kterou nevidíme, lidé přirozeně nedůvěřují. A 5G se začalo zavádět ve stejné době, kdy přišla pandemie. To, že se dvě věci staly současně, ale neznamená, že jedna způsobila druhou.
+
+[dezinformace.144-text] KONSPIRACE – NÁZEV KARTY
+Očkování: „Ve vakcínách jsou čipy“ a „očkování způsobuje autismus“
+
+[dezinformace.145-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.146-p] KONSPIRACE – CO SE TVRDÍ
+Očkovací látky prý obsahují čipy, kterými nás sledují, nebo způsobují u dětí autismus.
+
+[dezinformace.147-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.148-p] KONSPIRACE – JAK TO JE
+Čip, který by mohl cokoli vysílat, potřebuje baterii a anténu. Takový se tenkou jehlou protlačit nedá. A sledovat nás není potřeba – většina lidí nosí v kapse mobil s GPS. Strach z autismu vznikl kvůli studii z roku 1998, která se ukázala jako zfalšovaná. Její autor přišel o lékařskou licenci a velké výzkumy na milionech dětí souvislost nenašly.
+
+[dezinformace.149-div] KONSPIRACE – RADA
+**Na co si dát pozor:** o očkování se poraďte se svým lékařem, ne s videem na sociální síti. Lékař zná vaše zdraví a může vám vysvětlit přínosy i rizika.
+
+[dezinformace.150-text] KONSPIRACE – NÁZEV KARTY
+Zázračné léky: „Lékaři tají lék na rakovinu“
+
+[dezinformace.151-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.152-p] KONSPIRACE – CO SE TVRDÍ
+Existuje prý levný přírodní lék na rakovinu (třeba jedlá soda nebo „zázračný“ roztok MMS), který farmaceutické firmy tají, aby nepřišly o zisk.
+
+[dezinformace.153-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.154-p] KONSPIRACE – JAK TO JE
+Kdo by objevil lék, který opravdu léčí rakovinu, stal by se nejslavnějším vědcem světa a vydělal by miliardy – nikdo by ho netajil. Jedlá soda rakovinu neléčí. Roztok MMS je ve skutečnosti oxid chloričitý, tedy bělicí prostředek, a jeho pití vážně poškozuje zdraví. Největší nebezpečí je, když člověk kvůli „zázračnému léku“ odmítne skutečnou léčbu.
+
+[dezinformace.155-div] KONSPIRACE – RADA
+**Jak to poznáte:** lék „na všechno“, příběhy uzdravených místo výsledků výzkumu a obvykle možnost si ho rovnou objednat. Kdo tvrdí, že „lékaři to tají“, často sám něco prodává.
+
+[dezinformace.156-text] KONSPIRACE – NÁZEV KARTY
+Měsíc: „Američané na Měsíci nikdy nebyli, natočili to ve studiu“
+
+[dezinformace.157-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.158-p] KONSPIRACE – CO SE TVRDÍ
+Přistání na Měsíci prý bylo natočené ve filmovém studiu a celý svět byl podveden.
+
+[dezinformace.159-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.160-p] KONSPIRACE – JAK TO JE
+V letech 1969 až 1972 přistálo na Měsíci šest výprav a chodilo po něm dvanáct astronautů. Lety bedlivě sledoval i Sovětský svaz, tehdejší soupeř USA, který by podvod rád odhalil. Astronauti přivezli přes 380 kilogramů měsíčních hornin, které zkoumali vědci z celého světa. Na Měsíci nechali zrcadla, na která vědci dodnes míří laserem. A moderní sondy místa přistání vyfotografovaly i se stopami po astronautech.
+
+[dezinformace.161-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** „vlajka vlaje, i když na Měsíci nefouká vítr“ – vlajka měla vodorovnou tyčku, aby nevisela. „Na fotkách chybějí hvězdy“ – fotoaparát nastavený na jasně osvětlený povrch slabé hvězdy nezachytí. Stejně jako vy je nevyfotíte mobilem pod pouliční lampou.
+
+[dezinformace.162-text] KONSPIRACE – NÁZEV KARTY
+Plochá Země: „Země je placka a vlády to tají“
+
+[dezinformace.163-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.164-p] KONSPIRACE – CO SE TVRDÍ
+Země prý není koule, ale placka, a všechny fotky z vesmíru jsou podvrh.
+
+[dezinformace.165-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.166-p] KONSPIRACE – JAK TO JE
+Že je Země kulatá, věděli už staří Řekové před více než 2 000 lety. Viděli to podle kulatého stínu Země na Měsíci při zatmění. Lodě mizí za obzorem odspodu, letadla pravidelně obletí svět a Zemi z vesmíru fotí tisíce družic a astronautů z mnoha zemí, i z těch znepřátelených.
+
+[dezinformace.167-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** krajina kolem nás vypadá rovně, protože Země je obrovská. Zakřivení na krátkou vzdálenost okem nepoznáte.
+
+[dezinformace.168-text] KONSPIRACE – NÁZEV KARTY
+Tajná vláda: „Svět ovládá malá skupina mocných“
+
+[dezinformace.169-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.170-p] KONSPIRACE – CO SE TVRDÍ
+Všechny války, krize i volby prý tajně řídí jedna skupina lidí – „ilumináti“, „globalisté“ nebo jiní „tajní vládci“.
+
+[dezinformace.171-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.172-p] KONSPIRACE – JAK TO JE
+Bohatí a mocní lidé opravdu mají vliv. Píše se o tom ale otevřeně a dá se to kontrolovat. Aby jedna skupina tajně řídila celý svět, muselo by tisíce lidí desítky let dokonale mlčet. Tak velké tajemství se ještě nikdy udržet nepodařilo.
+
+[dezinformace.173-div] KONSPIRACE – RADA
+**Na co si dát pozor:** svět je složitý a náhody nás děsí, proto zní „někdo za tím stojí“ jednodušeji. Tyto teorie ale často vedou k nenávisti k určitým skupinám lidí – v minulosti nejčastěji k Židům.
+
+[dezinformace.174-text] KONSPIRACE – NÁZEV KARTY
+EU a jídlo: „Nařídí nám jíst hmyz a zakáže řízky“
+
+[dezinformace.175-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.176-p] KONSPIRACE – CO SE TVRDÍ
+Brusel prý tajně přimíchává hmyz do potravin a chystá zákaz masa.
+
+[dezinformace.177-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.178-p] KONSPIRACE – JAK TO JE
+EU povolila prodej několika druhů hmyzu jako potraviny, třeba mouky z cvrčků. Nikdo je ale jíst nemusí a nikdo je nepřimíchá tajně – hmyz musí být vždy uvedený ve složení na obalu, i česky. Žádný zákaz masa ani řízků EU nenavrhla.
+
+[dezinformace.179-div] KONSPIRACE – RADA
+**Proč to zní věrohodně:** zprávy o „bruselských zákazech“ vyvolávají vztek, a proto se dobře sdílejí. Často vycházejí ze skutečné drobnosti, kterou někdo přifoukne.
+
+[dezinformace.180-text] KONSPIRACE – NÁZEV KARTY
+Hotovost: „Vezmou nám peníze v hotovosti, aby nás mohli sledovat“
+
+[dezinformace.181-b] KONSPIRACE – POPISEK
+Co se tvrdí:
+
+[dezinformace.182-p] KONSPIRACE – CO SE TVRDÍ
+Stát nebo EU prý brzy zakáže hotovost a všechny platby bude sledovat.
+
+[dezinformace.183-b] KONSPIRACE – POPISEK
+Jak to je:
+
+[dezinformace.184-p] KONSPIRACE – JAK TO JE
+Hotovost v Česku nikdo nezakazuje a koruna platí dál. Existuje jen limit pro velké platby: v hotovosti smíte za den zaplatit nejvýš 270 000 korun. Limit má ztížit praní špinavých peněz. Placení kartou přibývá, protože je pro mnoho lidí pohodlné, ne kvůli tajnému plánu.
+
+[dezinformace.185-div] KONSPIRACE – RADA
+**Dobrá rada:** mít doma trochu hotovosti je rozumné – třeba pro případ výpadku proudu. Ale nikdy ji nedávejte nikomu, kdo vám volá, že jsou vaše peníze „v ohrožení“. To je podvod.
+
+[dezinformace.186-h2] NADPIS
+Jak poznat konspirační teorii
+
+[dezinformace.187-strong] ZNAK KONSPIRACE – NADPIS
+Vysvětluje všechno
+
+[dezinformace.188-span] ZNAK KONSPIRACE – TEXT
+Jedno spiknutí prý stojí za vším – za nemocemi, válkami i počasím.
+
+[dezinformace.189-strong] ZNAK KONSPIRACE – NADPIS
+Nedá se vyvrátit
+
+[dezinformace.190-span] ZNAK KONSPIRACE – TEXT
+Každý důkaz proti prohlásí za další důkaz, že spiknutí existuje.
+
+[dezinformace.191-strong] ZNAK KONSPIRACE – NADPIS
+Opírá se o videa a příběhy
+
+[dezinformace.192-span] ZNAK KONSPIRACE – TEXT
+Místo ověřitelných dat a výzkumů nabízí „nezávislé odborníky“ a svědectví.
+
+[dezinformace.193-strong] ZNAK KONSPIRACE – NADPIS
+Často něco prodává
+
+[dezinformace.194-span] ZNAK KONSPIRACE – TEXT
+Zázračné léky, knihy, kurzy nebo předplatné „necenzurovaných“ zpráv.
+
+[dezinformace.195-div] RADA (když blízký věří konspiracím)
+**Když blízký člověk konspiracím věří:** nezesměšňujte ho a nehádejte se o všem naráz. Zeptejte se, odkud to ví, a nabídněte, že si to spolu ověříte. Mluvte o jedné konkrétní věci a buďte trpěliví – názory se mění pomalu. Nejvíc pomáhá, když cítí, že ho berete vážně.
+
+[dezinformace.196-a] TLAČÍTKO
+Web hoax.cz
+
+[dezinformace.197-a] TLAČÍTKO
+Test hoaxů na E-Bezpečí
+
 
 ======================================================================
 KAPITOLA 7: KVÍZ
