@@ -544,6 +544,40 @@
   }
   })();
 
+  /* ---------- Ze sociálních sítí: rozbory příspěvků (soubor rozbory.json) ---------- */
+  (function () {
+    var box = document.querySelector('.rozbory');
+    if (!box || !window.fetch) return;
+    var esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var tucne = function (x) { return esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); };
+    var odkaz = function (u) { return /^https:\/\//.test(u || '') ? u : ''; };
+    var obr = function (u) { return /^obrazky\/[a-z0-9\/._-]+$/i.test(u || '') ? u : ''; };
+    var datum = function (iso) { var d = new Date(iso + 'T12:00:00'); return isNaN(d) ? '' : d.getDate() + '. ' + (d.getMonth() + 1) + '. ' + d.getFullYear(); };
+    fetch('rozbory.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (data) {
+        var items = (data && data.polozky) || [];
+        if (!items.length) return;
+        items.sort(function (a, b) { return (b.datum || '').localeCompare(a.datum || ''); });
+        box.innerHTML = items.map(function (it) {
+          var v = /^(nepravda|zavadejici|bez-kontextu|pravda|podvod|satira)$/.test(it.verdikt) ? it.verdikt : 'nepravda';
+          var img = obr(it.obrazek);
+          var zdroje = (it.zdroje || []).filter(function (z) { return odkaz(z.odkaz); }).map(function (z) { return '<li><a href="' + esc(z.odkaz) + '" target="_blank" rel="noopener">' + esc(z.nazev || z.odkaz) + '</a></li>'; }).join('');
+          return '<details class="rozbor card lift" id="rozbor-' + esc(it.id || '') + '"><summary>' +
+            (img ? '<span class="rozbor-img"><img src="' + esc(img) + '" alt="' + esc(it.obrazek_popis || '') + '" loading="lazy"></span>' : '') +
+            '<span class="rozbor-hlava"><span class="rozbor-meta"><span class="verdikt-stitek v-' + v + '">' + esc(t('rozbor-' + v)) + '</span>' + esc(it.sit || '') + (it.datum ? ' · ' + datum(it.datum) : '') + '</span>' +
+            '<span class="rozbor-tvrzeni">„' + esc(it.tvrzeni) + '“</span></span><span aria-hidden="true" class="plus">+</span></summary>' +
+            '<div class="more">' + (img ? '<a class="rozbor-velky" href="' + esc(img) + '" target="_blank" rel="noopener"><img src="' + esc(img) + '" alt="' + esc(it.obrazek_popis || '') + '" loading="lazy"></a>' : '') + (it.shrnuti ? '<p class="rozbor-shrnuti">' + tucne(it.shrnuti) + '</p>' : '') +
+            (it.rozbor || []).map(function (p) { return '<p>' + tucne(p) + '</p>'; }).join('') +
+            (it.jak_poznat ? '<div class="tell"><b>' + esc(t('rozbor-jak-poznat')) + '</b> ' + tucne(it.jak_poznat) + '</div>' : '') +
+            (zdroje ? '<div class="rozbor-zdroje"><b>' + esc(t('rozbor-zdroje')) + '</b><ul>' + zdroje + '</ul></div>' : '') +
+            '</div></details>';
+        }).join('');
+        if (location.hash.indexOf('#rozbor-') === 0) { var d = document.getElementById(location.hash.slice(1)); if (d) { d.open = true; } }
+      })
+      .catch(function () {});
+  })();
+
   /* ---------- Novinky od policie (soubor novinky.json) ---------- */
   (function () {
     var lists = document.querySelectorAll('.news-list');

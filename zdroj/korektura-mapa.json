@@ -3339,6 +3339,27 @@
  },
  {
   "druh": "text",
+  "text": "Ze sociálních sítí: rozbory příspěvků",
+  "klice": [
+   "dezinformace.228-h2"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vybíráme příspěvky, které se v Česku šíří po Facebooku, WhatsAppu a dalších sítích, a vysvětlujeme, jak je to doopravdy. Klepněte na příspěvek a přečtete si rozbor. Jména a fotky soukromých lidí na obrázcích zakrýváme.",
+  "klice": [
+   "dezinformace.229-p"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "První rozbory tu brzy přibudou.",
+  "klice": [
+   "dezinformace.230-p"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Kvíz",
   "klice": [
    "kviz.002-span",
@@ -5335,6 +5356,62 @@
   "text": "Nic si z toho nedělejte. Projděte si Druhy podvodů a zkuste kvíz znovu, uvidíte, že to půjde líp.",
   "klice": [
    "skript.deda-konec-slabsi"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zdroje:",
+  "klice": [
+   "skript.rozbor-zdroje"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Jak to poznáte:",
+  "klice": [
+   "skript.rozbor-jak-poznat"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Nepravda",
+  "klice": [
+   "skript.rozbor-nepravda"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zavádějící",
+  "klice": [
+   "skript.rozbor-zavadejici"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Vytrženo z kontextu",
+  "klice": [
+   "skript.rozbor-bez-kontextu"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Pravda",
+  "klice": [
+   "skript.rozbor-pravda"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Podvod",
+  "klice": [
+   "skript.rozbor-podvod"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Satira (vtip)",
+  "klice": [
+   "skript.rozbor-satira"
   ]
  },
  {

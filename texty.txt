@@ -2029,6 +2029,15 @@ Na sociálních sítích, v e-mailech i u dveří se objevují výzvy k darům p
 [dezinformace.227-div] VÁLKA – RADA
 **Jak pomáhat bezpečně:** posílejte peníze jen známým organizacím, a to přes jejich vlastní webové stránky. Sbírku si můžete ověřit v Registru veřejných sbírek, který vede Ministerstvo vnitra. Nikdy neposílejte peníze přes odkaz v neznámé zprávě.
 
+[dezinformace.228-h2] NADPIS (ze sociálních sítí)
+Ze sociálních sítí: rozbory příspěvků
+
+[dezinformace.229-p] ÚVODNÍ TEXT (ze sociálních sítí)
+Vybíráme příspěvky, které se v Česku šíří po Facebooku, WhatsAppu a dalších sítích, a vysvětlujeme, jak je to doopravdy. Klepněte na příspěvek a přečtete si rozbor. Jména a fotky soukromých lidí na obrázcích zakrýváme.
+
+[dezinformace.230-p] TEXT, KDYŽ JEŠTĚ NENÍ ŽÁDNÝ ROZBOR
+První rozbory tu brzy přibudou.
+
 
 ======================================================================
 KAPITOLA 7: KVÍZ
@@ -3133,6 +3142,30 @@ To se povedlo! Pár chytáků vás potrápilo, ale jste dobře připravení.
 
 [skript.deda-konec-slabsi] DĚDA LÁĎA (kvíz, víc chyb)
 Nic si z toho nedělejte. Projděte si Druhy podvodů a zkuste kvíz znovu, uvidíte, že to půjde líp.
+
+[skript.rozbor-zdroje] ROZBORY – NADPIS ZDROJŮ
+Zdroje:
+
+[skript.rozbor-jak-poznat] ROZBORY – POPISEK RADY
+Jak to poznáte:
+
+[skript.rozbor-nepravda] ROZBORY – VERDIKT
+Nepravda
+
+[skript.rozbor-zavadejici] ROZBORY – VERDIKT
+Zavádějící
+
+[skript.rozbor-bez-kontextu] ROZBORY – VERDIKT
+Vytrženo z kontextu
+
+[skript.rozbor-pravda] ROZBORY – VERDIKT
+Pravda
+
+[skript.rozbor-podvod] ROZBORY – VERDIKT
+Podvod
+
+[skript.rozbor-satira] ROZBORY – VERDIKT
+Satira (vtip)
 
 [skript.deda-telefon-hovor] DĚDA LÁĎA (telefonát, při přehrávání – stejné jako bublina telefonu)
 Když vám někdo volá a chce peníze, nespěchejte. Klidně zavěste a zavolejte zpátky na číslo, které znáte.
