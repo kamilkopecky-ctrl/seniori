@@ -8612,7 +8612,7 @@
  },
  {
   "druh": "text",
-  "text": "Pozor na zprávy, které ve vás vyvolají silné emoce, třeba strach, vztek nebo lítost. Právě ty lidé sdílejí nejrychleji a často jednají bez rozmyslu. Když vás zpráva rozruší, nadechněte se a nejdřív si ji ověřte. Pravdivá zpráva bude platit i za pět minut.",
+  "text": "Pozor na zprávy, které ve vás vyvolají silné emoce, třeba strach, vztek nebo lítost. Právě ty lidé sdílejí nejrychleji a často jednají bez rozmyslu. Když vás zpráva rozruší, nadechněte se a nejdřív si ji ověřte.",
   "klice": [
    "skript.deda-krit-emoce"
   ]
