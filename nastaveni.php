@@ -39,7 +39,9 @@ function ebs_nastaveni() {
         'vzkazy_zapnuto' => true,
         'vzkazy_prijemce' => '',        // kam posílat vzkazy z formuláře (prázdné = jen uložit do administrace)
         'smtp_host' => '', 'smtp_port' => 465, 'smtp_secure' => 'ssl', 'smtp_user' => '', 'smtp_pass' => '', 'smtp_from' => '', 'smtp_from_name' => 'E-Bezpečí pro seniory',
-        'newsletter_slozka' => '',      // prázdné = hledá se složka newsletters vedle webu E-Bezpečí
+        'newsletter_slozka' => '',
+        'rozesilka_odesilatel' => '',   // odpovědi na hromadné e-maily (prázdné = vzkazy_prijemce, jinak odber_odesilatel)
+        'rozesilka_davka' => 10,        // kolik e-mailů se pošle najednou (pak krátká pauza)      // prázdné = hledá se složka newsletters vedle webu E-Bezpečí
     ];
     $soubor = __DIR__ . '/config.php';
     $vlastni = is_file($soubor) ? (require $soubor) : [];
@@ -87,6 +89,42 @@ function ebs_db() {
             vyrizeno TINYINT(1) NOT NULL DEFAULT 0,
             INDEX (cas)
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $ko = ebs_tabulka('kontakty'); $ro = ebs_tabulka('rozesilky'); $rl = ebs_tabulka('rozesilky_log');
+        $db->exec("CREATE TABLE IF NOT EXISTS `$ko` (
+            id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+            typ ENUM('organizace','skupina') NOT NULL DEFAULT 'organizace',
+            nazev VARCHAR(255) NOT NULL,
+            email VARCHAR(190) NOT NULL DEFAULT '',
+            kraj VARCHAR(40) NOT NULL DEFAULT '',
+            odkaz VARCHAR(500) NOT NULL DEFAULT '',
+            sit VARCHAR(40) NOT NULL DEFAULT '',
+            clenu VARCHAR(40) NOT NULL DEFAULT '',
+            poznamka TEXT NULL,
+            zdroj VARCHAR(500) NOT NULL DEFAULT '',
+            stav ENUM('aktivni','odhlaseno','neplatny') NOT NULL DEFAULT 'aktivni',
+            token CHAR(32) NOT NULL,
+            vytvoreno DATETIME NOT NULL,
+            naposledy DATETIME NULL,
+            INDEX (typ), INDEX (email), UNIQUE (token)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $db->exec("CREATE TABLE IF NOT EXISTS `$ro` (
+            id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+            vytvoreno DATETIME NOT NULL,
+            predmet VARCHAR(255) NOT NULL,
+            text MEDIUMTEXT NOT NULL,
+            odpovedet VARCHAR(190) NOT NULL DEFAULT '',
+            popis VARCHAR(255) NOT NULL DEFAULT ''
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $db->exec("CREATE TABLE IF NOT EXISTS `$rl` (
+            id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+            rozesilka INT UNSIGNED NOT NULL,
+            kontakt INT UNSIGNED NOT NULL,
+            email VARCHAR(190) NOT NULL,
+            stav ENUM('ceka','odeslano','chyba') NOT NULL DEFAULT 'ceka',
+            cas DATETIME NULL,
+            chyba VARCHAR(255) NOT NULL DEFAULT '',
+            INDEX (rozesilka, stav)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
         $st = ebs_tabulka('stat');
         $db->exec("CREATE TABLE IF NOT EXISTS `$st` (
             den DATE NOT NULL,
@@ -102,7 +140,11 @@ function ebs_db() {
     }
     return $db;
 }
-function ebs_tabulka($co = 'chat') { $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']); return $p . ($co === 'odber' ? 'odber' : ($co === 'stat' ? 'statistiky' : ($co === 'vzkazy' ? 'vzkazy' : 'chat_zpravy'))); }
+function ebs_tabulka($co = 'chat') {
+    $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']);
+    $m = ['odber' => 'odber', 'stat' => 'statistiky', 'vzkazy' => 'vzkazy', 'kontakty' => 'kontakty', 'rozesilky' => 'rozesilky', 'rozesilky_log' => 'rozesilky_log'];
+    return $p . ($m[$co] ?? 'chat_zpravy');
+}
 
 // Denní statistika (počítadla po dnech). Bez databáze nedělá nic.
 function ebs_stat($klic, $o = 1) {

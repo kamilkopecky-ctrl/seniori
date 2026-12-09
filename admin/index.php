@@ -17,6 +17,8 @@ if (isset($_POST['heslo'])) {
     else $chyba = 'Špatné heslo.';
 }
 if (isset($_GET['odhlasit'])) { $_SESSION = []; session_destroy(); header('Location: ./'); exit; }
+require __DIR__ . '/kontakty.inc.php';
+kontakty_pred_html($n);
 ?><!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Administrace – E-Bezpečí pro seniory</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
 <style>
@@ -40,6 +42,7 @@ table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px so
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin:12px 0}.card{background:#fff;border:1px solid #dde5f0;border-radius:14px;padding:14px 16px}.card b{display:block;font-family:"Space Grotesk",sans-serif;font-size:1.8rem;line-height:1.1}.card span{color:#5A6B82;font-size:.88rem}.card small{color:#179E73;font-weight:600}
 .graf{width:100%;height:auto;display:block}.graf text{font:11px Inter,system-ui,sans-serif;fill:#6b7a90}.graf rect.b{fill:#2F6FDB}.graf rect.b2{fill:#EE7D1A}.graf rect.b:hover,.graf rect.b2:hover{opacity:.75}
 h2{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:0 0 8px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:800px){.two{grid-template-columns:1fr}}
+.kf{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}.kf label{display:grid;gap:4px;font-weight:600;font-size:.9rem}.kf .w{grid-column:1/-1}.kf input,.kf select,.kf textarea,select,textarea{font:inherit;padding:9px 12px;border-radius:10px;border:1px solid #c9d5e5;font-weight:400}.kf textarea{font-family:inherit;line-height:1.5}.kr{display:flex;flex-wrap:wrap;gap:6px 14px;font-weight:400}.kr label{display:inline-flex;gap:5px;align-items:center;font-weight:400}.st{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:999px;background:#E8F0FD;color:#1E5AA8;font-weight:600}.st.od{background:#FDECEA;color:#C7382F}.pb{height:14px;border-radius:7px;background:#eef2f7;overflow:hidden}.pb i{display:block;height:100%;width:0;background:#179E73;transition:width .4s}details summary{cursor:pointer}@media(max-width:700px){.kf{grid-template-columns:1fr}}
 .bar{display:grid;grid-template-columns:150px 1fr 60px;gap:10px;align-items:center;margin:5px 0}.bar i{display:block;height:12px;border-radius:6px;background:#2F6FDB}.bar em{font-style:normal;text-align:right;font-weight:600}
 </style></head><body>
 <?php if (empty($_SESSION['ok'])): ?>
@@ -50,7 +53,7 @@ h2{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:0 0 8px}.two{d
 <?php
 $db = ebs_db();
 if (!$db) { echo '<main><div class="box">Databáze není dostupná. Zkontrolujte v config.php volby db_host, db_jmeno, db_uzivatel a db_heslo.<br><small>Hláška serveru: ' . $h($GLOBALS['ebs_db_chyba'][1] ?? '') . '</small></div></main></body></html>'; exit; }
-$co = in_array($_GET['co'] ?? '', ['odber', 'chat', 'vzkazy'], true) ? $_GET['co'] : 'stat';
+$co = in_array($_GET['co'] ?? '', ['odber', 'chat', 'vzkazy', 'kontakty', 'rozesilka'], true) ? $_GET['co'] : 'stat';
 $o = ebs_tabulka('odber');
 if ($co === 'odber' && isset($_GET['export'])) {
     while (ob_get_level()) ob_end_clean();
@@ -61,8 +64,10 @@ if ($co === 'odber' && isset($_GET['export'])) {
     exit;
 }
 if ($co === 'odber' && isset($_POST['smazat'])) { $q = $db->prepare("DELETE FROM `$o` WHERE id=?"); $q->execute([(int) $_POST['smazat']]); }
-echo '<p class="nav"><a href="./"' . ($co === 'stat' ? ' class="on"' : '') . '>Statistiky</a><a href="?co=chat"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a><a href="?co=vzkazy"' . ($co === 'vzkazy' ? ' class="on"' : '') . '>Vzkazy z webu</a></p>';
+echo '<p class="nav"><a href="./"' . ($co === 'stat' ? ' class="on"' : '') . '>Statistiky</a><a href="?co=chat"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a><a href="?co=vzkazy"' . ($co === 'vzkazy' ? ' class="on"' : '') . '>Vzkazy z webu</a><a href="?co=kontakty"' . ($co === 'kontakty' ? ' class="on"' : '') . '>Kontakty</a><a href="?co=rozesilka"' . ($co === 'rozesilka' ? ' class="on"' : '') . '>Hromadný e-mail</a></p>';
 if ($co === 'stat') { require __DIR__ . '/statistiky.inc.php'; echo '</main></body></html>'; exit; }
+if ($co === 'kontakty') { kontakty_stranka($db, $n, $h); echo '</main></body></html>'; exit; }
+if ($co === 'rozesilka') { rozesilka_stranka($db, $n, $h); echo '</main></body></html>'; exit; }
 if ($co === 'vzkazy') {
     $vz = ebs_tabulka('vzkazy');
     if (isset($_POST['smazat'])) { $q = $db->prepare("DELETE FROM `$vz` WHERE id=?"); $q->execute([(int) $_POST['smazat']]); }

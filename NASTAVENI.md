@@ -84,3 +84,9 @@ E-mail se odesílá stejně jako na webu E-Bezpečí:
 1. vlastní SMTP z `config.php` (`smtp_host`, `smtp_port`, `smtp_secure`, `smtp_user`, `smtp_pass`, `smtp_from`), přes přibalený PHPMailer ve složce `lib/`,
 2. když SMTP vyplněné není, použije se SMTP systému newsletterů E-Bezpečí na stejném hostingu (složka `newsletters` vedle webu; jinou cestu lze zadat v `newsletter_slozka`),
 3. nakonec PHP `mail()`.
+
+## Kontakty a hromadný e-mail (administrace)
+
+- **Kontakty:** seniorské organizace (s e-mailem) a skupiny na sociálních sítích. Tlačítko „Doplnit výchozí kontakty“ načte seznam z `data/kontakty-vychozi.json` (přidá jen ty, které v databázi ještě nejsou). Kontakty jde přidávat, upravovat, mazat, filtrovat podle kraje, nahrát z CSV a stáhnout jako CSV.
+- **Hromadný e-mail:** jde jen organizacím s aktivním e-mailem (volitelně podle krajů). Každý příjemce dostane vlastní e-mail s patičkou a odkazem na odhlášení (`kontakty.php`). Nejdřív si pošlete zkušební e-mail. Odesílá se po dávkách (`rozesilka_davka`, výchozí 10) přes stejné SMTP jako vzkazy; když se odesílání přeruší, dokončí se tlačítkem „Pokračovat“ v historii.
+- Odpovědi chodí na `rozesilka_odesilatel` (když je prázdné, na `vzkazy_prijemce`, jinak na `odber_odesilatel`).
