@@ -157,7 +157,7 @@ function rozesilka_stranka($db, $n, $h) {
                 elseif ($r['predmet'] === '' || mb_strlen($r['text']) < 20) $zprava = 'Vyplňte předmět a text e-mailu.';
                 else {
                     $vz = ['nazev' => 'Krajská rada seniorů (ukázka)', 'kraj' => 'Olomoucký'];
-                    $err = ebs_posli_mail($kam, '[ZKOUŠKA] ' . ko_text($r['predmet'], $vz), ko_text($r['text'], $vz) . ko_paticka($n, str_repeat('0', 32)), $odp);
+                    $err = ebs_posli_mail($kam, '[ZKOUŠKA] ' . ko_text($r['predmet'], $vz), ko_text($r['text'], $vz) . ko_paticka($n, str_repeat('0', 32)), $odp, ['prosty' => true]);
                     $zprava = $err ? 'Zkušební e-mail se nepodařilo odeslat: ' . $err : 'Zkušební e-mail odešel na ' . $kam . '. Zkontrolujte ho, než rozešlete.';
                 }
             } elseif (isset($_POST['rozeslat'])) {

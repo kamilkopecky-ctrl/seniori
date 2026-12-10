@@ -208,7 +208,7 @@ function ps_detail($i, $n, $h, $slozka, $uid, $sl, $cs) {
         else {
             if (!empty($_POST['citovat'])) { $d = strtotime($hl['date'] ?? ''); $tx .= "\n\n" . ($d ? date('j. n. Y H:i', $d) . ', ' : '') . ($jm ?: $ad) . " napsal(a):\n" . preg_replace('/^/m', '> ', $text); }
             $mid = trim($hl['message-id'] ?? '');
-            $err = ebs_posli_mail($komu, $pr, $tx, '', ['in_reply_to' => $mid, 'references' => trim($hl['references'] ?? '')]);
+            $err = ebs_posli_mail($komu, $pr, $tx, '', ['in_reply_to' => $mid, 'references' => trim($hl['references'] ?? ''), 'prosty' => true]);
             if ($err) $zprava = 'Odpověď se nepodařilo odeslat: ' . $err;
             else {
                 $i->priznak($uid, '\\Answered');

@@ -38,7 +38,10 @@ function ebs_posli_mail($komu, $predmet, $text, $odpovedet = '', $extra = []) {
             $m->setFrom($n['smtp_from'] ?: $n['smtp_user'], $n['smtp_from_name']); $m->addAddress($komu);
             if ($odpovedet !== '') $m->addReplyTo($odpovedet);
             if (!empty($extra['in_reply_to'])) { $m->addCustomHeader('In-Reply-To', $extra['in_reply_to']); $m->addCustomHeader('References', trim(($extra['references'] ?? '') . ' ' . $extra['in_reply_to'])); }
-            $m->Subject = $predmet; $m->isHTML(true); $m->Body = $html; $m->AltBody = $text; $m->send();
+            $m->XMailer = ' ';   // bez hlavičky „X-Mailer: PHPMailer“ (typický znak hromadné pošty)
+            if (!empty($extra['prosty'])) { $m->Subject = $predmet; $m->isHTML(false); $m->Encoding = '8bit'; $m->Body = str_replace("\n", "\r\n", str_replace("\r", '', $text)); }
+            else { $m->Subject = $predmet; $m->isHTML(true); $m->Body = $html; $m->AltBody = $text; }
+            $m->send();
             $GLOBALS['ebs_posledni_mime'] = $m->getSentMIMEMessage();
             return null;
         } catch (Throwable $e) { return 'SMTP ' . $n['smtp_host'] . ' – ' . ($m->ErrorInfo ?: $e->getMessage()); }

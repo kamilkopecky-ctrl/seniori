@@ -63,7 +63,7 @@ function kontakty_pred_html($n) {
         foreach ($q->fetchAll() as $c) {
             if ($c['stav'] !== 'aktivni') { $up->execute(['chyba', 'kontakt je odhlášený', $c['lid']]); continue; }
             $text = ko_text($r['text'], $c) . ko_paticka($n, $c['token']);
-            $err = ebs_posli_mail($c['email'], ko_text($r['predmet'], $c), $text, $r['odpovedet']);
+            $err = ebs_posli_mail($c['email'], ko_text($r['predmet'], $c), $text, $r['odpovedet'], ['prosty' => true]);
             $up->execute([$err ? 'chyba' : 'odeslano', $err ? mb_substr($err, 0, 250) : '', $c['lid']]);
             if (!$err) $kup->execute([$c['id']]);
             usleep(300000);
