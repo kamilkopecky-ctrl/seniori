@@ -213,7 +213,7 @@ var cel=document.getElementById("odC"),N=document.getElementById("odN"),P=docume
 function anim(el,cil){var od=+el.textContent||0;if(od===cil)return;var t0=performance.now();(function f(t){var k=Math.min(1,(t-t0)/500);el.textContent=Math.round(od+(cil-od)*k);if(k<1)requestAnimationFrame(f)})(t0)}
 function oznac(){var li=S.querySelector("li.ceka");S.querySelectorAll("li.bezi").forEach(function(x){x.classList.remove("bezi")});if(li){li.classList.add("bezi");var top=li.offsetTop-S.offsetTop-S.clientHeight/2;S.scrollTo({top:top,behavior:"smooth"})}}
 var odeslanoTed=0,pauzaT=null;
-function odhad(zbyva){var s=Math.round(zbyva*ROZ+Math.floor(zbyva/PPO)*PAU);return s>=60?Math.floor(s/60)+" min "+(s%60)+" s":s+" s"}
+function odhad(zbyva){var s=Math.round(zbyva*(ROZ+0.5)+Math.floor(zbyva/PPO)*PAU);return s>=60?Math.floor(s/60)+" min "+(s%60)+" s":s+" s"}
 function pauza(sek,pak){var t=sek;box.classList.add("pauza");function tik(){document.getElementById("odT").textContent="☕ Pauza, aby e-maily nepadaly do spamu";document.getElementById("odM").textContent="Pokračuji za "+t+" s – stránku nechte otevřenou.";if(t--<=0){box.classList.remove("pauza");document.getElementById("odT").textContent="Odesílám e-maily…";document.getElementById("odM").textContent="Nezavírejte prosím tuto stránku, dokud odesílání neskončí.";pak();return}pauzaT=setTimeout(tik,1000)}tik()}
 function krok(){
  oznac();var f=new FormData();f.append("csrf",CSRF);f.append("id",RID);f.append("po",1);
@@ -225,7 +225,7 @@ function krok(){
   ok.textContent="✓ "+d.odeslano+" odesláno";if(d.chyba){er.hidden=false;er.textContent="✗ "+d.chyba+" chyb"}
   odeslanoTed+=(d.hotove||[]).length;
   if(d.ceka)cas.textContent="zbývá asi "+odhad(d.ceka);
-  if(d.ceka){if(odeslanoTed%PPO===0)pauza(PAU,krok);else setTimeout(krok,Math.round(ROZ*1000*(0.7+Math.random()*0.6)))}
+  if(d.ceka){if(odeslanoTed%PPO===0)pauza(PAU,krok);else setTimeout(krok,Math.max(300,Math.round(ROZ*1000)))}
   else{cas.textContent="";box.classList.add("hotovo");document.getElementById("odT").textContent=d.chyba?"Hotovo, ale s chybami":"Hotovo! Všechny e-maily odešly 🎉";
    document.getElementById("odM").textContent="Odesláno "+d.odeslano+" z "+c+" za "+Math.max(1,Math.round((Date.now()-start)/1000))+" s."+(d.chyba?" U chybných adres najdete důvod v seznamu.":"");
    if(!d.chyba&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))konfety();
@@ -236,7 +236,7 @@ function konfety(){var b=["#EE7D1A","#2F6FDB","#1F9D63","#7B5CE0","#D6457A","#F2
 box.scrollIntoView({behavior:"smooth",block:"start"});krok();
 })();
 JS;
-        echo '<script>var CSRF=' . json_encode(ko_csrf()) . ',RID=' . (int) $spust . ',ROZ=' . max(1, (float) $n['rozesilka_rozestup']) . ',PPO=' . max(1, (int) $n['rozesilka_pauza_po']) . ',PAU=' . max(0, (int) $n['rozesilka_pauza']) . ';' . $odJs . '</script>';
+        echo '<script>var CSRF=' . json_encode(ko_csrf()) . ',RID=' . (int) $spust . ',ROZ=' . max(0, (float) $n['rozesilka_rozestup']) . ',PPO=' . max(1, (int) $n['rozesilka_pauza_po']) . ',PAU=' . max(0, (int) $n['rozesilka_pauza']) . ';' . $odJs . '</script>';
     }
     // stav
     if (!$spust) echo '<div class="cards">'
@@ -276,7 +276,7 @@ JS;
         . '<div class="w f"><button name="ulozit" value="1">Uložit koncept</button></div>'
         . '<div class="w f krok"><input type="email" name="zkouska_na" placeholder="váš e-mail pro zkoušku" value="' . $h($_SESSION['zkouska_na'] ?? '') . '"><button name="zkouska" value="1" class="sec">Poslat si zkušební e-mail</button></div>'
         . '<div class="w f krok"><input type="hidden" name="potvrzeni" value="' . count($zb) . '">'
-        . ($zb ? '<span class="meta tempo">Posílá se pomalu, aby e-maily nepadaly do spamu: ~' . (int) $n['rozesilka_rozestup'] . ' s mezi e-maily a po každých ' . (int) $n['rozesilka_pauza_po'] . ' pauza ' . (int) $n['rozesilka_pauza'] . ' s. ' . count($zb) . ' e-mailů potrvá asi ' . max(1, (int) round((count($zb) * (float) $n['rozesilka_rozestup'] + floor(count($zb) / max(1, (int) $n['rozesilka_pauza_po'])) * (int) $n['rozesilka_pauza']) / 60)) . ' min.</span><button name="rozeslat" value="1" class="go" onclick="return confirm(\'Opravdu ' . ($odeslana ? 'doposlat' : 'poslat') . ' e-mail ' . count($zb) . ' adresám? Odeslání nejde vrátit.\')">' . ($odeslana ? 'Doposlat ' . count($zb) . ' novým adresám' : 'Rozeslat ' . count($zb) . ' adresám') . '</button>' : '<span class="meta">' . ($r['seznam'] ? 'Všem aktivním adresám ze seznamu už e-mail odešel.' : 'Nejdřív vyberte seznam a uložte.') . '</span>')
+        . ($zb ? '<span class="meta tempo">Aby e-maily nepadaly do spamu, po každých ' . (int) $n['rozesilka_pauza_po'] . ' e-mailech se udělá pauza ' . (int) $n['rozesilka_pauza'] . ' s' . ((float) $n['rozesilka_rozestup'] > 0 ? ', mezi e-maily ' . (float) $n['rozesilka_rozestup'] . ' s' : '') . '. ' . count($zb) . ' e-mailů potrvá asi ' . max(1, (int) round((count($zb) * (0.5 + (float) $n['rozesilka_rozestup']) + floor(count($zb) / max(1, (int) $n['rozesilka_pauza_po'])) * (int) $n['rozesilka_pauza']) / 60)) . ' min.</span><button name="rozeslat" value="1" class="go" onclick="return confirm(\'Opravdu ' . ($odeslana ? 'doposlat' : 'poslat') . ' e-mail ' . count($zb) . ' adresám? Odeslání nejde vrátit.\')">' . ($odeslana ? 'Doposlat ' . count($zb) . ' novým adresám' : 'Rozeslat ' . count($zb) . ' adresám') . '</button>' : '<span class="meta">' . ($r['seznam'] ? 'Všem aktivním adresám ze seznamu už e-mail odešel.' : 'Nejdřív vyberte seznam a uložte.') . '</span>')
         . '</div>'
         . '<div class="w"><button name="smazat" value="1" class="mini danger" onclick="return confirm(\'Smazat rozesílku i s historií odeslání?\')">Smazat rozesílku</button></div></form>';
     // AI pomocník

@@ -122,8 +122,8 @@ U každé skupiny je vidět, kdy jsme do ní naposledy psali a o čem. Záznam s
 ### Tempo rozesílání (proti spamu)
 
 ```php
-'rozesilka_rozestup' => 4,    // sekund mezi e-maily (náhodně ±30 %)
+'rozesilka_rozestup' => 1,    // sekund mezi e-maily
 'rozesilka_pauza_po' => 10,   // po kolika e-mailech delší pauza
 'rozesilka_pauza' => 60,      // délka pauzy v sekundách
 ```
-76 e-mailů tak trvá asi 12 minut. Stránku s průběhem je potřeba nechat otevřenou; když se zavře, odesílání se dokončí tlačítkem „Pokračovat“.
+76 e-mailů tak trvá asi 9 minut (7 pauz po minutě). Stránku s průběhem je potřeba nechat otevřenou; když se zavře, odesílání se dokončí tlačítkem „Pokračovat“.

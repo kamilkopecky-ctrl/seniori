@@ -42,7 +42,7 @@ function ebs_nastaveni() {
         'newsletter_slozka' => '',
         'rozesilka_odesilatel' => '',   // odpovědi na hromadné e-maily (prázdné = vzkazy_prijemce, jinak odber_odesilatel)
         'imap_host' => '', 'imap_port' => 993, 'imap_secure' => 'ssl', 'imap_user' => '', 'imap_pass' => '', 'imap_overit' => true, // čtení schránky v administraci (prázdné = stejné jako SMTP)
-        'rozesilka_rozestup' => 4,      // sekund mezi jednotlivými e-maily (náhodně ±30 %)
+        'rozesilka_rozestup' => 1,      // sekund mezi jednotlivými e-maily
         'rozesilka_pauza_po' => 10,     // po kolika e-mailech udělat delší pauzu
         'rozesilka_pauza' => 60,        // délka delší pauzy v sekundách
         'rozesilka_davka' => 10,        // kolik e-mailů se pošle najednou (pak krátká pauza)      // prázdné = hledá se složka newsletters vedle webu E-Bezpečí

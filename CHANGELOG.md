@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.38.3 · 10. 12. 2026
+- Tempo rozesílání: mezi e-maily 1 s, po každých 10 e-mailech pauza 60 s.
+
 ## 1.38.2 · 10. 12. 2026
 - Rozesílání s pauzami proti spamu: e-maily odcházejí po jednom s rozestupem ~4 s (náhodně ±30 %) a po každých 10 následuje minutová pauza s odpočtem. Nastavení v config.php: `rozesilka_rozestup`, `rozesilka_pauza_po`, `rozesilka_pauza`. U tlačítka Rozeslat je vidět, jak dlouho to potrvá.
 - Oprava: přehled odesílání se zastavil, jakmile některý e-mail skončil chybou.
