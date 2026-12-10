@@ -1978,3 +1978,7 @@ body:has(.dd.open) .guide-fix, body:has(.dd.open) .deda-toast { display: none !i
   .hc-go { width: 36px; height: 36px; }
   .hc-go svg { width: 19px; height: 19px; }
 }
+
+/* 1.36.2 – děda připnutý vlevo dole i na úvodu */
+body:not([data-view="uvod"]) #deda-uvod { display: none; }
+#deda-uvod .deda-play { margin-top: 8px; }

@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.36.2 · 10. 12. 2026
+- Děda Láďa je i na úvodní stránce připnutý vlevo dole, stejně jako na ostatních stránkách.
+
 ## 1.36.1 · 10. 12. 2026
 - Dlaždice témat na úvodní stránce (Podvody i Dezinformace a hoaxy) jsou zhruba o pětinu větší: větší obrázek, nadpis i popis.
 
