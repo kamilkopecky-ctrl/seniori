@@ -68,9 +68,21 @@ function kontakty_pred_html($n) {
     }
 }
 
+// Při prvním otevření (prázdná tabulka) se výchozí kontakty načtou samy. Značka v data/ zabrání opětovnému načtení, když je později smažete.
+function ko_auto($db) {
+    $znacka = __DIR__ . '/../data/kontakty-vychozi.nacteno';
+    if (is_file($znacka)) return 0;
+    $k = ebs_tabulka('kontakty');
+    try { if ((int) $db->query("SELECT COUNT(*) FROM `$k`")->fetchColumn() > 0) { @file_put_contents($znacka, date('c')); return 0; } } catch (Throwable $e) { return 0; }
+    $pocet = ko_nacti_vychozi($db);
+    if ($pocet > 0) @file_put_contents($znacka, date('c'));
+    return $pocet;
+}
+
 // Záložka Kontakty
 function kontakty_stranka($db, $n, $h) {
     $k = ebs_tabulka('kontakty'); $zprava = '';
+    if ($auto = ko_auto($db)) $zprava = 'Načetl jsem výchozí kontakty: ' . $auto . ' (seniorské organizace a skupiny na Facebooku).';
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if (!ko_csrf_ok()) $zprava = 'Platnost formuláře vypršela, zkuste to znovu.';
         elseif (isset($_POST['vychozi'])) $zprava = 'Přidáno výchozích kontaktů: ' . ko_nacti_vychozi($db) . '.';
@@ -151,6 +163,7 @@ function rozesilka_stranka($db, $n, $h) {
     $k = ebs_tabulka('kontakty'); $ro = ebs_tabulka('rozesilky'); $rl = ebs_tabulka('rozesilky_log');
     $odp = (string) ($n['rozesilka_odesilatel'] ?: ($n['vzkazy_prijemce'] ?: $n['odber_odesilatel']));
     $zprava = ''; $spust = 0;
+    if ($auto = ko_auto($db)) $zprava = 'Načetl jsem výchozí kontakty: ' . $auto . '.';
     $predmet = trim((string) ($_POST['predmet'] ?? '')); $text = trim(str_replace("\r", '', (string) ($_POST['text'] ?? '')));
     $kraje = array_values(array_intersect((array) ($_POST['kraje'] ?? []), ko_kraje()));
     $vyber = function () use ($db, $k, $kraje) {

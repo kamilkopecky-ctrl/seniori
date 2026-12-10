@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.36.4 · 10. 12. 2026
+- Administrace: při prvním otevření záložky Kontakty nebo Hromadný e-mail se výchozí kontakty (24 seniorských organizací a 65 skupin na Facebooku) načtou samy.
+
 ## 1.36.3 · 10. 12. 2026
 - Kvíz „Pravda, nebo hoax?“: děda Láďa je připnutý vlevo dole s vlastní hláškou (i namluvenou).
 - Reproduktor u dědy funguje jako přepínač: když děda mluví, klik ho zastaví, další klik ho pustí znovu (ikona se mění na „stop“).
