@@ -135,6 +135,8 @@ button:disabled{opacity:.7;cursor:progress}
 .mapa-leg{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;font-size:.85rem;color:#4A5A72}.mapa-leg i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px;border:1px solid #dde5f0}
 .doplnit{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;background:linear-gradient(120deg,#fff,#EDFAF3)}.doplnit h2{margin:0 0 2px}.doplnit p{margin:0}
 .doplnit-akce{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.doplnit-akce button.go{font-size:1rem;padding:10px 16px}
+.odes.pauza{border-color:#B9D3F2;background:linear-gradient(135deg,#EEF5FF,#fff 60%)}.odes.pauza .obalka span{animation:none}.odes.pauza .pb2 i{animation-play-state:paused;opacity:.7}
+.tempo{display:block;width:100%;margin-bottom:6px}
 </style></head><body>
 <?php if (empty($_SESSION['ok'])): ?>
 <div class="login"><form method="post"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h1>E-Bezpečí <span>pro seniory</span></h1><p>Administrace webu</p>

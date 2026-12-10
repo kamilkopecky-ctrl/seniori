@@ -118,3 +118,12 @@ Otevřená zpráva se ve schránce označí jako přečtená, nic se nemaže.
 ## Sociální sítě – evidence příspěvků
 
 U každé skupiny je vidět, kdy jsme do ní naposledy psali a o čem. Záznam se přidá formulářem „Zapsat příspěvek“ (přímý odkaz `admin/?co=skupiny&zapsat=ID`). Dole na stránce je hotový prompt pro Claude v Chromu, který připraví příspěvek, po schválení ho vkládá do skupin a každé vložení zapíše.
+
+### Tempo rozesílání (proti spamu)
+
+```php
+'rozesilka_rozestup' => 4,    // sekund mezi e-maily (náhodně ±30 %)
+'rozesilka_pauza_po' => 10,   // po kolika e-mailech delší pauza
+'rozesilka_pauza' => 60,      // délka pauzy v sekundách
+```
+76 e-mailů tak trvá asi 12 minut. Stránku s průběhem je potřeba nechat otevřenou; když se zavře, odesílání se dokončí tlačítkem „Pokračovat“.
