@@ -26,7 +26,7 @@ function rs_vychozi($db, $n) {
     if ((int) $db->query("SELECT COUNT(*) FROM `$k` WHERE typ='organizace' AND email<>''")->fetchColumn() === 0) return;
     $db->prepare("INSERT INTO `$se` (nazev, popis, vytvoreno) VALUES (?, ?, NOW())")->execute(['Seniorské organizace – celá ČR', 'Rada seniorů ČR, krajské rady seniorů, Senioři ČR a další organizace s e-mailem']);
     $sid = (int) $db->lastInsertId(); @file_put_contents($zn, date('c'));
-    $db->prepare("INSERT IGNORE INTO `$sc` (seznam, kontakt, pridano) SELECT ?, id, NOW() FROM `$k` WHERE typ='organizace' AND email<>'' AND zdroj NOT LIKE 'Rešerše%'")->execute([$sid]);
+    $db->prepare("INSERT IGNORE INTO `$sc` (seznam, kontakt, pridano) SELECT ?, id, NOW() FROM `$k` WHERE typ='organizace' AND email<>'' AND zdroj NOT LIKE 'Rešerše%' AND zdroj NOT LIKE 'Adresář%' AND zdroj NOT LIKE 'Členské%'")->execute([$sid]);
     if ((int) $db->query("SELECT COUNT(*) FROM `$ro`")->fetchColumn() === 0)
         $db->prepare("INSERT INTO `$ro` (vytvoreno, upraveno, nazev, seznam, stav, predmet, text, odpovedet, popis) VALUES (NOW(), NOW(), ?, ?, 'koncept', ?, ?, '', '')")
            ->execute(['Představení nového webu', $sid, 'Nový web E-Bezpečí pro seniory – podvody a dezinformace srozumitelně', ko_vychozi_text($n)]);

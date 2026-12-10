@@ -162,6 +162,7 @@ function kontakty_stranka($db, $n, $h, $rezim = 'organizace') {
     if ($rezim === 'organizace')     echo '<div class="box intro c-zel">Seniorské organizace: <b>' . (int) ($poc['organizace']['c'] ?? 0) . '</b> (s aktivním e-mailem ' . (int) ($poc['organizace']['e'] ?? 0) . ') · skupiny na sociálních sítích najdete v záložce <a href="?co=skupiny">Sociální sítě</a>'
         . ' · <a href="?co=kontakty&amp;export=1">Stáhnout vše jako CSV</a> · <a href="?co=seznamy">Seznamy příjemců →</a> · <a href="?co=rozesilka">Hromadné e-maily →</a>'
         . '<form method="post" style="display:inline;margin-left:10px">' . $cs . '<button name="vychozi" value="1" style="padding:6px 12px">Doplnit výchozí kontakty</button></form></div>';
+    if ($rezim === 'organizace') echo ko_mapa($db, $h, 'organizace');
     // filtr
     echo '<form class="f box" method="get"><input type="hidden" name="co" value="' . ($rezim === 'skupina' ? 'skupiny' : 'kontakty') . '"><input type="hidden" name="sprava" value="1">'
         . '<select name="kraj"><option value="">Všechny kraje</option>'; foreach (ko_kraje() as $kr) echo '<option' . ($kraj === $kr ? ' selected' : '') . '>' . $h($kr) . '</option>';

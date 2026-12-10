@@ -36,6 +36,7 @@ function skupiny_stranka($db, $n, $h) {
     $zap = (int) ($_GET['zapsat'] ?? 0);
     if ($zprava) echo '<div class="ok-msg">' . $h($zprava) . '</div>';
     echo '<div class="box intro c-fia"><h2>Sociální sítě – skupiny pro seniory</h2><p>Sem zapisujeme každý příspěvek, který vložíme do skupiny pro seniory: kdy, kam a o čem. Zapisovat můžete ručně, nebo to za vás udělá <b>Claude v Chromu</b> – prompt pro něj je dole na stránce.</p></div>';
+    echo ko_mapa($db, $h, 'skupina');
     // formulář
     echo '<form method="post" class="box kf c-mod" id="zapis">' . $cs . '<h2 class="w">' . ($zap ? 'Zapsat příspěvek do skupiny' : '+ Zapsat příspěvek') . '</h2>'
         . '<label class="w">Skupina<select name="kontakt" required><option value="">– vyberte –</option>';

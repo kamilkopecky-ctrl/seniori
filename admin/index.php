@@ -21,6 +21,7 @@ require __DIR__ . '/kontakty.inc.php';
 require __DIR__ . '/rozesilky.inc.php';
 require __DIR__ . '/skupiny.inc.php';
 require __DIR__ . '/posta.inc.php';
+require __DIR__ . '/mapa.inc.php';
 kontakty_pred_html($n);
 posta_pred_html($n);
 ?><!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
@@ -126,6 +127,12 @@ button:disabled{opacity:.7;cursor:progress}
 .konf{position:fixed;top:-12px;width:9px;height:14px;border-radius:2px;z-index:99;pointer-events:none;animation:pad 2s cubic-bezier(.25,.6,.4,1) forwards}
 @keyframes pad{to{top:105vh;transform:translateX(60px) rotate(720deg)}}
 @media (prefers-reduced-motion:reduce){.obalka span,.pb2 i,.odes-sez li.bezi i{animation:none}}
+.mapa-box{padding-bottom:10px}.mapa-hl{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}.mapa-hl h2{margin:0}.mapa-hl p{margin:0}
+.mapa{width:100%;max-width:860px;height:auto;display:block;margin:8px auto 0}
+.mapa path{stroke:#fff;stroke-width:1.4;stroke-linejoin:round;transition:filter .15s,opacity .15s;cursor:pointer}.mapa a:hover path{filter:brightness(.92) saturate(1.2);stroke:#16233a;stroke-width:1.6}
+.mapa path.nema{fill:#EEF1F6;stroke-dasharray:3 3;stroke:#C3CBD8}
+.mapa .ml text{text-anchor:middle;font-family:Inter,system-ui,sans-serif;fill:#16233a}.mapa .mn{font-size:15px;font-weight:800}.mapa .mn.mp{font-size:11px}.mapa .mk{font-size:8.5px;font-weight:600;opacity:.8}.mapa .ml.sv text{fill:#fff}
+.mapa-leg{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;font-size:.85rem;color:#4A5A72}.mapa-leg i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px;border:1px solid #dde5f0}
 </style></head><body>
 <?php if (empty($_SESSION['ok'])): ?>
 <div class="login"><form method="post"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h1>E-Bezpečí <span>pro seniory</span></h1><p>Administrace webu</p>
