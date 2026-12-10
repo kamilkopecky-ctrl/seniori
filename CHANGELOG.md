@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.37.5 · 10. 12. 2026
+- Databáze kontaktů: 16 nových adres – městské sociální odbory a koordinátoři (Olomouc, Karviná, Brno, Brno-střed, Žatec) a místní kluby seniorů (Třinec, Brno-Komín, Bosonohy, Bystrc, Domažlice, Kamenice, Praha 10, 12 a 6-Řepy). Doplní se samy při otevření administrace a vzniknou k nim seznamy „Města – sociální odbory a koordinátoři“ a „Místní kluby seniorů“.
+
 ## 1.37.4 · 10. 12. 2026
 - Rozesílání hromadných e-mailů s živým přehledem: velké počítadlo „X z Y“ a procenta, animovaný pruh, letící obálka, seznam příjemců s postupně naskakujícími fajfkami (nebo důvodem chyby), odhad zbývajícího času a na konci „Hotovo!“ s konfetami. E-maily se posílají po dvou, aby počítadlo běželo plynule.
 

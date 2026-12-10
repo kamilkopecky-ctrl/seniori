@@ -20,11 +20,13 @@ function rs_vychozi($db, $n) {
     $se = ebs_tabulka('seznamy'); $sc = ebs_tabulka('seznamy_clenove'); $k = ebs_tabulka('kontakty'); $ro = ebs_tabulka('rozesilky');
     // v e-mailech se fakulta ani univerzita nezmiňuje – oprava starších konceptů
     try { $db->exec("UPDATE `$ro` SET text=REPLACE(text, 'z projektu E-Bezpečí Pedagogické fakulty Univerzity Palackého v Olomouci.', 'z E-Bezpečí.') WHERE stav='koncept' AND text LIKE '%Pedagogické fakulty%'"); } catch (Throwable $e) {}
-    if ((int) $db->query("SELECT COUNT(*) FROM `$se`")->fetchColumn() > 0) return;
+    $zn = __DIR__ . '/../data/seznamy-vychozi.hotovo'; if (is_file($zn)) return;
+    $q = $db->prepare("SELECT COUNT(*) FROM `$se` WHERE nazev=?"); $q->execute(['Seniorské organizace – celá ČR']);
+    if ((int) $q->fetchColumn() > 0) { @file_put_contents($zn, date('c')); return; }
     if ((int) $db->query("SELECT COUNT(*) FROM `$k` WHERE typ='organizace' AND email<>''")->fetchColumn() === 0) return;
     $db->prepare("INSERT INTO `$se` (nazev, popis, vytvoreno) VALUES (?, ?, NOW())")->execute(['Seniorské organizace – celá ČR', 'Rada seniorů ČR, krajské rady seniorů, Senioři ČR a další organizace s e-mailem']);
-    $sid = (int) $db->lastInsertId();
-    $db->prepare("INSERT IGNORE INTO `$sc` (seznam, kontakt, pridano) SELECT ?, id, NOW() FROM `$k` WHERE typ='organizace' AND email<>''")->execute([$sid]);
+    $sid = (int) $db->lastInsertId(); @file_put_contents($zn, date('c'));
+    $db->prepare("INSERT IGNORE INTO `$sc` (seznam, kontakt, pridano) SELECT ?, id, NOW() FROM `$k` WHERE typ='organizace' AND email<>'' AND zdroj NOT LIKE 'Rešerše%'")->execute([$sid]);
     if ((int) $db->query("SELECT COUNT(*) FROM `$ro`")->fetchColumn() === 0)
         $db->prepare("INSERT INTO `$ro` (vytvoreno, upraveno, nazev, seznam, stav, predmet, text, odpovedet, popis) VALUES (NOW(), NOW(), ?, ?, 'koncept', ?, ?, '', '')")
            ->execute(['Představení nového webu', $sid, 'Nový web E-Bezpečí pro seniory – podvody a dezinformace srozumitelně', ko_vychozi_text($n)]);

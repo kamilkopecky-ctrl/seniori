@@ -21,12 +21,13 @@ function ko_paticka($n, $token) {
 function ko_text($tpl, $k) { return strtr($tpl, ['{nazev}' => $k['nazev'], '{kraj}' => $k['kraj']]); }
 
 // Výchozí kontakty ze souboru data/kontakty-vychozi.json (přidá jen ty, které v databázi ještě nejsou).
-function ko_nacti_vychozi($db) {
+function ko_nacti_vychozi($db, $jenDavka = 0) {
     $k = ebs_tabulka('kontakty'); $f = __DIR__ . '/../data/kontakty-vychozi.json';
     $d = is_file($f) ? json_decode((string) file_get_contents($f), true) : null; if (!$d) return 0;
     $n = 0; $ex = $db->prepare("SELECT COUNT(*) FROM `$k` WHERE (email<>'' AND email=?) OR (odkaz<>'' AND odkaz=? AND email='')");
     $in = $db->prepare("INSERT INTO `$k` (typ,nazev,email,kraj,odkaz,sit,clenu,poznamka,zdroj,token,vytvoreno) VALUES (?,?,?,?,?,?,?,?,?,?,NOW())");
     foreach ($d['kontakty'] as $r) {
+        if ($jenDavka && (int) ($r['davka'] ?? 1) !== $jenDavka) continue;
         $ex->execute([$r['email'] ?? '', $r['odkaz'] ?? '']); if ($ex->fetchColumn()) continue;
         $in->execute([$r['typ'], $r['nazev'], $r['email'] ?? '', $r['kraj'] ?? '', $r['odkaz'] ?? '', $r['sit'] ?? '', $r['clenu'] ?? '', $r['poznamka'] ?? '', $r['zdroj'] ?? '', ko_token()]); $n++;
     }
@@ -77,21 +78,42 @@ function kontakty_pred_html($n) {
 }
 
 // Při prvním otevření (prázdná tabulka) se výchozí kontakty načtou samy. Značka v data/ zabrání opětovnému načtení, když je později smažete.
+// Další várky (pole „davka“ v JSON) se doplní jednou, každá má vlastní značku.
 function ko_auto($db) {
     $znacka = __DIR__ . '/../data/kontakty-vychozi.nacteno';
-    if (is_file($znacka)) return 0;
-    $k = ebs_tabulka('kontakty');
-    try { if ((int) $db->query("SELECT COUNT(*) FROM `$k`")->fetchColumn() > 0) { @file_put_contents($znacka, date('c')); return 0; } } catch (Throwable $e) { return 0; }
-    $pocet = ko_nacti_vychozi($db);
-    if ($pocet > 0) @file_put_contents($znacka, date('c'));
+    $k = ebs_tabulka('kontakty'); $pocet = 0;
+    if (!is_file($znacka)) {
+        try { $je = (int) $db->query("SELECT COUNT(*) FROM `$k`")->fetchColumn() > 0; } catch (Throwable $e) { return 0; }
+        if ($je) @file_put_contents($znacka, date('c'));
+        else { $pocet = ko_nacti_vychozi($db, 1); if ($pocet > 0) @file_put_contents($znacka, date('c')); }
+    }
+    for ($v = 2; $v <= 9; $v++) {
+        $zn = __DIR__ . '/../data/kontakty-vychozi-' . $v . '.nacteno';
+        if (is_file($zn) || !is_file($znacka)) continue;
+        $f = __DIR__ . '/../data/kontakty-vychozi.json'; $d = is_file($f) ? json_decode((string) file_get_contents($f), true) : null;
+        if (!$d || !array_filter($d['kontakty'], function ($r) use ($v) { return (int) ($r['davka'] ?? 1) === $v; })) continue;
+        $pocet += ko_nacti_vychozi($db, $v);
+        ko_seznamy_davky($db, $d, $v);
+        @file_put_contents($zn, date('c'));
+    }
     return $pocet;
+}
+// Seznamy příjemců z várky (seznamy_davkaN v JSON; kontakty s polem „seznam“)
+function ko_seznamy_davky($db, $d, $v) {
+    $def = $d['seznamy_davka' . $v] ?? []; if (!$def) return;
+    $se = ebs_tabulka('seznamy'); $sc = ebs_tabulka('seznamy_clenove'); $k = ebs_tabulka('kontakty');
+    $najdi = $db->prepare("SELECT id FROM `$se` WHERE nazev=?"); $nov = $db->prepare("INSERT INTO `$se` (nazev, popis, vytvoreno) VALUES (?, ?, NOW())");
+    $kid = $db->prepare("SELECT id FROM `$k` WHERE email=? LIMIT 1"); $add = $db->prepare("INSERT IGNORE INTO `$sc` (seznam, kontakt, pridano) VALUES (?, ?, NOW())");
+    $ids = [];
+    foreach ($def as $klic => [$nazev, $popis]) { $najdi->execute([$nazev]); $id = $najdi->fetchColumn(); if (!$id) { $nov->execute([$nazev, $popis]); $id = $db->lastInsertId(); } $ids[$klic] = (int) $id; }
+    foreach ($d['kontakty'] as $r) if (!empty($r['seznam']) && isset($ids[$r['seznam']]) && ($r['email'] ?? '') !== '') { $kid->execute([$r['email']]); if ($x = $kid->fetchColumn()) $add->execute([$ids[$r['seznam']], $x]); }
 }
 
 // Záložka Kontakty
 function kontakty_stranka($db, $n, $h, $rezim = 'organizace') {
     $rezim = $rezim === 'skupina' ? 'skupina' : 'organizace'; $base = $rezim === 'skupina' ? '?co=skupiny' : '?co=kontakty'; $ba = str_replace('&', '&amp;', $base);
     $k = ebs_tabulka('kontakty'); $zprava = '';
-    if ($auto = ko_auto($db)) $zprava = 'Načetl jsem výchozí kontakty: ' . $auto . ' (seniorské organizace a skupiny na Facebooku).';
+    if ($auto = ko_auto($db)) $zprava = 'Doplnil jsem nové kontakty z připravené databáze: ' . $auto . '.';
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if (!ko_csrf_ok()) $zprava = 'Platnost formuláře vypršela, zkuste to znovu.';
         elseif (isset($_POST['vychozi'])) $zprava = 'Přidáno výchozích kontaktů: ' . ko_nacti_vychozi($db) . '.';

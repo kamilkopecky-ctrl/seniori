@@ -179,7 +179,8 @@
    "kraj": "Moravskoslezský",
    "odkaz": "https://senioricr.cz/krajske-organizace/moravskoslezsky-kraj/",
    "poznamka": "",
-   "zdroj": "https://senioricr.cz/krajske-organizace/moravskoslezsky-kraj/"
+   "zdroj": "https://senioricr.cz/krajske-organizace/moravskoslezsky-kraj/",
+   "seznam": "kluby"
   },
   {
    "typ": "organizace",
@@ -931,6 +932,224 @@
    "clenu": "961",
    "poznamka": "Členem, schvaluje správce; obsah vkládat nepolitický",
    "zdroj": ""
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Statutární město Olomouc – kluby seniorů (agenda klubů)",
+   "email": "eva.trckova@olomouc.eu",
+   "kraj": "Olomoucký",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Magistrát, odbor sociálních věcí – agenda městských klubů seniorů",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "mesta"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Statutární město Olomouc – odbor sociálních věcí",
+   "email": "mmol.osv@olomouc.eu",
+   "kraj": "Olomoucký",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Odbor zajišťuje městské kluby seniorů a jejich aktivity",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "mesta"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Statutární město Karviná – sociální plánování",
+   "email": "marie.pollakova@karvina.cz",
+   "kraj": "Moravskoslezský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Oddělení sociálního plánování a podpory, provoz městských klubů seniorů",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "mesta"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Statutární město Brno – referát péče o seniory",
+   "email": "gergelcikova.jarmila@brno.cz",
+   "kraj": "Jihomoravský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Vedoucí referátu péče o seniory na magistrátu",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "mesta"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Statutární město Brno – informační servis pro seniory",
+   "email": "sip@brno.cz",
+   "kraj": "Jihomoravský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Informační servis seniorům",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "mesta"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Brno-střed – odbor sociální a zdravotní",
+   "email": "bronislava.horakova@brno-stred.cz",
+   "kraj": "Jihomoravský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Kontakt pro seniorské organizace a služby v městské části",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "mesta"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Město Žatec – komunitní plánování",
+   "email": "koranova@mesto-zatec.cz",
+   "kraj": "Ústecký",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Koordinátorka komunitního plánování, kontakt na pracovní skupinu pro seniory",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "mesta"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Klub seniorů Třinec",
+   "email": "klub.senioru@trinecko.cz",
+   "kraj": "Moravskoslezský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Městský klub pro seniory z Třince a okolních obcí",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Klub seniorů Brno-Komín",
+   "email": "seniorklub.komin@seznam.cz",
+   "kraj": "Jihomoravský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Klub zveřejňuje program a přijímá přihlášky na aktivity",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Senior klub Brno-Bosonohy",
+   "email": "olejnikhonza@seznam.cz",
+   "kraj": "Jihomoravský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Kontakt na předsedkyni klubu (adresář seniorských organizací města Brna)",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Bystrcký klub seniorů (Brno-Bystrc)",
+   "email": "stevekc@seznam.cz",
+   "kraj": "Jihomoravský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Kontakt na předsedu klubu (adresář seniorských organizací města Brna)",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Městská rada seniorů Domažlice",
+   "email": "mrsdomazlice@seznam.cz",
+   "kraj": "Plzeňský",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Sdružuje místní spolky a organizace seniorů",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Klub seniorů 55+ aktivní, Kamenice",
+   "email": "hajduskovam@seznam.cz",
+   "kraj": "",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Kontakt na organizátorku klubu. Ověřit, o kterou Kamenici jde, a doplnit kraj",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Kluby pro seniory Praha 10 (CSOP Praha 10)",
+   "email": "klubovavedouci@csop10.cz",
+   "kraj": "Praha",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Vedoucí klubů, které provozuje CSOP Praha 10",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Kluby dříve narozených Praha 12",
+   "email": "seniorkluby@seznam.cz",
+   "kraj": "Praha",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Společný e-mail místních klubů",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
+  },
+  {
+   "typ": "organizace",
+   "nazev": "Kluby seniorů Praha 6-Řepy (CSZS)",
+   "email": "klubysenioru@cszs.cz",
+   "kraj": "Praha",
+   "odkaz": "",
+   "sit": "",
+   "clenu": "",
+   "poznamka": "Centrum sociálních a zdravotních služeb – kluby seniorů",
+   "zdroj": "Rešerše 10. 12. 2026 (veřejné adresáře měst a klubů; adresy neověřené)",
+   "davka": 2,
+   "seznam": "kluby"
   }
- ]
+ ],
+ "seznamy_davka2": {
+  "mesta": [
+   "Města – sociální odbory a koordinátoři",
+   "Magistráty a úřady, které pracují se seniory a mohou informaci předat klubům"
+  ],
+  "kluby": [
+   "Místní kluby seniorů",
+   "Městské a místní kluby a rady seniorů"
+  ]
+ }
 }
