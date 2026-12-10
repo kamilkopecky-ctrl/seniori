@@ -21,7 +21,8 @@ function ebs_text_na_html($text) {
     return '<div style="font:16px/1.6 Arial,Helvetica,sans-serif;color:#16233a;max-width:640px">' . nl2br($h) . '</div>';
 }
 
-function ebs_posli_mail($komu, $predmet, $text, $odpovedet = '') {
+function ebs_posli_mail($komu, $predmet, $text, $odpovedet = '', $extra = []) {
+    $GLOBALS['ebs_posledni_mime'] = '';
     $n = ebs_nastaveni();
     $html = ebs_text_na_html($text);
     // 1) vlastní SMTP
@@ -36,7 +37,9 @@ function ebs_posli_mail($komu, $predmet, $text, $odpovedet = '') {
             $m->Timeout = 20; $m->CharSet = 'UTF-8'; $m->Encoding = 'base64';
             $m->setFrom($n['smtp_from'] ?: $n['smtp_user'], $n['smtp_from_name']); $m->addAddress($komu);
             if ($odpovedet !== '') $m->addReplyTo($odpovedet);
+            if (!empty($extra['in_reply_to'])) { $m->addCustomHeader('In-Reply-To', $extra['in_reply_to']); $m->addCustomHeader('References', trim(($extra['references'] ?? '') . ' ' . $extra['in_reply_to'])); }
             $m->Subject = $predmet; $m->isHTML(true); $m->Body = $html; $m->AltBody = $text; $m->send();
+            $GLOBALS['ebs_posledni_mime'] = $m->getSentMIMEMessage();
             return null;
         } catch (Throwable $e) { return 'SMTP ' . $n['smtp_host'] . ' – ' . ($m->ErrorInfo ?: $e->getMessage()); }
     }

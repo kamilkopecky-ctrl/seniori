@@ -1982,3 +1982,9 @@ body:has(.dd.open) .guide-fix, body:has(.dd.open) .deda-toast { display: none !i
 /* 1.36.2 – děda připnutý vlevo dole i na úvodu */
 body:not([data-view="uvod"]) #deda-uvod { display: none; }
 #deda-uvod .deda-play { margin-top: 8px; }
+body:not([data-view="kviz-hoaxy"]) #deda-kviz-hoaxy { display: none; }
+
+/* Žádné zkracování textů tečkami */
+.hc-body .desc { display: block; -webkit-line-clamp: unset; overflow: visible; }
+.news-home .news-card p:not(.news-meta):not(.news-tip):not(.news-src) { display: block; -webkit-line-clamp: unset; overflow: visible; }
+.deda-repro.hraje { animation: none; }

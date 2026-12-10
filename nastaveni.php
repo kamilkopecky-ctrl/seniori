@@ -41,6 +41,7 @@ function ebs_nastaveni() {
         'smtp_host' => '', 'smtp_port' => 465, 'smtp_secure' => 'ssl', 'smtp_user' => '', 'smtp_pass' => '', 'smtp_from' => '', 'smtp_from_name' => 'E-Bezpečí pro seniory',
         'newsletter_slozka' => '',
         'rozesilka_odesilatel' => '',   // odpovědi na hromadné e-maily (prázdné = vzkazy_prijemce, jinak odber_odesilatel)
+        'imap_host' => '', 'imap_port' => 993, 'imap_secure' => 'ssl', 'imap_user' => '', 'imap_pass' => '', 'imap_overit' => true, // čtení schránky v administraci (prázdné = stejné jako SMTP)
         'rozesilka_davka' => 10,        // kolik e-mailů se pošle najednou (pak krátká pauza)      // prázdné = hledá se složka newsletters vedle webu E-Bezpečí
     ];
     $soubor = __DIR__ . '/config.php';

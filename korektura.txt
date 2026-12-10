@@ -1439,6 +1439,8 @@ Nerozumíte nějakému slovu? Napište ho do políčka a já vám ho vysvětlím
 
 Hlavně se neobviňujte, stát se to může každému. Teď je důležité jednat rychle. Postupujte krok za krokem.
 
+Tady si vyzkoušíte, jestli poznáte hoax od pravdivé zprávy. Každou zprávu si v klidu přečtěte celou a teprve potom odpovězte.
+
 Děda Láďa (AI)
 
 Děda Láďa (AI)
@@ -2373,7 +2375,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 
 lidí si už web prohlédlo.
 
-Verze 1.36.2 · 10. 12. 2026
+Verze 1.36.3 · 10. 12. 2026
 
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
 
@@ -2833,6 +2835,8 @@ Vy:
 Poradce:
 
 Pustit, co říká děda Láďa
+
+Zastavit dědu Láďu
 
 Zavřít bublinu
 

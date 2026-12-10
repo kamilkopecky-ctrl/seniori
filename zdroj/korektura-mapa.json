@@ -4752,6 +4752,13 @@
  },
  {
   "druh": "text",
+  "text": "Tady si vyzkoušíte, jestli poznáte hoax od pravdivé zprávy. Každou zprávu si v klidu přečtěte celou a teprve potom odpovězte.",
+  "klice": [
+   "pruvodce.015-p"
+  ]
+ },
+ {
+  "druh": "text",
   "text": "Děda Láďa (AI)",
   "klice": [
    "chat.001-span"
@@ -7947,7 +7954,7 @@
  },
  {
   "druh": "text",
-  "text": "Verze 1.36.2 · 10. 12. 2026",
+  "text": "Verze 1.36.3 · 10. 12. 2026",
   "klice": [
    "paticka.004-p"
   ]
@@ -9539,6 +9546,13 @@
   "text": "Pustit, co říká děda Láďa",
   "klice": [
    "skript.hlas-pustit"
+  ]
+ },
+ {
+  "druh": "text",
+  "text": "Zastavit dědu Láďu",
+  "klice": [
+   "skript.hlas-zastavit"
   ]
  },
  {

@@ -2816,6 +2816,9 @@ Nerozumíte nějakému slovu? Napište ho do políčka a já vám ho vysvětlím
 [pruvodce.013-p] BUBLINA – pomoc
 Hlavně se neobviňujte, stát se to může každému. Teď je důležité jednat rychle. Postupujte krok za krokem.
 
+[pruvodce.015-p] BUBLINA – kviz-hoaxy
+Tady si vyzkoušíte, jestli poznáte hoax od pravdivé zprávy. Každou zprávu si v klidu přečtěte celou a teprve potom odpovězte.
+
 
 ======================================================================
 PORADCE E-BEZPEČÍ (CHATBOT)
@@ -2899,7 +2902,7 @@ Web připravil Institut výzkumu a vzdělávání v oblasti digitálních techno
 lidí si už web prohlédlo.
 
 [paticka.004-p] TEXT
-Verze 1.36.2 · 10. 12. 2026
+Verze 1.36.3 · 10. 12. 2026
 
 [paticka.005-p] TEXT
 Ukázky na webu jsou smyšlené. Firmy, čísla a adresy v nich neexistují, ale podvody tohoto typu se skutečně dějí.
@@ -4657,6 +4660,9 @@ Co je až moc výhodné, to bývá podvod. Jasný?
 
 [skript.hlas-pustit] POPIS PRO NEVIDOMÉ (reproduktor u dědy)
 Pustit, co říká děda Láďa
+
+[skript.hlas-zastavit] POPIS PRO NEVIDOMÉ (reproduktor u dědy, když děda mluví)
+Zastavit dědu Láďu
 
 [skript.hlaska-vnoucata] DĚDA LÁĎA – občasná hláška (zvuk zeptejte-se-vnoucat)
 Nevíte si rady? Zeptejte se vnoučat. Nebo radši mě.

@@ -8,6 +8,11 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.36.3 · 10. 12. 2026
+- Kvíz „Pravda, nebo hoax?“: děda Láďa je připnutý vlevo dole s vlastní hláškou (i namluvenou).
+- Reproduktor u dědy funguje jako přepínač: když děda mluví, klik ho zastaví, další klik ho pustí znovu (ikona se mění na „stop“).
+- Texty se nikde nezkracují třemi tečkami (popisky dlaždic na úvodu, novinky na úvodu).
+
 ## 1.36.2 · 10. 12. 2026
 - Děda Láďa je i na úvodní stránce připnutý vlevo dole, stejně jako na ostatních stránkách.
 

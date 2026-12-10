@@ -64,18 +64,41 @@
     if (!hlasZap && !vzdy) return;
     if (vzdy) ping('hlas-pusten');
     try {
-      if (hlasAudio) { hlasAudio.pause(); }
+      if (hlasAudio) { hlasAudio.onended = null; hlasAudio.pause(); }
       var fronta = String(jmeno).split(',');
       hlasAudio = new Audio('zvuk/deda/' + fronta[0] + '.mp3');
+      hlasVlastnik = el || null;
       var img = el && (el.querySelector ? el.querySelector('img') : null);
       if (img) img.classList.add('mluvi');
-      hlasAudio.onpause = function () { if (img) img.classList.remove('mluvi'); };
+      hlasAudio.onpause = function () { if (img) img.classList.remove('mluvi'); if (!hlasPokracuje) syncRepro(); };
       hlasAudio.onended = function () {
-        if (fronta.length > 1) { window.dedaHlas(fronta.slice(1).join(','), el, true); return; }
-        if (img) img.classList.remove('mluvi');
+        if (fronta.length > 1) { hlasPokracuje = true; window.dedaHlas(fronta.slice(1).join(','), el, true); hlasPokracuje = false; return; }
+        if (img) img.classList.remove('mluvi'); syncRepro();
       };
-      var pr = hlasAudio.play(); if (pr && pr.catch) pr.catch(function () {});
+      hlasAudio.onplay = syncRepro;
+      var pr = hlasAudio.play(); if (pr && pr.catch) pr.catch(function () { syncRepro(); });
     } catch (e) {}
+  };
+  // Přepínač: když děda právě mluví, klik na jeho reproduktor ho zastaví; další klik ho pustí znovu.
+  var hlasVlastnik = null, hlasPokracuje = false;
+  var dedaMluvi = function () { return !!(hlasAudio && !hlasAudio.paused && !hlasAudio.ended); };
+  var patriK = function (box) { return !!(hlasVlastnik && box && (hlasVlastnik === box || box.contains(hlasVlastnik) || hlasVlastnik.contains(box))); };
+  window.dedaStop = function () { if (hlasAudio) { hlasAudio.onended = null; hlasAudio.pause(); } syncRepro(); };
+  var IKONA_HRAJ = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg>';
+  var IKONA_STOP = '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="currentColor" stroke="none"></rect></svg>';
+  function syncRepro() {
+    var hraje = dedaMluvi();
+    document.querySelectorAll('.deda-repro').forEach(function (b) {
+      var on = hraje && patriK(b.closest('.guide, .deda-say, .ava-wrap'));
+      if (b.classList.contains('hraje') === on) return;
+      b.classList.toggle('hraje', on);
+      b.innerHTML = on ? IKONA_STOP : IKONA_HRAJ;
+      var l = on ? t('hlas-zastavit') : t('hlas-pustit'); b.setAttribute('aria-label', l); b.title = l;
+    });
+  }
+  window.dedaPrepni = function (jmeno, el, box) {
+    if (dedaMluvi() && patriK(box || el)) { window.dedaStop(); return; }
+    window.dedaHlas(jmeno, el, true);
   };
   window.dedaHlasJednou = function (jmeno, el, klic) {
     var k = 'hlas-' + (klic || jmeno); try { if (sessionStorage.getItem(k)) return; sessionStorage.setItem(k, '1'); } catch (e) {}
@@ -89,7 +112,7 @@
   syncVoice();
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('.deda-play');
-    if (b) window.dedaHlas(b.dataset.hlas, b.closest('.guide') || b, true);
+    if (b) window.dedaPrepni(b.dataset.hlas, b.closest('.guide') || b, b.closest('.guide') || b);
   });
 
 
@@ -189,7 +212,7 @@
     var b = document.createElement('button'); b.type = 'button'; b.className = 'deda-repro';
     b.setAttribute('aria-label', t('hlas-pustit')); b.title = t('hlas-pustit');
     b.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg>';
-    b.addEventListener('click', function (e) { e.stopPropagation(); b.classList.add('hrano'); window.dedaHlas(box.getAttribute('data-hlas'), wrap, true); });
+    b.addEventListener('click', function (e) { e.stopPropagation(); b.classList.add('hrano'); window.dedaPrepni(box.getAttribute('data-hlas'), wrap, box); });
     wrap.appendChild(b);
   };
   document.querySelectorAll('.guide[data-hlas]').forEach(function (g) { window.dedaRepro(g, g.getAttribute('data-hlas')); });
