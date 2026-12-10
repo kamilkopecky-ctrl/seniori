@@ -102,6 +102,30 @@ button:disabled{opacity:.7;cursor:progress}
 .ai-rychle .ai-q{background:#F4F0FF;color:#5B3FC4;border:1px solid #D9CCFB;border-radius:999px;padding:6px 13px;font-size:.88rem;font-weight:600;line-height:1.3}
 .ai-rychle .ai-q:hover{background:#7B5CE0;border-color:#7B5CE0;color:#fff}
 #aiGo{width:100%;padding:11px}
+.odes{border:2px solid #FFD3A8;background:linear-gradient(135deg,#FFF8F0,#fff 60%);overflow:hidden}
+.odes.hotovo{border-color:#9BD3B8;background:linear-gradient(135deg,#ECFAF2,#fff 60%)}.odes.stop{border-color:#F0C5C1;background:#FFF6F5}
+.odes-hl{display:flex;align-items:center;gap:18px}.odes-hl h2{font-size:1.35rem;margin:0}.odes-hl p{margin:2px 0 0}
+.obalka{width:64px;height:64px;flex:none;border-radius:50%;background:#FFE6CC;display:grid;place-items:center;font-size:2rem;position:relative;overflow:hidden}
+.obalka span{animation:let 1.4s ease-in-out infinite}.odes.hotovo .obalka{background:#D5F2E2}.odes.hotovo .obalka span,.odes.stop .obalka span{animation:none}
+.odes.hotovo .obalka span{font-size:0}.odes.hotovo .obalka span::after{content:"✅";font-size:2rem}
+@keyframes let{0%{transform:translate(-26px,8px) rotate(-12deg);opacity:0}25%{opacity:1}60%{transform:translate(4px,-2px) rotate(4deg);opacity:1}100%{transform:translate(40px,-14px) rotate(14deg);opacity:0}}
+.odes-cis{margin-left:auto;text-align:right;line-height:1}.odes-cis>b{font:800 3rem/1 "Space Grotesk",sans-serif;color:#EE7D1A}.odes.hotovo .odes-cis>b{color:#1F9D63}.odes-cis span{font-size:1.1rem;font-weight:600;color:#4A5A72;margin-left:4px}.odes-cis small{display:block;color:#6b7a90;margin-top:6px;font-weight:700}
+.pb2{height:18px;border-radius:999px;background:#F2E6D9;margin:16px 0 8px;overflow:hidden}
+.pb2 i{display:block;height:100%;width:0;border-radius:999px;background:repeating-linear-gradient(-45deg,#F59A3C 0 14px,#EE7D1A 14px 28px);background-size:40px 40px;animation:pruh 1s linear infinite;transition:width .6s ease}
+.odes.hotovo .pb2 i{background:#1F9D63;animation:none}@keyframes pruh{to{background-position:40px 0}}
+.odes-info{display:flex;gap:16px;flex-wrap:wrap;font-weight:600;margin:0 0 10px}#odOk{color:#14784A}#odErr{color:#B3261E}#odCas{color:#6b7a90;margin-left:auto}
+.odes-sez{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto;border-top:1px solid #F0E4D6;display:grid}
+.odes-sez li{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:7px 6px;border-bottom:1px solid #F6EFE7;font-size:.92rem;transition:background .3s}
+.odes-sez li small{color:#8592a6;margin-left:6px}.odes-sez li em{font-style:normal;color:#B3261E;font-size:.82rem}
+.odes-sez li i{width:18px;height:18px;border-radius:50%;border:2px solid #D8DEE8}
+.odes-sez li.ceka{color:#8592a6}
+.odes-sez li.bezi{background:#FFF3E3}.odes-sez li.bezi i{border-color:#F7D3AE;border-top-color:#EE7D1A;animation:toc .7s linear infinite}
+.odes-sez li.ok i{border:0;background:#1F9D63;display:grid;place-items:center}.odes-sez li.ok i::after{content:"✓";color:#fff;font-size:.75rem;font-weight:800;font-style:normal}
+.odes-sez li.err i{border:0;background:#C7382F;display:grid;place-items:center}.odes-sez li.err i::after{content:"✗";color:#fff;font-size:.75rem;font-weight:800;font-style:normal}
+.odes-sez li.nove{animation:zab .9s ease-out}@keyframes zab{0%{background:#C9F0DA}100%{background:transparent}}
+.konf{position:fixed;top:-12px;width:9px;height:14px;border-radius:2px;z-index:99;pointer-events:none;animation:pad 2s cubic-bezier(.25,.6,.4,1) forwards}
+@keyframes pad{to{top:105vh;transform:translateX(60px) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){.obalka span,.pb2 i,.odes-sez li.bezi i{animation:none}}
 </style></head><body>
 <?php if (empty($_SESSION['ok'])): ?>
 <div class="login"><form method="post"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h1>E-Bezpečí <span>pro seniory</span></h1><p>Administrace webu</p>

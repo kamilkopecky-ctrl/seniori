@@ -170,7 +170,7 @@ function rozesilka_stranka($db, $n, $h) {
                     $db->prepare("UPDATE `$ro` SET odpovedet=?, stav='odeslano' WHERE id=?")->execute([$odp, $id]);
                     $in = $db->prepare("INSERT INTO `$rl` (rozesilka, kontakt, email) VALUES (?, ?, ?)");
                     foreach ($zb as $c) $in->execute([$id, $c['id'], $c['email']]);
-                    $spust = $id; $zprava = 'Rozesílám ' . count($zb) . ' e-mailů. Nezavírejte stránku, dokud odesílání neskončí.';
+                    $spust = $id; $zprava = '';
                 }
             }
         }
@@ -183,21 +183,49 @@ function rozesilka_stranka($db, $n, $h) {
     if ($zprava) echo '<div class="ok-msg">' . $h($zprava) . '</div>';
     echo '<p><a href="?co=rozesilka">← Všechny rozesílky</a></p>';
     if ($spust) {
-        echo '<div class="box c-ora"><h2>Odesílání</h2><div class="pb"><i id="pbI"></i></div><p id="pbT">Začínám…</p></div>'
-            . '<script>(function(){var id=' . $spust . ',cs=' . json_encode(ko_csrf()) . ';function krok(){var f=new FormData();f.append("csrf",cs);f.append("id",id);'
-            . 'fetch("?co=rozesilka&akce=davka",{method:"POST",body:f,credentials:"same-origin"}).then(function(r){return r.json()}).then(function(d){if(d.chyba){document.getElementById("pbT").textContent=d.chyba;return}'
-            . 'var c=d.ceka+d.odeslano+d.chyba,hot=d.odeslano+d.chyba;document.getElementById("pbI").style.width=(c?hot/c*100:100)+"%";'
-            . 'document.getElementById("pbT").textContent="Odesláno "+d.odeslano+" z "+c+(d.chyba?", chyb: "+d.chyba:"")+(d.ceka?" … pokračuji":" – hotovo.");if(d.ceka)setTimeout(krok,1500);else setTimeout(function(){location.href="?co=rozesilka&id="+id},2500)})'
-            . '.catch(function(){document.getElementById("pbT").textContent="Spojení se přerušilo. Odesílání dokončíte tlačítkem Pokračovat.";})}krok();})();</script>';
+        $q = $db->prepare("SELECT l.id lid, l.stav, l.email, k.nazev, k.kraj FROM `$rl` l LEFT JOIN `$k` k ON k.id=l.kontakt WHERE l.rozesilka=? ORDER BY l.stav='ceka', l.id");
+        $q->execute([$spust]); $polozky = $q->fetchAll();
+        echo '<div class="box odes" id="odes"><div class="odes-hl"><div class="obalka" aria-hidden="true"><span>✉️</span></div><div><h2 id="odT">Odesílám e-maily…</h2><p class="meta" id="odM">Nezavírejte prosím tuto stránku, dokud odesílání neskončí.</p></div>'
+            . '<div class="odes-cis"><b id="odN">0</b><span>z <b id="odC">' . count($polozky) . '</b></span><small id="odP">0 %</small></div></div>'
+            . '<div class="pb2"><i id="pbI"></i></div><p class="odes-info"><span id="odOk">✓ 0 odesláno</span><span id="odErr" hidden>✗ 0 chyb</span><span id="odCas"></span></p><ul class="odes-sez" id="odS">';
+        foreach ($polozky as $pl) echo '<li data-lid="' . (int) $pl['lid'] . '" class="' . ($pl['stav'] === 'ceka' ? 'ceka' : ($pl['stav'] === 'odeslano' ? 'ok' : 'err')) . '"><i></i><span>' . $h($pl['nazev'] ?: $pl['email']) . ' <small>' . $h($pl['email']) . '</small></span><em></em></li>';
+        echo '</ul></div>';
+        $odJs = <<<'JS'
+(function(){
+var cel=document.getElementById("odC"),N=document.getElementById("odN"),P=document.getElementById("odP"),bar=document.getElementById("pbI"),box=document.getElementById("odes"),
+ ok=document.getElementById("odOk"),er=document.getElementById("odErr"),cas=document.getElementById("odCas"),S=document.getElementById("odS"),start=Date.now(),start0=null,zac=null;
+function anim(el,cil){var od=+el.textContent||0;if(od===cil)return;var t0=performance.now();(function f(t){var k=Math.min(1,(t-t0)/500);el.textContent=Math.round(od+(cil-od)*k);if(k<1)requestAnimationFrame(f)})(t0)}
+function oznac(){var li=S.querySelector("li.ceka");S.querySelectorAll("li.bezi").forEach(function(x){x.classList.remove("bezi")});if(li){li.classList.add("bezi");var top=li.offsetTop-S.offsetTop-S.clientHeight/2;S.scrollTo({top:top,behavior:"smooth"})}}
+function krok(){
+ oznac();var f=new FormData();f.append("csrf",CSRF);f.append("id",RID);f.append("po",2);
+ fetch("?co=rozesilka&akce=davka",{method:"POST",body:f,credentials:"same-origin"}).then(function(r){return r.json()}).then(function(d){
+  if(d.chyba){document.getElementById("odT").textContent=d.chyba;box.classList.add("stop");return}
+  (d.hotove||[]).forEach(function(h,i){setTimeout(function(){var li=S.querySelector('li[data-lid="'+h.lid+'"]');if(!li)return;li.classList.remove("ceka","bezi");li.classList.add(h.ok?"ok":"err","nove");if(!h.ok)li.querySelector("em").textContent=h.chyba},i*180)});
+  var c=d.ceka+d.odeslano+d.chyba,hot=d.odeslano+d.chyba,pr=c?Math.round(hot/c*100):100;
+  cel.textContent=c;anim(N,d.odeslano);P.textContent=pr+" %";bar.style.width=pr+"%";
+  ok.textContent="✓ "+d.odeslano+" odesláno";if(d.chyba){er.hidden=false;er.textContent="✗ "+d.chyba+" chyb"}
+  if(zac===null){zac=hot;start0=Date.now()}else if(hot>zac&&d.ceka){var s=Math.round((Date.now()-start0)/(hot-zac)*d.ceka/1000);cas.textContent="zbývá asi "+(s>=60?Math.floor(s/60)+" min "+(s%60)+" s":s+" s")}
+  if(d.ceka)setTimeout(krok,500);
+  else{cas.textContent="";box.classList.add("hotovo");document.getElementById("odT").textContent=d.chyba?"Hotovo, ale s chybami":"Hotovo! Všechny e-maily odešly 🎉";
+   document.getElementById("odM").textContent="Odesláno "+d.odeslano+" z "+c+" za "+Math.max(1,Math.round((Date.now()-start)/1000))+" s."+(d.chyba?" U chybných adres najdete důvod v seznamu.":"");
+   if(!d.chyba&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))konfety();
+   setTimeout(function(){var a=document.createElement("a");a.href="?co=rozesilka&id="+RID;a.className="btn-s big";a.textContent="Pokračovat";document.getElementById("odM").after(a)},600)}
+ }).catch(function(){document.getElementById("odT").textContent="Spojení se přerušilo";document.getElementById("odM").innerHTML='Nic se neztratilo – <a href="?co=rozesilka&id='+RID+'&pokracovat=1">pokračovat v odesílání</a>.';box.classList.add("stop")});
+}
+function konfety(){var b=["#EE7D1A","#2F6FDB","#1F9D63","#7B5CE0","#D6457A","#F2C230"];for(var i=0;i<90;i++){var s=document.createElement("i");s.className="konf";s.style.left=Math.random()*100+"vw";s.style.background=b[i%b.length];s.style.animationDelay=Math.random()*.6+"s";s.style.animationDuration=1.6+Math.random()*1.4+"s";s.style.transform="rotate("+Math.random()*360+"deg)";document.body.appendChild(s);setTimeout(function(x){return function(){x.remove()}}(s),3600)}}
+box.scrollIntoView({behavior:"smooth",block:"start"});krok();
+})();
+JS;
+        echo '<script>var CSRF=' . json_encode(ko_csrf()) . ',RID=' . (int) $spust . ';' . $odJs . '</script>';
     }
     // stav
-    echo '<div class="cards">'
+    if (!$spust) echo '<div class="cards">'
         . '<div class="card c-mod"><b>' . count($zb) . '</b>' . ($odeslana ? 'nových adres k doposlání' : 'příjemců v seznamu') . '</div>'
         . '<div class="card c-zel"><b>' . $st['odeslano'] . '</b>odesláno</div>'
         . ($st['chyba'] ? '<div class="card c-cer"><b>' . $st['chyba'] . '</b>chyb</div>' : '')
         . ($st['ceka'] ? '<div class="card c-ora"><b>' . $st['ceka'] . '</b>čeká · <a href="?co=rozesilka&amp;id=' . $id . '&amp;pokracovat=1">Pokračovat</a></div>' : '')
         . '</div>';
-    if ($odeslana) echo '<div class="box upoz">Tahle rozesílka už odešla. Když text upravíte, změna se projeví jen u e-mailů, které teprve doposíláte.</div>';
+    if ($odeslana && !$spust) echo '<div class="box upoz">Tahle rozesílka už odešla. Když text upravíte, změna se projeví jen u e-mailů, které teprve doposíláte.</div>';
     // formulář
     echo '<div class="roz"><form method="post" class="box kf" id="rf">' . $cs
         . '<label>Název rozesílky (vidíte jen vy)<input name="nazev" value="' . $h($r['nazev']) . '"></label>'

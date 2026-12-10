@@ -54,23 +54,25 @@ function kontakty_pred_html($n) {
         $k = ebs_tabulka('kontakty'); $ro = ebs_tabulka('rozesilky'); $rl = ebs_tabulka('rozesilky_log');
         $id = (int) ($_POST['id'] ?? 0);
         $q = $db->prepare("SELECT * FROM `$ro` WHERE id=?"); $q->execute([$id]); $r = $q->fetch(); if (!$r) exit('{"chyba":"Rozesílka neexistuje."}');
-        $davka = max(1, min(30, (int) $n['rozesilka_davka']));
+        $davka = max(1, min(30, (int) $n['rozesilka_davka'])); if (isset($_POST['po'])) $davka = max(1, min($davka, (int) $_POST['po']));
         @set_time_limit(120);
         $q = $db->prepare("SELECT l.id lid, l.email, c.* FROM `$rl` l JOIN `$k` c ON c.id=l.kontakt WHERE l.rozesilka=? AND l.stav='ceka' ORDER BY l.id LIMIT $davka");
         $q->execute([$id]);
         $up = $db->prepare("UPDATE `$rl` SET stav=?, cas=NOW(), chyba=? WHERE id=?");
         $kup = $db->prepare("UPDATE `$k` SET naposledy=NOW() WHERE id=?");
+        $hotove = [];
         foreach ($q->fetchAll() as $c) {
-            if ($c['stav'] !== 'aktivni') { $up->execute(['chyba', 'kontakt je odhlášený', $c['lid']]); continue; }
+            if ($c['stav'] !== 'aktivni') { $up->execute(['chyba', 'kontakt je odhlášený', $c['lid']]); $hotove[] = ['lid' => (int) $c['lid'], 'ok' => false, 'chyba' => 'kontakt je odhlášený']; continue; }
             $text = ko_text($r['text'], $c) . ko_paticka($n, $c['token']);
             $err = ebs_posli_mail($c['email'], ko_text($r['predmet'], $c), $text, $r['odpovedet'], ['prosty' => true]);
             $up->execute([$err ? 'chyba' : 'odeslano', $err ? mb_substr($err, 0, 250) : '', $c['lid']]);
             if (!$err) $kup->execute([$c['id']]);
+            $hotove[] = ['lid' => (int) $c['lid'], 'ok' => !$err, 'chyba' => $err ? mb_substr($err, 0, 120) : ''];
             usleep(300000);
         }
         $s = $db->prepare("SELECT stav, COUNT(*) c FROM `$rl` WHERE rozesilka=? GROUP BY stav"); $s->execute([$id]);
         $st = ['ceka' => 0, 'odeslano' => 0, 'chyba' => 0]; foreach ($s as $x) $st[$x['stav']] = (int) $x['c'];
-        echo json_encode($st); exit;
+        $st['hotove'] = $hotove; echo json_encode($st, JSON_UNESCAPED_UNICODE); exit;
     }
 }
 

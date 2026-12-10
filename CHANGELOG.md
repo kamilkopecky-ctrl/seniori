@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.37.4 · 10. 12. 2026
+- Rozesílání hromadných e-mailů s živým přehledem: velké počítadlo „X z Y“ a procenta, animovaný pruh, letící obálka, seznam příjemců s postupně naskakujícími fajfkami (nebo důvodem chyby), odhad zbývajícího času a na konci „Hotovo!“ s konfetami. E-maily se posílají po dvou, aby počítadlo běželo plynule.
+
 ## 1.37.3 · 10. 12. 2026
 - Pomocník pro psaní: rychlé úpravy jako samostatné světlé štítky s mezerami, hlavní tlačítko přes celou šířku.
 
