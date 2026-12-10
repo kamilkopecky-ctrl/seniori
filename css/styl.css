@@ -1966,3 +1966,15 @@ body:not([data-view="pomoc"]) #deda-pomoc { display: none; }
 :root[data-theme="dark"] .dd-btn:hover, :root[data-theme="dark"] .dd.open .dd-btn, :root[data-theme="dark"] .dd-panel a:hover, :root[data-theme="dark"] .dd-panel a[aria-current="page"] { background: #1A3355; color: var(--b400); }
 .dd-panel a::after { display: none !important; }
 body:has(.dd.open) .guide-fix, body:has(.dd.open) .deda-toast { display: none !important; }
+
+/* 1.36.1 – větší dlaždice témat na úvodu (cca +20 %) */
+@media (min-width: 601px) {
+  .hcards { gap: 18px; }
+  .hcard { grid-template-columns: 80px minmax(0, 1fr) auto; gap: 16px; padding: 16px 18px 16px 16px; border-radius: 22px; }
+  .hcard img { width: 80px; height: 80px; border-radius: 16px; }
+  .hc-body { gap: 4px; }
+  .hc-body b { font-size: 1.2rem; }
+  .hc-body .desc { font-size: .96rem; }
+  .hc-go { width: 36px; height: 36px; }
+  .hc-go svg { width: 19px; height: 19px; }
+}

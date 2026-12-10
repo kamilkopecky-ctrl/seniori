@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.36.1 · 10. 12. 2026
+- Dlaždice témat na úvodní stránce (Podvody i Dezinformace a hoaxy) jsou zhruba o pětinu větší: větší obrázek, nadpis i popis.
+
 ## 1.36.0 · 9. 12. 2026
 - Administrace: nová záložka **Kontakty** – databáze seniorských organizací (Rada seniorů ČR a 14 krajských rad, Senioři ČR, ŽIVOT 90, Elpida, Senior Point…, s veřejně uvedenými e-maily) a 65 facebookových skupin pro seniory; přidávání, úpravy, filtr podle kraje, import a export CSV.
 - Administrace: nová záložka **Hromadný e-mail** – zkušební e-mail, výběr krajů, odesílání po dávkách s ukazatelem průběhu, historie rozesílek. Každý e-mail má patičku s odkazem na odhlášení (kontakty.php).
