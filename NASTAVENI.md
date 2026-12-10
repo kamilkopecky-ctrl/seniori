@@ -90,3 +90,31 @@ E-mail se odesílá stejně jako na webu E-Bezpečí:
 - **Kontakty:** seniorské organizace (s e-mailem) a skupiny na sociálních sítích. Tlačítko „Doplnit výchozí kontakty“ načte seznam z `data/kontakty-vychozi.json` (přidá jen ty, které v databázi ještě nejsou). Kontakty jde přidávat, upravovat, mazat, filtrovat podle kraje, nahrát z CSV a stáhnout jako CSV.
 - **Hromadný e-mail:** jde jen organizacím s aktivním e-mailem (volitelně podle krajů). Každý příjemce dostane vlastní e-mail s patičkou a odkazem na odhlášení (`kontakty.php`). Nejdřív si pošlete zkušební e-mail. Odesílá se po dávkách (`rozesilka_davka`, výchozí 10) přes stejné SMTP jako vzkazy; když se odesílání přeruší, dokončí se tlačítkem „Pokračovat“ v historii.
 - Odpovědi chodí na `rozesilka_odesilatel` (když je prázdné, na `vzkazy_prijemce`, jinak na `odber_odesilatel`).
+
+
+## Pošta v administraci (čtení schránky)
+
+Záložka **Pošta** čte schránku přes IMAP – bez přihlašování do webmailu. Ukáže složky (doručená, odeslaná, spam…), zprávy, přílohy ke stažení a umí na zprávu odpovědět (odpověď odejde přes SMTP a uloží se do odeslané pošty).
+
+Používá stejné jméno a heslo jako odesílání (`smtp_user`, `smtp_pass`) a stejný server (`smtp_host`) na portu 993. Když je server pro příjem pošty jiný, doplňte do `config.php`:
+
+```php
+'imap_host' => 'imap.e-bezpeci.cz',
+'imap_port' => 993,
+'imap_secure' => 'ssl',      // 'ssl' (port 993) nebo 'tls' (port 143)
+// 'imap_user' => '…', 'imap_pass' => '…',   // jen když se liší od SMTP
+```
+
+Otevřená zpráva se ve schránce označí jako přečtená, nic se nemaže.
+
+## Seznamy a rozesílky
+
+- **E-mailové kontakty** – organizace s e-mailem. **Sociální sítě** – skupiny na Facebooku (správa skupin je dole na stránce).
+- **Seznamy** – skupiny příjemců (např. „Krajské rady seniorů“). Kontakty se přidávají podle kraje/hledání nebo ručním výběrem.
+- **Hromadné e-maily** – rozesílka = seznam + předmět + text. Uloží se jako koncept, pošlete si zkoušku a rozešlete. Když seznam později doplníte, rozesílka ukáže „Doposlat N novým adresám“ – nikdo nedostane e-mail dvakrát.
+- **Pomocník pro psaní** u rozesílky napíše nebo upraví e-mail podle zadání (používá `openai_klic` a `openai_model` jako chatbot).
+- Kontakt, který se odhlásí odkazem v patičce, má značku **odhlášený** a žádná rozesílka mu už nic nepošle (i když je v seznamu).
+
+## Sociální sítě – evidence příspěvků
+
+U každé skupiny je vidět, kdy jsme do ní naposledy psali a o čem. Záznam se přidá formulářem „Zapsat příspěvek“ (přímý odkaz `admin/?co=skupiny&zapsat=ID`). Dole na stránce je hotový prompt pro Claude v Chromu, který připraví příspěvek, po schválení ho vkládá do skupin a každé vložení zapíše.

@@ -126,6 +126,31 @@ function ebs_db() {
             chyba VARCHAR(255) NOT NULL DEFAULT '',
             INDEX (rozesilka, stav)
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $se = ebs_tabulka('seznamy'); $sc = ebs_tabulka('seznamy_clenove'); $pr = ebs_tabulka('prispevky');
+        $db->exec("CREATE TABLE IF NOT EXISTS `$se` (
+            id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+            nazev VARCHAR(190) NOT NULL,
+            popis VARCHAR(500) NOT NULL DEFAULT '',
+            vytvoreno DATETIME NOT NULL
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $db->exec("CREATE TABLE IF NOT EXISTS `$sc` (
+            seznam INT UNSIGNED NOT NULL,
+            kontakt INT UNSIGNED NOT NULL,
+            pridano DATETIME NOT NULL,
+            PRIMARY KEY (seznam, kontakt), INDEX (kontakt)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        $db->exec("CREATE TABLE IF NOT EXISTS `$pr` (
+            id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+            kontakt INT UNSIGNED NOT NULL,
+            cas DATETIME NOT NULL,
+            tema VARCHAR(255) NOT NULL DEFAULT '',
+            text TEXT NULL,
+            odkaz VARCHAR(500) NOT NULL DEFAULT '',
+            poznamka VARCHAR(500) NOT NULL DEFAULT '',
+            INDEX (kontakt, cas)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_czech_ci");
+        // Doplnění sloupců do starších tabulek (funguje v MySQL i MariaDB)
+        ebs_doplnit_sloupce($db, $ro, ['nazev' => "VARCHAR(190) NOT NULL DEFAULT ''", 'seznam' => 'INT UNSIGNED NULL', 'stav' => "VARCHAR(20) NOT NULL DEFAULT 'koncept'", 'upraveno' => 'DATETIME NULL']);
         $st = ebs_tabulka('stat');
         $db->exec("CREATE TABLE IF NOT EXISTS `$st` (
             den DATE NOT NULL,
@@ -141,9 +166,16 @@ function ebs_db() {
     }
     return $db;
 }
+function ebs_doplnit_sloupce($db, $tab, $sloupce) {
+    try {
+        $je = []; foreach ($db->query("SHOW COLUMNS FROM `$tab`") as $r) $je[$r['Field']] = 1;
+        foreach ($sloupce as $s => $def) if (!isset($je[$s])) $db->exec("ALTER TABLE `$tab` ADD COLUMN `$s` $def");
+    } catch (Throwable $e) { error_log('E-Bezpečí: sloupce ' . $tab . ': ' . $e->getMessage()); }
+}
+
 function ebs_tabulka($co = 'chat') {
     $p = preg_replace('/[^a-zA-Z0-9_]/', '', (string) ebs_nastaveni()['db_prefix']);
-    $m = ['odber' => 'odber', 'stat' => 'statistiky', 'vzkazy' => 'vzkazy', 'kontakty' => 'kontakty', 'rozesilky' => 'rozesilky', 'rozesilky_log' => 'rozesilky_log'];
+    $m = ['odber' => 'odber', 'stat' => 'statistiky', 'vzkazy' => 'vzkazy', 'kontakty' => 'kontakty', 'rozesilky' => 'rozesilky', 'rozesilky_log' => 'rozesilky_log', 'seznamy' => 'seznamy', 'seznamy_clenove' => 'seznamy_clenove', 'prispevky' => 'prispevky'];
     return $p . ($m[$co] ?? 'chat_zpravy');
 }
 

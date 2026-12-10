@@ -18,7 +18,11 @@ if (isset($_POST['heslo'])) {
 }
 if (isset($_GET['odhlasit'])) { $_SESSION = []; session_destroy(); header('Location: ./'); exit; }
 require __DIR__ . '/kontakty.inc.php';
+require __DIR__ . '/rozesilky.inc.php';
+require __DIR__ . '/skupiny.inc.php';
+require __DIR__ . '/posta.inc.php';
 kontakty_pred_html($n);
+posta_pred_html($n);
 ?><!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Administrace – E-Bezpečí pro seniory</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
 <style>
@@ -44,6 +48,44 @@ table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px so
 h2{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:0 0 8px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:800px){.two{grid-template-columns:1fr}}
 .kf{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}.kf label{display:grid;gap:4px;font-weight:600;font-size:.9rem}.kf .w{grid-column:1/-1}.kf input,.kf select,.kf textarea,select,textarea{font:inherit;padding:9px 12px;border-radius:10px;border:1px solid #c9d5e5;font-weight:400}.kf textarea{font-family:inherit;line-height:1.5}.kr{display:flex;flex-wrap:wrap;gap:6px 14px;font-weight:400}.kr label{display:inline-flex;gap:5px;align-items:center;font-weight:400}.st{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:999px;background:#E8F0FD;color:#1E5AA8;font-weight:600}.st.od{background:#FDECEA;color:#C7382F}.pb{height:14px;border-radius:7px;background:#eef2f7;overflow:hidden}.pb i{display:block;height:100%;width:0;background:#179E73;transition:width .4s}details summary{cursor:pointer}@media(max-width:700px){.kf{grid-template-columns:1fr}}
 .bar{display:grid;grid-template-columns:150px 1fr 60px;gap:10px;align-items:center;margin:5px 0}.bar i{display:block;height:12px;border-radius:6px;background:#2F6FDB}.bar em{font-style:normal;text-align:right;font-weight:600}
+
+/* ---- barevný vzhled ---- */
+html{background:#F8F9FB}body{min-height:100vh;background:linear-gradient(180deg,#EAF2FF 0,#F6F9FF 320px,#F8F9FB 100%)}
+.top{background:linear-gradient(100deg,#0F2747 0%,#1E5AA8 55%,#2F86D6 100%);box-shadow:0 6px 24px -12px rgba(15,39,71,.6)}
+main{max-width:1180px}
+.nav{flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.nav a{--c:#2F6FDB;display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;background:#fff;border:2px solid color-mix(in srgb,var(--c) 30%,#fff);color:#16233a;text-decoration:none;font-weight:600;transition:transform .15s,box-shadow .15s}
+.nav a span{font-size:1.05rem}.nav a:hover{transform:translateY(-2px);box-shadow:0 8px 18px -10px var(--c)}
+.nav a.on{background:var(--c);border-color:var(--c);color:#fff;box-shadow:0 10px 22px -12px var(--c)}
+.nav .c1{--c:#2F6FDB}.nav .c2{--c:#0E9DB0}.nav .c3{--c:#7B5CE0}.nav .c4{--c:#5B6B85}.nav .c5{--c:#1F9D63}.nav .c6{--c:#13A38B}.nav .c7{--c:#EE7D1A}.nav .c8{--c:#1877F2}.nav .c9{--c:#D6457A}
+.box{border-radius:18px;border:1px solid #dde7f3}
+.box.c-zel,.card.c-zel{border-left:6px solid #1F9D63}.box.c-mod,.card.c-mod{border-left:6px solid #2F6FDB}.box.c-ora,.card.c-ora{border-left:6px solid #EE7D1A}.box.c-fia,.card.c-fia{border-left:6px solid #7B5CE0}.box.c-cer,.card.c-cer{border-left:6px solid #C7382F}
+.box.intro{background:linear-gradient(120deg,#fff 0,#F3F8FF 100%)}.box.intro.c-ora{background:linear-gradient(120deg,#fff 0,#FFF5EA 100%)}.box.intro.c-fia{background:linear-gradient(120deg,#fff 0,#F4F0FF 100%)}.box.intro.c-zel{background:linear-gradient(120deg,#fff 0,#EDFAF3 100%)}
+.ok-msg{margin:12px 0;padding:12px 18px;border-radius:14px;background:#E9F9F0;border:1px solid #9BD3B8;color:#145C3C;font-weight:600}
+.upoz{background:#FFF7E8;border-color:#F3CF94}
+.st{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.78rem;font-weight:700;vertical-align:middle;background:#E8F0FD;color:#1E5AA8}
+.st.ok{background:#DDF5E8;color:#14784A}.st.od{background:#FDE3E1;color:#B3261E}.st.sk{background:#E7F0FF;color:#1E5AA8}.st.ko{background:#EEF1F6;color:#4A5A72}.st.bezi{background:#FFEBD2;color:#A5520B}
+tr.tlum td{opacity:.55}
+button.sec{background:#fff;color:#1E5AA8}button.go{background:#1F9D63;border-color:#1F9D63;font-size:1.05rem;padding:11px 20px}button.danger{background:#fff;color:#C7382F;border-color:#F0C5C1}
+button.mini,.mini{padding:4px 10px;font-size:.85rem}
+.btn-s{display:inline-block;padding:6px 14px;border-radius:999px;background:#EAF2FF;color:#1E5AA8;font-weight:700;text-decoration:none;font-size:.9rem;border:1px solid #CFE0F7}.btn-s:hover{background:#1E5AA8;color:#fff}.btn-s.big{padding:10px 20px;font-size:1rem;background:#EE7D1A;color:#fff;border-color:#EE7D1A}
+.cards .card b{font-size:1.8rem}
+.krok{margin-top:10px;padding-top:12px;border-top:1px dashed #dde5f0}
+.roz{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px;align-items:start}.roz>.box{margin:0}@media(max-width:980px){.roz{grid-template-columns:1fr}}
+.ai{position:sticky;top:12px;background:linear-gradient(180deg,#fff,#F7F3FF)}.ai textarea{width:100%;margin:8px 0}
+.ai-log{max-height:300px;overflow:auto;display:grid;gap:6px;margin:8px 0}.ai-log p{margin:0;padding:8px 12px;border-radius:12px;font-size:.9rem;white-space:pre-wrap}
+.ai-log .ja{background:#EAF2FF;justify-self:end;max-width:90%}.ai-log .ai{background:#F1EBFF;position:static}.ai-log .cek{opacity:.7}.ai-log .chyba{background:#FDE3E1}
+textarea.blik{animation:blik 1.2s ease-out}@keyframes blik{0%{box-shadow:0 0 0 4px #B9A4F5}100%{box-shadow:0 0 0 0 transparent}}
+.vyber{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:4px 14px;max-height:360px;overflow:auto;margin:8px 0}.vyber label{font-weight:400}
+.kr{display:flex;flex-wrap:wrap;gap:6px 14px}.kr label{font-weight:400}
+ul.sl{columns:2;font-size:.92rem}@media(max-width:700px){ul.sl{columns:1}}
+.posta-hl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.slozky{display:flex;flex-wrap:wrap;gap:6px}.slozky a{padding:5px 12px;border-radius:999px;background:#F2F6FB;text-decoration:none;color:#16233a;font-weight:600;font-size:.9rem}.slozky a.on{background:#0E9DB0;color:#fff}
+table.posta tr{cursor:pointer}table.posta tr:hover td{background:#F3F8FF}table.posta tr.nep td{font-weight:700}table.posta a{color:inherit;text-decoration:none}
+.tecka{display:inline-block;width:9px;height:9px;border-radius:50%;background:#0E9DB0;margin-right:7px}
+.mail-text{white-space:pre-wrap;font-size:1rem;line-height:1.6;background:#FAFCFF;border:1px solid #E6EEF8;border-radius:12px;padding:14px 16px;overflow-wrap:anywhere}
+.chk{flex-direction:row;display:flex!important;gap:8px;align-items:center;font-weight:400!important}
+#promptTxt{width:100%;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:8px 0}
+th{color:#4A5A72;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em}
 </style></head><body>
 <?php if (empty($_SESSION['ok'])): ?>
 <div class="login"><form method="post"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h1>E-Bezpečí <span>pro seniory</span></h1><p>Administrace webu</p>
@@ -53,7 +95,7 @@ h2{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:0 0 8px}.two{d
 <?php
 $db = ebs_db();
 if (!$db) { echo '<main><div class="box">Databáze není dostupná. Zkontrolujte v config.php volby db_host, db_jmeno, db_uzivatel a db_heslo.<br><small>Hláška serveru: ' . $h($GLOBALS['ebs_db_chyba'][1] ?? '') . '</small></div></main></body></html>'; exit; }
-$co = in_array($_GET['co'] ?? '', ['odber', 'chat', 'vzkazy', 'kontakty', 'rozesilka'], true) ? $_GET['co'] : 'stat';
+$co = in_array($_GET['co'] ?? '', ['odber', 'chat', 'vzkazy', 'kontakty', 'rozesilka', 'seznamy', 'skupiny', 'posta'], true) ? $_GET['co'] : 'stat';
 $o = ebs_tabulka('odber');
 if ($co === 'odber' && isset($_GET['export'])) {
     while (ob_get_level()) ob_end_clean();
@@ -64,10 +106,14 @@ if ($co === 'odber' && isset($_GET['export'])) {
     exit;
 }
 if ($co === 'odber' && isset($_POST['smazat'])) { $q = $db->prepare("DELETE FROM `$o` WHERE id=?"); $q->execute([(int) $_POST['smazat']]); }
-echo '<p class="nav"><a href="./"' . ($co === 'stat' ? ' class="on"' : '') . '>Statistiky</a><a href="?co=chat"' . ($co === 'chat' ? ' class="on"' : '') . '>Rozhovory s chatbotem</a><a href="?co=odber"' . ($co === 'odber' ? ' class="on"' : '') . '>Odběratelé novinek</a><a href="?co=vzkazy"' . ($co === 'vzkazy' ? ' class="on"' : '') . '>Vzkazy z webu</a><a href="?co=kontakty"' . ($co === 'kontakty' ? ' class="on"' : '') . '>Kontakty</a><a href="?co=rozesilka"' . ($co === 'rozesilka' ? ' class="on"' : '') . '>Hromadný e-mail</a></p>';
+$zal = [['stat', 'Statistiky', '📊', 'c1'], ['posta', 'Pošta', '📬', 'c2'], ['vzkazy', 'Vzkazy z webu', '💬', 'c3'], ['chat', 'Rozhovory s chatbotem', '🤖', 'c4'], ['kontakty', 'E-mailové kontakty', '📇', 'c5'], ['seznamy', 'Seznamy', '🗂', 'c6'], ['rozesilka', 'Hromadné e-maily', '✉️', 'c7'], ['skupiny', 'Sociální sítě', '👥', 'c8'], ['odber', 'Odběratelé', '🔔', 'c9']];
+echo '<nav class="nav">'; foreach ($zal as $z) echo '<a href="' . ($z[0] === 'stat' ? './' : '?co=' . $z[0]) . '" class="' . $z[3] . ($co === $z[0] ? ' on' : '') . '"><span>' . $z[2] . '</span>' . $z[1] . '</a>'; echo '</nav>';
 if ($co === 'stat') { require __DIR__ . '/statistiky.inc.php'; echo '</main></body></html>'; exit; }
 if ($co === 'kontakty') { kontakty_stranka($db, $n, $h); echo '</main></body></html>'; exit; }
 if ($co === 'rozesilka') { rozesilka_stranka($db, $n, $h); echo '</main></body></html>'; exit; }
+if ($co === 'seznamy') { seznamy_stranka($db, $n, $h); echo '</main></body></html>'; exit; }
+if ($co === 'skupiny') { skupiny_stranka($db, $n, $h); echo '</main></body></html>'; exit; }
+if ($co === 'posta') { posta_stranka($n, $h); echo '</main></body></html>'; exit; }
 if ($co === 'vzkazy') {
     $vz = ebs_tabulka('vzkazy');
     if (isset($_POST['smazat'])) { $q = $db->prepare("DELETE FROM `$vz` WHERE id=?"); $q->execute([(int) $_POST['smazat']]); }

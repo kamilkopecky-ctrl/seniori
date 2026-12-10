@@ -8,6 +8,16 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.37.0 · 10. 12. 2026
+- Administrace v novém barevném vzhledu (každá záložka má svou barvu, štítky stavů).
+- **Pošta:** čtení schránky přes IMAP přímo v administraci – složky, zprávy, přílohy, odpověď (kopie se uloží do odeslané pošty).
+- **Seznamy příjemců:** vlastní seznamy organizací (podle kraje, hledání nebo ručním výběrem).
+- **Hromadné e-maily jako rozesílky:** koncept → zkouška → rozeslání; po doplnění seznamu tlačítko „Doposlat“ jen novým adresám.
+- **Pomocník pro psaní e-mailů** (AI) přímo u rozesílky: napíše návrh podle zadání, zkrátí, upraví tón, opraví pravopis.
+- Kontakty rozdělené na **E-mailové kontakty** a **Sociální sítě**.
+- **Sociální sítě:** evidence příspěvků ve skupinách (kdy, kam, o čem), přehled posledního příspěvku u každé skupiny a hotový prompt pro Claude v Chromu.
+- Odhlášené kontakty mají zřetelnou značku a žádná rozesílka jim nic nepošle.
+
 ## 1.36.4 · 10. 12. 2026
 - Administrace: při prvním otevření záložky Kontakty nebo Hromadný e-mail se výchozí kontakty (24 seniorských organizací a 65 skupin na Facebooku) načtou samy.
 
