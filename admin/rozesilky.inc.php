@@ -217,7 +217,7 @@ function rozesilka_stranka($db, $n, $h) {
     echo '<aside class="box ai c-fia"><h2>✨ Pomocník pro psaní</h2><p class="meta">Napište, o čem má e-mail být, nebo co na textu změnit. Návrh se vloží do předmětu a textu vlevo – pak ho zkontrolujte a uložte.</p>'
         . '<div id="aiLog" class="ai-log"></div><textarea id="aiIn" rows="4" placeholder="Např.: Pozvi krajské rady seniorů na bezplatnou online besedu o podvodech 20. ledna. Krátce a vlídně."></textarea>'
         . '<div class="f"><button type="button" id="aiGo">Napsat návrh</button></div>'
-        . '<p class="meta">Rychlé úpravy: <button type="button" class="mini ai-q">Zkrať to</button> <button type="button" class="mini ai-q">Formálněji</button> <button type="button" class="mini ai-q">Vlídněji a jednodušeji</button> <button type="button" class="mini ai-q">Oprav pravopis</button></p></aside></div>';
+        . '<div class="ai-rychle"><span class="meta">Rychlé úpravy textu</span><div><button type="button" class="ai-q">✂️ Zkrať to</button><button type="button" class="ai-q">🎩 Formálněji</button><button type="button" class="ai-q">🙂 Vlídněji a jednodušeji</button><button type="button" class="ai-q">✔️ Oprav pravopis</button></div></div></aside></div>';
     $aiJs = <<<'JS'
 (function(){
 var hist=[],log=document.getElementById("aiLog"),inp=document.getElementById("aiIn"),btn=document.getElementById("aiGo"),
@@ -266,7 +266,7 @@ function posli(zad){
 }
 btn.onclick=function(){var v=inp.value;inp.value="";posli(v)};
 inp.addEventListener("keydown",function(e){if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){btn.click()}});
-document.querySelectorAll(".ai-q").forEach(function(b){b.onclick=function(){posli(b.textContent)}});
+document.querySelectorAll(".ai-q").forEach(function(b){b.onclick=function(){posli(b.textContent.replace(/^[^A-Za-zÁ-ž]+/,""))}});
 })();
 JS;
     echo '<script>var CSRF=' . json_encode(ko_csrf()) . ';' . $aiJs . '</script>';

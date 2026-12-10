@@ -97,6 +97,11 @@ textarea.pise,input.pise{caret-color:#7B5CE0;box-shadow:0 0 0 3px #E3D9FF;backgr
 .ai-log p.ai.pise::after{content:"▍";color:#7B5CE0;animation:blik2 .8s steps(1) infinite}@keyframes blik2{50%{opacity:0}}
 button:disabled{opacity:.7;cursor:progress}
 @media (prefers-reduced-motion:reduce){.kolo,.tecky i,.ai-log .mysli,textarea.ceka,input.ceka{animation:none}}
+.ai-rychle{margin-top:14px;padding-top:12px;border-top:1px dashed #E3D9FF;display:grid;gap:8px}
+.ai-rychle>div{display:flex;flex-wrap:wrap;gap:8px}
+.ai-rychle .ai-q{background:#F4F0FF;color:#5B3FC4;border:1px solid #D9CCFB;border-radius:999px;padding:6px 13px;font-size:.88rem;font-weight:600;line-height:1.3}
+.ai-rychle .ai-q:hover{background:#7B5CE0;border-color:#7B5CE0;color:#fff}
+#aiGo{width:100%;padding:11px}
 </style></head><body>
 <?php if (empty($_SESSION['ok'])): ?>
 <div class="login"><form method="post"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h1>E-Bezpečí <span>pro seniory</span></h1><p>Administrace webu</p>

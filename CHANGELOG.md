@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.37.3 · 10. 12. 2026
+- Pomocník pro psaní: rychlé úpravy jako samostatné světlé štítky s mezerami, hlavní tlačítko přes celou šířku.
+
 ## 1.37.2 · 10. 12. 2026
 - Hromadné e-maily, zkušební e-maily a odpovědi z administrace odcházejí jako obyčejný text (bez HTML) a bez hlavičky X-Mailer – vypadají jako osobní e-mail, aby méně padaly do složky „Hromadné“/„Promo akce“.
 
