@@ -15,7 +15,7 @@ function ko_token() { return bin2hex(random_bytes(16)); }
 // Patička každého hromadného e-mailu (s odkazem na odhlášení).
 function ko_paticka($n, $token) {
     $web = rtrim((string) $n['web_adresa'], '/') . '/';
-    return "\n\n—\nE-Bezpečí pro seniory · " . $web . "\nProjekt E-Bezpečí, Pedagogická fakulta Univerzity Palackého v Olomouci\n"
+    return "\n\n—\nE-Bezpečí pro seniory · " . $web . "\n"
         . "Tento e-mail jsme poslali na veřejně uvedenou adresu vaší organizace. Pokud od nás další zprávy nechcete, odhlaste se zde: " . $web . 'kontakty.php?odhlasit=' . $token;
 }
 function ko_text($tpl, $k) { return strtr($tpl, ['{nazev}' => $k['nazev'], '{kraj}' => $k['kraj']]); }
@@ -166,7 +166,7 @@ function kontakty_stranka($db, $n, $h, $rezim = 'organizace') {
 
 function ko_vychozi_text($n) {
     $web = rtrim((string) $n['web_adresa'], '/') . '/';
-    return "Dobrý den,\n\nobracíme se na vás z projektu E-Bezpečí Pedagogické fakulty Univerzity Palackého v Olomouci. Spustili jsme bezplatný web E-Bezpečí pro seniory:\n" . $web
+    return "Dobrý den,\n\nobracíme se na vás z E-Bezpečí. Spustili jsme bezplatný web E-Bezpečí pro seniory:\n" . $web
         . "\n\nSrozumitelně a bez odborných slov na něm vysvětlujeme, jak poznat podvodné telefonáty, falešné SMS a e-maily, podvody s umělou inteligencí, hoaxy a dezinformace. Najdete tam ukázky skutečných podvodných zpráv, nahrávky podvodných hovorů, kvízy a rady, co dělat, když se podvod už stal. Webem provází kreslený děda Láďa, kterému se dá napsat i dotaz.\n\n"
         . "Budeme moc rádi, když web doporučíte svým členům a klientům – třeba na schůzce, v klubovém zpravodaji nebo na nástěnce. Pokud byste měli zájem o besedu nebo tištěné materiály, stačí odpovědět na tento e-mail.\n\nDěkujeme a přejeme hezký den\n\ntým E-Bezpečí";
 }

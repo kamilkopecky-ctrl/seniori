@@ -67,7 +67,7 @@ $predmet = '=?UTF-8?B?' . base64_encode('Potvrďte odběr novinek – E-Bezpeč�
 $telo = "Dobrý den,\n\nněkdo (nejspíš vy) přihlásil tuto e-mailovou adresu k odběru novinek o podvodech z webu E-Bezpečí pro seniory.\n\n"
       . "Odběr potvrdíte kliknutím na tento odkaz:\n" . $base . '?potvrdit=' . $token . "\n\n"
       . "Pokud jste se nepřihlašovali vy, tento e-mail prostě smažte. Bez potvrzení vám nic posílat nebudeme.\n\n"
-      . "Děda Láďa a tým projektu E-Bezpečí\nPedagogická fakulta Univerzity Palackého v Olomouci\n" . $web;
+      . "Děda Láďa a tým E-Bezpečí\n" . $web;
 $od = (string) $n['odber_odesilatel'];
 $hlavicky = 'From: =?UTF-8?B?' . base64_encode('E-Bezpečí pro seniory') . "?= <$od>\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\nMIME-Version: 1.0";
 $odeslano = function_exists('mail') ? @mail($email, $predmet, $telo, $hlavicky, '-f' . $od) : false;

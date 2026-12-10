@@ -8,6 +8,10 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.37.1 · 10. 12. 2026
+- Pomocník pro psaní e-mailů: při práci ukazuje točící se kolečko, skákající tečky a co právě dělá; hotový návrh se do předmětu a textu vypisuje postupně po slovech (tlačítko „Zobrazit hned celé“).
+- V e-mailech (hromadné e-maily, patička, potvrzení odběru, návrhy pomocníka) vystupuje jen „E-Bezpečí“ – bez zmínky o fakultě a univerzitě. Uložené koncepty se opravily samy.
+
 ## 1.37.0 · 10. 12. 2026
 - Administrace v novém barevném vzhledu (každá záložka má svou barvu, štítky stavů).
 - **Pošta:** čtení schránky přes IMAP přímo v administraci – složky, zprávy, přílohy, odpověď (kopie se uloží do odeslané pošty).

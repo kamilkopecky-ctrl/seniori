@@ -86,6 +86,17 @@ table.posta tr{cursor:pointer}table.posta tr:hover td{background:#F3F8FF}table.p
 .chk{flex-direction:row;display:flex!important;gap:8px;align-items:center;font-weight:400!important}
 #promptTxt{width:100%;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:8px 0}
 th{color:#4A5A72;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em}
+.ai-log .mysli{display:flex;align-items:center;gap:10px;background:linear-gradient(90deg,#F1EBFF,#E9F1FF,#F1EBFF);background-size:200% 100%;animation:proud 2.2s linear infinite;color:#4B3A8F;font-weight:600}
+.ai-log .mysli .mt{transition:opacity .2s}
+.kolo{width:18px;height:18px;flex:none;border-radius:50%;border:3px solid #D9CCFB;border-top-color:#7B5CE0;animation:toc .8s linear infinite}
+.tecky{display:inline-flex;gap:3px;margin-left:auto}.tecky i{width:6px;height:6px;border-radius:50%;background:#7B5CE0;animation:skok 1.2s ease-in-out infinite}.tecky i:nth-child(2){animation-delay:.15s}.tecky i:nth-child(3){animation-delay:.3s}
+@keyframes toc{to{transform:rotate(360deg)}}@keyframes skok{0%,60%,100%{transform:translateY(0);opacity:.35}30%{transform:translateY(-5px);opacity:1}}@keyframes proud{to{background-position:-200% 0}}
+.ai.pracuje{box-shadow:0 0 0 3px #E3D9FF,0 12px 30px -16px #7B5CE0}
+textarea.ceka,input.ceka{background:repeating-linear-gradient(-45deg,#FBF9FF 0 12px,#F4F0FF 12px 24px);background-size:200% 200%;animation:proud 6s linear infinite}
+textarea.pise,input.pise{caret-color:#7B5CE0;box-shadow:0 0 0 3px #E3D9FF;background:#FDFCFF}
+.ai-log p.ai.pise::after{content:"▍";color:#7B5CE0;animation:blik2 .8s steps(1) infinite}@keyframes blik2{50%{opacity:0}}
+button:disabled{opacity:.7;cursor:progress}
+@media (prefers-reduced-motion:reduce){.kolo,.tecky i,.ai-log .mysli,textarea.ceka,input.ceka{animation:none}}
 </style></head><body>
 <?php if (empty($_SESSION['ok'])): ?>
 <div class="login"><form method="post"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h1>E-Bezpečí <span>pro seniory</span></h1><p>Administrace webu</p>

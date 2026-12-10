@@ -18,6 +18,8 @@ function rs_zbyva($db, $rid, $sid) {
 // Výchozí seznam a koncept při prvním spuštění
 function rs_vychozi($db, $n) {
     $se = ebs_tabulka('seznamy'); $sc = ebs_tabulka('seznamy_clenove'); $k = ebs_tabulka('kontakty'); $ro = ebs_tabulka('rozesilky');
+    // v e-mailech se fakulta ani univerzita nezmiňuje – oprava starších konceptů
+    try { $db->exec("UPDATE `$ro` SET text=REPLACE(text, 'z projektu E-Bezpečí Pedagogické fakulty Univerzity Palackého v Olomouci.', 'z E-Bezpečí.') WHERE stav='koncept' AND text LIKE '%Pedagogické fakulty%'"); } catch (Throwable $e) {}
     if ((int) $db->query("SELECT COUNT(*) FROM `$se`")->fetchColumn() > 0) return;
     if ((int) $db->query("SELECT COUNT(*) FROM `$k` WHERE typ='organizace' AND email<>''")->fetchColumn() === 0) return;
     $db->prepare("INSERT INTO `$se` (nazev, popis, vytvoreno) VALUES (?, ?, NOW())")->execute(['Seniorské organizace – celá ČR', 'Rada seniorů ČR, krajské rady seniorů, Senioři ČR a další organizace s e-mailem']);
@@ -216,14 +218,58 @@ function rozesilka_stranka($db, $n, $h) {
         . '<div id="aiLog" class="ai-log"></div><textarea id="aiIn" rows="4" placeholder="Např.: Pozvi krajské rady seniorů na bezplatnou online besedu o podvodech 20. ledna. Krátce a vlídně."></textarea>'
         . '<div class="f"><button type="button" id="aiGo">Napsat návrh</button></div>'
         . '<p class="meta">Rychlé úpravy: <button type="button" class="mini ai-q">Zkrať to</button> <button type="button" class="mini ai-q">Formálněji</button> <button type="button" class="mini ai-q">Vlídněji a jednodušeji</button> <button type="button" class="mini ai-q">Oprav pravopis</button></p></aside></div>';
-    echo '<script>(function(){var cs=' . json_encode(ko_csrf()) . ',hist=[],log=document.getElementById("aiLog"),inp=document.getElementById("aiIn"),btn=document.getElementById("aiGo");'
-        . 'function pis(t,c){var p=document.createElement("p");p.className=c;p.textContent=t;log.appendChild(p);log.scrollTop=log.scrollHeight;return p}'
-        . 'function posli(zad){if(!zad.trim())return;pis(zad,"ja");var w=pis("Píšu návrh…","ai cek");btn.disabled=true;var f=new FormData();f.append("csrf",cs);f.append("zadani",zad);f.append("predmet",document.getElementById("rPredmet").value);f.append("text",document.getElementById("rText").value);f.append("historie",JSON.stringify(hist.slice(-6)));'
-        . 'fetch("?co=rozesilka&akce=ai",{method:"POST",body:f,credentials:"same-origin"}).then(function(r){return r.json()}).then(function(d){btn.disabled=false;if(d.chyba){w.textContent=d.chyba;w.className="ai chyba";return}'
-        . 'if(d.predmet)document.getElementById("rPredmet").value=d.predmet;if(d.text)document.getElementById("rText").value=d.text;w.className="ai";w.textContent=d.poznamka||"Hotovo – návrh je vlevo. Nezapomeňte ho uložit.";hist.push({zadani:zad,poznamka:w.textContent});'
-        . 'var t=document.getElementById("rText");t.classList.add("blik");setTimeout(function(){t.classList.remove("blik")},1200)}).catch(function(){btn.disabled=false;w.textContent="Pomocník teď neodpovídá. Zkuste to za chvíli.";w.className="ai chyba"})}'
-        . 'btn.onclick=function(){posli(inp.value);inp.value=""};inp.addEventListener("keydown",function(e){if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){btn.click()}});'
-        . 'document.querySelectorAll(".ai-q").forEach(function(b){b.onclick=function(){posli(b.textContent)}})})();</script>';
+    $aiJs = <<<'JS'
+(function(){
+var hist=[],log=document.getElementById("aiLog"),inp=document.getElementById("aiIn"),btn=document.getElementById("aiGo"),
+ pr=document.getElementById("rPredmet"),tx=document.getElementById("rText"),panel=document.querySelector(".ai"),
+ klid=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,bezi=false,preskoc=null;
+function pis(t,c){var p=document.createElement("p");p.className=c;p.textContent=t;log.appendChild(p);log.scrollTop=log.scrollHeight;return p}
+var FAZE=["Čtu zadání…","Přemýšlím, komu píšeme…","Vybírám vhodný tón…","Skládám osnovu…","Píšu text…","Ještě ladím formulace…","Kontroluji pravopis…"];
+function premysli(){
+ var p=document.createElement("p");p.className="ai mysli";
+ p.innerHTML='<span class="kolo" aria-hidden="true"></span><span class="mt"></span><span class="tecky" aria-hidden="true"><i></i><i></i><i></i></span>';
+ log.appendChild(p);log.scrollTop=log.scrollHeight;var mt=p.querySelector(".mt"),i=0;mt.textContent=FAZE[0];
+ var t=setInterval(function(){i=Math.min(i+1,FAZE.length-1);mt.style.opacity=0;setTimeout(function(){mt.textContent=FAZE[i];mt.style.opacity=1},200)},2600);
+ panel.classList.add("pracuje");tx.classList.add("ceka");pr.classList.add("ceka");
+ return {el:p,stop:function(){clearInterval(t);panel.classList.remove("pracuje");tx.classList.remove("ceka");pr.classList.remove("ceka")}};
+}
+// Vypíše text po slovech (celé to trvá zhruba 2–4 s bez ohledu na délku)
+function vypis(el,cil,hotovo){
+ var slova=cil.match(/\S+\s*|\s+/g)||[];if(klid||!slova.length){el.value!==undefined?el.value=cil:el.textContent=cil;hotovo&&hotovo();return}
+ var krok=Math.max(1,Math.ceil(slova.length/160)),i=0,jeVstup=el.value!==undefined;
+ if(jeVstup)el.value="";else el.textContent="";
+ el.classList.add("pise");
+ function dalsi(){
+  if(preskoc){if(jeVstup)el.value=cil;else el.textContent=cil;i=slova.length}
+  else{var kus=slova.slice(i,i+krok).join("");i+=krok;if(jeVstup){el.value+=kus;el.scrollTop=el.scrollHeight}else el.textContent+=kus}
+  if(i<slova.length)setTimeout(dalsi,18+Math.random()*22);else{el.classList.remove("pise");if(jeVstup)el.scrollTop=0;hotovo&&hotovo()}
+ }
+ dalsi();
+}
+function posli(zad){
+ if(!zad.trim()||bezi)return;bezi=true;preskoc=null;pis(zad,"ja");
+ var m=premysli();btn.disabled=true;btn.textContent="Pomocník píše…";
+ var f=new FormData();f.append("csrf",CSRF);f.append("zadani",zad);f.append("predmet",pr.value);f.append("text",tx.value);f.append("historie",JSON.stringify(hist.slice(-6)));
+ function konec(){bezi=false;btn.disabled=false;btn.textContent="Napsat návrh";var s=document.getElementById("aiSkip");if(s)s.remove()}
+ fetch("?co=rozesilka&akce=ai",{method:"POST",body:f,credentials:"same-origin"}).then(function(r){return r.json()}).then(function(d){
+  m.stop();m.el.remove();
+  if(d.chyba){pis(d.chyba,"ai chyba");konec();return}
+  var odp=pis("","ai");btn.textContent="Vypisuji návrh…";
+  var sk=document.createElement("button");sk.type="button";sk.id="aiSkip";sk.className="mini sec";sk.textContent="Zobrazit hned celé";sk.onclick=function(){preskoc=true};btn.after(sk);
+  var pozn=d.poznamka||"Hotovo – návrh je vlevo. Zkontrolujte ho a uložte.";
+  hist.push({zadani:zad,poznamka:pozn});
+  vypis(pr,d.predmet||pr.value,function(){vypis(tx,d.text||tx.value,function(){
+   tx.classList.add("blik");setTimeout(function(){tx.classList.remove("blik")},1200);
+   preskoc=null;vypis(odp,"✓ "+pozn,konec);
+  })});
+ }).catch(function(){m.stop();m.el.remove();pis("Pomocník teď neodpovídá. Zkuste to za chvíli.","ai chyba");konec()});
+}
+btn.onclick=function(){var v=inp.value;inp.value="";posli(v)};
+inp.addEventListener("keydown",function(e){if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){btn.click()}});
+document.querySelectorAll(".ai-q").forEach(function(b){b.onclick=function(){posli(b.textContent)}});
+})();
+JS;
+    echo '<script>var CSRF=' . json_encode(ko_csrf()) . ';' . $aiJs . '</script>';
     if ($zb) { echo '<details class="box"><summary>Kdo e-mail dostane (' . count($zb) . ')</summary><ul class="sl">'; foreach ($zb as $c) echo '<li>' . $h($c['nazev']) . ' – ' . $h($c['email']) . ' <span class="meta">' . $h($c['kraj']) . '</span></li>'; echo '</ul></details>'; }
     if ($odeslana) {
         $q = $db->prepare("SELECT l.*, k.nazev FROM `$rl` l LEFT JOIN `$k` k ON k.id=l.kontakt WHERE l.rozesilka=? ORDER BY l.cas DESC, l.id DESC"); $q->execute([$id]);
@@ -241,11 +287,11 @@ function rs_ai($n) {
     $zad = trim(mb_substr((string) ($_POST['zadani'] ?? ''), 0, 2000)); if ($zad === '') exit('{"chyba":"Napište zadání."}');
     $hist = json_decode((string) ($_POST['historie'] ?? '[]'), true); $hist = is_array($hist) ? array_slice($hist, -6) : [];
     $web = rtrim((string) $n['web_adresa'], '/') . '/';
-    $sys = "Jsi pomocník týmu E-Bezpečí (Pedagogická fakulta Univerzity Palackého v Olomouci). Píšeš e-maily, které tým rozesílá seniorským organizacím v Česku (Rada seniorů ČR, krajské rady seniorů, Senioři ČR, kluby seniorů, neziskovky). "
+    $sys = "Jsi pomocník týmu E-Bezpečí. Píšeš e-maily, které tým rozesílá seniorským organizacím v Česku (Rada seniorů ČR, krajské rady seniorů, Senioři ČR, kluby seniorů, neziskovky). "
         . "Projekt provozuje web E-Bezpečí pro seniory: $web – srozumitelně vysvětluje podvody (telefonáty, SMS, e-maily, falešné e-shopy, podvody s umělou inteligencí), hoaxy a dezinformace; má ukázky, nahrávky podvodných hovorů, kvízy, slovníček a chatbota dědu Láďu. Online poradna: https://www.napisnam.cz.\n"
         . "Pravidla: piš česky, spisovně, vlídně a stručně; oslovení „Dobrý den,“; podpis „tým E-Bezpečí“. Prostý text bez markdownu, bez hvězdiček a nadpisů; odstavce odděluj prázdným řádkem; odkazy piš celé (https://…). "
         . "Nepřidávej patičku s odhlášením – doplní se sama. Můžeš použít zástupný text {nazev} pro název organizace (jen tam, kde se hodí, např. ve větě, ne v oslovení). Nevymýšlej si fakta, termíny, ceny ani sliby, které zadání neobsahuje – když něco chybí, napiš do textu [DOPLNIT: …]. "
-        . "Nepoužívej slova „prokouknout/prokoukli“; místo „SMS“ v běžném textu můžeš psát „esemeska“. Nejmenuj politiky ani politické strany.\n"
+        . "V e-mailu nikdy nezmiňuj Pedagogickou fakultu, Univerzitu Palackého ani Olomouc jako sídlo projektu – odesílatel je jen „E-Bezpečí“ / „tým E-Bezpečí“. Nepoužívej slova „prokouknout/prokoukli“; místo „SMS“ v běžném textu můžeš psát „esemeska“. Nejmenuj politiky ani politické strany.\n"
         . "Odpověz výhradně JSON objektem: {\"predmet\": \"…\", \"text\": \"…\", \"poznamka\": \"jedna krátká věta pro uživatele, co jsi udělal\"}.";
     $msgs = [['role' => 'system', 'content' => $sys]];
     foreach ($hist as $x) if (!empty($x['zadani'])) { $msgs[] = ['role' => 'user', 'content' => mb_substr((string) $x['zadani'], 0, 1000)]; $msgs[] = ['role' => 'assistant', 'content' => json_encode(['poznamka' => mb_substr((string) ($x['poznamka'] ?? ''), 0, 300)], JSON_UNESCAPED_UNICODE)]; }
