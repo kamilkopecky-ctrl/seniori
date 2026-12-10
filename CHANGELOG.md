@@ -8,6 +8,9 @@ Verze se číslují takto: **hlavní.vedlejší.oprava**
 - vedlejší číslo se zvýší při novém obsahu nebo funkci,
 - číslo opravy se zvýší při drobných opravách textů a obrázků.
 
+## 1.38.1 · 10. 12. 2026
+- Rozesílka: panel „Doplnit příjemce“ přímo v editaci – tlačítko „Přidat všechny ostatní organizace (N)“ nebo přidání kontaktů z jiného seznamu. Pak stačí „Doposlat“; komu už e-mail odešel, ten se přeskočí.
+
 ## 1.38.0 · 10. 12. 2026
 - **Mapa ČR v administraci:** u E-mailových kontaktů i u Sociálních sítí barevná mapa krajů s počtem kontaktů; šedé kraje = zatím žádný kontakt; klik na kraj ukáže jeho kontakty.
 - Databáze kontaktů: dalších 60 adres – 52 z Adresáře seniorských organizací města Brna 2026 (kluby seniorů, Senior Pointy, univerzity třetího věku, poradny, prevence policie) a 8 členských organizací Rady seniorů ČR. Doplní se samy a rozdělí do seznamů „Brno – organizace pro seniory“, „Místní kluby seniorů“, „Senior Pointy“, „Univerzity třetího věku a vzdělávání seniorů“ a „Členské organizace Rady seniorů ČR“.

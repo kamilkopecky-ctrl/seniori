@@ -143,6 +143,19 @@ function rozesilka_stranka($db, $n, $h) {
         require_once __DIR__ . '/../posta.php';
         if (!ko_csrf_ok()) $zprava = 'Platnost formuláře vypršela, zkuste to znovu.';
         else {
+            if (isset($_POST['doplnit_vse']) || isset($_POST['doplnit_seznam'])) {
+                $sc = ebs_tabulka('seznamy_clenove');
+                if (!$r['seznam']) $zprava = 'Rozesílka nemá vybraný seznam příjemců.';
+                elseif (isset($_POST['doplnit_vse'])) {
+                    $q = $db->prepare("INSERT IGNORE INTO `$sc` (seznam, kontakt, pridano) SELECT ?, id, NOW() FROM `$k` WHERE typ='organizace' AND email<>'' AND stav='aktivni'");
+                    $q->execute([$r['seznam']]); $zprava = 'Do seznamu jsem přidal ' . $q->rowCount() . ' organizací. Komu už e-mail odešel, ten se při doposílání přeskočí.';
+                } else {
+                    $z = (int) $_POST['ze_seznamu'];
+                    $q = $db->prepare("INSERT IGNORE INTO `$sc` (seznam, kontakt, pridano) SELECT ?, c.kontakt, NOW() FROM `$sc` c JOIN `$k` k ON k.id=c.kontakt WHERE c.seznam=? AND k.email<>'' AND k.stav='aktivni'");
+                    $q->execute([$r['seznam'], $z]); $zprava = 'Ze seznamu jsem přidal ' . $q->rowCount() . ' kontaktů. Komu už e-mail odešel, ten se při doposílání přeskočí.';
+                }
+                $seznamy = rs_seznamy($db);
+            } else {
             if (isset($_POST['smazat'])) { $db->prepare("DELETE FROM `$rl` WHERE rozesilka=?")->execute([$id]); $db->prepare("DELETE FROM `$ro` WHERE id=?")->execute([$id]); ko_presmeruj('?co=rozesilka&ok=1'); }
             $r['nazev'] = trim((string) ($_POST['nazev'] ?? $r['nazev']));
             $r['seznam'] = (int) ($_POST['seznam'] ?? $r['seznam']) ?: null;
@@ -174,6 +187,7 @@ function rozesilka_stranka($db, $n, $h) {
                     foreach ($zb as $c) $in->execute([$id, $c['id'], $c['email']]);
                     $spust = $id; $zprava = '';
                 }
+            }
             }
         }
     }
@@ -228,6 +242,24 @@ JS;
         . ($st['ceka'] ? '<div class="card c-ora"><b>' . $st['ceka'] . '</b>čeká · <a href="?co=rozesilka&amp;id=' . $id . '&amp;pokracovat=1">Pokračovat</a></div>' : '')
         . '</div>';
     if ($odeslana && !$spust) echo '<div class="box upoz">Tahle rozesílka už odešla. Když text upravíte, změna se projeví jen u e-mailů, které teprve doposíláte.</div>';
+    // doplnění příjemců
+    if ($r['seznam']) {
+        $sc = ebs_tabulka('seznamy_clenove');
+        $q = $db->prepare("SELECT COUNT(*) FROM `$k` k WHERE k.typ='organizace' AND k.email<>'' AND k.stav='aktivni' AND NOT EXISTS (SELECT 1 FROM `$sc` c WHERE c.seznam=? AND c.kontakt=k.id)");
+        $q->execute([$r['seznam']]); $mimo = (int) $q->fetchColumn();
+        $q = $db->prepare("SELECT s.id, s.nazev, (SELECT COUNT(*) FROM `$sc` c JOIN `$k` k ON k.id=c.kontakt WHERE c.seznam=s.id AND k.email<>'' AND k.stav='aktivni' AND NOT EXISTS (SELECT 1 FROM `$sc` c2 WHERE c2.seznam=? AND c2.kontakt=c.kontakt)) nove FROM `$se` s WHERE s.id<>? ORDER BY s.nazev");
+        $q->execute([$r['seznam'], $r['seznam']]); $jine = array_filter($q->fetchAll(), function ($x) { return $x['nove'] > 0; });
+        if ($mimo) {
+            echo '<form method="post" class="box doplnit c-zel">' . $cs . '<div><h2>➕ Doplnit příjemce</h2><p class="meta">Do seznamu <b>' . $h(array_column($seznamy, 'nazev', 'id')[$r['seznam']] ?? '') . '</b> přidáte další kontakty. Kdo už e-mail dostal, tomu se znovu nepošle.</p></div><div class="doplnit-akce">'
+                . '<button name="doplnit_vse" value="1" class="go" onclick="return confirm(\'Přidat do seznamu všech ' . $mimo . ' ostatních organizací s e-mailem?\')">Přidat všechny ostatní organizace (' . $mimo . ')</button>';
+            if ($jine) {
+                echo '<span class="meta">nebo jen</span><select name="ze_seznamu">';
+                foreach ($jine as $x) echo '<option value="' . (int) $x['id'] . '">' . $h($x['nazev']) . ' (+' . (int) $x['nove'] . ')</option>';
+                echo '</select><button name="doplnit_seznam" value="1" class="sec">Přidat ze seznamu</button>';
+            }
+            echo '</div></form>';
+        }
+    }
     // formulář
     echo '<div class="roz"><form method="post" class="box kf" id="rf">' . $cs
         . '<label>Název rozesílky (vidíte jen vy)<input name="nazev" value="' . $h($r['nazev']) . '"></label>'
